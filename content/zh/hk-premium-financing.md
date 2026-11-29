@@ -1,6 +1,6 @@
 ---
 id: "hk-premium-financing"
-title: "保单融资，怎么操作？"
+title: "香港保单融资：三类人能碰，一类人千万别碰"
 subtitle: "港险学院 · 高净值客户的杠杆玩法"
 date: 2026-09-12
 section: insurance

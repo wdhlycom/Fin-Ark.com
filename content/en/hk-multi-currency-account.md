@@ -1,10 +1,10 @@
 ---
 id: "hk-multi-currency-account"
-title: "The Multi-Currency Account of Hong Kong"
+title: "Multi-Currency Savings Insurance: The Switch Nobody Explains"
 subtitle: "HK Insurance Academy · A Policy with a Built-In FX Moat"
 date: 2026-08-15
 section: insurance
-summary: "A multi-currency account addresses the hidden risk of holding every asset in one currency. This piece explains what multi-currency means inside a policy, which currencies can be switched, how that differs from ordinary FX conversion, and which households genuinely need it."
+summary: "Most buyers hear "switch currencies" and assume it is free and instant. The window, the rate and the effect on illustrated returns are what actually decide whether the switch helps."
 lang: en
 ---
 

@@ -11,7 +11,7 @@ import {
 import { I18N, SECTIONS, type Article, type Lang, type SectionId } from './i18n';
 import { AUTHOR, authorPersonNode } from './author';
 import { SERIES_ORDER, seriesCopy } from './data/guardianSeries';
-import { TOPIC_PAGES, getTopicPage, topicCopy, topicToPath } from './data/topicPages';
+import { TOPIC_PAGES, getTopicPage, topicCopy, topicToPath, topicsForArticle } from './data/topicPages';
 import { pageDescription } from './data/pageDescriptions';
 
 /** 视图是否为内容板块（用于判定文章页的 section 归属） */
@@ -234,9 +234,16 @@ function computeSeoMeta(url: string, origin: string): SeoMeta {
             author: authorPersonNode(origin, safeLang),
             publisher,
             hasPart,
+            // 回链所属板块：让 Google 把专题归入上级目录，权重从板块流向专题
+            isPartOf: {
+              '@type': 'CollectionPage',
+              name: d.nav[topic.section],
+              '@id': `${origin}${viewToPath(topic.section)}`,
+            },
           },
           breadcrumbNode(origin, safeLang, [
             { name: d.nav.home, path: '/' },
+            { name: d.nav[topic.section], path: viewToPath(topic.section) },
             { name: copy.nav, path: topicToPath(topic.id) },
           ]),
         ],
@@ -289,7 +296,18 @@ function computeSeoMeta(url: string, origin: string): SeoMeta {
                     '@id': `${origin}${viewToPath(view)}`,
                   },
                 }
-              : {}),
+              : (() => {
+                  // 文章 → 专题 CollectionPage 的反向归属，补上专题权重回传的缺口
+                  const parts: Record<string, unknown>[] = [];
+                  for (const tp of topicsForArticle(art.id)) {
+                    parts.push({
+                      '@type': 'CollectionPage',
+                      name: topicCopy(tp.id, safeLang).title,
+                      '@id': `${origin}${withLang(safeLang, topicToPath(tp.id))}`,
+                    });
+                  }
+                  return parts.length === 1 ? { isPartOf: parts[0] } : parts.length > 1 ? { isPartOf: parts } : {};
+                })()),
           },
           breadcrumbNode(origin, safeLang, [
             { name: d.nav.home, path: '/' },
@@ -458,6 +476,38 @@ function computeSeoMeta(url: string, origin: string): SeoMeta {
         breadcrumbNode(origin, safeLang, [
           { name: d.nav.home, path: '/' },
           { name: d.cases.title, path: viewToPath('cases') },
+        ]),
+      ],
+    };
+  }
+
+  // ── 系列专题清单页 ───────────────────────────────────────────────
+  if (view === 'topics') {
+    const topicItems = TOPIC_PAGES.map((tp) => ({
+      '@type': 'ListItem',
+      position: 0,
+      name: topicCopy(tp.id, safeLang).title,
+      url: origin + withLang(safeLang, topicToPath(tp.id)),
+    }));
+    return {
+      title: `${d.nav.topics} | ${brand}`,
+      description: clip(
+        safeLang === 'zh'
+          ? 'Fin-Ark 全部系列专题清单：按搜索意图聚合的专题页，一张页看全站内容地图。'
+          : 'A complete map of Fin-Ark topics: intent-based topic hubs in one index.'
+      ),
+      ogType: 'website',
+      image,
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'ItemList',
+          name: d.nav.topics,
+          itemListElement: topicItems,
+        },
+        breadcrumbNode(origin, safeLang, [
+          { name: d.nav.home, path: '/' },
+          { name: d.nav.topics, path: viewToPath('topics') },
         ]),
       ],
     };

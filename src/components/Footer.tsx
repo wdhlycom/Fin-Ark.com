@@ -50,6 +50,12 @@ export default function Footer({ onNavigate }: { onNavigate: (id: SectionId | 'h
                   {t.nav[s]}
                 </NavLink>
               ))}
+              <NavLink
+                href="/topics"
+                className="text-sm text-slate-300 hover:text-gold-300 transition-colors text-left"
+              >
+                {t.nav.topics}
+              </NavLink>
             </div>
           </div>
         </div>

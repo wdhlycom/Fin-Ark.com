@@ -9,7 +9,7 @@ import { getTheme, themeVars } from '../sectionTheme';
 import { articleToPath, viewToPath } from '../nav';
 import { deriveCategory, CATEGORY_THEME, categoryLabel, CATEGORIZED_SECTIONS } from '../articleCategory';
 import { SECTION_CITATIONS } from '../seo';
-import { TOPIC_PAGES, topicCopy, topicToPath } from '../data/topicPages';
+import { TOPIC_PAGES, topicCopy, topicToPath, topicsForArticle } from '../data/topicPages';
 import { sectionIntro } from '../data/sectionIntros';
 import NavLink from './NavLink';
 import SectionHeader from './SectionHeader';
@@ -334,10 +334,6 @@ function topicsForSection(section: SectionId) {
   return TOPIC_PAGES.filter((tp) => tp.section === section);
 }
 
-/** 返回收录了指定文章 id 的专题页（文章页文末「延伸阅读」用）。 */
-function topicsForArticle(articleId: string) {
-  return TOPIC_PAGES.filter((tp) => tp.articleIds.includes(articleId));
-}
 
 /** 守护者觉醒系列篇间导航：按系列全集顺序（01→30 + 番外 01–06）渲染上一篇/下一篇。 */
 function SeriesPrevNext({ section, currentId }: { section: SectionId; currentId: string }) {

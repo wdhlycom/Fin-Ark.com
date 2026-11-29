@@ -1,6 +1,6 @@
 ---
 id: "hk-vs-mainland-wholelife"
-title: "Mainland Whole-Life vs Hong Kong Savings"
+title: "Hong Kong vs Mainland Life Insurance: The Difference That Decides Everything"
 subtitle: "HK Insurance Academy · Same Shell, Different Core"
 date: 2026-08-29
 section: insurance

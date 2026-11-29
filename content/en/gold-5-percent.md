@@ -2,7 +2,7 @@
 id: "gold-5-percent"
 title: "In 2026, as the Fiat System Loosens"
 subtitle: "Asset Map · Gold · Hold the Bottom Line"
-date: 2027-01-04
+date: 2026-11-28
 section: gold
 summary: "When all paper assets bet on 'the future will be better,' gold bets on 'if worse comes, I'm still here.'"
 lang: en

@@ -2,7 +2,7 @@
 id: "trust-poor-man-version"
 title: "El «fideicomiso de los pobres», explicado"
 subtitle: "Mapa de Activos · Fideicomiso · Los poderes tipo fideicomiso de una póliza"
-date: 2026-12-21
+date: 2026-11-28
 section: trust
 summary: "A la póliza de Hong Kong se la llama «fideicomiso familiar de los pobres» porque ofrece varias funciones sucesorias a un coste mucho menor. Este artículo confronta tres de ellas con un fideicomiso real, muestra dónde se queda corta y explica por qué la comparación de costes es decisiva."
 lang: es

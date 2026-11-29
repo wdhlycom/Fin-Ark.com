@@ -1,7 +1,7 @@
 import type { SectionId } from './i18n';
 import { TOPIC_PAGES } from './data/topicPages';
 
-export type View = 'home' | SectionId | 'assetmap' | 'about' | 'cases' | 'topic';
+export type View = 'home' | SectionId | 'assetmap' | 'about' | 'cases' | 'topic' | 'topics';
 
 /**
  * 顶层板块（URL 不含 /s/ 冗余层级，路径即 /<lang>/<section>）。
@@ -60,6 +60,7 @@ export const viewToPath = (v: View): string => {
   if (v === 'assetmap') return '/assetmap';
   if (v === 'about') return '/about';
   if (v === 'cases') return '/cases';
+  if (v === 'topics') return '/topics';
   if (CLEAN_SECTIONS.has(v as SectionId)) return `/${v}`;
   return `/s/${v}`;
 };
@@ -87,6 +88,7 @@ export const parsePath = (raw: string): ParsedPath => {
   if (h === '/assetmap') return { lang, view: 'assetmap' };
   if (h === '/about') return { lang, view: 'about' };
   if (h === '/cases') return { lang, view: 'cases' };
+  if (h === '/topics') return { lang, view: 'topics' };
   const section = h.match(/^\/s\/([\w-]+)$/);
   if (section) return { lang, view: section[1] as SectionId };
   // 主题聚合页：/gold-storage 等（优先级高于板块简洁 URL，避免被误判为未知视图）

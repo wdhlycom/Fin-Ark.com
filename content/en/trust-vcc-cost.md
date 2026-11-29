@@ -1,10 +1,10 @@
 ---
 id: "trust-vcc-cost"
-title: "How Much Does a Singapore VCC Really Cost?"
+title: "Singapore VCC Setup Cost: The Annual Bill Nobody Quotes"
 subtitle: "Asset Map · Trust · Counting the Real Cost"
-date: 2026-12-07
+date: 2026-11-27
 section: trust
-summary: "The cost of a Singapore VCC is not just the setup invoice but the recurring annual bill. This piece separates establishment thresholds from ongoing costs, lists the items to verify, explains which scale it suits, and compares the total against a Hong Kong policy."
+summary: "The setup invoice is the small number. The recurring annual bill is what decides whether a VCC makes sense at your asset level — and the comparison with a Hong Kong policy changes the answer."
 lang: en
 ---
 

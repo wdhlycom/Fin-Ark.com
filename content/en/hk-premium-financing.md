@@ -1,10 +1,10 @@
 ---
 id: "hk-premium-financing"
-title: "How Does Premium Financing Work?"
+title: "Premium Financing: The Three Who Should, and One Who Should Not"
 subtitle: "HK Insurance Academy · The Leverage Play for High-Net-Worth Clients"
 date: 2026-09-12
 section: insurance
-summary: "Premium financing means paying part of the premium yourself and borrowing the rest from a bank, trading a rate gap for leverage. This piece gives a simplified calculation, says who it suits and who it does not, and sets out three risks: rising rates, margin calls and FX mismatch."
+summary: "Premium financing looks like cheap leverage until the rate moves or the bank calls the loan. Here is the calculation, and the one condition that turns it from an advantage into a trap."
 lang: en
 ---
 

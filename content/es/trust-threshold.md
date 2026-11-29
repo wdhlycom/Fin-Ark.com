@@ -2,7 +2,7 @@
 id: "trust-threshold"
 title: "¿Cuándo hace falta un fideicomiso familiar?"
 subtitle: "Mapa de Activos · Fideicomiso · Un marco honesto para decidirlo"
-date: 2026-11-30
+date: 2026-11-28
 section: trust
 summary: "¿A partir de qué patrimonio compensa de verdad un fideicomiso familiar? Este artículo fija el umbral real sumando gastos de constitución, administración anual y gobierno, ofrece un marco sencillo para decidir y señala qué problemas el seguro no puede resolver."
 lang: es

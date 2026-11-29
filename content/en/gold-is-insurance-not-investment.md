@@ -2,7 +2,7 @@
 id: "gold-is-insurance-not-investment"
 title: "Is Gold an Investment or Insurance?"
 subtitle: "Asset Map · Gold · Redefining Its Place"
-date: 2027-01-18
+date: 2026-11-28
 section: gold
 summary: "You wouldn't say 'this insurance was a loss' just because your car insurance never paid out."
 lang: en

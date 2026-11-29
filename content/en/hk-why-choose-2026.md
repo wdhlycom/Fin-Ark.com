@@ -1,6 +1,6 @@
 ---
 id: "hk-why-choose-2026"
-title: "In the Uncertain 2026"
+title: "Hong Kong Savings Insurance in 2026: What's Actually Changed"
 subtitle: "HK Insurance Academy · Certainty Assets in an Uncertain Age"
 date: 2026-11-21
 section: insurance

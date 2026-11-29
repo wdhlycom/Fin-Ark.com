@@ -65,6 +65,7 @@ export const TOPIC_PAGES: TopicPage[] = [
       'trust-poor-man-version',
       'trust-china-family-office',
       'trust-vcc-cost',
+      'fiduciary-services',
       'hk-policy-split-inheritance',
       'wealth-inheritance-trust-solution',
       'cross-generational-firewall',
@@ -129,7 +130,7 @@ export function topicCopy(id: string, lang: Lang): TopicCopy {
       },
       en: {
         nav: 'Gold Storage',
-        title: 'Where to Store Physical Gold Safely: Hong Kong vs Singapore Vaults vs Home',
+        title: 'Gold Storage in Hong Kong: What Most People Get Wrong',
         subtitle: 'Gold Topic · Physical Standard · Geographic Diversification',
         intro:
           'The last mile of physical gold is storage. At home, you fear theft and disaster; in a bank safe, you question whether the bank and jurisdiction are stable. This topic breaks gold storage into three questions answered in one place: paper gold vs physical bullion risk, Hong Kong vs Singapore custody, and how much physical gold a family should hold as a floor.',
@@ -285,3 +286,28 @@ export function topicCopy(id: string, lang: Lang): TopicCopy {
 
 /** 主题页 URL 路径（裸路径，由 withLang 补语言前缀），如 /gold-storage */
 export const topicToPath = (id: string): string => `/${id}`;
+
+/**
+ * 兄弟专题：同板块或共享文章的其他主题页。
+ * 用于专题页底部回链，形成「专题 ↔ 文章 ↔ 板块」的闭环权重传递。
+ * 规则：先按共享文章数排序，再补同板块的专题；最多 3 个。
+ */
+export function relatedTopics(id: string, limit = 3): TopicPage[] {
+  const self = getTopicPage(id);
+  if (!self) return [];
+  const selfIds = new Set(self.articleIds);
+  const scored = TOPIC_PAGES.filter((t) => t.id !== id)
+    .map((t) => ({
+      topic: t,
+      shared: t.articleIds.filter((a) => selfIds.has(a)).length,
+      sameSection: t.section === self.section,
+    }))
+    .filter((x) => x.shared > 0 || x.sameSection)
+    .sort((a, b) => b.shared - a.shared || Number(b.sameSection) - Number(a.sameSection));
+  return scored.slice(0, limit).map((x) => x.topic);
+}
+
+/** 收录了指定文章 id 的专题页（文章页反查用，与 seo.ts 共用同一数据源）。 */
+export function topicsForArticle(articleId: string): TopicPage[] {
+  return TOPIC_PAGES.filter((tp) => tp.articleIds.includes(articleId));
+}

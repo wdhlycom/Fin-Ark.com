@@ -30,6 +30,7 @@ export default function Header({
     { id: 'guardian', label: t.nav.guardian },
     { id: 'arkPilot', label: t.nav.arkPilot },
     { id: 'assetmap', label: t.nav.assetmap },
+    { id: 'topics', label: t.nav.topics },
     { id: 'about', label: t.nav.about },
   ];
 

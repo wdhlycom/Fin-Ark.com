@@ -1,10 +1,10 @@
 ---
 id: "trust-vs-insurance-vs-will"
-title: "Trust VS Insurance VS Will"
+title: "Insurance Trust vs Will: The Step Most Families Get Wrong"
 subtitle: "Asset Map · Trust · Choosing Among the Three"
-date: 2026-12-14
+date: 2026-11-27
 section: trust
-summary: "A trust, an insurance policy and a will handle different parts of succession: control, cash flow and the expression of intent. This piece compares setup cost, execution speed and amendability in one table, then offers a combination rather than a single winner."
+summary: "These three tools are not alternatives. Control, cash flow and intent each belong to a different one — pick the wrong order and the structure costs money without moving anything."
 lang: en
 ---
 

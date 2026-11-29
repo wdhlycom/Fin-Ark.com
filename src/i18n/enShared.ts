@@ -5,12 +5,13 @@ export const EN_SHARED: Omit<Dict, 'articles'> = {
     home: 'Home',
     insurance: 'Insurance Academy',
     trust: 'Trust & Family Office',
-    gold: 'Gold Reserve',
+    gold: 'Physical Gold',
     emerging: 'Emerging Assets',
     arkPilot: 'Ark Viewpoint',
     guardian: 'The Awakening',
     assetmap: 'Asset Map',
     about: 'About Ark',
+    topics: 'Topics',
     consult: 'Consult',
     langLabel: 'Language',
   },
@@ -60,7 +61,7 @@ export const EN_SHARED: Omit<Dict, 'articles'> = {
       },
       {
         id: 'gold',
-        title: 'Gold Reserve',
+        title: 'Physical Gold',
         subtitle: 'Physical Gold Allocation & Ultimate Safe-Haven',
         role: 'Macro Defense · Opening Play',
         summary:

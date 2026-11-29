@@ -1,10 +1,10 @@
 ---
 id: "hk-vs-mainland-annuity"
-title: "Hong Kong Insurance vs Mainland Annuity"
+title: "HK Annuity vs Mainland Annuity: Where the Gap Opens"
 subtitle: "HK Insurance Academy · The Distance Time Creates"
 date: 2026-10-03
 section: insurance
-summary: "Over 30 years, Hong Kong savings policies and mainland annuities diverge mainly on currency, dividend mechanism and guaranteed portion - not the first line of an illustration. This piece compares two cash-value curves and the assumptions behind the gap."
+summary: "The first line of the illustration looks similar. Thirty years later the divergence comes from currency and dividend mechanics - here is the year it starts and what has to hold."
 lang: en
 ---
 

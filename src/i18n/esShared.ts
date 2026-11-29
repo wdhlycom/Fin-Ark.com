@@ -5,12 +5,13 @@ export const ES_SHARED: Omit<Dict, 'articles'> = {
     home: 'Inicio',
     insurance: 'Academia de Seguros',
     trust: 'Fideicomiso y Family Office',
-    gold: 'Reserva de Oro',
+    gold: 'Oro Físico',
     emerging: 'Activos Emergentes',
     arkPilot: 'Perspectiva Ark',
     guardian: 'El Despertar',
     assetmap: 'Mapa de Activos',
     about: 'Acerca del Arca',
+    topics: 'Temas',
     consult: 'Consultar',
     langLabel: 'Idioma',
   },
@@ -60,7 +61,7 @@ export const ES_SHARED: Omit<Dict, 'articles'> = {
       },
       {
         id: 'gold',
-        title: 'Reserva de Oro',
+        title: 'Oro Físico',
         subtitle: 'Oro Físico y Refugio Definitivo',
         role: 'Defensa Macro · Apertura',
         summary:

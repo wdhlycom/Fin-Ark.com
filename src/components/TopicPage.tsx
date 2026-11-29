@@ -4,7 +4,8 @@ import { getTheme, themeVars } from '../sectionTheme';
 import { articleToPath } from '../nav';
 import NavLink from './NavLink';
 import FunnelCTA from './FunnelCTA';
-import { getTopicPage, topicCopy } from '../data/topicPages';
+import { getTopicPage, topicCopy, topicToPath, relatedTopics } from '../data/topicPages';
+import { viewToPath } from '../nav';
 import { authorCopy, AUTHOR } from '../author';
 import { SECTIONS } from '../i18n';
 
@@ -50,14 +51,30 @@ export default function TopicPage({
     <div className="relative min-h-screen pt-28 pb-24" style={{ background: theme.pageBg }}>
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
       <div className="relative max-w-[900px] mx-auto px-6 lg:px-10">
-        <NavLink
-          href="/"
-          style={vars}
-          className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-[color:var(--accent)] transition-colors"
-        >
-          <ArrowLeft className="w-4 h-4" />
-          {t.articlePage.backLabel}
-        </NavLink>
+        <nav aria-label="breadcrumb" className="flex flex-wrap items-center gap-2 text-sm text-slate-400">
+          <NavLink
+            href="/"
+            style={vars}
+            className="inline-flex items-center gap-1.5 hover:text-[color:var(--accent)] transition-colors"
+          >
+            <ArrowLeft className="w-3.5 h-3.5" />
+            {t.nav.home}
+          </NavLink>
+          {topic && (
+            <>
+              <span className="text-slate-600">/</span>
+              <NavLink
+                href={viewToPath(topic.section)}
+                style={vars}
+                className="hover:text-[color:var(--accent)] transition-colors"
+              >
+                {t.nav[topic.section]}
+              </NavLink>
+            </>
+          )}
+          <span className="text-slate-600">/</span>
+          <span>{copy.nav}</span>
+        </nav>
 
         {/* ── 专题导读 ─────────────────────────────────── */}
         <header className="mt-10">
@@ -154,6 +171,39 @@ export default function TopicPage({
             </NavLink>
           ))}
         </div>
+
+        {/* ── 兄弟专题回链：同一搜索意图簇互相传递权重 ─────── */}
+        {relatedTopics(topicId).length > 0 && (
+          <section className="mt-12" aria-label={t.articlePage.listTitle}>
+            <h2 className="font-serif-display text-xl text-white">
+              {t.articlePage.listTitle}
+            </h2>
+            <div className="mt-5 grid gap-3 md:grid-cols-2">
+              {relatedTopics(topicId).map((tp) => {
+                const tc = topicCopy(tp.id, lang);
+                return (
+                  <NavLink
+                    key={tp.id}
+                    href={topicToPath(tp.id)}
+                    style={vars}
+                    className="theme-card group block p-5"
+                  >
+                    <div className="text-xs tracking-[0.15em] uppercase" style={{ color: theme.accent }}>
+                      {tc.subtitle}
+                    </div>
+                    <h3 className="mt-2 font-serif-display text-base text-white leading-snug">
+                      {tc.title}
+                    </h3>
+                    <div className="mt-3 flex items-center gap-1.5 text-sm card-cta">
+                      {t.articlePage.readMore}
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                    </div>
+                  </NavLink>
+                );
+              })}
+            </div>
+          </section>
+        )}
 
         <FunnelCTA t={t} onConsult={onConsult} />
       </div>

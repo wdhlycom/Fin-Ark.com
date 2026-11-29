@@ -2,7 +2,7 @@
 id: "trust-china-family-office"
 title: "El auge y el punto incómodo de las family"
 subtitle: "Mapa de Activos · Fideicomiso · Los límites de una family office local"
-date: 2026-12-28
+date: 2026-11-28
 section: trust
 summary: "¿Por qué las family offices chinas acaban siempre mirando al offshore? Este artículo parte de la demanda real detrás del auge, expone dónde se traba una oficina local por modelo de honorarios y oferta de herramientas, y qué pueden hacer antes las familias de menor tamaño."
 lang: es

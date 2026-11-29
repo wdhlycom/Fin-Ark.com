@@ -1,6 +1,6 @@
 ---
 id: "chen-tianqiao-brain-science"
-title: "Chen Tianqiao: His Swift Retreat at the Peak"
+title: "Chen Tianqiao: Why He Walked Away at the Top"
 subtitle: "Guardian's Awakening · Side Story"
 date: 2026-09-05
 section: guardian

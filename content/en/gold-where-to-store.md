@@ -1,8 +1,8 @@
 ---
 id: "gold-where-to-store"
-title: "Where Is Physical Gold Safest?"
+title: "Gold Storage in Hong Kong: The Two Options and the One Mistake"
 subtitle: "Asset Map · Gold · Geographic Diversification"
-date: 2027-01-25
+date: 2026-11-27
 section: gold
 summary: "Where you keep physical gold matters as much as how much you buy. This guide compares two mainstream offshore vault options with home storage, covers insurance and access limits, and asks the question most often missed: can you actually take delivery in a crisis."
 lang: en

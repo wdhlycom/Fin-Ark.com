@@ -6,7 +6,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
   "guardian": [
     {
       "id": "duan-yongping-big-elephant",
-      "title": "Duan Yongping: el titiritero en la sombra y la",
+      "title": "Duan Yongping: el titiritero en la sombra",
       "subtitle": "El Despertar del Guardián · Historia Paralela",
       "date": "2026-09-06",
       "summary": "No aparece en público, no sube a escenarios y no capta financiación externa. Este artículo examina el estilo lento y pesado de Duan Yongping, concentrado solo en apuestas comprensibles, por qué resulta difícil de copiar y qué parte sí puede tomar prestada una familia corriente.",
@@ -20,7 +20,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
     },
     {
       "id": "chen-tianqiao-brain-science",
-      "title": "Chen Tianqiao: su retirada veloz en la cima y",
+      "title": "Chen Tianqiao: la retirada en la cima",
       "subtitle": "El Despertar del Guardián · Historia Paralela",
       "date": "2026-09-05",
       "summary": "A los treinta años alcanzó la cima y se retiró de golpe. Este artículo usa el giro de Chen Tianqiao hacia la neurociencia para plantear una pregunta más general: en qué momento la función del patrimonio pasa de crecer a proteger a la familia, y qué cambia entonces en la asignación.",
@@ -933,11 +933,11 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
   ],
   "gold": [
     {
-      "id": "gold-where-to-store",
-      "title": "Bóveda de puerto libre de Singapur vs caja",
-      "subtitle": "Mapa de Activos · Oro · Diversificación geográfica",
-      "date": "2027-01-25",
-      "summary": "Dónde guardar el oro físico importa tanto como cuánto comprar. Esta guía compara dos opciones offshore de custodia con la conservación doméstica, revisa seguros y límites de acceso, y plantea la pregunta que más se olvida: si en una crisis podrás disponer realmente del metal.",
+      "id": "gold-5-percent",
+      "title": "En 2026, con el sistema fiduciario aflojando",
+      "subtitle": "Mapa de Activos · Oro · Mantener la línea de fondo",
+      "date": "2026-11-28",
+      "summary": "Cuando todos los activos de papel apuestan a que «el futuro será mejor», el oro apuesta a que «si viene lo peor, yo sigo aquí».",
       "pin": false,
       "body": [
         {
@@ -945,28 +945,24 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
           "p": ""
         },
         {
-          "h": "1. Compraste oro físico — dónde ponerlo, esa es la cuestión",
-          "p": "La última milla del oro físico es «almacenarlo». ¿En casa? Miedo al robo, miedo al desastre. ¿En una caja bancaria? Eso plantea «¿es estable este banco, esta jurisdicción?». Para quienes tratan el oro como «refugio último», **la elección del lugar de almacenamiento es en sí misma parte de la asignación.**\n\n> Si guardas un activo refugio en un centro de riesgo, es como atar el bote salvavidas a un barco que hace agua."
+          "h": "1. Por qué siempre se recuerda al oro en una crisis",
+          "p": "Cada conflicto geopolítico, cada ola de impresión de dinero, cada vez que la gente duda de «si el dinero aún vale algo», el oro vuelve a mencionarse. No es casualidad — **el oro es el «objeto de confianza último» de la humanidad, usado durante cinco mil años; no depende de ningún gobierno, banco ni algoritmo.**\n\n> Cuando todos los activos de papel apuestan a que «el futuro será mejor», el oro apuesta a que «si viene lo peor, yo sigo aquí»."
         },
         {
-          "h": "2. Dos opciones offshore principales",
-          "p": "**Caja bancaria de Hong Kong**\n- A favor: cerca, acceso cómodo, sistema de derecho común, canales maduros con el continente\n- En contra: espacio limitado, alto coste para grandes volúmenes; en extremos, en teoría sujeto a la jurisdicción local\n\n**Bóveda de puerto libre de Singapur (p. ej., FreePort)**\n- A favor: bóveda dedicada, altísima seguridad, neutralidad política, ventajas fiscales, posicionamiento de «puerto seguro» reconocido globalmente\n- En contra: lejos, menos cómodo que Hong Kong, umbral y tarifas más altos\n\nAmbas son soluciones de custodia profesional en mercados maduros de estado de derecho; la diferencia de seguridad no es tan grande como se imagina — la diferencia está sobre todo en **comodidad, coste y preferencia geográfica.**"
+          "h": "2. Las señales de «aflojamiento» del sistema fiduciario",
+          "p": "Estamos en un punto sutil del tiempo:\n\n- Los bancos centrales de todo el mundo llevan años siendo compradores netos de oro; las compras de 2022–2024 marcaron máximos de décadas — los propios bancos centrales votan con los pies\n- La deuda de las grandes economías es alta, y la sobreemisión de dinero se ha vuelto la norma\n- La fragmentación geopolítica y la tendencia a «des-singularizar» las monedas de reserva son claras\n- El crédito del dólar sigue estable, pero la confianza marginal en la «munición ilimitada» está cayendo\n\nEsto no significa que el dólar vaya a colapsar, sino que — **apostar el 100 % de tu confianza a una sola moneda es en sí mismo un riesgo.**"
         },
         {
-          "h": "3. La idea central de la diversificación geográfica",
-          "p": "Nuestro consejo a los clientes hace eco de la asignación aseguradora — **diversifica:**\n\n- Oro físico en Singapur (refugio geográfico, neutralidad política)\n- Pólizas en Hong Kong (buena liquidez, funciones ricas)\n- Formando un reparto transfronterizo de activos de «oro en Singapur, pólizas en Hong Kong»\n\nAsí, un vaivén extremo en una sola jurisdicción no golpeará a la vez tu «escudo» y tu «lanza»."
+          "h": "3. Por qué «5 %» y no «50 %»",
+          "p": "El oro tiene dos carencias fatales que lo condenan a ser solo un «actor secundario»:\n\n1. **Sin flujo de caja**: el oro no paga dividendos ni intereses; mantenerlo significa renunciar a intereses.\n2. **Revalorización lenta a largo plazo**: descontada la inflación, el rendimiento real milenario del oro es cercano a cero.\n\nAsí que el papel del oro no es «inversión», sino «seguro». El 5 % es el «punto dulce» que la mayoría de los modelos de asignación dan para «mantener la línea de fondo sin frenar el crecimiento» — **lo bastante para sujetar el suelo en casos extremos, sin ser tanto como para lastrar los activos a largo plazo.**"
         },
         {
-          "h": "4. Un punto que se pasa por alto a menudo",
-          "p": "Al almacenar oro físico, confirma que sea **«allocated» y no «unallocated»** — es decir, que en la bóveda haya de verdad una barra grabada con tu nombre/número, no el fondo común del operador. Lo primero es oro físico que posees; lo segundo es esencialmente un derecho de crédito. Para un refugio, baja hasta el fondo físico."
+          "h": "4. La lógica de pareja entre el oro y el seguro de Hong Kong",
+          "p": "Esta es la repatriación clave: **el oro se encarga de la «defensa», el seguro de Hong Kong del «ataque».**\n\n- Oro: preserva valor cuando llega el riesgo sistémico; una cápsula de supervivencia sin intereses\n- Seguro de Hong Kong: capitalización a largo plazo, genera flujo de caja en dólares; el motor del crecimiento de los activos\n\nUno quieto, otro en movimiento — juntos forman el sistema de defensa completo de una familia. Solo oro, y los activos se «congelan»; solo seguro de Hong Kong, y te falta un colchón para los casos extremos. Combinados, puedes avanzar o retroceder."
         },
         {
-          "h": "5. Repatriación al seguro de Hong Kong",
-          "p": "El almacenamiento de oro habla de «dispersión geográfica»; la compra de seguro de Hong Kong habla de «dispersión de moneda». Ambos apuntan a un principio: **no apuestes la seguridad de todos tus activos al mismo lugar, la misma moneda, el mismo sistema.** La diversificación es la sabiduría central de la asignación offshore."
-        },
-        {
-          "h": "6. Para cerrar",
-          "p": "Compra bien el oro físico y guárdalo bien — eso es un verdadero «lastre». Las bóvedas de Singapur y las cajas de Hong Kong tienen cada una sus ventajas; la clave es elegir según tu comodidad y volumen. Pero elijas lo que elijas, recuerda — ese oro y tu póliza de Hong Kong son una pareja de quieto-y-movimiento, no competidores."
+          "h": "5. Para cerrar",
+          "p": "Guardar un 5 % en oro físico no es predecir el apocalipsis, sino reconocer que «la incertidumbre es la norma». Es barato, de alto valor psicológico, el cinturón de seguridad más sencillo en los activos de una familia. Abróchate este cinturón y deja que el motor de capitalización del seguro de Hong Kong te lleve hacia delante."
         }
       ]
     },
@@ -974,7 +970,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "id": "gold-is-insurance-not-investment",
       "title": "El papel del oro en la asignación de activos",
       "subtitle": "Mapa de Activos · Oro · Redefiniendo su lugar",
-      "date": "2027-01-18",
+      "date": "2026-11-28",
       "summary": "No dirías «este seguro fue una pérdida» solo porque el seguro del coche nunca pagó.",
       "pin": false,
       "body": [
@@ -1012,7 +1008,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "id": "gold-paper-vs-physical",
       "title": "Oro papel vs lingote físico",
       "subtitle": "Mapa de Activos · Oro · ¿Tienes oro o tienes papel?",
-      "date": "2027-01-11",
+      "date": "2026-11-28",
       "summary": "El verdadero refugio es algo que puedes tocar literalmente cuando golpea la crisis.",
       "pin": false,
       "body": [
@@ -1047,11 +1043,11 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       ]
     },
     {
-      "id": "gold-5-percent",
-      "title": "En 2026, con el sistema fiduciario aflojando",
-      "subtitle": "Mapa de Activos · Oro · Mantener la línea de fondo",
-      "date": "2027-01-04",
-      "summary": "Cuando todos los activos de papel apuestan a que «el futuro será mejor», el oro apuesta a que «si viene lo peor, yo sigo aquí».",
+      "id": "gold-where-to-store",
+      "title": "Bóveda de puerto libre de Singapur vs caja",
+      "subtitle": "Mapa de Activos · Oro · Diversificación geográfica",
+      "date": "2026-11-27",
+      "summary": "Dónde guardar el oro físico importa tanto como cuánto comprar. Esta guía compara dos opciones offshore de custodia con la conservación doméstica, revisa seguros y límites de acceso, y plantea la pregunta que más se olvida: si en una crisis podrás disponer realmente del metal.",
       "pin": false,
       "body": [
         {
@@ -1059,24 +1055,28 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
           "p": ""
         },
         {
-          "h": "1. Por qué siempre se recuerda al oro en una crisis",
-          "p": "Cada conflicto geopolítico, cada ola de impresión de dinero, cada vez que la gente duda de «si el dinero aún vale algo», el oro vuelve a mencionarse. No es casualidad — **el oro es el «objeto de confianza último» de la humanidad, usado durante cinco mil años; no depende de ningún gobierno, banco ni algoritmo.**\n\n> Cuando todos los activos de papel apuestan a que «el futuro será mejor», el oro apuesta a que «si viene lo peor, yo sigo aquí»."
+          "h": "1. Compraste oro físico — dónde ponerlo, esa es la cuestión",
+          "p": "La última milla del oro físico es «almacenarlo». ¿En casa? Miedo al robo, miedo al desastre. ¿En una caja bancaria? Eso plantea «¿es estable este banco, esta jurisdicción?». Para quienes tratan el oro como «refugio último», **la elección del lugar de almacenamiento es en sí misma parte de la asignación.**\n\n> Si guardas un activo refugio en un centro de riesgo, es como atar el bote salvavidas a un barco que hace agua."
         },
         {
-          "h": "2. Las señales de «aflojamiento» del sistema fiduciario",
-          "p": "Estamos en un punto sutil del tiempo:\n\n- Los bancos centrales de todo el mundo llevan años siendo compradores netos de oro; las compras de 2022–2024 marcaron máximos de décadas — los propios bancos centrales votan con los pies\n- La deuda de las grandes economías es alta, y la sobreemisión de dinero se ha vuelto la norma\n- La fragmentación geopolítica y la tendencia a «des-singularizar» las monedas de reserva son claras\n- El crédito del dólar sigue estable, pero la confianza marginal en la «munición ilimitada» está cayendo\n\nEsto no significa que el dólar vaya a colapsar, sino que — **apostar el 100 % de tu confianza a una sola moneda es en sí mismo un riesgo.**"
+          "h": "2. Dos opciones offshore principales",
+          "p": "**Caja bancaria de Hong Kong**\n- A favor: cerca, acceso cómodo, sistema de derecho común, canales maduros con el continente\n- En contra: espacio limitado, alto coste para grandes volúmenes; en extremos, en teoría sujeto a la jurisdicción local\n\n**Bóveda de puerto libre de Singapur (p. ej., FreePort)**\n- A favor: bóveda dedicada, altísima seguridad, neutralidad política, ventajas fiscales, posicionamiento de «puerto seguro» reconocido globalmente\n- En contra: lejos, menos cómodo que Hong Kong, umbral y tarifas más altos\n\nAmbas son soluciones de custodia profesional en mercados maduros de estado de derecho; la diferencia de seguridad no es tan grande como se imagina — la diferencia está sobre todo en **comodidad, coste y preferencia geográfica.**"
         },
         {
-          "h": "3. Por qué «5 %» y no «50 %»",
-          "p": "El oro tiene dos carencias fatales que lo condenan a ser solo un «actor secundario»:\n\n1. **Sin flujo de caja**: el oro no paga dividendos ni intereses; mantenerlo significa renunciar a intereses.\n2. **Revalorización lenta a largo plazo**: descontada la inflación, el rendimiento real milenario del oro es cercano a cero.\n\nAsí que el papel del oro no es «inversión», sino «seguro». El 5 % es el «punto dulce» que la mayoría de los modelos de asignación dan para «mantener la línea de fondo sin frenar el crecimiento» — **lo bastante para sujetar el suelo en casos extremos, sin ser tanto como para lastrar los activos a largo plazo.**"
+          "h": "3. La idea central de la diversificación geográfica",
+          "p": "Nuestro consejo a los clientes hace eco de la asignación aseguradora — **diversifica:**\n\n- Oro físico en Singapur (refugio geográfico, neutralidad política)\n- Pólizas en Hong Kong (buena liquidez, funciones ricas)\n- Formando un reparto transfronterizo de activos de «oro en Singapur, pólizas en Hong Kong»\n\nAsí, un vaivén extremo en una sola jurisdicción no golpeará a la vez tu «escudo» y tu «lanza»."
         },
         {
-          "h": "4. La lógica de pareja entre el oro y el seguro de Hong Kong",
-          "p": "Esta es la repatriación clave: **el oro se encarga de la «defensa», el seguro de Hong Kong del «ataque».**\n\n- Oro: preserva valor cuando llega el riesgo sistémico; una cápsula de supervivencia sin intereses\n- Seguro de Hong Kong: capitalización a largo plazo, genera flujo de caja en dólares; el motor del crecimiento de los activos\n\nUno quieto, otro en movimiento — juntos forman el sistema de defensa completo de una familia. Solo oro, y los activos se «congelan»; solo seguro de Hong Kong, y te falta un colchón para los casos extremos. Combinados, puedes avanzar o retroceder."
+          "h": "4. Un punto que se pasa por alto a menudo",
+          "p": "Al almacenar oro físico, confirma que sea **«allocated» y no «unallocated»** — es decir, que en la bóveda haya de verdad una barra grabada con tu nombre/número, no el fondo común del operador. Lo primero es oro físico que posees; lo segundo es esencialmente un derecho de crédito. Para un refugio, baja hasta el fondo físico."
         },
         {
-          "h": "5. Para cerrar",
-          "p": "Guardar un 5 % en oro físico no es predecir el apocalipsis, sino reconocer que «la incertidumbre es la norma». Es barato, de alto valor psicológico, el cinturón de seguridad más sencillo en los activos de una familia. Abróchate este cinturón y deja que el motor de capitalización del seguro de Hong Kong te lleve hacia delante."
+          "h": "5. Repatriación al seguro de Hong Kong",
+          "p": "El almacenamiento de oro habla de «dispersión geográfica»; la compra de seguro de Hong Kong habla de «dispersión de moneda». Ambos apuntan a un principio: **no apuestes la seguridad de todos tus activos al mismo lugar, la misma moneda, el mismo sistema.** La diversificación es la sabiduría central de la asignación offshore."
+        },
+        {
+          "h": "6. Para cerrar",
+          "p": "Compra bien el oro físico y guárdalo bien — eso es un verdadero «lastre». Las bóvedas de Singapur y las cajas de Hong Kong tienen cada una sus ventajas; la clave es elegir según tu comodidad y volumen. Pero elijas lo que elijas, recuerda — ese oro y tu póliza de Hong Kong son una pareja de quieto-y-movimiento, no competidores."
         }
       ]
     },
@@ -1171,6 +1171,216 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
         {
           "h": "",
           "p": "> El oro no habla, pero ha acompañado a la humanidad durante cinco milenios. Está presente allí donde la moneda de cada imperio cayó a cero.\n\n🌍 **I. El sentido universal del oro**\n\nDesde los faraones egipcios hasta el Imperio inca, desde los billetes de la dinastía Ming hasta las bóvedas de los bancos centrales de hoy, el oro es la única reserva de valor que cruza civilizaciones, religiones y fronteras sin perder validez.\n\nNo depende del respaldo de ningún gobierno. Su escasez es física, no la decide una imprenta.\n\nEso tiene especial peso para las familias latinoamericanas que han vivido el colapso de su moneda local.\n\n📜 **II. La memoria inflacionaria de Latinoamérica**\n\nLos argentinos recuerdan que, por rápido que subiera el sueldo, nunca alcanzaba para seguirle el paso a los precios del supermercado.\n\nLos venezolanos recuerdan que los números seguían ahí en la cuenta bancaria, pero el poder adquisitivo se había vuelto cero.\n\nIncluso en años de inflación moderada, la capacidad de compra de la moneda local frente al dólar se pierde en silencio, generación tras generación.\n\nPrecisamente en esos momentos se ve el valor del oro: cuando se quiebra la confianza en el papel moneda, la gente vuelve a ese metal amarillo.\n\n⚖️ **III. Oro en papel vs. oro físico**\n\nMuchos compran \"oro en papel\": una cadena de dígitos en la cuenta, detrás de la cual hay una promesa del banco.\n\nEl problema es el riesgo de contraparte: el oro en papel depende de que la entidad emisora no quiebre ni incumpla. En la crisis de 2008, no pocos tenedores de \"cuentas de oro\" descubrieron que lo único que tenían era el pagaré de otro.\n\nEl oro físico es distinto. Reposa en tu mano, en tu caja fuerte; es algo tangible que no depende de la solvencia de nadie.\n\nPara quien quiere realmente un \"suelo\", el oro físico es esa última línea de defensa.\n\n🛡️ **IV. Combinarlo con el seguro de Hong Kong: lo quieto y lo activo**\n\nEl oro no genera interés ni reparte dividendos. Es un escudo, no una lanza.\n\nLo que hace crecer de verdad el patrimonio familiar son los activos que pueden capitalizar a largo plazo y generar flujo de caja —como la póliza en dólares de Hong Kong de la que hablamos una y otra vez—.\n\nPor eso nuestra recomendación nunca ha sido \"compra solo oro\", sino: deja cerca de un 5 % en oro físico como defensa de base, y coloca el resto en activos offshore que sí producen rendimiento.\n\nEl oro cuida el suelo; el seguro de Hong Kong empuja el crecimiento. Lo quieto y lo activo: así se completa la defensa y el ataque de un hogar.\n\n<center>✦ ✦ ✦</center>\n\n⚓ **Vuelta al arca**\n\nEn la incertidumbre, primero el escudo, luego la lanza. ¿Quieres ver si el \"escudo\" de tu familia tiene el grosor suficiente? Agenda una diagnosis 1 a 1 y trazamos juntos un mapa de tus activos."
+        }
+      ]
+    }
+  ],
+  "trust": [
+    {
+      "id": "trust-china-family-office",
+      "title": "El auge y el punto incómodo de las family",
+      "subtitle": "Mapa de Activos · Fideicomiso · Los límites de una family office local",
+      "date": "2026-11-28",
+      "summary": "¿Por qué las family offices chinas acaban siempre mirando al offshore? Este artículo parte de la demanda real detrás del auge, expone dónde se traba una oficina local por modelo de honorarios y oferta de herramientas, y qué pueden hacer antes las familias de menor tamaño.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. La necesidad real detrás del ruido de las family offices",
+          "p": "En los últimos años, «family office» se ha convertido en una palabra de moda en China, desde la clase media hasta los más ricos. Detrás hay un cambio genuino: la primera generación de emprendedores de la era de la reforma ha llegado en bloque a la ventana de la sucesión. La pregunta ha pasado de «¿cómo lo hago?» a «¿cómo lo conservo y lo transmito?». La necesidad es real — pero el terreno aún no está del todo listo.\n\n> Una family office no es una oficina. Es un sistema para que el dinero sobreviva a través de las generaciones. Que el sistema funcione depende del terreno."
+        },
+        {
+          "h": "2. Dónde está la incomodidad de una family office local",
+          "p": "**1. El terreno legal aún no madura.** Los fideicomisos nacionales están dominados por los «fideicomisos comerciales». La ley de mayor rango para los fideicomisos familiares —la independencia del patrimonio fideicomitido, el diferimiento fiscal— aún se está afinando, y la práctica arrastra incertidumbre real.\n\n**2. El marco fiscal no está asentado.** El impuesto de sucesiones y donaciones no se ha legislado ni gravado, pero la dirección es clara. Hasta que las reglas aterricen, muchas estructuras viven en un estado de «constituyámoslo y ya veremos».\n\n**3. Sacar activos al exterior está limitado.** Los canales conformes para mover grandes sumas offshore son escasos, dejando una brecha entre «quiero asignación global» y «el dinero no puede salir».\n\n**4. La oferta profesional se queda corta.** Los equipos que entienden de verdad lo transfronterizo, fiscal y plurijurisdiccional escasean; el mercado es desigual."
+        },
+        {
+          "h": "3. Por qué ir offshore es inevitable",
+          "p": "Precisamente por esos cuatro puntos, la mayoría de las family offices locales se topan con una realidad dura — **para hacer asignación global real y sucesión transgeneracional, no puedes evitar centros offshore como Hong Kong y Singapur.** Las razones son claras:\n\n- Las jurisdicciones de derecho común tienen un aislamiento de activos más maduro para fideicomisos y pólizas\n- Las carteras multidivisa de inversión global son algo que una cuenta continental sencillamente no puede ofrecer\n- Herramientas como el seguro de Hong Kong son la rampa de entrada offshore más rápida y de menor coste\n\nPor eso ves un camino habitual: montar una «family office» en el continente para coordinar, pero colocar de hecho las asignaciones en pólizas de Hong Kong y fideicomisos offshore. **Lo offshore no es un desvío: es el puente que tienes que cruzar.**"
+        },
+        {
+          "h": "4. Qué significa esto para las familias comunes",
+          "p": "No eres Liu Qiangdong, y no necesitas una «family office». Pero la lógica anterior también vale para ti: **usa una herramienta de umbral bajo como el seguro de Hong Kong para construir primero el «puente» de la asignación offshore.** Para cuando tus activos crezcan lo bastante como para necesitar algo más complejo, ya estarás de pie sobre el puente — no todavía en la orilla buscando el camino."
+        },
+        {
+          "h": "5. Para cerrar",
+          "p": "El auge de las family offices de China refleja la ansiedad de una generación ante la sucesión. Pero el antídoto contra la ansiedad no es perseguir la estructura más compleja, sino dar primero el paso más firme. Para la gran mayoría de las familias, el seguro de Hong Kong es ese paso — sin glamour, pero suficiente, temprano y estable."
+        }
+      ]
+    },
+    {
+      "id": "trust-poor-man-version",
+      "title": "El «fideicomiso de los pobres», explicado",
+      "subtitle": "Mapa de Activos · Fideicomiso · Los poderes tipo fideicomiso de una póliza",
+      "date": "2026-11-28",
+      "summary": "A la póliza de Hong Kong se la llama «fideicomiso familiar de los pobres» porque ofrece varias funciones sucesorias a un coste mucho menor. Este artículo confronta tres de ellas con un fideicomiso real, muestra dónde se queda corta y explica por qué la comparación de costes es decisiva.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. De dónde viene «el fideicomiso familiar de los pobres»",
+          "p": "En los círculos de gestión patrimonial, al seguro de ahorro de Hong Kong se le llama a menudo «el fideicomiso familiar de los pobres». La frase suena dura al principio, pero apunta a un hecho: **lo que un fideicomiso hace por la sucesión, el seguro de Hong Kong lo logra en gran parte — a una fracción del coste.**\n\nVamos a desmontarlo y a ver si la afirmación se sostiene.\n\n> No toda herencia necesita la envoltura de un fideicomiso. A veces, una sola póliza basta."
+        },
+        {
+          "h": "2. Tres funciones, puestas frente a un fideicomiso",
+          "p": "**1. Distribución dirigida = la «designación de beneficiarios» del fideicomiso.** El núcleo de un fideicomiso es «dar mi dinero a quien yo quiero, como yo quiero». La designación de beneficiarios de una póliza de Hong Kong, más la división de póliza, consigue lo mismo: puedes cortar una póliza en proporciones, dar a cada hijo su parte y especificar cómo la recibe. Sin constituir fideicomiso, sin abogado.\n\n**2. Sucesión transgeneracional = el «arreglo perpetuo» del fideicomiso.** Un fideicomiso puede gestionar activos a lo largo de generaciones. El «cambio ilimitado de asegurado» de una póliza de Hong Kong deja que una póliza pase de ti a tu hijo, y luego a tu nieto, capitalizando sin interrupción, sin romperse nunca. Ese efecto de «continuidad generacional» antes solo lo tenían los fideicomisos — el seguro de Hong Kong lo regala.\n\n**3. Aislamiento del riesgo = la «protección de activos» del fideicomiso.** El aislamiento de activos es el valor central de un fideicomiso. Como activo offshore bajo la jurisdicción de Hong Kong, una póliza de Hong Kong también conlleva cierto grado de aislamiento de deudas y carácter de bien conyugal independiente: sin sucesión (probate), difícil de congelar."
+        },
+        {
+          "h": "3. Dónde se queda corto frente a un fideicomiso de verdad",
+          "p": "Para ser claros, sin exagerar: el seguro de Hong Kong no cubre los escenarios más complejos de un fideicomiso — empaquetar participación empresarial, distribución condicionada, planificación fiscal transfronteriza. Ese es el terreno del fideicomiso; el seguro no puede tocarlo.\n\nPero míralo del revés: **el 80 % de las familias sencillamente no tiene esos «escenarios complejos».** Su necesidad de sucesión es solo esto: que el dinero pase con firmeza a quien quieren, sin disputas, sin congelarse. Y resulta que ahí es exactamente donde vive el seguro de Hong Kong."
+        },
+        {
+          "h": "4. Lo que importa es la comparación de costes",
+          "p": "- Fideicomiso: honorarios de constitución por cientos de miles, más mantenimiento anual por cientos de miles, y un equipo profesional\n- Seguro de Hong Kong: sin cuota de constitución, sin cuota anual, gestionado personalmente por el titular\n\nPara el mismo efecto de «sucesión dirigida + transgeneracional + aislamiento», el coste difiere en órdenes de magnitud. Ese es el verdadero sentido de «el fideicomiso familiar de los pobres» — **no un sustituto barato, sino el rey de la relación calidad-precio.**"
+        },
+        {
+          "h": "5. Para cerrar",
+          "p": "No persigas ciegamente un fideicomiso solo porque la palabra suena sofisticada. Para la mayoría de las familias, una póliza de Hong Kong bien diseñada ya entrega el resultado de sucesión que de verdad necesitas. Cuando tu tamaño de patrimonio y tu complejidad lleguen de verdad al punto que pide un fideicomiso, te estará esperando."
+        }
+      ]
+    },
+    {
+      "id": "trust-threshold",
+      "title": "¿Cuándo hace falta un fideicomiso familiar?",
+      "subtitle": "Mapa de Activos · Fideicomiso · Un marco honesto para decidirlo",
+      "date": "2026-11-28",
+      "summary": "¿A partir de qué patrimonio compensa de verdad un fideicomiso familiar? Este artículo fija el umbral real sumando gastos de constitución, administración anual y gobierno, ofrece un marco sencillo para decidir y señala qué problemas el seguro no puede resolver.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. Un fideicomiso no es «ábrelo si te lo puedes permitir»",
+          "p": "Muchos clientes, al oír «fideicomiso familiar», piensan de inmediato: ¿debería tener uno? Nuestra respuesta honesta — **un fideicomiso no es equipo estándar, es una herramienta para un nivel de patrimonio concreto.** Comprar un fideicomiso como si fuera un «seguro premium» suele significar gastar mucho dinero para resolver el problema más ligero.\n\n> Un fideicomiso es una herencia, pero no toda familia la necesita. Para la mayoría, una póliza de Hong Kong bien diseñada es suficiente."
+        },
+        {
+          "h": "2. Dónde está el verdadero umbral de un fideicomiso",
+          "p": "El umbral de un fideicomiso familiar tiene dos capas, «dura» y «blanda»:\n\n- **Umbral duro de constitución:** los fideicomisos familiares nacionales suelen partir de RMB 10 millones; los offshore (Hong Kong / Singapur) suelen empezar en USD 1–3 millones.\n- **Coste blando de mantenimiento:** el mantenimiento de un fideicomiso offshore parte de USD 10k–30k al año; las estructuras complejas (como el VCC de Singapur) pueden costar SGD 200k–300k anuales. Abogados, asesores fiscales, fiduciarios: todos cobran a largo plazo.\n\nEn otras palabras, un fideicomiso no es «comprar una vez», es «alimentarlo de por vida». Si tu nivel de patrimonio es demasiado bajo, el coste de mantenerlo se comerá la mayor parte de tus rendimientos."
+        },
+        {
+          "h": "3. Un marco sencillo para decidirlo",
+          "p": "Usamos tres preguntas para ayudar a los clientes a autoevaluarse:\n\n1. **¿Los activos invertibles superan los RMB 30 millones?** Por debajo de esa línea, la «necesidad» del fideicomiso es baja.\n2. **¿Existe una estructura de sucesión compleja?** Matrimonio transfronterizo, hijos extramatrimoniales, sucesión de participación empresarial — ese es el terreno natural del fideicomiso.\n3. **¿Estás dispuesto a pagar el mantenimiento a largo plazo?** Quienes tratan un fideicomiso como una «herramienta de tranquilidad» suelen subestimar su gasto permanente.\n\nSi dos de las tres respuestas son «no», solemos sugerir: **deja primero tu seguro de Hong Kong en orden; el fideicomiso puede esperar.**"
+        },
+        {
+          "h": "4. Qué resuelve un fideicomiso y el seguro no puede",
+          "p": "Dejemos claro el límite: el trío de sucesión de una póliza de Hong Kong (división de póliza, cambio de asegurado, designación de titular sucesor) cubre el 80 % de las necesidades de sucesión de las familias comunes. Pero hay escenarios en los que el fideicomiso encaja mejor —\n\n- Empaquetar y transmitir activos que no son pólizas, como participación empresarial e inmuebles\n- Distribución condicionada (p. ej., «el hijo solo cobra a los 30»)\n- Planificación fiscal compleja entre varias jurisdicciones\n\n**Fideicomiso y seguro de Hong Kong no son excluyentes; se usan por capas.** El seguro pone la base; el fideicomiso gestiona las excepciones."
+        },
+        {
+          "h": "5. Para cerrar",
+          "p": "La planificación patrimonial madura no persigue la herramienta más cara, sino la más adecuada. Un fideicomiso es excelente, pero está hecho para la «complejidad». Si tus necesidades de sucesión aún son «no complejas», una póliza de Hong Kong puede bastar. Cuando tu nivel de patrimonio y tu complejidad suban, el fideicomiso aparecerá de forma natural, en el momento que le corresponde."
+        }
+      ]
+    },
+    {
+      "id": "fiduciary-services",
+      "title": "Servicios fiduciarios: quién debe anteponer sus intereses",
+      "subtitle": "Mapa de Activos · Fideicomiso · El Deber Fiduciario en la Práctica",
+      "date": "2026-11-27",
+      "summary": "Un fiduciario está obligado por ley a anteponer tus intereses a los suyos; la mayoría de los asesores no lo está. La etiqueta se usa con ligereza: lo que decide el resultado es si el deber consta por escrito.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": "Un fiduciario está obligado por ley a anteponer tus intereses a los suyos. La mayoría de quienes venden productos financieros no lo están. La palabra se usa con ligereza en la gestión patrimonial, así que la pregunta útil no es si la persona es digna de confianza, sino si el contrato impone realmente un deber fiduciario."
+        },
+        {
+          "h": "¿Qué significa fiduciary en realidad?",
+          "p": "Es un estándar legal, no un halago. Dos deberes están en el centro:\n\n- **Deber de lealtad**: ningún conflicto de interés sin revelar, ninguna comisión propia por delante de tu resultado.\n- **Deber de diligencia**: decisiones tomadas con la competencia y el cuidado de un profesional razonable.\n\nUn fideicomisario, un albacea y un asesor fiduciario con licencia están sujetos a este estándar. Un vendedor pagado por la entidad del producto, por lo general, no — por muy cálido que sea su trato."
+        },
+        {
+          "h": "¿Por qué importa la etiqueta en la gestión patrimonial?",
+          "p": "Porque la misma frase puede decirse bajo dos obligaciones distintas.\n\n«Si los mercados caen, le ayudaremos a reequilibrar.» Bajo un deber fiduciario, eso significa que el asesor debe actuar según el reequilibrio que te conviene, incluida la parte que reduce su propia comisión. Sin ese deber, la misma frase puede significar «le llamaremos y le sugeriremos algo», sin obligación de comprobar si la sugerencia encaja contigo."
+        },
+        {
+          "h": "¿De dónde surge el deber?",
+          "p": "Tres fuentes típicas, de mayor a menor fuerza:\n\n1. **Ley y regulación**: derecho de fideicomisos, sucesiones y licencias profesionales. Es la más fuerte, porque existe aunque el contrato no la mencione.\n2. **Contrato escrito**: un mandato o acuerdo de asesoría que diga explícitamente \"fiduciario\". Busca la palabra exacta; \"asesoría\" por sí sola no equivale.\n3. **Reglas del colegio profesional**: códigos de conducta que pueden imponer un estándar parecido, pero con una aplicación más débil."
+        },
+        {
+          "h": "¿Cómo comprobarlo antes de firmar?",
+          "p": "Cuatro preguntas, hechas a tiempo, ahorran más que cualquier diligencia posterior:\n\n- ¿Actúa como fiduciario en este encargo concreto? (Pide la respuesta por escrito.)\n- ¿Cómo se le paga — por mí, por el producto, o por ambos?\n- ¿Qué ocurre si su interés y el mío entran en conflicto?\n- ¿Qué ley rige esta relación?\n\nSi la primera pregunta provoca una larga explicación en lugar de un sí o un no, ya tienes la respuesta."
+        },
+        {
+          "h": "¿Qué tiene que ver con una póliza de Hong Kong?",
+          "p": "Poco en forma directa — y esa es justo la cuestión. Una póliza de ahorro es un contrato de mecánica fija: divisa, mecanismo de dividendos y calendario de valores de rescate. Esas condiciones no dependen de que alguien mantenga un buen comportamiento. Para quien no quiere apoyarse en una relación de confianza, ahí está el atractivo.\n\nUna estructura fiduciaria, en cambio, depende en gran medida de quién sea el fideicomisario y qué deberes le vinculen. La estructura nunca es más sólida que ese deber."
+        },
+        {
+          "h": "Preguntas frecuentes",
+          "p": "**¿Un asesor financiero es siempre fiduciario?**\nNo. En la mayoría de las jurisdicciones solo lo está quien tiene licencia expresa a ese estándar o actúa bajo un mandato fiduciario escrito.\n\n**¿Un fideicomisario debe ser fiduciario?**\nSí, es el núcleo de su papel. Lo relevante es qué ley rige y cómo puede exigirse el cumplimiento.\n\n**¿Basta con que el contrato diga \"fiduciario\"?**\nNo. Revisa la ley aplicable y el mecanismo de disputa. Una etiqueta sin vía de ejecución protege poco.\n\n**¿Por qué cuesta más un servicio fiduciario?**\nPorque el estándar conlleva responsabilidad real. Si ese deber tiene valor, la tarifa es el precio de que alguien responda legalmente ante ti."
+        }
+      ]
+    },
+    {
+      "id": "trust-vcc-cost",
+      "title": "La estructura VCC de Singapur y las family",
+      "subtitle": "Mapa de Activos · Fideicomiso · Contando el coste real",
+      "date": "2026-11-27",
+      "summary": "El coste de un VCC de Singapur no es solo la factura de constitución, sino el gasto recurrente de cada año. Este artículo separa umbrales de establecimiento de costes permanentes, enumera las partidas verificables, explica a qué escala conviene y lo compara con una póliza de Hong Kong.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. Qué es un VCC y por qué se puso tan de moda",
+          "p": "El VCC (Variable Capital Company) es una estructura de fondos que Singapur introdujo en 2020, usada a menudo como vehículo de una family office. Flexible, privado, con ventajas fiscales — durante un tiempo fue la palabra de moda en los círculos offshore. Pero bajo el ruido, lo que de verdad deberías mirar es el **libro mayor**: cuánto cuesta constituirlo y mantenerlo.\n\n> Que una estructura sea buena no depende de lo glamurosa que parezca, sino de cuánto te quita del bolsillo cada año."
+        },
+        {
+          "h": "2. El umbral de constitución: el dinero solo no lo abre",
+          "p": "Los umbrales de family office de Singapur (los esquemas de exención fiscal 13O / 13U) se han subido varias veces en los últimos años:\n\n- **13O:** el umbral de activos bajo gestión ha subido a **SGD 10 millones (unos RMB 53 millones) para empezar**, y debe crecer a SGD 20 millones en dos años.\n- **13U:** el umbral parte de **SGD 50 millones (unos RMB 260 millones)**.\n- Además exige contratar un equipo de inversión local, cumplir un ratio de inversión local y presentar informes de cumplimiento cada año.\n\nEsto no es un juguete para «familias acomodadas», es un billete de entrada para los «grandes patrimonios»."
+        },
+        {
+          "h": "3. Coste permanente: cuánto quema al año",
+          "p": "Toma como ejemplo una estructura VCC + family office. Los costes fijos anuales incluyen, aproximadamente:\n\n- Honorarios de administración del fondo: SGD 30k–80k / año\n- Auditoría y cumplimiento: SGD 20k–50k / año\n- Fiduciario y agente registrado: SGD 10k–30k / año\n- Nómina del equipo local (contratación mínima obligatoria): cientos de miles de SGD / año\n- Asesores fiscales y legales: depende de la complejidad\n\n**Cuenta rápida: un family office VCC estándar que gasta SGD 200k–300k (unos RMB 1–1,5 millones) al año en mantenimiento es la norma.**"
+        },
+        {
+          "h": "4. Compáralo con el seguro de Hong Kong",
+          "p": "Mete el mismo dinero en una póliza de ahorro de Hong Kong, en cambio:\n\n- Sin cuota de constitución, sin cuota anual de gestión\n- Sin equipo que alimentar, sin informes complejos que presentar\n- Los activos siguen siendo globales, multidivisa, heredables\n\nPara familias cuyo nivel de patrimonio está en el rango de «unos pocos millones a decenas de millones», **dejar que el dinero capitalice dentro de una póliza de Hong Kong supera con creces quemar cientos de miles al año en una estructura.**"
+        },
+        {
+          "h": "5. Para cerrar",
+          "p": "Los VCC y las family offices no son malos: sirven a los grandes patrimonios que de verdad superan el umbral. Pero para la gran mayoría de las familias, perseguir estructuras «grandiosas» demasiado pronto solo deja que el coste devore los rendimientos. Llena primero la «cuenta principal de bajo coste» del seguro de Hong Kong; cuando tu nivel suba de verdad, plantéate mejorar la estructura — ese es el ritmo firme."
+        }
+      ]
+    },
+    {
+      "id": "trust-vs-insurance-vs-will",
+      "title": "Fideicomiso vs seguro vs testamento",
+      "subtitle": "Mapa de Activos · Fideicomiso · Elegir entre las tres",
+      "date": "2026-11-27",
+      "summary": "Un fideicomiso, un seguro y un testamento atienden partes distintas de la sucesión: control, flujo de caja y expresión de la voluntad. Este artículo compara coste de constitución, velocidad de ejecución y facilidad de modificación en una tabla, y propone una combinación antes que un ganador único.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. La sucesión no es de una sola manera",
+          "p": "Cuando se habla de «pasar el dinero a la siguiente generación», muchos solo tienen en la cabeza «hacer un testamento». Pero en realidad testamento, seguro y fideicomiso son tres llaves distintas que abren tres cerraduras distintas. Usa la cerradura equivocada y hasta la llave más cara es inútil.\n\n> Una buena planificación sucesoria no es elegir la herramienta más cara, sino colocar la herramienta correcta en el lugar correcto."
+        },
+        {
+          "h": "2. Las diferencias centrales entre las tres herramientas",
+          "p": "**Testamento**\n- A favor: simple, barato, cubre todo tipo de activos\n- En contra: pasa por sucesión (probate), lento, público, propenso a disputas\n- Encaja: un arreglo básico con estructura de activos simple y cantidad modesta\n\n**Seguro**\n- A favor: distribución automática, cero mantenimiento, aislamiento de deudas, sin probate\n- En contra: solo cubre activos de póliza, sus funciones tienen techo\n- Encaja: la «fuerza principal» de la sucesión para la gran mayoría de las familias\n\n**Fideicomiso**\n- A favor: control fuerte, distribución fina, transfronterizo, admite activos que no son pólizas\n- En contra: umbral alto, mantenimiento caro, estructura compleja\n- Encaja: familias de muy alto patrimonio con estructuras complejas"
+        },
+        {
+          "h": "3. Una tabla comparativa de eficiencia",
+          "p": "| Dimensión | Testamento | Seguro | Fideicomiso |\n|----------|------|-----------|-------|\n| Coste de constitución | Muy bajo | Bajo | Alto |\n| Coste de mantenimiento | Ninguno | Ninguno | Alto |\n| Velocidad de distribución | Lenta (probate) | Rápida (pago) | Media |\n| Privacidad | Baja (público) | Alta | Alta |\n| Precisión de control | Baja | Media | Alta |\n| Cobertura de activos | Todos | Solo póliza | Todos |"
+        },
+        {
+          "h": "4. Cómo es una combinación sensata",
+          "p": "Nuestro consejo a la mayoría de las familias — **«el testamento pone la base + la póliza hace la distribución principal + el fideicomiso gestiona las excepciones»**:\n\n- Testamento: un arreglo de suelo para los activos base, como inmuebles y cuentas\n- Seguro de Hong Kong: encierra en una póliza los activos líquidos en dólares que quieres transmitir de forma dirigida\n- Fideicomiso: cuando suban el nivel de patrimonio y la complejidad, asume las partes complejas como participación empresarial y lo transfronterizo\n\nEstas tres herramientas no compiten; son un relevo."
+        },
+        {
+          "h": "5. Para cerrar",
+          "p": "No te dejes arrastrar por el discurso de «el fideicomiso lo resuelve todo», ni te creas que «con un testamento basta». Cada herramienta tiene su terreno; usarlas en combinación es el enfoque maduro. Para el 80 % de las familias, jugar bien la «carta principal» del seguro de Hong Kong ya resuelve la mayor parte de la ansiedad sucesoria."
         }
       ]
     }
@@ -1569,178 +1779,6 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
         {
           "h": "",
           "p": "Cuando la liquidez del inmueble se seca, muchas familias descubren que su mayor activo no se puede convertir en efectivo cuando lo necesitan. Vender y trasladar ese valor a un activo en dólares que capitalice y sea líquido se vuelve un movimiento natural. Este artículo explica la lógica de ese relevo."
-        }
-      ]
-    }
-  ],
-  "trust": [
-    {
-      "id": "trust-china-family-office",
-      "title": "El auge y el punto incómodo de las family",
-      "subtitle": "Mapa de Activos · Fideicomiso · Los límites de una family office local",
-      "date": "2026-12-28",
-      "summary": "¿Por qué las family offices chinas acaban siempre mirando al offshore? Este artículo parte de la demanda real detrás del auge, expone dónde se traba una oficina local por modelo de honorarios y oferta de herramientas, y qué pueden hacer antes las familias de menor tamaño.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. La necesidad real detrás del ruido de las family offices",
-          "p": "En los últimos años, «family office» se ha convertido en una palabra de moda en China, desde la clase media hasta los más ricos. Detrás hay un cambio genuino: la primera generación de emprendedores de la era de la reforma ha llegado en bloque a la ventana de la sucesión. La pregunta ha pasado de «¿cómo lo hago?» a «¿cómo lo conservo y lo transmito?». La necesidad es real — pero el terreno aún no está del todo listo.\n\n> Una family office no es una oficina. Es un sistema para que el dinero sobreviva a través de las generaciones. Que el sistema funcione depende del terreno."
-        },
-        {
-          "h": "2. Dónde está la incomodidad de una family office local",
-          "p": "**1. El terreno legal aún no madura.** Los fideicomisos nacionales están dominados por los «fideicomisos comerciales». La ley de mayor rango para los fideicomisos familiares —la independencia del patrimonio fideicomitido, el diferimiento fiscal— aún se está afinando, y la práctica arrastra incertidumbre real.\n\n**2. El marco fiscal no está asentado.** El impuesto de sucesiones y donaciones no se ha legislado ni gravado, pero la dirección es clara. Hasta que las reglas aterricen, muchas estructuras viven en un estado de «constituyámoslo y ya veremos».\n\n**3. Sacar activos al exterior está limitado.** Los canales conformes para mover grandes sumas offshore son escasos, dejando una brecha entre «quiero asignación global» y «el dinero no puede salir».\n\n**4. La oferta profesional se queda corta.** Los equipos que entienden de verdad lo transfronterizo, fiscal y plurijurisdiccional escasean; el mercado es desigual."
-        },
-        {
-          "h": "3. Por qué ir offshore es inevitable",
-          "p": "Precisamente por esos cuatro puntos, la mayoría de las family offices locales se topan con una realidad dura — **para hacer asignación global real y sucesión transgeneracional, no puedes evitar centros offshore como Hong Kong y Singapur.** Las razones son claras:\n\n- Las jurisdicciones de derecho común tienen un aislamiento de activos más maduro para fideicomisos y pólizas\n- Las carteras multidivisa de inversión global son algo que una cuenta continental sencillamente no puede ofrecer\n- Herramientas como el seguro de Hong Kong son la rampa de entrada offshore más rápida y de menor coste\n\nPor eso ves un camino habitual: montar una «family office» en el continente para coordinar, pero colocar de hecho las asignaciones en pólizas de Hong Kong y fideicomisos offshore. **Lo offshore no es un desvío: es el puente que tienes que cruzar.**"
-        },
-        {
-          "h": "4. Qué significa esto para las familias comunes",
-          "p": "No eres Liu Qiangdong, y no necesitas una «family office». Pero la lógica anterior también vale para ti: **usa una herramienta de umbral bajo como el seguro de Hong Kong para construir primero el «puente» de la asignación offshore.** Para cuando tus activos crezcan lo bastante como para necesitar algo más complejo, ya estarás de pie sobre el puente — no todavía en la orilla buscando el camino."
-        },
-        {
-          "h": "5. Para cerrar",
-          "p": "El auge de las family offices de China refleja la ansiedad de una generación ante la sucesión. Pero el antídoto contra la ansiedad no es perseguir la estructura más compleja, sino dar primero el paso más firme. Para la gran mayoría de las familias, el seguro de Hong Kong es ese paso — sin glamour, pero suficiente, temprano y estable."
-        }
-      ]
-    },
-    {
-      "id": "trust-poor-man-version",
-      "title": "El «fideicomiso de los pobres», explicado",
-      "subtitle": "Mapa de Activos · Fideicomiso · Los poderes tipo fideicomiso de una póliza",
-      "date": "2026-12-21",
-      "summary": "A la póliza de Hong Kong se la llama «fideicomiso familiar de los pobres» porque ofrece varias funciones sucesorias a un coste mucho menor. Este artículo confronta tres de ellas con un fideicomiso real, muestra dónde se queda corta y explica por qué la comparación de costes es decisiva.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. De dónde viene «el fideicomiso familiar de los pobres»",
-          "p": "En los círculos de gestión patrimonial, al seguro de ahorro de Hong Kong se le llama a menudo «el fideicomiso familiar de los pobres». La frase suena dura al principio, pero apunta a un hecho: **lo que un fideicomiso hace por la sucesión, el seguro de Hong Kong lo logra en gran parte — a una fracción del coste.**\n\nVamos a desmontarlo y a ver si la afirmación se sostiene.\n\n> No toda herencia necesita la envoltura de un fideicomiso. A veces, una sola póliza basta."
-        },
-        {
-          "h": "2. Tres funciones, puestas frente a un fideicomiso",
-          "p": "**1. Distribución dirigida = la «designación de beneficiarios» del fideicomiso.** El núcleo de un fideicomiso es «dar mi dinero a quien yo quiero, como yo quiero». La designación de beneficiarios de una póliza de Hong Kong, más la división de póliza, consigue lo mismo: puedes cortar una póliza en proporciones, dar a cada hijo su parte y especificar cómo la recibe. Sin constituir fideicomiso, sin abogado.\n\n**2. Sucesión transgeneracional = el «arreglo perpetuo» del fideicomiso.** Un fideicomiso puede gestionar activos a lo largo de generaciones. El «cambio ilimitado de asegurado» de una póliza de Hong Kong deja que una póliza pase de ti a tu hijo, y luego a tu nieto, capitalizando sin interrupción, sin romperse nunca. Ese efecto de «continuidad generacional» antes solo lo tenían los fideicomisos — el seguro de Hong Kong lo regala.\n\n**3. Aislamiento del riesgo = la «protección de activos» del fideicomiso.** El aislamiento de activos es el valor central de un fideicomiso. Como activo offshore bajo la jurisdicción de Hong Kong, una póliza de Hong Kong también conlleva cierto grado de aislamiento de deudas y carácter de bien conyugal independiente: sin sucesión (probate), difícil de congelar."
-        },
-        {
-          "h": "3. Dónde se queda corto frente a un fideicomiso de verdad",
-          "p": "Para ser claros, sin exagerar: el seguro de Hong Kong no cubre los escenarios más complejos de un fideicomiso — empaquetar participación empresarial, distribución condicionada, planificación fiscal transfronteriza. Ese es el terreno del fideicomiso; el seguro no puede tocarlo.\n\nPero míralo del revés: **el 80 % de las familias sencillamente no tiene esos «escenarios complejos».** Su necesidad de sucesión es solo esto: que el dinero pase con firmeza a quien quieren, sin disputas, sin congelarse. Y resulta que ahí es exactamente donde vive el seguro de Hong Kong."
-        },
-        {
-          "h": "4. Lo que importa es la comparación de costes",
-          "p": "- Fideicomiso: honorarios de constitución por cientos de miles, más mantenimiento anual por cientos de miles, y un equipo profesional\n- Seguro de Hong Kong: sin cuota de constitución, sin cuota anual, gestionado personalmente por el titular\n\nPara el mismo efecto de «sucesión dirigida + transgeneracional + aislamiento», el coste difiere en órdenes de magnitud. Ese es el verdadero sentido de «el fideicomiso familiar de los pobres» — **no un sustituto barato, sino el rey de la relación calidad-precio.**"
-        },
-        {
-          "h": "5. Para cerrar",
-          "p": "No persigas ciegamente un fideicomiso solo porque la palabra suena sofisticada. Para la mayoría de las familias, una póliza de Hong Kong bien diseñada ya entrega el resultado de sucesión que de verdad necesitas. Cuando tu tamaño de patrimonio y tu complejidad lleguen de verdad al punto que pide un fideicomiso, te estará esperando."
-        }
-      ]
-    },
-    {
-      "id": "trust-vs-insurance-vs-will",
-      "title": "Fideicomiso vs seguro vs testamento",
-      "subtitle": "Mapa de Activos · Fideicomiso · Elegir entre las tres",
-      "date": "2026-12-14",
-      "summary": "Un fideicomiso, un seguro y un testamento atienden partes distintas de la sucesión: control, flujo de caja y expresión de la voluntad. Este artículo compara coste de constitución, velocidad de ejecución y facilidad de modificación en una tabla, y propone una combinación antes que un ganador único.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. La sucesión no es de una sola manera",
-          "p": "Cuando se habla de «pasar el dinero a la siguiente generación», muchos solo tienen en la cabeza «hacer un testamento». Pero en realidad testamento, seguro y fideicomiso son tres llaves distintas que abren tres cerraduras distintas. Usa la cerradura equivocada y hasta la llave más cara es inútil.\n\n> Una buena planificación sucesoria no es elegir la herramienta más cara, sino colocar la herramienta correcta en el lugar correcto."
-        },
-        {
-          "h": "2. Las diferencias centrales entre las tres herramientas",
-          "p": "**Testamento**\n- A favor: simple, barato, cubre todo tipo de activos\n- En contra: pasa por sucesión (probate), lento, público, propenso a disputas\n- Encaja: un arreglo básico con estructura de activos simple y cantidad modesta\n\n**Seguro**\n- A favor: distribución automática, cero mantenimiento, aislamiento de deudas, sin probate\n- En contra: solo cubre activos de póliza, sus funciones tienen techo\n- Encaja: la «fuerza principal» de la sucesión para la gran mayoría de las familias\n\n**Fideicomiso**\n- A favor: control fuerte, distribución fina, transfronterizo, admite activos que no son pólizas\n- En contra: umbral alto, mantenimiento caro, estructura compleja\n- Encaja: familias de muy alto patrimonio con estructuras complejas"
-        },
-        {
-          "h": "3. Una tabla comparativa de eficiencia",
-          "p": "| Dimensión | Testamento | Seguro | Fideicomiso |\n|----------|------|-----------|-------|\n| Coste de constitución | Muy bajo | Bajo | Alto |\n| Coste de mantenimiento | Ninguno | Ninguno | Alto |\n| Velocidad de distribución | Lenta (probate) | Rápida (pago) | Media |\n| Privacidad | Baja (público) | Alta | Alta |\n| Precisión de control | Baja | Media | Alta |\n| Cobertura de activos | Todos | Solo póliza | Todos |"
-        },
-        {
-          "h": "4. Cómo es una combinación sensata",
-          "p": "Nuestro consejo a la mayoría de las familias — **«el testamento pone la base + la póliza hace la distribución principal + el fideicomiso gestiona las excepciones»**:\n\n- Testamento: un arreglo de suelo para los activos base, como inmuebles y cuentas\n- Seguro de Hong Kong: encierra en una póliza los activos líquidos en dólares que quieres transmitir de forma dirigida\n- Fideicomiso: cuando suban el nivel de patrimonio y la complejidad, asume las partes complejas como participación empresarial y lo transfronterizo\n\nEstas tres herramientas no compiten; son un relevo."
-        },
-        {
-          "h": "5. Para cerrar",
-          "p": "No te dejes arrastrar por el discurso de «el fideicomiso lo resuelve todo», ni te creas que «con un testamento basta». Cada herramienta tiene su terreno; usarlas en combinación es el enfoque maduro. Para el 80 % de las familias, jugar bien la «carta principal» del seguro de Hong Kong ya resuelve la mayor parte de la ansiedad sucesoria."
-        }
-      ]
-    },
-    {
-      "id": "trust-vcc-cost",
-      "title": "La estructura VCC de Singapur y las family",
-      "subtitle": "Mapa de Activos · Fideicomiso · Contando el coste real",
-      "date": "2026-12-07",
-      "summary": "El coste de un VCC de Singapur no es solo la factura de constitución, sino el gasto recurrente de cada año. Este artículo separa umbrales de establecimiento de costes permanentes, enumera las partidas verificables, explica a qué escala conviene y lo compara con una póliza de Hong Kong.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. Qué es un VCC y por qué se puso tan de moda",
-          "p": "El VCC (Variable Capital Company) es una estructura de fondos que Singapur introdujo en 2020, usada a menudo como vehículo de una family office. Flexible, privado, con ventajas fiscales — durante un tiempo fue la palabra de moda en los círculos offshore. Pero bajo el ruido, lo que de verdad deberías mirar es el **libro mayor**: cuánto cuesta constituirlo y mantenerlo.\n\n> Que una estructura sea buena no depende de lo glamurosa que parezca, sino de cuánto te quita del bolsillo cada año."
-        },
-        {
-          "h": "2. El umbral de constitución: el dinero solo no lo abre",
-          "p": "Los umbrales de family office de Singapur (los esquemas de exención fiscal 13O / 13U) se han subido varias veces en los últimos años:\n\n- **13O:** el umbral de activos bajo gestión ha subido a **SGD 10 millones (unos RMB 53 millones) para empezar**, y debe crecer a SGD 20 millones en dos años.\n- **13U:** el umbral parte de **SGD 50 millones (unos RMB 260 millones)**.\n- Además exige contratar un equipo de inversión local, cumplir un ratio de inversión local y presentar informes de cumplimiento cada año.\n\nEsto no es un juguete para «familias acomodadas», es un billete de entrada para los «grandes patrimonios»."
-        },
-        {
-          "h": "3. Coste permanente: cuánto quema al año",
-          "p": "Toma como ejemplo una estructura VCC + family office. Los costes fijos anuales incluyen, aproximadamente:\n\n- Honorarios de administración del fondo: SGD 30k–80k / año\n- Auditoría y cumplimiento: SGD 20k–50k / año\n- Fiduciario y agente registrado: SGD 10k–30k / año\n- Nómina del equipo local (contratación mínima obligatoria): cientos de miles de SGD / año\n- Asesores fiscales y legales: depende de la complejidad\n\n**Cuenta rápida: un family office VCC estándar que gasta SGD 200k–300k (unos RMB 1–1,5 millones) al año en mantenimiento es la norma.**"
-        },
-        {
-          "h": "4. Compáralo con el seguro de Hong Kong",
-          "p": "Mete el mismo dinero en una póliza de ahorro de Hong Kong, en cambio:\n\n- Sin cuota de constitución, sin cuota anual de gestión\n- Sin equipo que alimentar, sin informes complejos que presentar\n- Los activos siguen siendo globales, multidivisa, heredables\n\nPara familias cuyo nivel de patrimonio está en el rango de «unos pocos millones a decenas de millones», **dejar que el dinero capitalice dentro de una póliza de Hong Kong supera con creces quemar cientos de miles al año en una estructura.**"
-        },
-        {
-          "h": "5. Para cerrar",
-          "p": "Los VCC y las family offices no son malos: sirven a los grandes patrimonios que de verdad superan el umbral. Pero para la gran mayoría de las familias, perseguir estructuras «grandiosas» demasiado pronto solo deja que el coste devore los rendimientos. Llena primero la «cuenta principal de bajo coste» del seguro de Hong Kong; cuando tu nivel suba de verdad, plantéate mejorar la estructura — ese es el ritmo firme."
-        }
-      ]
-    },
-    {
-      "id": "trust-threshold",
-      "title": "¿Cuándo hace falta un fideicomiso familiar?",
-      "subtitle": "Mapa de Activos · Fideicomiso · Un marco honesto para decidirlo",
-      "date": "2026-11-30",
-      "summary": "¿A partir de qué patrimonio compensa de verdad un fideicomiso familiar? Este artículo fija el umbral real sumando gastos de constitución, administración anual y gobierno, ofrece un marco sencillo para decidir y señala qué problemas el seguro no puede resolver.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. Un fideicomiso no es «ábrelo si te lo puedes permitir»",
-          "p": "Muchos clientes, al oír «fideicomiso familiar», piensan de inmediato: ¿debería tener uno? Nuestra respuesta honesta — **un fideicomiso no es equipo estándar, es una herramienta para un nivel de patrimonio concreto.** Comprar un fideicomiso como si fuera un «seguro premium» suele significar gastar mucho dinero para resolver el problema más ligero.\n\n> Un fideicomiso es una herencia, pero no toda familia la necesita. Para la mayoría, una póliza de Hong Kong bien diseñada es suficiente."
-        },
-        {
-          "h": "2. Dónde está el verdadero umbral de un fideicomiso",
-          "p": "El umbral de un fideicomiso familiar tiene dos capas, «dura» y «blanda»:\n\n- **Umbral duro de constitución:** los fideicomisos familiares nacionales suelen partir de RMB 10 millones; los offshore (Hong Kong / Singapur) suelen empezar en USD 1–3 millones.\n- **Coste blando de mantenimiento:** el mantenimiento de un fideicomiso offshore parte de USD 10k–30k al año; las estructuras complejas (como el VCC de Singapur) pueden costar SGD 200k–300k anuales. Abogados, asesores fiscales, fiduciarios: todos cobran a largo plazo.\n\nEn otras palabras, un fideicomiso no es «comprar una vez», es «alimentarlo de por vida». Si tu nivel de patrimonio es demasiado bajo, el coste de mantenerlo se comerá la mayor parte de tus rendimientos."
-        },
-        {
-          "h": "3. Un marco sencillo para decidirlo",
-          "p": "Usamos tres preguntas para ayudar a los clientes a autoevaluarse:\n\n1. **¿Los activos invertibles superan los RMB 30 millones?** Por debajo de esa línea, la «necesidad» del fideicomiso es baja.\n2. **¿Existe una estructura de sucesión compleja?** Matrimonio transfronterizo, hijos extramatrimoniales, sucesión de participación empresarial — ese es el terreno natural del fideicomiso.\n3. **¿Estás dispuesto a pagar el mantenimiento a largo plazo?** Quienes tratan un fideicomiso como una «herramienta de tranquilidad» suelen subestimar su gasto permanente.\n\nSi dos de las tres respuestas son «no», solemos sugerir: **deja primero tu seguro de Hong Kong en orden; el fideicomiso puede esperar.**"
-        },
-        {
-          "h": "4. Qué resuelve un fideicomiso y el seguro no puede",
-          "p": "Dejemos claro el límite: el trío de sucesión de una póliza de Hong Kong (división de póliza, cambio de asegurado, designación de titular sucesor) cubre el 80 % de las necesidades de sucesión de las familias comunes. Pero hay escenarios en los que el fideicomiso encaja mejor —\n\n- Empaquetar y transmitir activos que no son pólizas, como participación empresarial e inmuebles\n- Distribución condicionada (p. ej., «el hijo solo cobra a los 30»)\n- Planificación fiscal compleja entre varias jurisdicciones\n\n**Fideicomiso y seguro de Hong Kong no son excluyentes; se usan por capas.** El seguro pone la base; el fideicomiso gestiona las excepciones."
-        },
-        {
-          "h": "5. Para cerrar",
-          "p": "La planificación patrimonial madura no persigue la herramienta más cara, sino la más adecuada. Un fideicomiso es excelente, pero está hecho para la «complejidad». Si tus necesidades de sucesión aún son «no complejas», una póliza de Hong Kong puede bastar. Cuando tu nivel de patrimonio y tu complejidad suban, el fideicomiso aparecerá de forma natural, en el momento que le corresponde."
         }
       ]
     }

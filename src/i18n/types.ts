@@ -47,6 +47,7 @@ export type Dict = {
     guardian: string;
     assetmap: string;
     about: string;
+    topics: string;
     consult: string;
     langLabel: string;
   };

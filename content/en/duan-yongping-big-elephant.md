@@ -1,6 +1,6 @@
 ---
 id: "duan-yongping-big-elephant"
-title: "Duan Yongping and the Big Elephant School"
+title: "Duan Yongping: The Quiet Rules Behind His Big Elephant Bets"
 subtitle: "Guardian's Awakening · Side Story"
 date: 2026-09-06
 section: guardian

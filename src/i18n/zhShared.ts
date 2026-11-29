@@ -5,12 +5,13 @@ export const ZH_SHARED: Omit<Dict, 'articles'> = {
     home: '首页',
     insurance: '港险学院',
     trust: '信托家办',
-    gold: '黄金储备',
+    gold: '实物黄金',
     emerging: '新型资产',
     arkPilot: '方舟视点',
     guardian: '守护觉醒',
     assetmap: '资产地图',
     about: '关于方舟',
+    topics: '专题系列',
     consult: '私人咨询',
     langLabel: '语言',
   },
@@ -60,7 +61,7 @@ export const ZH_SHARED: Omit<Dict, 'articles'> = {
       },
       {
         id: 'gold',
-        title: '黄金储备',
+        title: '实物黄金',
         subtitle: '绝对实物本位与最后避险资产',
         role: '宏观防御 · 破题之作',
         summary:

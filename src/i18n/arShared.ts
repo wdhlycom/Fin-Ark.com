@@ -5,12 +5,13 @@ export const AR_SHARED: Omit<Dict, 'articles'> = {
     home: 'الرئيسية',
     insurance: 'أكاديمية التأمين',
     trust: 'الصندوق الاستئماني ومكتب العائلة',
-    gold: 'احتياطي الذهب',
+    gold: 'الذهب المادي',
     emerging: 'الأصول الناشئة',
     arkPilot: 'وجهة الأرك',
     guardian: 'اليقظة',
     assetmap: 'خريطة الأصول',
     about: 'حول الأرك',
+    topics: 'المواضيع',
     consult: 'استشارة',
     langLabel: 'اللغة',
   },
@@ -60,7 +61,7 @@ export const AR_SHARED: Omit<Dict, 'articles'> = {
       },
       {
         id: 'gold',
-        title: 'احتياطي الذهب',
+        title: 'الذهب المادي',
         subtitle: 'تخصيص الذهب المادي والملاذ النهائي',
         role: 'دفاع كلي · الافتتاحية',
         summary:

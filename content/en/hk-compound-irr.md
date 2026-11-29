@@ -1,10 +1,10 @@
 ---
 id: "hk-compound-irr"
-title: "Hong Kong Savings Insurance"
+title: "Hong Kong Savings Insurance IRR: The 6% That Is Not Guaranteed"
 subtitle: "HK Insurance Academy · The Magic and Limits of Compounding"
 date: 2026-08-22
 section: insurance
-summary: "The 6%-7% figure quoted for Hong Kong savings policies is a long-horizon illustrated IRR, not a guaranteed annual return. This piece explains where the number comes from, why mainland products differ, and why early surrender is the real enemy of compounding."
+summary: "The 6%-7% on the proposal is an illustrated long-horizon IRR, not an annual guarantee. Where the number comes from, why mainland products cannot match it, and why early surrender breaks the whole model."
 lang: en
 ---
 

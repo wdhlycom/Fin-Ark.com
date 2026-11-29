@@ -6,7 +6,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
   "guardian": [
     {
       "id": "duan-yongping-big-elephant",
-      "title": "Duan Yongping and the Big Elephant School",
+      "title": "Duan Yongping: The Quiet Rules Behind His Big Elephant Bets",
       "subtitle": "Guardian's Awakening · Side Story",
       "date": "2026-09-06",
       "summary": "Duan Yongping rarely appears in public, takes no stage and raises no outside money. This piece looks at the slow, heavy big elephant style of concentrating only on understandable odds, why it is hard to copy, and which part an ordinary household can borrow.",
@@ -20,7 +20,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
     },
     {
       "id": "chen-tianqiao-brain-science",
-      "title": "Chen Tianqiao: His Swift Retreat at the Peak",
+      "title": "Chen Tianqiao: Why He Walked Away at the Top",
       "subtitle": "Guardian's Awakening · Side Story",
       "date": "2026-09-05",
       "summary": "Crowned the richest man at thirty, yet he stepped away swiftly at his very peak.",
@@ -1517,13 +1517,13 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       ]
     }
   ],
-  "gold": [
+  "trust": [
     {
-      "id": "gold-where-to-store",
-      "title": "Where Is Physical Gold Safest?",
-      "subtitle": "Asset Map · Gold · Geographic Diversification",
-      "date": "2027-01-25",
-      "summary": "Where you keep physical gold matters as much as how much you buy. This guide compares two mainstream offshore vault options with home storage, covers insurance and access limits, and asks the question most often missed: can you actually take delivery in a crisis.",
+      "id": "trust-china-family-office",
+      "title": "Why Do China's Family Offices Go Offshore?",
+      "subtitle": "Asset Map · Trust · The Limits of a Local Family Office",
+      "date": "2026-11-28",
+      "summary": "Why do Chinese family offices keep ending up offshore? This piece starts from the real demand behind the boom, sets out where local family offices are constrained on fee model and tool supply, and what smaller households can do before reaching that scale.",
       "pin": false,
       "body": [
         {
@@ -1531,28 +1531,234 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
           "p": ""
         },
         {
-          "h": "1. Bought physical gold — where to put it is a question",
-          "p": "The last mile of physical gold is \"storage.\" At home? Fear of theft, fear of disaster. In a bank safe? That raises \"is this bank, this jurisdiction, stable?\" For those who treat gold as \"ultimate safe-haven,\" **the choice of storage location is itself part of the allocation.**\n\n> If you store a safe-haven asset in a risk center, it's like tying the lifeboat to a leaking ship."
+          "h": "1. The real need behind the family-office hype",
+          "p": "In recent years, \"family office\" has become a buzzword in China, stretching from the middle class all the way up to the ultra-wealthy. Behind it sits a genuine shift: the first generation of entrepreneurs from the reform era have hit the succession window en masse. The question has moved from \"how do I make it\" to \"how do I keep it, and pass it on.\" The need is real — but the soil isn't quite ready.\n\n> A family office isn't an office. It's a system for how money survives across generations. Whether the system runs depends on the soil."
         },
         {
-          "h": "2. Two mainstream offshore options",
-          "p": "**Hong Kong bank safe**\n- Pros: close by, convenient access, common-law system, mature channels with the mainland\n- Cons: limited safe space, high cost for large storage; in extremes theoretically subject to local jurisdiction\n\n**Singapore free-port vault (e.g., FreePort)**\n- Pros: dedicated vault, extremely high security, politically neutral, tax-friendly, globally recognized \"safe harbor\" positioning\n- Cons: far away, less convenient than Hong Kong, higher threshold and fees\n\nBoth are professional custody solutions in mature rule-of-law markets; the safety difference isn't as large as imagined — the difference is mainly in **convenience, cost, and geographic preference.**"
+          "h": "2. Where the awkwardness of a local family office lies",
+          "p": "**1. The legal soil isn't mature yet.** Domestic trusts are dominated by \"commercial trusts.\" The top-level law for family trusts — things like the independence of trust property, tax deferral — is still being refined, and practice carries real uncertainty.\n\n**2. The tax framework isn't settled.** Estate and gift taxes haven't been legislated or levied, but the direction is clear. Until the rules land, a lot of structures sit in a \"let's set it up and see\" state.\n\n**3. Moving assets out is constrained.** The compliant channels for moving large sums offshore are limited, leaving a gap between \"I want global allocation\" and \"the money can't get out.\"\n\n**4. Professional supply falls short.** Teams that truly understand cross-border, tax, and multiple jurisdictions are scarce; the market is a mixed bag."
         },
         {
-          "h": "3. The core idea of geographic diversification",
-          "p": "Our advice to clients echoes insurance allocation — **diversify:**\n\n- Physical gold in Singapore (geographic safe-haven, political neutrality)\n- Policies in Hong Kong (good liquidity, rich functions)\n- Forming a cross-region asset layout of \"gold in Singapore, policies in Hong Kong\"\n\nThis way, an extreme swing in any single jurisdiction won't hit both your \"shield\" and your \"spear\" at once."
+          "h": "3. Why going offshore is unavoidable",
+          "p": "Precisely because of those four points, most local family offices face a hard reality — **to do real global asset allocation and cross-generational succession, you can't avoid offshore hubs like Hong Kong and Singapore.** The reasons are plain:\n\n- Common-law jurisdictions have more mature asset isolation for trusts and policies\n- Multi-currency, global investment portfolios are something a mainland account simply can't offer\n- Tools like Hong Kong insurance are the fastest, lowest-cost on-ramp to offshore\n\nSo you see a common path: set up a \"family office\" on the mainland to coordinate, but actually place the allocations into Hong Kong policies and offshore trusts. **Offshore isn't a detour. It's the bridge you have to cross.**"
         },
         {
-          "h": "4. A frequently overlooked point",
-          "p": "When storing physical gold, confirm it's **\"allocated\" not \"unallocated\"** — meaning there's actually a bar in the vault engraved with your name/number, not the operator's pool. The former is physical you own; the latter is essentially a claim. For safe-haven, go all the way down to the physical bottom layer."
+          "h": "4. What this means for ordinary families",
+          "p": "You're not Liu Qiangdong, and you don't need a \"family office.\" But the logic above holds for you too: **use a low-threshold tool like Hong Kong insurance to build the \"bridge\" of offshore allocation first.** By the time your assets grow large enough to need something more complex, you're already standing on the bridge — not still standing on the shore looking for the road."
         },
         {
-          "h": "5. Repatriation to Hong Kong insurance",
-          "p": "Gold storage talks about \"geographic dispersion\"; Hong Kong insurance purchase talks about \"currency dispersion.\" Both point to one principle: **don't stake all your assets' safety on the same place, the same currency, the same system.** Diversification is the core wisdom of offshore allocation."
+          "h": "5. In closing",
+          "p": "The rise of China's family offices reflects one generation's anxiety about succession. But the antidote to anxiety isn't chasing the most complex structure; it's taking the steadiest step first. For the vast majority of families, Hong Kong insurance is that step — unglamorous, but sufficient, early, and stable."
+        }
+      ]
+    },
+    {
+      "id": "trust-poor-man-version",
+      "title": "Why Call an HK Policy a Poor Man's Trust?",
+      "subtitle": "Asset Map · Trust · A Policy's Trust-Like Powers",
+      "date": "2026-11-28",
+      "summary": "A Hong Kong policy is called the poor man's family trust because it delivers several succession functions at far lower cost. This piece checks three of them against a real trust, shows the gap, and explains why the cost comparison is the decisive part.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": ""
         },
         {
-          "h": "6. In closing",
-          "p": "Buy the physical gold right, store it right — that's a true \"ballast.\" Singapore vaults and Hong Kong safes each have advantages; the key is choosing based on your convenience and volume. But whichever you choose, remember — it and your Hong Kong insurance policy are a still-and-moving partnership, not competitors."
+          "h": "1. Where \"the poor man's family trust\" came from",
+          "p": "In wealth-management circles, Hong Kong savings insurance is often called \"the poor man's family trust.\" The phrase sounds harsh at first, but it points at a fact: **what a trust does for succession, Hong Kong insurance achieves most of — at a fraction of the cost.**\n\nLet's break it down and see whether the claim actually holds.\n\n> Not every inheritance needs the shell of a trust. Sometimes, a single policy is enough."
+        },
+        {
+          "h": "2. Three functions, weighed against a trust",
+          "p": "**1. Directed distribution = the trust's \"beneficiary designation.\"** The core of a trust is \"giving my money to the people I want, the way I want.\" A Hong Kong policy's beneficiary designation plus policy splitting does the same thing — you can cut one policy into proportions, give different children different shares, and specify how they receive it. No trust to set up, no lawyer required.\n\n**2. Cross-generational succession = the trust's \"perpetual arrangement.\"** A trust can manage assets across generations. A Hong Kong policy's \"unlimited changes of the insured\" lets one policy pass from you to your child, then to your grandchild, compounding continuously, never broken. That \"generational continuity\" effect is something only trusts used to have — Hong Kong insurance gives it away free.\n\n**3. Risk isolation = the trust's \"asset protection.\"** A trust's asset isolation is its core value. As an offshore asset under Hong Kong jurisdiction, a Hong Kong policy carries a degree of debt isolation and independent marital-property character too — no probate, not easily frozen."
+        },
+        {
+          "h": "3. Where it falls short of a real trust",
+          "p": "To be clear, no overstatement: Hong Kong insurance can't cover the most complex trust scenarios — equity packaging, conditional distribution, cross-border tax planning. Those are a trust's home turf; insurance can't touch them.\n\nBut think about it the other way: **80% of families simply don't have those \"complex scenarios.\"** Their succession need is just this — the money gets passed steadily to the people they want, without disputes, without being frozen. That happens to be exactly where Hong Kong insurance lives."
+        },
+        {
+          "h": "4. The cost comparison is what matters",
+          "p": "- Trust: setup fees in the hundreds of thousands, plus annual maintenance in the hundreds of thousands, and a professional team\n- Hong Kong insurance: zero setup fee, zero annual fee, managed by the policyholder personally\n\nFor the same \"directed succession + cross-generational + isolation\" effect, the cost differs by orders of magnitude. That's the real meaning of \"the poor man's family trust\" — **not a cheap substitute, but the king of value for money.**"
+        },
+        {
+          "h": "5. In closing",
+          "p": "Don't chase a trust blindly just because the word sounds sophisticated. For most families, a well-designed Hong Kong policy already delivers the succession outcome you actually need. When your asset size and complexity truly reach the point that calls for a trust, it'll be waiting there for you."
+        }
+      ]
+    },
+    {
+      "id": "trust-threshold",
+      "title": "When Do You Actually Need a Family Trust?",
+      "subtitle": "Asset Map · Trust · An Honest Framework for the Call",
+      "date": "2026-11-28",
+      "summary": "At what asset level does a family trust become worth it? This piece sets out the real threshold made up of setup fees, annual administration and governance cost, offers a rough decision framework, and identifies the problems insurance cannot solve.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. A trust isn't \"open it if you can afford it\"",
+          "p": "The moment many clients hear \"family trust,\" their first reaction is: should I get one too? Our honest answer — **a trust isn't standard equipment; it's a tool for a specific asset level.** Buying a trust like it's \"premium insurance\" usually means spending the most money to solve the lightest problem.\n\n> A trust is an heirloom, but not every family needs one. For most people, a well-designed Hong Kong policy is enough."
+        },
+        {
+          "h": "2. Where the real threshold of a trust lies",
+          "p": "A family trust's threshold comes in two layers, \"hard\" and \"soft\":\n\n- **Hard setup threshold:** domestic family trusts typically start at RMB 10 million; offshore trusts (Hong Kong / Singapore) commonly start at USD 1–3 million.\n- **Soft maintenance cost:** offshore trust maintenance starts at USD 10k–30k per year; complex structures (like Singapore's VCC) can run SGD 200k–300k annually. Lawyers, tax advisors, trustees — all paid for the long haul.\n\nIn other words, a trust isn't \"buy once,\" it's \"feed for life.\" If your asset level is too low, the cost of maintaining it will eat most of your returns."
+        },
+        {
+          "h": "3. A rough framework for the call",
+          "p": "We use three questions to help clients self-assess:\n\n1. **Are investable assets above RMB 30 million?** Below that line, the \"necessity\" of a trust is low.\n2. **Is there a complex succession structure?** Cross-border marriage, non-marital children, business-equity succession — those are a trust's home turf.\n3. **Are you willing to pay maintenance over the long term?** People who treat a trust as a \"peace-of-mind tool\" often underestimate its ongoing expense.\n\nIf two of the three answers are \"no,\" we usually suggest: **get your Hong Kong insurance in place first; the trust can wait.**"
+        },
+        {
+          "h": "4. What a trust solves that insurance can't",
+          "p": "Let's be clear about the boundary: a Hong Kong policy's three-piece succession set (splitting, changing the insured, naming a successor holder) covers 80% of ordinary families' succession needs. But the following scenarios suit a trust better —\n\n- Packaging and passing on non-policy assets like business equity and real estate\n- Conditional distribution (e.g., \"the child may only collect at age 30\")\n- Complex cross-jurisdictional tax planning\n\n**A trust and Hong Kong insurance aren't either/or; they're used in layers.** Insurance lays the base; the trust handles the exceptions."
+        },
+        {
+          "h": "5. In closing",
+          "p": "Truly mature wealth planning isn't about chasing the most expensive tool, but using the most fitting one. A trust is great, but it's built for \"complexity.\" If your succession needs are still \"not complex,\" a Hong Kong policy may be enough. When your asset level and complexity rise, the trust will appear naturally, at the moment it's supposed to."
+        }
+      ]
+    },
+    {
+      "id": "fiduciary-services",
+      "title": "Fiduciary Services: Who Actually Owes You a Duty",
+      "subtitle": "Asset Map · Trust · Fiduciary Duty in Practice",
+      "date": "2026-11-27",
+      "summary": "A fiduciary is legally required to put your interest above their own — most advisers are not. The label is used loosely in wealth management; what changes the outcome is whether the duty is written into the contract.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": "A fiduciary is someone who is legally required to put your interests ahead of their own. Most people selling financial products are not. The word gets used loosely in wealth management, so the useful question is not \"is this person trustworthy\" but \"does the contract actually impose a fiduciary duty\"."
+        },
+        {
+          "h": "What does fiduciary actually mean?",
+          "p": "It is a legal standard, not a compliments. Two duties sit at the core:\n\n- **Duty of loyalty** — no conflict of interest undisclosed, no putting their own commission ahead of your outcome.\n- **Duty of care** — decisions made with the competence and diligence a reasonable professional would apply.\n\nA trustee, an executor, and a licensed fiduciary adviser all carry this standard. A salesman paid by product provider usually does not, even if his manner is warm and his advice sounds careful."
+        },
+        {
+          "h": "Why does the label matter in wealth management?",
+          "p": "Because the same sentence can be said under two completely different obligations.\n\n\"When markets fall, we will help you rebalance.\" Under a fiduciary duty, that means the adviser must act on the rebalance that serves you, including the parts that reduce his own fee. Without it, the same sentence can mean \"we will call you and suggest something\", with no obligation to check whether the suggestion fits."
+        },
+        {
+          "h": "Where does the duty come from?",
+          "p": "Three typical sources, in order of strength:\n\n1. **Law and regulation** — trust law, probate law, professional licensing. Strongest, because it exists whether or not the contract mentions it.\n2. **Written contract** — a mandate or advisory agreement that explicitly says \"fiduciary\". Check the exact word; \"advisory\" alone is not the same thing.\n3. **Professional body rules** — codes of conduct that may impose a similar standard but are often weaker in enforcement."
+        },
+        {
+          "h": "How do you check it before signing?",
+          "p": "Four questions, asked early, save more than any amount of later diligence:\n\n- Are you acting as a fiduciary for this specific engagement? (Ask for the answer in writing.)\n- How are you paid — by me, by the product, or both?\n- What happens if your interest and mine conflict?\n- Which jurisdiction's law governs this relationship?\n\nIf the first question produces a long explanation instead of a yes or no, you have your answer."
+        },
+        {
+          "h": "What does this have to do with a Hong Kong policy?",
+          "p": "Very little directly — and that is the point. A savings policy is a contract with fixed mechanics: currency, dividend mechanism, cash value schedule. Those terms do not depend on anyone's continuing good behaviour. For families who do not want to rely on a relationship of trust, that is precisely the appeal.\n\nA trust arrangement, by contrast, depends heavily on who the trustee is and what duties bind them. The structure is only as good as that duty."
+        },
+        {
+          "h": "Common questions",
+          "p": "**Is a financial adviser always a fiduciary?**\nNo. In most jurisdictions only those explicitly licensed to that standard, or those acting under a written fiduciary mandate, carry it.\n\n**Does a trustee have to be a fiduciary?**\nYes — that is the core of the role. The practical question is which law governs and how the duty can be enforced.\n\n**If a contract says \"fiduciary\", is that enough?**\nNot by itself. Check the governing law and the dispute mechanism. A label without an enforcement path is weak protection.\n\n**Why do fiduciary services cost more?**\nBecause the standard carries real liability. If the duty is worth having, the fee is the price of someone being legally answerable to you."
+        }
+      ]
+    },
+    {
+      "id": "trust-vcc-cost",
+      "title": "Singapore VCC Setup Cost: The Annual Bill Nobody Quotes",
+      "subtitle": "Asset Map · Trust · Counting the Real Cost",
+      "date": "2026-11-27",
+      "summary": "The setup invoice is the small number. The recurring annual bill is what decides whether a VCC makes sense at your asset level — and the comparison with a Hong Kong policy changes the answer.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. What a VCC is, and why it got so hot",
+          "p": "The VCC (Variable Capital Company) is a fund structure Singapore introduced in 2020, often used as the vehicle for a family office. Flexible, private, tax-friendly — for a while it was the hot word in offshore circles. But beneath the hype, what you should really look at is the **ledger** — how much it costs to set up and maintain.\n\n> Whether a structure is good isn't about how glamorous it looks, but how much it takes from your pocket every year."
+        },
+        {
+          "h": "2. The setup threshold: money alone won't open it",
+          "p": "Singapore's family-office thresholds (the 13O / 13U tax-exemption schemes) have been raised repeatedly in recent years:\n\n- **13O:** the asset-under-management threshold has risen to **SGD 10 million (about RMB 53 million) to start**, and must grow to SGD 20 million within two years.\n- **13U:** threshold starts at **SGD 50 million (about RMB 260 million)**.\n- It also requires hiring a local investment team, hitting a local-investment ratio, and filing compliance reports every year.\n\nThis isn't a toy for \"affluent families\" — it's an entry ticket for the \"ultra-high-net-worth.\""
+        },
+        {
+          "h": "3. Ongoing cost: how much it burns a year",
+          "p": "Take a VCC + family-office structure as an example. Annual fixed costs roughly include:\n\n- Fund administration fees: SGD 30k–80k / year\n- Audit and compliance: SGD 20k–50k / year\n- Trustee and registered agent: SGD 10k–30k / year\n- Local team payroll (minimum hiring requirement): hundreds of thousands of SGD / year\n- Tax and legal advisors: depends on complexity\n\n**Rough math: a standard VCC family office running SGD 200k–300k (about RMB 1–1.5 million) a year in maintenance is the norm.**"
+        },
+        {
+          "h": "4. Compare it with Hong Kong insurance",
+          "p": "Put the same money into a Hong Kong savings policy instead:\n\n- No setup fee, no annual management fee\n- No team to feed, no complex filings to make\n- Assets still globalized, multi-currency, inheritable\n\nFor families whose asset level sits in the \"few million to tens of millions\" range, **letting the money compound inside a Hong Kong policy beats burning hundreds of thousands a year on a structure — by far.**"
+        },
+        {
+          "h": "5. In closing",
+          "p": "VCCs and family offices aren't bad — they serve the ultra-high-net-worth who genuinely clear the threshold. But for the vast majority of families, chasing \"grand\" structures too early only lets cost devour returns. Fill up the \"low-cost main account\" of Hong Kong insurance first; when your level truly rises, then consider upgrading the structure — that's the steady rhythm."
+        }
+      ]
+    },
+    {
+      "id": "trust-vs-insurance-vs-will",
+      "title": "Insurance Trust vs Will: The Step Most Families Get Wrong",
+      "subtitle": "Asset Map · Trust · Choosing Among the Three",
+      "date": "2026-11-27",
+      "summary": "These three tools are not alternatives. Control, cash flow and intent each belong to a different one — pick the wrong order and the structure costs money without moving anything.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. Succession isn't just one way",
+          "p": "When it comes to \"passing money to the next generation,\" many people have only \"write a will\" in their head. But in reality, wills, insurance, and trusts are three different keys opening three different locks. Use the wrong lock and even the most expensive key is useless.\n\n> Good succession planning isn't about picking the most expensive tool, but placing the right tool in the right spot."
+        },
+        {
+          "h": "2. The core differences among the three tools",
+          "p": "**Will**\n- Pros: simple, cheap, covers all asset types\n- Cons: goes through probate, slow, public, dispute-prone\n- Fits: a basic arrangement where the asset structure is simple and the amount isn't large\n\n**Insurance**\n- Pros: automatic distribution, zero maintenance, debt isolation, no probate\n- Cons: only covers policy assets, functions have a ceiling\n- Fits: the \"main force\" of succession for the vast majority of families\n\n**Trust**\n- Pros: strong control, fine-grained distribution, cross-jurisdictional, holds non-policy assets\n- Cons: high threshold, expensive maintenance, complex structure\n- Fits: ultra-high-net-worth families with complex structures"
+        },
+        {
+          "h": "3. An efficiency comparison table",
+          "p": "| Dimension | Will | Insurance | Trust |\n|----------|------|-----------|-------|\n| Setup cost | Very low | Low | High |\n| Maintenance cost | None | None | High |\n| Distribution speed | Slow (probate) | Fast (payout) | Medium |\n| Privacy | Low (public) | High | High |\n| Control precision | Low | Medium | High |\n| Asset coverage | All | Policy only | All |"
+        },
+        {
+          "h": "4. What a sensible combination looks like",
+          "p": "Our advice to most families — **\"a will sets the baseline + the policy does the main distribution + the trust handles the exceptions\"**:\n\n- Will: a floor arrangement for base assets like property and accounts\n- Hong Kong insurance: lock the liquid, dollar-denominated assets you want to pass on directionally, inside a policy\n- Trust: once asset level and complexity rise, it takes over the complex parts like equity and cross-border\n\nThese three aren't in competition; they're a relay."
+        },
+        {
+          "h": "5. In closing",
+          "p": "Don't get swept along by \"the trust solves everything\" talk, and don't be misled by \"a will is enough\" either. Each tool has its home turf; using them in combination is the mature approach. For 80% of families, playing the \"main card\" of Hong Kong insurance well already resolves most succession anxiety."
+        }
+      ]
+    }
+  ],
+  "gold": [
+    {
+      "id": "gold-5-percent",
+      "title": "In 2026, as the Fiat System Loosens",
+      "subtitle": "Asset Map · Gold · Hold the Bottom Line",
+      "date": "2026-11-28",
+      "summary": "When all paper assets bet on 'the future will be better,' gold bets on 'if worse comes, I'm still here.'",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. Why gold is always remembered in a crisis",
+          "p": "Every geopolitical conflict, every money-printing spree, every time people doubt \"is money still worth anything,\" gold gets brought up again. This isn't coincidence — **gold is humanity's 'ultimate trust object' used for five thousand years; it depends on no government, no bank, no algorithm.**\n\n> When all paper assets bet on \"the future will be better,\" gold bets on \"if worse comes, I'm still here.\""
+        },
+        {
+          "h": "2. The \"loosening\" signals of the fiat system",
+          "p": "We're at a subtle point in time:\n\n- Central banks worldwide have been net buyers of gold for years running; 2022–2024 purchases hit decades-highs — the central banks themselves are voting with their feet\n- Major economies' debt is high, and money over-issuance has become the norm\n- Geopolitical fragmentation; the trend of \"de-single-izing\" reserve currencies is clear\n- The dollar's credit is still stable, but marginal trust in \"unlimited ammunition\" is declining\n\nThis isn't to say the dollar will collapse, but that — **staking 100% of your trust on one currency is itself a risk.**"
+        },
+        {
+          "h": "3. Why \"5%\" and not \"50%\"",
+          "p": "Gold has two fatal shortcomings that determine it can only be a \"supporting actor\":\n\n1. **No cash flow**: gold pays no dividend, no interest; holding it means giving up interest.\n2. **Slow long-term appreciation**: net of inflation, gold's millennial real return is close to zero.\n\nSo gold's role isn't \"investment\" but \"insurance.\" The 5% ratio is the \"sweet spot\" most allocation models give for \"holding the bottom line without dragging growth\" — **enough to catch the floor in extreme cases, yet not so much that assets underperform long-term.**"
+        },
+        {
+          "h": "4. The partnership logic of gold and Hong Kong insurance",
+          "p": "This is the key repatriation: **gold handles \"defense,\" Hong Kong insurance handles \"offense.\"**\n\n- Gold: preserves value when systemic risk arrives; a non-interest-bearing survival pod\n- Hong Kong insurance: long-term compounding, generates USD cash flow; the engine of asset growth\n\nOne still, one moving — together they form a family's complete defense system. Gold alone, and assets \"freeze\"; Hong Kong insurance alone, and you lack a buffer for extreme cases. Combined, you can advance or retreat."
+        },
+        {
+          "h": "5. In closing",
+          "p": "Keeping 5% physical gold isn't predicting doomsday, but acknowledging that \"uncertainty is the norm.\" It's low-cost, high in psychological value, the plainest seatbelt in a family's assets. Buckle this seatbelt, then let Hong Kong insurance's compounding engine carry you forward."
         }
       ]
     },
@@ -1560,7 +1766,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "id": "gold-is-insurance-not-investment",
       "title": "Is Gold an Investment or Insurance?",
       "subtitle": "Asset Map · Gold · Redefining Its Place",
-      "date": "2027-01-18",
+      "date": "2026-11-28",
       "summary": "You wouldn't say 'this insurance was a loss' just because your car insurance never paid out.",
       "pin": false,
       "body": [
@@ -1598,7 +1804,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "id": "gold-paper-vs-physical",
       "title": "Paper Gold vs Physical Bullion",
       "subtitle": "Asset Map · Gold · Do You Hold Gold or Paper?",
-      "date": "2027-01-11",
+      "date": "2026-11-28",
       "summary": "Paper gold and allocated bars carry different risks: one is a claim on an issuer, the other is physical possession. This piece sets out counterparty risk, storage and realisation costs, and why the practical answer is not either-or but holding each for a different purpose.",
       "pin": false,
       "body": [
@@ -1633,11 +1839,11 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       ]
     },
     {
-      "id": "gold-5-percent",
-      "title": "In 2026, as the Fiat System Loosens",
-      "subtitle": "Asset Map · Gold · Hold the Bottom Line",
-      "date": "2027-01-04",
-      "summary": "When all paper assets bet on 'the future will be better,' gold bets on 'if worse comes, I'm still here.'",
+      "id": "gold-where-to-store",
+      "title": "Gold Storage in Hong Kong: The Two Options and the One Mistake",
+      "subtitle": "Asset Map · Gold · Geographic Diversification",
+      "date": "2026-11-27",
+      "summary": "Where you keep physical gold matters as much as how much you buy. This guide compares two mainstream offshore vault options with home storage, covers insurance and access limits, and asks the question most often missed: can you actually take delivery in a crisis.",
       "pin": false,
       "body": [
         {
@@ -1645,24 +1851,28 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
           "p": ""
         },
         {
-          "h": "1. Why gold is always remembered in a crisis",
-          "p": "Every geopolitical conflict, every money-printing spree, every time people doubt \"is money still worth anything,\" gold gets brought up again. This isn't coincidence — **gold is humanity's 'ultimate trust object' used for five thousand years; it depends on no government, no bank, no algorithm.**\n\n> When all paper assets bet on \"the future will be better,\" gold bets on \"if worse comes, I'm still here.\""
+          "h": "1. Bought physical gold — where to put it is a question",
+          "p": "The last mile of physical gold is \"storage.\" At home? Fear of theft, fear of disaster. In a bank safe? That raises \"is this bank, this jurisdiction, stable?\" For those who treat gold as \"ultimate safe-haven,\" **the choice of storage location is itself part of the allocation.**\n\n> If you store a safe-haven asset in a risk center, it's like tying the lifeboat to a leaking ship."
         },
         {
-          "h": "2. The \"loosening\" signals of the fiat system",
-          "p": "We're at a subtle point in time:\n\n- Central banks worldwide have been net buyers of gold for years running; 2022–2024 purchases hit decades-highs — the central banks themselves are voting with their feet\n- Major economies' debt is high, and money over-issuance has become the norm\n- Geopolitical fragmentation; the trend of \"de-single-izing\" reserve currencies is clear\n- The dollar's credit is still stable, but marginal trust in \"unlimited ammunition\" is declining\n\nThis isn't to say the dollar will collapse, but that — **staking 100% of your trust on one currency is itself a risk.**"
+          "h": "2. Two mainstream offshore options",
+          "p": "**Hong Kong bank safe**\n- Pros: close by, convenient access, common-law system, mature channels with the mainland\n- Cons: limited safe space, high cost for large storage; in extremes theoretically subject to local jurisdiction\n\n**Singapore free-port vault (e.g., FreePort)**\n- Pros: dedicated vault, extremely high security, politically neutral, tax-friendly, globally recognized \"safe harbor\" positioning\n- Cons: far away, less convenient than Hong Kong, higher threshold and fees\n\nBoth are professional custody solutions in mature rule-of-law markets; the safety difference isn't as large as imagined — the difference is mainly in **convenience, cost, and geographic preference.**"
         },
         {
-          "h": "3. Why \"5%\" and not \"50%\"",
-          "p": "Gold has two fatal shortcomings that determine it can only be a \"supporting actor\":\n\n1. **No cash flow**: gold pays no dividend, no interest; holding it means giving up interest.\n2. **Slow long-term appreciation**: net of inflation, gold's millennial real return is close to zero.\n\nSo gold's role isn't \"investment\" but \"insurance.\" The 5% ratio is the \"sweet spot\" most allocation models give for \"holding the bottom line without dragging growth\" — **enough to catch the floor in extreme cases, yet not so much that assets underperform long-term.**"
+          "h": "3. The core idea of geographic diversification",
+          "p": "Our advice to clients echoes insurance allocation — **diversify:**\n\n- Physical gold in Singapore (geographic safe-haven, political neutrality)\n- Policies in Hong Kong (good liquidity, rich functions)\n- Forming a cross-region asset layout of \"gold in Singapore, policies in Hong Kong\"\n\nThis way, an extreme swing in any single jurisdiction won't hit both your \"shield\" and your \"spear\" at once."
         },
         {
-          "h": "4. The partnership logic of gold and Hong Kong insurance",
-          "p": "This is the key repatriation: **gold handles \"defense,\" Hong Kong insurance handles \"offense.\"**\n\n- Gold: preserves value when systemic risk arrives; a non-interest-bearing survival pod\n- Hong Kong insurance: long-term compounding, generates USD cash flow; the engine of asset growth\n\nOne still, one moving — together they form a family's complete defense system. Gold alone, and assets \"freeze\"; Hong Kong insurance alone, and you lack a buffer for extreme cases. Combined, you can advance or retreat."
+          "h": "4. A frequently overlooked point",
+          "p": "When storing physical gold, confirm it's **\"allocated\" not \"unallocated\"** — meaning there's actually a bar in the vault engraved with your name/number, not the operator's pool. The former is physical you own; the latter is essentially a claim. For safe-haven, go all the way down to the physical bottom layer."
         },
         {
-          "h": "5. In closing",
-          "p": "Keeping 5% physical gold isn't predicting doomsday, but acknowledging that \"uncertainty is the norm.\" It's low-cost, high in psychological value, the plainest seatbelt in a family's assets. Buckle this seatbelt, then let Hong Kong insurance's compounding engine carry you forward."
+          "h": "5. Repatriation to Hong Kong insurance",
+          "p": "Gold storage talks about \"geographic dispersion\"; Hong Kong insurance purchase talks about \"currency dispersion.\" Both point to one principle: **don't stake all your assets' safety on the same place, the same currency, the same system.** Diversification is the core wisdom of offshore allocation."
+        },
+        {
+          "h": "6. In closing",
+          "p": "Buy the physical gold right, store it right — that's a true \"ballast.\" Singapore vaults and Hong Kong safes each have advantages; the key is choosing based on your convenience and volume. But whichever you choose, remember — it and your Hong Kong insurance policy are a still-and-moving partnership, not competitors."
         }
       ]
     },
@@ -1818,7 +2028,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
   "insurance": [
     {
       "id": "hk-why-choose-2026",
-      "title": "In the Uncertain 2026",
+      "title": "Hong Kong Savings Insurance in 2026: What's Actually Changed",
       "subtitle": "HK Insurance Academy · Certainty Assets in an Uncertain Age",
       "date": "2026-11-21",
       "summary": "Mainland families looking at Hong Kong savings insurance in 2026 should weigh three things: policy currency, dividend fulfilment ratios and cross-border liquidity. This guide uses public regulatory definitions to separate it from mainland insurance and states the holding-period assumption.",
@@ -2066,10 +2276,10 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
     },
     {
       "id": "hk-vs-mainland-annuity",
-      "title": "Hong Kong Insurance vs Mainland Annuity",
+      "title": "HK Annuity vs Mainland Annuity: Where the Gap Opens",
       "subtitle": "HK Insurance Academy · The Distance Time Creates",
       "date": "2026-10-03",
-      "summary": "Over 30 years, Hong Kong savings policies and mainland annuities diverge mainly on currency, dividend mechanism and guaranteed portion - not the first line of an illustration. This piece compares two cash-value curves and the assumptions behind the gap.",
+      "summary": "The first line of the illustration looks similar. Thirty years later the divergence comes from currency and dividend mechanics - here is the year it starts and what has to hold.",
       "pin": false,
       "body": [
         {
@@ -2180,10 +2390,10 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
     },
     {
       "id": "hk-premium-financing",
-      "title": "How Does Premium Financing Work?",
+      "title": "Premium Financing: The Three Who Should, and One Who Should Not",
       "subtitle": "HK Insurance Academy · The Leverage Play for High-Net-Worth Clients",
       "date": "2026-09-12",
-      "summary": "Premium financing means paying part of the premium yourself and borrowing the rest from a bank, trading a rate gap for leverage. This piece gives a simplified calculation, says who it suits and who it does not, and sets out three risks: rising rates, margin calls and FX mismatch.",
+      "summary": "Premium financing looks like cheap leverage until the rate moves or the bank calls the loan. Here is the calculation, and the one condition that turns it from an advantage into a trap.",
       "pin": false,
       "body": [
         {
@@ -2256,7 +2466,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
     },
     {
       "id": "hk-vs-mainland-wholelife",
-      "title": "Mainland Whole-Life vs Hong Kong Savings",
+      "title": "Hong Kong vs Mainland Life Insurance: The Difference That Decides Everything",
       "subtitle": "HK Insurance Academy · Same Shell, Different Core",
       "date": "2026-08-29",
       "summary": "Mainland increasing whole-life and Hong Kong savings insurance sound similar but solve different problems. This piece separates guaranteed versus non-guaranteed value, currency and liquidity, then offers a use-based combination instead of a forced either-or choice.",
@@ -2294,10 +2504,10 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
     },
     {
       "id": "hk-compound-irr",
-      "title": "Hong Kong Savings Insurance",
+      "title": "Hong Kong Savings Insurance IRR: The 6% That Is Not Guaranteed",
       "subtitle": "HK Insurance Academy · The Magic and Limits of Compounding",
       "date": "2026-08-22",
-      "summary": "The 6%-7% figure quoted for Hong Kong savings policies is a long-horizon illustrated IRR, not a guaranteed annual return. This piece explains where the number comes from, why mainland products differ, and why early surrender is the real enemy of compounding.",
+      "summary": "The 6%-7% on the proposal is an illustrated long-horizon IRR, not an annual guarantee. Where the number comes from, why mainland products cannot match it, and why early surrender breaks the whole model.",
       "pin": false,
       "body": [
         {
@@ -2332,10 +2542,10 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
     },
     {
       "id": "hk-multi-currency-account",
-      "title": "The Multi-Currency Account of Hong Kong",
+      "title": "Multi-Currency Savings Insurance: The Switch Nobody Explains",
       "subtitle": "HK Insurance Academy · A Policy with a Built-In FX Moat",
       "date": "2026-08-15",
-      "summary": "A multi-currency account addresses the hidden risk of holding every asset in one currency. This piece explains what multi-currency means inside a policy, which currencies can be switched, how that differs from ordinary FX conversion, and which households genuinely need it.",
+      "summary": "Most buyers hear \"switch currencies\" and assume it is free and instant. The window, the rate and the effect on illustrated returns are what actually decide whether the switch helps.",
       "pin": false,
       "body": [
         {
@@ -2437,178 +2647,6 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
         {
           "h": "5. In closing",
           "p": "The property tide receding isn't doomsday; it only reminds us no asset sits at the table forever. When an asset loses liquidity, the smart don't dig in — they move the chips to the next table.\n\nHong Kong savings insurance may not be the endpoint, but it's almost always the most handy starting point."
-        }
-      ]
-    }
-  ],
-  "trust": [
-    {
-      "id": "trust-china-family-office",
-      "title": "Why Do China's Family Offices Go Offshore?",
-      "subtitle": "Asset Map · Trust · The Limits of a Local Family Office",
-      "date": "2026-12-28",
-      "summary": "Why do Chinese family offices keep ending up offshore? This piece starts from the real demand behind the boom, sets out where local family offices are constrained on fee model and tool supply, and what smaller households can do before reaching that scale.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. The real need behind the family-office hype",
-          "p": "In recent years, \"family office\" has become a buzzword in China, stretching from the middle class all the way up to the ultra-wealthy. Behind it sits a genuine shift: the first generation of entrepreneurs from the reform era have hit the succession window en masse. The question has moved from \"how do I make it\" to \"how do I keep it, and pass it on.\" The need is real — but the soil isn't quite ready.\n\n> A family office isn't an office. It's a system for how money survives across generations. Whether the system runs depends on the soil."
-        },
-        {
-          "h": "2. Where the awkwardness of a local family office lies",
-          "p": "**1. The legal soil isn't mature yet.** Domestic trusts are dominated by \"commercial trusts.\" The top-level law for family trusts — things like the independence of trust property, tax deferral — is still being refined, and practice carries real uncertainty.\n\n**2. The tax framework isn't settled.** Estate and gift taxes haven't been legislated or levied, but the direction is clear. Until the rules land, a lot of structures sit in a \"let's set it up and see\" state.\n\n**3. Moving assets out is constrained.** The compliant channels for moving large sums offshore are limited, leaving a gap between \"I want global allocation\" and \"the money can't get out.\"\n\n**4. Professional supply falls short.** Teams that truly understand cross-border, tax, and multiple jurisdictions are scarce; the market is a mixed bag."
-        },
-        {
-          "h": "3. Why going offshore is unavoidable",
-          "p": "Precisely because of those four points, most local family offices face a hard reality — **to do real global asset allocation and cross-generational succession, you can't avoid offshore hubs like Hong Kong and Singapore.** The reasons are plain:\n\n- Common-law jurisdictions have more mature asset isolation for trusts and policies\n- Multi-currency, global investment portfolios are something a mainland account simply can't offer\n- Tools like Hong Kong insurance are the fastest, lowest-cost on-ramp to offshore\n\nSo you see a common path: set up a \"family office\" on the mainland to coordinate, but actually place the allocations into Hong Kong policies and offshore trusts. **Offshore isn't a detour. It's the bridge you have to cross.**"
-        },
-        {
-          "h": "4. What this means for ordinary families",
-          "p": "You're not Liu Qiangdong, and you don't need a \"family office.\" But the logic above holds for you too: **use a low-threshold tool like Hong Kong insurance to build the \"bridge\" of offshore allocation first.** By the time your assets grow large enough to need something more complex, you're already standing on the bridge — not still standing on the shore looking for the road."
-        },
-        {
-          "h": "5. In closing",
-          "p": "The rise of China's family offices reflects one generation's anxiety about succession. But the antidote to anxiety isn't chasing the most complex structure; it's taking the steadiest step first. For the vast majority of families, Hong Kong insurance is that step — unglamorous, but sufficient, early, and stable."
-        }
-      ]
-    },
-    {
-      "id": "trust-poor-man-version",
-      "title": "Why Call an HK Policy a Poor Man's Trust?",
-      "subtitle": "Asset Map · Trust · A Policy's Trust-Like Powers",
-      "date": "2026-12-21",
-      "summary": "A Hong Kong policy is called the poor man's family trust because it delivers several succession functions at far lower cost. This piece checks three of them against a real trust, shows the gap, and explains why the cost comparison is the decisive part.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. Where \"the poor man's family trust\" came from",
-          "p": "In wealth-management circles, Hong Kong savings insurance is often called \"the poor man's family trust.\" The phrase sounds harsh at first, but it points at a fact: **what a trust does for succession, Hong Kong insurance achieves most of — at a fraction of the cost.**\n\nLet's break it down and see whether the claim actually holds.\n\n> Not every inheritance needs the shell of a trust. Sometimes, a single policy is enough."
-        },
-        {
-          "h": "2. Three functions, weighed against a trust",
-          "p": "**1. Directed distribution = the trust's \"beneficiary designation.\"** The core of a trust is \"giving my money to the people I want, the way I want.\" A Hong Kong policy's beneficiary designation plus policy splitting does the same thing — you can cut one policy into proportions, give different children different shares, and specify how they receive it. No trust to set up, no lawyer required.\n\n**2. Cross-generational succession = the trust's \"perpetual arrangement.\"** A trust can manage assets across generations. A Hong Kong policy's \"unlimited changes of the insured\" lets one policy pass from you to your child, then to your grandchild, compounding continuously, never broken. That \"generational continuity\" effect is something only trusts used to have — Hong Kong insurance gives it away free.\n\n**3. Risk isolation = the trust's \"asset protection.\"** A trust's asset isolation is its core value. As an offshore asset under Hong Kong jurisdiction, a Hong Kong policy carries a degree of debt isolation and independent marital-property character too — no probate, not easily frozen."
-        },
-        {
-          "h": "3. Where it falls short of a real trust",
-          "p": "To be clear, no overstatement: Hong Kong insurance can't cover the most complex trust scenarios — equity packaging, conditional distribution, cross-border tax planning. Those are a trust's home turf; insurance can't touch them.\n\nBut think about it the other way: **80% of families simply don't have those \"complex scenarios.\"** Their succession need is just this — the money gets passed steadily to the people they want, without disputes, without being frozen. That happens to be exactly where Hong Kong insurance lives."
-        },
-        {
-          "h": "4. The cost comparison is what matters",
-          "p": "- Trust: setup fees in the hundreds of thousands, plus annual maintenance in the hundreds of thousands, and a professional team\n- Hong Kong insurance: zero setup fee, zero annual fee, managed by the policyholder personally\n\nFor the same \"directed succession + cross-generational + isolation\" effect, the cost differs by orders of magnitude. That's the real meaning of \"the poor man's family trust\" — **not a cheap substitute, but the king of value for money.**"
-        },
-        {
-          "h": "5. In closing",
-          "p": "Don't chase a trust blindly just because the word sounds sophisticated. For most families, a well-designed Hong Kong policy already delivers the succession outcome you actually need. When your asset size and complexity truly reach the point that calls for a trust, it'll be waiting there for you."
-        }
-      ]
-    },
-    {
-      "id": "trust-vs-insurance-vs-will",
-      "title": "Trust VS Insurance VS Will",
-      "subtitle": "Asset Map · Trust · Choosing Among the Three",
-      "date": "2026-12-14",
-      "summary": "A trust, an insurance policy and a will handle different parts of succession: control, cash flow and the expression of intent. This piece compares setup cost, execution speed and amendability in one table, then offers a combination rather than a single winner.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. Succession isn't just one way",
-          "p": "When it comes to \"passing money to the next generation,\" many people have only \"write a will\" in their head. But in reality, wills, insurance, and trusts are three different keys opening three different locks. Use the wrong lock and even the most expensive key is useless.\n\n> Good succession planning isn't about picking the most expensive tool, but placing the right tool in the right spot."
-        },
-        {
-          "h": "2. The core differences among the three tools",
-          "p": "**Will**\n- Pros: simple, cheap, covers all asset types\n- Cons: goes through probate, slow, public, dispute-prone\n- Fits: a basic arrangement where the asset structure is simple and the amount isn't large\n\n**Insurance**\n- Pros: automatic distribution, zero maintenance, debt isolation, no probate\n- Cons: only covers policy assets, functions have a ceiling\n- Fits: the \"main force\" of succession for the vast majority of families\n\n**Trust**\n- Pros: strong control, fine-grained distribution, cross-jurisdictional, holds non-policy assets\n- Cons: high threshold, expensive maintenance, complex structure\n- Fits: ultra-high-net-worth families with complex structures"
-        },
-        {
-          "h": "3. An efficiency comparison table",
-          "p": "| Dimension | Will | Insurance | Trust |\n|----------|------|-----------|-------|\n| Setup cost | Very low | Low | High |\n| Maintenance cost | None | None | High |\n| Distribution speed | Slow (probate) | Fast (payout) | Medium |\n| Privacy | Low (public) | High | High |\n| Control precision | Low | Medium | High |\n| Asset coverage | All | Policy only | All |"
-        },
-        {
-          "h": "4. What a sensible combination looks like",
-          "p": "Our advice to most families — **\"a will sets the baseline + the policy does the main distribution + the trust handles the exceptions\"**:\n\n- Will: a floor arrangement for base assets like property and accounts\n- Hong Kong insurance: lock the liquid, dollar-denominated assets you want to pass on directionally, inside a policy\n- Trust: once asset level and complexity rise, it takes over the complex parts like equity and cross-border\n\nThese three aren't in competition; they're a relay."
-        },
-        {
-          "h": "5. In closing",
-          "p": "Don't get swept along by \"the trust solves everything\" talk, and don't be misled by \"a will is enough\" either. Each tool has its home turf; using them in combination is the mature approach. For 80% of families, playing the \"main card\" of Hong Kong insurance well already resolves most succession anxiety."
-        }
-      ]
-    },
-    {
-      "id": "trust-vcc-cost",
-      "title": "How Much Does a Singapore VCC Really Cost?",
-      "subtitle": "Asset Map · Trust · Counting the Real Cost",
-      "date": "2026-12-07",
-      "summary": "The cost of a Singapore VCC is not just the setup invoice but the recurring annual bill. This piece separates establishment thresholds from ongoing costs, lists the items to verify, explains which scale it suits, and compares the total against a Hong Kong policy.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. What a VCC is, and why it got so hot",
-          "p": "The VCC (Variable Capital Company) is a fund structure Singapore introduced in 2020, often used as the vehicle for a family office. Flexible, private, tax-friendly — for a while it was the hot word in offshore circles. But beneath the hype, what you should really look at is the **ledger** — how much it costs to set up and maintain.\n\n> Whether a structure is good isn't about how glamorous it looks, but how much it takes from your pocket every year."
-        },
-        {
-          "h": "2. The setup threshold: money alone won't open it",
-          "p": "Singapore's family-office thresholds (the 13O / 13U tax-exemption schemes) have been raised repeatedly in recent years:\n\n- **13O:** the asset-under-management threshold has risen to **SGD 10 million (about RMB 53 million) to start**, and must grow to SGD 20 million within two years.\n- **13U:** threshold starts at **SGD 50 million (about RMB 260 million)**.\n- It also requires hiring a local investment team, hitting a local-investment ratio, and filing compliance reports every year.\n\nThis isn't a toy for \"affluent families\" — it's an entry ticket for the \"ultra-high-net-worth.\""
-        },
-        {
-          "h": "3. Ongoing cost: how much it burns a year",
-          "p": "Take a VCC + family-office structure as an example. Annual fixed costs roughly include:\n\n- Fund administration fees: SGD 30k–80k / year\n- Audit and compliance: SGD 20k–50k / year\n- Trustee and registered agent: SGD 10k–30k / year\n- Local team payroll (minimum hiring requirement): hundreds of thousands of SGD / year\n- Tax and legal advisors: depends on complexity\n\n**Rough math: a standard VCC family office running SGD 200k–300k (about RMB 1–1.5 million) a year in maintenance is the norm.**"
-        },
-        {
-          "h": "4. Compare it with Hong Kong insurance",
-          "p": "Put the same money into a Hong Kong savings policy instead:\n\n- No setup fee, no annual management fee\n- No team to feed, no complex filings to make\n- Assets still globalized, multi-currency, inheritable\n\nFor families whose asset level sits in the \"few million to tens of millions\" range, **letting the money compound inside a Hong Kong policy beats burning hundreds of thousands a year on a structure — by far.**"
-        },
-        {
-          "h": "5. In closing",
-          "p": "VCCs and family offices aren't bad — they serve the ultra-high-net-worth who genuinely clear the threshold. But for the vast majority of families, chasing \"grand\" structures too early only lets cost devour returns. Fill up the \"low-cost main account\" of Hong Kong insurance first; when your level truly rises, then consider upgrading the structure — that's the steady rhythm."
-        }
-      ]
-    },
-    {
-      "id": "trust-threshold",
-      "title": "When Do You Actually Need a Family Trust?",
-      "subtitle": "Asset Map · Trust · An Honest Framework for the Call",
-      "date": "2026-11-30",
-      "summary": "At what asset level does a family trust become worth it? This piece sets out the real threshold made up of setup fees, annual administration and governance cost, offers a rough decision framework, and identifies the problems insurance cannot solve.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. A trust isn't \"open it if you can afford it\"",
-          "p": "The moment many clients hear \"family trust,\" their first reaction is: should I get one too? Our honest answer — **a trust isn't standard equipment; it's a tool for a specific asset level.** Buying a trust like it's \"premium insurance\" usually means spending the most money to solve the lightest problem.\n\n> A trust is an heirloom, but not every family needs one. For most people, a well-designed Hong Kong policy is enough."
-        },
-        {
-          "h": "2. Where the real threshold of a trust lies",
-          "p": "A family trust's threshold comes in two layers, \"hard\" and \"soft\":\n\n- **Hard setup threshold:** domestic family trusts typically start at RMB 10 million; offshore trusts (Hong Kong / Singapore) commonly start at USD 1–3 million.\n- **Soft maintenance cost:** offshore trust maintenance starts at USD 10k–30k per year; complex structures (like Singapore's VCC) can run SGD 200k–300k annually. Lawyers, tax advisors, trustees — all paid for the long haul.\n\nIn other words, a trust isn't \"buy once,\" it's \"feed for life.\" If your asset level is too low, the cost of maintaining it will eat most of your returns."
-        },
-        {
-          "h": "3. A rough framework for the call",
-          "p": "We use three questions to help clients self-assess:\n\n1. **Are investable assets above RMB 30 million?** Below that line, the \"necessity\" of a trust is low.\n2. **Is there a complex succession structure?** Cross-border marriage, non-marital children, business-equity succession — those are a trust's home turf.\n3. **Are you willing to pay maintenance over the long term?** People who treat a trust as a \"peace-of-mind tool\" often underestimate its ongoing expense.\n\nIf two of the three answers are \"no,\" we usually suggest: **get your Hong Kong insurance in place first; the trust can wait.**"
-        },
-        {
-          "h": "4. What a trust solves that insurance can't",
-          "p": "Let's be clear about the boundary: a Hong Kong policy's three-piece succession set (splitting, changing the insured, naming a successor holder) covers 80% of ordinary families' succession needs. But the following scenarios suit a trust better —\n\n- Packaging and passing on non-policy assets like business equity and real estate\n- Conditional distribution (e.g., \"the child may only collect at age 30\")\n- Complex cross-jurisdictional tax planning\n\n**A trust and Hong Kong insurance aren't either/or; they're used in layers.** Insurance lays the base; the trust handles the exceptions."
-        },
-        {
-          "h": "5. In closing",
-          "p": "Truly mature wealth planning isn't about chasing the most expensive tool, but using the most fitting one. A trust is great, but it's built for \"complexity.\" If your succession needs are still \"not complex,\" a Hong Kong policy may be enough. When your asset level and complexity rise, the trust will appear naturally, at the moment it's supposed to."
         }
       ]
     }

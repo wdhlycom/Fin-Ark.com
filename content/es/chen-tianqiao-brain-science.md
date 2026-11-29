@@ -1,6 +1,6 @@
 ---
 id: "chen-tianqiao-brain-science"
-title: "Chen Tianqiao: su retirada veloz en la cima y"
+title: "Chen Tianqiao: la retirada en la cima"
 subtitle: "El Despertar del Guardián · Historia Paralela"
 date: 2026-09-05
 section: guardian

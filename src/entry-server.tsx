@@ -57,7 +57,7 @@ export function collectRoutes(): string[] {
     // 独立视图（非 SECTIONS 成员）：资产地图 / 关于 / 案例，均需纳入预渲染。
     // 此前只预渲染 assetmap，导致 sitemap 中收录的 /<lang>/about、/<lang>/cases 实为死链
     // （无对应静态文件，线上会回退到根 index.html，被判定为与首页重复）。
-    for (const v of ['assetmap', 'about', 'cases'] as View[]) {
+    for (const v of ['assetmap', 'about', 'cases', 'topics'] as View[]) {
       routes.push(withLang(lang, viewToPath(v)));
     }
     // 主题聚合页（/gold-storage 等）：按语言纳入预渲染
@@ -99,6 +99,7 @@ export function collectSitemapEntries(): SitemapEntry[] {
     { view: 'assetmap', priority: '0.6', changefreq: 'monthly' },
     { view: 'about', priority: '0.6', changefreq: 'monthly' },
     { view: 'cases', priority: '0.6', changefreq: 'monthly' },
+    { view: 'topics', priority: '0.6', changefreq: 'weekly' },
   ];
 
   for (const lang of LANGS) {
@@ -210,6 +211,12 @@ export function collectLlmsSections(lang: Lang = DEFAULT_LANG as Lang): LlmsSect
     id: 'cases',
     label: d.cases.title,
     path: withLang(lang, viewToPath('cases' as View)),
+    count: 0,
+  });
+  out.push({
+    id: 'topics',
+    label: d.nav.topics,
+    path: withLang(lang, viewToPath('topics' as View)),
     count: 0,
   });
   // 主题聚合页：作为独立入口列出，方便 AI 直接定位到主题集群

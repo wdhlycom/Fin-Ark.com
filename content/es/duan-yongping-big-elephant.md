@@ -1,6 +1,6 @@
 ---
 id: "duan-yongping-big-elephant"
-title: "Duan Yongping: el titiritero en la sombra y la"
+title: "Duan Yongping: el titiritero en la sombra"
 subtitle: "El Despertar del Guardián · Historia Paralela"
 date: 2026-09-06
 section: guardian

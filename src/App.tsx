@@ -11,6 +11,7 @@ import Chatbot from './components/Chatbot';
 import Footer from './components/Footer';
 import ArticlePage from './components/ArticlePage';
 import TopicPage from './components/TopicPage';
+import TopicsIndexPage from './components/TopicsIndexPage';
 import AssetMapPage from './components/AssetMapPage';
 import AboutPage from './components/AboutPage';
 import CasesPage from './components/CasesPage';
@@ -203,6 +204,10 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
         ) : view === 'topic' ? (
           <main key={view} className="animate-page-in">
             <TopicPage topicId={articleSlug ?? ''} onConsult={goConsult} />
+          </main>
+        ) : view === 'topics' ? (
+          <main key={view} className="animate-page-in">
+            <TopicsIndexPage onConsult={goConsult} />
           </main>
         ) : (
           <main key={view} className="animate-page-in">

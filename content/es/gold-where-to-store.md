@@ -2,7 +2,7 @@
 id: "gold-where-to-store"
 title: "Bóveda de puerto libre de Singapur vs caja"
 subtitle: "Mapa de Activos · Oro · Diversificación geográfica"
-date: 2027-01-25
+date: 2026-11-27
 section: gold
 summary: "Dónde guardar el oro físico importa tanto como cuánto comprar. Esta guía compara dos opciones offshore de custodia con la conservación doméstica, revisa seguros y límites de acceso, y plantea la pregunta que más se olvida: si en una crisis podrás disponer realmente del metal."
 lang: es

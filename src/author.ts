@@ -63,33 +63,33 @@ export type AuthorCopy = {
 const COPY: Record<Lang, AuthorCopy> = {
   zh: {
     name: AUTHOR.nameZh,
-    jobTitle: '销售顾问',
+    jobTitle: '财富顾问',
     org: '香港大型保险经纪公司',
-    bio: '在内地多家保险公司拥有十余年一线销售与财富规划经验，现于香港大型保险经纪公司任销售顾问，专注香港储蓄险、家族信托与离岸资产配置。',
+    bio: '在内地多家保险公司拥有十余年一线财富规划经验，现于香港大型保险经纪公司任财富顾问，专注香港储蓄险、家族信托与离岸资产配置。',
     disclosure:
       '本文为财富知识分享，不构成任何投资建议或保险产品要约。具体产品收益、条款与合规要求，请以持牌机构正式文件为准，并在做出决策前咨询合资格的专业顾问。',
   },
   en: {
     name: AUTHOR.nameEn,
-    jobTitle: 'Sales Consultant',
+    jobTitle: 'Wealth Consultant',
     org: 'a major Hong Kong insurance brokerage',
-    bio: 'Holive has over a decade of frontline sales and wealth-planning experience across multiple insurers in mainland China, and now serves as a sales consultant at a major Hong Kong insurance brokerage, focused on HK savings insurance, family trusts, and offshore asset allocation.',
+    bio: 'Holive has over a decade of frontline wealth-planning experience across multiple insurers in mainland China, and now serves as a wealth consultant at a major Hong Kong insurance brokerage, focused on HK savings insurance, family trusts, and offshore asset allocation.',
     disclosure:
       'This article is for financial education only. It does not constitute investment advice or an offer of any insurance product. Refer to licensed institutions for product terms, and consult a qualified professional advisor before making decisions.',
   },
   es: {
     name: AUTHOR.nameEn,
-    jobTitle: 'Consultor de ventas',
+    jobTitle: 'Consultor patrimonial',
     org: 'una importante correduría de seguros de Hong Kong',
-    bio: 'Holive cuenta con más de una década de experiencia en ventas y planificación patrimonial en varias aseguradoras de China continental, y actualmente es consultor de ventas en una importante correduría de seguros de Hong Kong.',
+    bio: 'Holive cuenta con más de una década de experiencia en planificación patrimonial en varias aseguradoras de China continental, y actualmente es consultor patrimonial en una importante correduría de seguros de Hong Kong.',
     disclosure:
       'Este artículo es solo divulgación de conocimientos financieros y no constituye asesoramiento de inversión ni oferta de productos de seguros. Consulte a un asesor profesional cualificado antes de tomar decisiones.',
   },
   ar: {
     name: AUTHOR.nameEn,
-    jobTitle: 'مستشار مبيعات',
+    jobTitle: 'مستشار ثروات',
     org: 'شركة وساطة تأمين كبرى في هونغ كونغ',
-    bio: 'يمتلك هوليف أكثر من عشر سنوات من الخبرة الميدانية في المبيعات والتخطيط المالي عبر شركات تأمين متعددة في الصين، ويعمل الآن مستشار مبيعات في شركة وساطة تأمين كبرى في هونغ كونغ.',
+    bio: 'يمتلك هوليف أكثر من عشر سنوات من الخبرة في التخطيط المالي عبر شركات تأمين متعددة في الصين، ويعمل الآن مستشار ثروات في شركة وساطة تأمين كبرى في هونغ كونغ.',
     disclosure:
       'هذه المقالة لمشاركة المعرفة المالية فقط، ولا تشكل نصيحة استثمارية أو عرضاً لمنتج تأميني. يرجى استشارة مستشار محترف مؤهل قبل اتخاذ القرارات.',
   },
