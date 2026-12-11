@@ -19,7 +19,7 @@ export type TopicPage = {
   /** 站点内唯一 id（= URL 路径段，如 'gold-storage'） */
   id: string;
   /** 归属板块（用于取主题色 / 卡片样式） */
-  section: 'gold' | 'trust' | 'insurance' | 'emerging';
+  section: 'gold' | 'trust' | 'insurance' | 'emerging' | 'arkPilot';
   /** 聚合的文章 id 列表（跨语言用同一 id 配对，与全站约定一致） */
   articleIds: string[];
 };
@@ -45,14 +45,19 @@ export const TOPIC_PAGES: TopicPage[] = [
     id: 'gold-storage',
     section: 'gold',
     articleIds: [
-      'gold-where-to-store',
-      'gold-paper-vs-physical',
-      'gold-5-percent',
+      'gold-central-banks-china-russia',
+      'gold-1971-gold-standard-end',
       'gold-is-insurance-not-investment',
+      'gold-5-percent',
+      'gold-paper-vs-physical',
+      'gold-paper-crisis-risk',
+      'gold-where-to-store',
+      'gold-where-to-store-risk',
+      'gold-tokenized-decision',
       'hk-gold-hub-strategy',
       'hk-vs-shuibei-gold',
-      'hk-tokenized-gold-market',
       'hk-tokenized-gold-what',
+      'hk-tokenized-gold-market',
       'emerging-btc-digital-gold',
     ],
   },
@@ -99,6 +104,16 @@ export const TOPIC_PAGES: TopicPage[] = [
       'usd-policy-legal-shield',
     ],
   },
+  {
+    id: 'us-stock',
+    section: 'arkPilot',
+    articleIds: [
+      'us-stock-wealth-migration',
+      'us-stock-rigid-bubble',
+      'us-stock-financialization-1970s',
+      'us-stock-23hour-trading',
+    ],
+  },
 ];
 
 /** 构建期护栏：主题 id 不重复、每个主题至少 1 篇文章。 */
@@ -120,40 +135,40 @@ export function topicCopy(id: string, lang: Lang): TopicCopy {
   const table: Record<string, Partial<Record<Lang, TopicCopy>>> = {
     'gold-storage': {
       zh: {
-        nav: '黄金储存',
-        title: '黄金怎么存才安全？香港 vs 新加坡 vs 家中，实物黄金储存全攻略',
-        subtitle: '黄金专题 · 实物本位 · 地理分散',
+        nav: '金属之王',
+        title: '金属之王：黄金为什么是保险，不是投资',
+        subtitle: '黄金专题 · 实物本位 · 无对手方资产',
         intro:
-          '买了实物黄金，最后一步也是最关键的一步是「存哪儿」。放家里怕盗怕灾，放银行又牵扯到「这家银行、这个司法辖区是否稳定」。本专题把黄金储存拆成三个问题一次讲清：纸黄金和实物金条的风控差异、香港与新加坡两地存金的优劣、以及家庭该留多少实物黄金兜底。',
+          '黄金不用来发财，用来保命。本专题把黄金这件事从头讲到尾：各国央行为什么在偷偷换掉美债、1971 年金本位为何一去不回、纸黄金与实物金条在危机时的天壤之别、黄金放哪才躲得过极端风险，以及代币化黄金能不能碰。看完你会明白：黄金守不住增长，但守得住底线，家庭资产里该留一块谁都拿不走的硬底仓。',
         description:
-          '实物黄金买完之后最关键是存哪儿：家里自存、银行保险箱、香港与新加坡金库各有什么风险？本专题对比纸黄金与实物金条的风控差异，讲清跨司法辖区分散保管的操作要点，以及家庭该留多少实物黄金兜底、取用与继承会受哪些限制。',
+          '黄金为什么是保险而不是投资：央行购金与去美元化、1971年金本位终结、纸黄金与实物金条的危机差异、黄金存放的司法辖区风险、代币化黄金的三个必问问题——讲清家庭该如何配置实物黄金。',
       },
       en: {
-        nav: 'Gold Storage',
-        title: 'Gold Storage in Hong Kong: What Most People Get Wrong',
-        subtitle: 'Gold Topic · Physical Standard · Geographic Diversification',
+        nav: 'King of Metals',
+        title: 'The King of Metals: Why Gold Is Insurance, Not an Investment',
+        subtitle: 'Gold Topic · Physical Standard · No-Counterparty Asset',
         intro:
-          'The last mile of physical gold is storage. At home, you fear theft and disaster; in a bank safe, you question whether the bank and jurisdiction are stable. This topic breaks gold storage into three questions answered in one place: paper gold vs physical bullion risk, Hong Kong vs Singapore custody, and how much physical gold a family should hold as a floor.',
+          'Gold is not for getting rich — it is for staying alive. This topic covers gold from start to finish: why central banks are quietly swapping out US Treasuries, why the gold standard died for good in 1971, how paper gold and physical bullion diverge in a crisis, where to store gold to survive extreme risk, and whether tokenized gold is worth touching. By the end you will see why gold cannot protect growth but can protect your floor — and why every household should hold a hard asset no one can take away.',
         description:
-          'A complete guide to physical gold storage: Hong Kong bank vaults vs Singapore free-port vaults, paper gold vs physical bullion risk, and how much gold to hold.',
+          'Why gold is insurance rather than an investment: central-bank buying and de-dollarization, the 1971 end of the gold standard, paper vs physical gold in a crisis, jurisdiction risk in gold storage, and the three questions to ask before touching tokenized gold.',
       },
       es: {
-        nav: 'Almacenamiento de Oro',
-        title: '¿Dónde guardar el oro físico con seguridad? Hong Kong, Singapur o en casa',
-        subtitle: 'Tema de Oro · Patrón Físico · Diversificación Geográfica',
+        nav: 'Rey de los Metales',
+        title: 'El Rey de los Metales: por qué el oro es un seguro, no una inversión',
+        subtitle: 'Tema de Oro · Patrón Físico · Activo sin contraparte',
         intro:
-          'El último paso del oro físico es el más crítico: dónde guardarlo. En casa temes el robo y los desastres; en una caja bancaria te preguntas si ese banco y esa jurisdicción son estables. Este tema resuelve el almacenamiento de oro en tres preguntas: oro papel frente a lingotes físicos, custodia en Hong Kong frente a Singapur, y cuánto oro físico debería mantener una familia como colchón.',
+          'El oro no sirve para hacerse rico, sirve para mantenerse a flote. Este tema recorre el oro de principio a fin: por qué los bancos centrales están cambiando bonos del Tesoro en silencio, por qué el patrón oro murió para siempre en 1971, cómo se separan el oro papel y los lingotes físicos en una crisis, dónde guardar el oro para sobrevivir al riesgo extremo, y si el oro tokenizado merece la pena. Al final entenderás por qué el oro no protege el crecimiento pero sí tu suelo — y por qué cada familia debería guardar un activo duro que nadie pueda quitarle.',
         description:
-          'Dónde guardar oro físico: cajas bancarias de Hong Kong vs bóvedas de Singapur, oro papel vs lingotes, y cuánto oro conviene mantener como colchón.',
+          'Por qué el oro es un seguro y no una inversión: compras de bancos centrales y desdolarización, el fin del patrón oro en 1971, oro papel frente a oro físico en una crisis, el riesgo jurisdiccional de guardar oro y las tres preguntas sobre el oro tokenizado.',
       },
       ar: {
-        nav: 'تخزين الذهب',
-        title: 'أين تخزّن الذهب المادي بأمان؟ هونغ كونغ أم سنغافورة أم المنزل',
-        subtitle: 'موضوع الذهب · المعيار المادي · التنويع الجغرافي',
+        nav: 'ملك المعادن',
+        title: 'ملك المعادن: لماذا الذهب تأمين وليس استثماراً',
+        subtitle: 'موضوع الذهب · المعيار المادي · أصل بلا طرف مقابل',
         intro:
-          'الخطوة الأخيرة في امتلاك الذهب المادي هي الأهم: أين تخزّنه. في المنزل تخشى السرقة والكوارث، وفي صندوق البنك تتساءل عن استقرار ذلك البنك وتلك الولاية القضائية. يتناول هذا الموضوع تخزين الذهب عبر ثلاثة أسئلة: الذهب الورقي مقابل السبائك المادية، الحفظ في هونغ كونغ مقابل سنغافورة، وكم ينبغي أن تحتفظ العائلة من ذهب مادي كقاعدة أساس.',
+          'الذهب ليس للثراء، بل للبقاء. يتناول هذا الموضوع الذهب من أوله إلى آخره: لماذا تستبدل البنوك المركزية سندات الخزانة بصمت، ولماذا انتهى معيار الذهب إلى الأبد عام 1971، وكيف يفترق الذهب الورقي عن السبائك المادية في الأزمات، وأين تخزّن الذهب لتصمد أمام المخاطر القصوى، وهل يستحق الذهب المرمّز العناء. وفي النهاية ستفهم لماذا لا يحمي الذهب النموّ لكنه يحمي قاعدتك — ولماذا ينبغي لكل عائلة أن تحتفظ بأصل صلب لا يستطيع أحد انتزاعه.',
         description:
-          'دليل شامل لتخزين الذهب المادي: خزائن بنوك هونغ كونغ مقابل خزائن سنغافورة، الذهب الورقي مقابل السبائك المادية، وكم ينبغي الاحتفاظ من الذهب.',
+          'لماذا الذهب تأمين وليس استثماراً: مشتريات البنوك المركزية والتخلّي عن الدولار، نهاية معيار الذهب عام 1971، الذهب الورقي مقابل المادي في الأزمات، مخاطر الولاية القضائية في التخزين، والأسئلة الثلاثة قبل لمس الذهب المرمّز.',
       },
     },
     'trust-succession': {
@@ -268,6 +283,44 @@ export function topicCopy(id: string, lang: Lang): TopicCopy {
           'أن تحتفظ وثيقة واحدة في هونغ كونغ بالدولار الأمريكي ودولار هونغ كونغ واليوان، ثم تبدّل عملتها بعد سنوات، هو جوهر بنية الادخار التأميني متعدد العملات، وهو أيضاً ما يمرّ عليه الخطاب البيعي مروراً خفيفاً. يفصل هذا الموضوع بين قرارين كثيراً ما يُجمعان: اختيار العملة، وإضافة الرافعة. ويشرح قواعد تحويل العملة وكلفته، وما الذي يحوطه التحوط الصرفي فعلاً، وكيف يتغيّر كل من العائد والكلفة حين يضخّم تمويل الأقساط ورهن الوثيقة مبلغ التأمين بأموال البنك.',
         description:
           'كيف تختار وثيقة ادخار متعددة العملات: قواعد التحويل بين الدولار الأمريكي ودولار هونغ كونغ واليوان وكلفته، والأثر الحقيقي للتحوط الصرفي، وحدود تمويل الأقساط ورهن الوثيقة.',
+      },
+    },
+    'us-stock': {
+      zh: {
+        nav: '美股观察',
+        title: '美股为什么涨个不停？从财富迁徙、刚性泡沫到全天候交易的底层逻辑',
+        subtitle: '美股专题 · 财富迁徙 · 流动性争夺',
+        intro:
+          '为什么美股一次次“该跌不跌”、还屡创新高？美国家庭的财富早已从“砖头”迁到“股权”，美股背后是一套自我强化的利益闭环，而全天候交易正在把它变成一台全球抽水机。本专题用四篇文章，从财富形态的百年迁徙、托举美股的四方力量、1970 年代的金融化转折，一直讲到每天 23 小时交易的阳谋，帮你看清这场全球流动性争夺战，以及普通人该怎么安放自己的钱。',
+        description:
+          '美股为什么涨个不停：财富形态的百年迁徙、刚性泡沫背后的四方利益闭环、1970年代的金融化转折，以及全天候交易下的全球流动性争夺——四篇讲清美股底层逻辑与普通人应对之道。',
+      },
+      en: {
+        nav: 'US Stocks Watch',
+        title: 'Why Do US Stocks Keep Rising? From Wealth Migration to the Rigid Bubble and Around-the-Clock Trading',
+        subtitle: 'US Stocks Topic · Wealth Migration · Liquidity Battle',
+        intro:
+          'Why do US stocks keep shrugging off every "should-fall" moment and making new highs? American household wealth has long migrated from bricks to equities, and behind the market sits a self-reinforcing loop of interest — while around-the-clock trading is turning it into a global pump. In four articles, this topic walks from the century-long migration of wealth, through the four forces propping up the market and the financialization turn of the 1970s, to the stratagem of 23-hour trading — so you can see this global liquidity battle clearly and decide how to place your own money.',
+        description:
+          'Why US stocks keep rising: the century-long migration of wealth, the four-way interest loop behind the rigid bubble, the 1970s financialization turn, and the global liquidity battle of around-the-clock trading.',
+      },
+      es: {
+        nav: 'Observatorio de EE. UU.',
+        title: '¿Por qué no dejan de subir las bolsas de EE. UU.? De la migración de la riqueza a la burbuja rígida y el mercado 24 horas',
+        subtitle: 'Tema de bolsa · Migración de la riqueza · Pugna por la liquidez',
+        intro:
+          '¿Por qué la bolsa estadounidense esquiva una y otra vez cada «debería caer» y sigue marcando máximos? La riqueza de los hogares ha migrado del ladrillo a la acción, detrás del mercado hay un círculo de intereses que se refuerza a sí mismo, y la negociación continua lo está convirtiendo en una bomba global. En cuatro artículos, este tema recorre la migración secular de la riqueza, las cuatro fuerzas que sostienen el mercado, el giro financiero de los años setenta y la estratagema del mercado de 23 horas — para que entiendas esta pugna global por la liquidez y decidas cómo colocar tu dinero.',
+        description:
+          'Por qué suben las bolsas de EE. UU.: la migración secular de la riqueza, el círculo de intereses detrás de la burbuja rígida, el giro financiero de los años setenta y la pugna global por la liquidez del mercado continuo.',
+      },
+      ar: {
+        nav: 'مراقبة الأسهم الأمريكية',
+        title: 'لماذا تستمر الأسهم الأمريكية في الصعود؟ من هجرة الثروة إلى الفقاعة الصلبة والتداول على مدار الساعة',
+        subtitle: 'موضوع الأسهم الأمريكية · هجرة الثروة · صراع السيولة',
+        intro:
+          'لماذا تتجاوز الأسهم الأمريكية كل «لحظة يفترض أن تهبط فيها» وتسجّل قمماً جديدة؟ لقد هاجرت ثروة العائلات من العقار إلى الأسهم، وخلف السوق حلقة مصالح تعزّز نفسها، بينما يحوّلها التداول المستمر إلى مضخة عالمية. في أربع مقالات، ينتقل هذا الموضوع من الهجرة المئوية للثروة، عبر القوى الأربع التي تسند السوق ومنعطف التمويل في سبعينيات القرن العشرين، إلى حيلة التداول 23 ساعة — لتفهم هذا الصراع العالمي على السيولة وتقرر كيف توظّف أموالك.',
+        description:
+          'لماذا تصعد الأسهم الأمريكية: الهجرة المئوية للثروة، حلقة المصالح خلف الفقاعة الصلبة، منعطف التمويل في السبعينيات، والصراع العالمي على السيولة في التداول المستمر.',
       },
     },
   };

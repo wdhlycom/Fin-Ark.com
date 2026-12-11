@@ -4,6 +4,7 @@ title: "离岸资产配置的三个层次"
 subtitle: "方舟视点 · 离岸罗盘"
 date: 2026-09-20
 section: arkPilot
+wechat_status: drafted
 lang: zh
 summary: "离岸配置不是比谁的工具高级，而是比结构是否匹配真实资产量级。本文把离岸分成三个层次，对应三类家庭，说明为什么绝大多数人停在第一层就够了，以及过早「升级」带来的成本与麻烦。"
 ---

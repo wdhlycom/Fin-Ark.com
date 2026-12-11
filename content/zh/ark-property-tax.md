@@ -4,6 +4,7 @@ title: "房产税风声再起"
 subtitle: "方舟视点 · 内地信号塔"
 date: 2026-08-31
 section: arkPilot
+wechat_status: drafted
 lang: zh
 summary: "房产税风声再起，真正改变的是持有成本，而不只是多一笔税。本文讲清「砖头」信仰松动背后的资产形态迁移，为什么保单常被当作对位选项，以及为什么不该理解成卖房买险、而应重新配比。"
 ---

@@ -4,6 +4,7 @@ title: "香港保险分红实现率：算对了，也可能看错"
 subtitle: "方舟视点 · 离岸罗盘"
 date: 2026-10-20
 section: arkPilot
+wechat_status: drafted
 lang: zh
 summary: "实现率的计算式很简单，难的是基准年份和演示口径。同一个数字，换一个对照基数就能讲出两种故事——先看清楚哪一栏，再下结论。"
 ---

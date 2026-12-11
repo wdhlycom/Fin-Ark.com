@@ -4,6 +4,7 @@ title: "香港黄金存放：保险箱和金库，差的不是费用"
 subtitle: "资产地图 · 黄金 · 地理多元化"
 date: 2026-11-27
 section: gold
+wechat_status: drafted
 lang: zh
 summary: "大多数人比较的是保管费。真正决定成败的，是极端情况下谁有权冻结这批黄金，以及你还能不能把它提取出来。"
 ---

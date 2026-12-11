@@ -4,6 +4,7 @@ title: "告别"闭眼买"时代"
 subtitle: "方舟视点 · 宏观望远镜"
 date: 2026-11-09
 section: arkPilot
+wechat_status: drafted
 lang: zh
 summary: "随便买都涨的年代结束后，配置的关键不是押中风口，而是无论风口在哪都有底座。本文给出一个朴素的四步框架，讲清离岸资产该放在哪一块、为什么纪律比精准更重要，以及普通家庭怎么落地。"
 ---

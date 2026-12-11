@@ -915,6 +915,102 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
   ],
   "arkPilot": [
     {
+      "id": "us-stock-23hour-trading",
+      "title": "Five Days a Week, 23 Hours a Day: US Stocks Turn On 'All-Day Pumping' — How Should You Place Your Wealth?",
+      "subtitle": "Ark Insights · US Markets Watch",
+      "date": "2026-12-20",
+      "summary": "The push by Nasdaq and other US exchanges toward 'five days a week, 23 hours a day' trading is no mere technical upgrade — it is a battle for liquidity across global time zones. In an age of stock competition, market competition has become a brutal zero-sum game. Facing a 'capital-devouring giant' that keeps absorbing global funds, individual investors can only defend their purchasing power by breaking free of geographic and asset-class obsessions.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": "> Around-the-clock trading isn't to make your order convenient — it's to pump liquidity around the clock.\n\nRecently, global financial markets saw a landmark institutional signal: multiple major US exchanges, including Nasdaq, are accelerating a \"five days a week, 23 hours a day\" trading mechanism.\n\nOn the surface, it only caters to the habits of retail and quantitative traders. But viewed against the \"rigid bubble\" and global stock competition, it is a carefully designed battle for global liquidity."
+        },
+        {
+          "h": "Why is this an all-day \"financial pump\"?",
+          "p": "As analyzed earlier, the core fuel that keeps the vast US interest loop running is sustained net capital inflow. Yet with American households' stock allocation at historic highs, domestic incremental funds are near the ceiling — the real money from overseas investors becomes the lifeline determining whether the bubble can persist.\n\nIn the past, because of time-zone differences, Asian and European investors could not buy or sell US stocks directly during their local daytime hours and could only participate through derivatives or overnight orders, sharply cutting capital efficiency. Once US equities trade seamlessly for 23 hours a day, investors in Tokyo, Hong Kong, Singapore, Frankfurt and London can pour funds directly into New York's order book at any waking hour.\n\nThis is an around-the-clock \"financial pump.\"\n\nWe must face a brutal macro reality: the world has long bid farewell to the incremental era of shared prosperity and entered the deep waters of stock competition. Amid rising de-globalization and high trade barriers, growth is under pressure across economies, and total global liquidity grows only modestly. Competition between capital markets is no longer \"growing the pie together\" but naked \"grabbing clients and funds.\""
+        },
+        {
+          "h": "Under the siphon effect, where does money flow?",
+          "p": "America, with its deep tech moat, transparent rule of law and the richest financial instruments, has struck first at the institutional level, opening its around-the-clock gates to global capital. As the world's smartest money and most active trading volume keep concentrating into US markets, the result is a violent siphon effect — parts of the Asia-Pacific and European equity markets face shrinking turnover, discounted valuations for quality companies, and weakened IPO financing functions. Money votes with its feet: the strong grow stronger, the weak grow weaker.\n\nFacing such a transformation, how should ordinary investors or high-net-worth families respond? Emotional complaints are pointless; seeing the trend and adjusting your position is the rational survival strategy."
+        },
+        {
+          "h": "Three responses for ordinary households",
+          "p": "**First, fully abandon the old mindset of \"rejecting virtual wealth.\"** The migration of human wealth toward financial assets is an irreversible tide. In an era of long-term credit-money expansion and scarce quality equities, keeping everything locked in bank deposits or a single traditional physical asset looks safe but silently absorbs the hidden loss of diluted purchasing power. Understanding — and holding a reasonable share of — globally competitive equity assets is a required lesson against inflation and class slippage.\n\n**Second, break out of single-market limits and build a global allocation view.** Since global capital is repricing, personal allocation should not be confined to a single currency or region. Through compliant cross-border channels, global broad-based index funds or cross-market tools, spreading assets across top markets in different economic cycles is like boarding that \"multi-win\" ship yourself.\n\n**Third, respect long-cycle rules while leaving a safety cushion for \"external shocks.\"** We accept the long-cycle resilience of US stocks within the interest loop, but that never justifies blind leverage. Any rigid structure fears a sudden external black swan. When building a portfolio, beyond core equity for long-term appreciation, one must pair it with a certain share of cash-flow assets, sovereign bonds, gold, or defensive insurance tools.\n\nEmbrace the era's dividend of expanding virtual wealth on the offense, and isolate extreme risk with certain cash flow on the defense — this may be the most robust way for ordinary people to break through in the age of the \"capital-devouring giant.\"\n\n<center>—— FIN-ARK · A Safe Harbor in Turbulent Times ——</center>"
+        }
+      ]
+    },
+    {
+      "id": "us-stock-financialization-1970s",
+      "title": "Stagflation, Deficits and Unrest: How America Reversed Its Fate with a 'Financialization Gamble' Fifty Years Ago",
+      "subtitle": "Ark Insights · US Markets Watch",
+      "date": "2026-12-17",
+      "summary": "In the 1970s, America was mired in stagflation — a stalling real economy, soaring fiscal deficits and social tensions at the breaking point. Facing a crisis of legitimacy, Washington did not choose painful internal austerity. Instead it launched a top-level institutional redesign called 'capitalizing the crisis' — deregulating finance and opening the gates to foreign capital, turning domestic economic pain into a financial expansion shared by global capital.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": "> Today's vast US equity system is not the product of natural growth — it is a top-level design born from a crisis response fifty years ago.\n\nTurn the clock back to the 1970s. America — and the Western world at large — was living through the gravest crisis since World War II: the Bretton Woods system collapsed, two oil shocks hit back to back, and the economy sank into \"stagflation\" — prices soaring while factories closed, unemployment climbed, and ordinary people's real labor income stagnated or fell. At the same time, to sustain welfare spending and geopolitical competition, the fiscal deficit ballooned and a debt crisis loomed.\n\nPublic trust in government hit rock bottom, and society faced a serious legitimacy crisis. Washington had only two roads: cut welfare and raise taxes through austerity — political suicide — or find a new wealth-creation mechanism that could plug both the fiscal and livelihood holes without touching domestic vested interests.\n\nSociologist Greta Krippner, in *Capitalizing on Crisis: The Political Origins of the Rise of Finance*, pinpointed America's way out: since the real economy and labor distribution could no longer resolve social conflict, deregulate finance and shift the crisis into the capital markets to be digested there."
+        },
+        {
+          "h": "How was this \"financialization\" actually implemented?",
+          "p": "The institutional turn was realized through three layers of top-level design.\n\n**First, removing the shackles on interest rates and credit to release internal liquidity.** From the late 1970s into the 1980s, America gradually repealed Regulation Q, which capped deposit rates, and broke down the walls between commercial and investment banking, unleashing a wave of financial innovation. Credit was no longer confined to traditional manufacturing loans but flowed freely into securities markets, mergers and acquisitions, and securitization.\n\n**Second, tax and pension reform to channel \"long money\" into the stock market.** In 1978, Section 401(k) of the Internal Revenue Code was born, quickly becoming the core retirement savings plan for American households. Through tax-deferral incentives, the government deftly funneled the retirement money of tens of millions of workers into mutual funds and the stock market. From then on, Americans no longer retired on corporate pensions or low-yield bank savings alone — they were bound to the capital market, for better or worse.\n\n**Third, lowering the bar for foreign capital to attract global hot money.** Relying on domestic savings alone could neither support massive Treasury issuance nor sustain the market's long-term expansion. So America sharply cut — even eliminated — withholding taxes on foreign purchases of US securities, pushing global capital-account liberalization. As Japan, Europe, and later emerging markets recycled their trade surpluses through the dollar system, foreign capital supplied a steady stream of \"cheap money\" for US fiscal deficits and corporate financing.\n\nKrippner defined this package as \"capitalizing the crisis\" — the government appeared to withdraw from direct intervention, while in fact manipulating monetary policy and financial rules to channel global capital into US financial markets, using the paper wealth effect of a rising market to fill the gap left by slowing real growth and skewed labor income distribution."
+        },
+        {
+          "h": "Who bore the cost of this turn?",
+          "p": "From the 1980s onward, manufacturing's share of US GDP slid steadily, while the profit share of finance, insurance and real estate climbed to roughly 40% of total corporate profits. Foreign ownership of US equities rose from negligible decades ago to nearly one-fifth today.\n\nAmerica successfully converted what were originally domestic class conflicts and fiscal woes into a game of pricing power over global capital — the world's savings paying for American innovation and consumption, while America sits atop the global wealth-distribution chain by exporting financial assets.\n\nUnderstand this turn of the 1970s, and you understand why the Fed and the Treasury never hesitate to \"print money to save the market\" in every crisis — because financialization is no longer an economic policy but the underlying operating system of the nation's functioning.\n\nAnd for us, it answers a more practical question: in this operating system, whose benefit — and at what cost — is a household's savings and retirement money really serving. Only by understanding the rules can we decide how to build our own exit.\n\n<center>—— FIN-ARK · A Safe Harbor in Turbulent Times ——</center>"
+        }
+      ]
+    },
+    {
+      "id": "us-stock-rigid-bubble",
+      "title": "Why Won't US Stocks Fall? The Four-Way Interest Loop Behind the \\\"Rigid Bubble\\\"",
+      "subtitle": "Ark Insights · US Markets Watch",
+      "date": "2026-12-14",
+      "summary": "Is the US market a bull or a bear? Under the 'rigid bubble' framework, the old labels no longer apply. When the pensions of nearly 60% of American households, the White House's electoral odds, and Wall Street's trillions in fees are all staked on the same K-line, the system forms a self-reinforcing loop of interest. This article dissects the four forces propping up US stocks, and pinpoints where the real flaw lies.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": "> US stocks can fall — but no one at the table wants them to.\n\nFor years, countless analysts waved the P/E ratio as a warning: US valuations are unsustainably high, the bubble could burst at any moment. The result: every pullback became a buying opportunity, and the index kept making new highs through the volatility.\n\nTo make sense of this, one core concept is required: the **rigid bubble**.\n\n\"Rigid\" does not mean the bubble itself is hard — it means the country's entire economic structure, political system and social livelihood have formed an irreversible, deep dependence on it. Just as some economies once depended on real estate, the moment this bubble is pierced, what follows is not an ordinary market correction but a systemic social crisis. So policymakers and market heavyweights not only dare not pop it — they must deploy every tool to prop it up."
+        },
+        {
+          "h": "Why are all four forces staked on the same K-line?",
+          "p": "In America today, a tightly knit four-way community of interest has formed around the stock market.\n\n**The first party is ordinary people and the middle class.** With wage growth chronically lagging asset prices, American households treat the stock market as an ATM to make up for inadequate labor income. Nearly 60% hold stocks through 401(k) and other retirement accounts, and the richest 10% hold about 90% of shares. A rising market lifts retirement accounts, producing a \"wealth effect\" that emboldens borrowing and consumption — fueling the personal spending that drives nearly 70% of US GDP.\n\n**The second party is the White House and political power.** There is an open secret in American politics: election outcomes are strongly correlated with market performance. Research indicates that since 1900, the Dow Jones Industrial Average has correctly predicted roughly 90% of presidential election outcomes. A strong market lifts consumer confidence and re-elects incumbents; a sharp drop turns voter anger on the sitting president. So no matter which party holds the White House, tax cuts, deregulation, and encouraging buybacks are all political correctness.\n\n**The third party is Wall Street.** As the super-intermediary connecting government, the public and capital markets, Wall Street has evolved into America's \"state within a state.\" Abundant profits fund a vast lobbying presence on Capitol Hill, ensuring legislation always tilts toward financial expansion. Wall Street also controls most of the capital chips and financial-media discourse — the pricing center of the market.\n\n**The fourth party is global cross-border capital.** As domestic funds near saturation, foreign capital becomes the key incremental force blowing up and sustaining the structure. Foreign ownership of US equities has climbed from 2% in the 1950s and 8% in 2000 to a record 18% today. Global sovereign funds, pensions and high-net-worth money keep flowing in, supplying ample liquidity buffer."
+        },
+        {
+          "h": "The real flaw: not valuation, but external shock",
+          "p": "Viewed through game theory, these four forces yield a subversive conclusion: this is a classic multi-win equilibrium, with strong long-cycle staying power.\n\nIn a traditional speculative bubble, the operator pumps and dumps, then walks away leaving a mess. But in the US \"rigid bubble,\" no core player has any motive to overturn the table — the White House needs votes, the public needs retirement, executives need vested equity, Wall Street needs AUM growth, and global capital needs a safe harbor.\n\nSo a pullback is not the start of a crash but the buying point where all parties re-align. Trying to find an internal signal for \"when US stocks peak\" is largely futile.\n\nThe real boundary is not how high valuations are, but **external shocks**: only runaway inflation that locks the Fed out of rate cuts, a large-scale geopolitical conflict that severs global capital flows, or a disruptive technological revolution that strips today's tech giants of their moats can break this loop. Until then, the \"up-only\" rigidity will keep dominating the market.\n\nSee this clearly, and you will no longer mistake every pullback for a crash — nor blindly pile on leverage in the uptrend. The long US bull is a structure to be taken seriously, not dismissed on emotion.\n\n<center>—— FIN-ARK · A Safe Harbor in Turbulent Times ——</center>"
+        }
+      ]
+    },
+    {
+      "id": "us-stock-wealth-migration",
+      "title": "Property Steps Down, US Stocks Crowned at $74 Trillion: Why \\\"Virtual Wealth\\\" Ruling the World Is a Historical Inevitability",
+      "subtitle": "Ark Insights · US Markets Watch",
+      "date": "2026-12-11",
+      "summary": "American households now hold $74 trillion in listed stocks and mutual funds, overtaking $49 trillion in real estate as the primary store of wealth. Why is the rising share of virtual wealth not an economic disease, but an inevitability once human productivity breaks through physical limits? This article stretches across three hundred years of history to explain the underlying logic of wealth's migration from bricks to equities.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": "> Property steps down and equities take the crown — not a bubble, but the inevitable migration of wealth's form across three centuries.\n\nOpen an American household's balance sheet, and a historic turning point comes into view.\n\nFed data shows that US households now hold $74 trillion in listed stocks and mutual funds — 37.8% of household net worth, the highest since the end of World War II — decisively overtaking real estate (about $49 trillion) in second place. Close to 60% of American households hold stocks directly or indirectly through retirement or personal accounts.\n\nThis means a modern American's wealth accumulation is deeply bound to capital markets from birth, through work, to retirement. Chinese households spent the past two decades leaning heavily on real estate as a store of value, while across the ocean the migration from \"bricks\" to \"equities\" was already complete.\n\nMany people are baffled, even alarmed: a stock is just a string of electronic symbols, the real economy is slowing, yet markets keep hitting new highs — isn't this a grand illusion untethered from gravity?\n\nTo answer that, the timeline must be stretched back across three centuries of modern capitalism."
+        },
+        {
+          "h": "Why has the era of \"earning by labor\" ended?",
+          "p": "In the early capitalism of the 18th and 19th centuries, the iron law was \"labor creates wealth.\" Max Weber argued in *The Protestant Ethic and the Spirit of Capitalism* that society was governed by a Puritan ethic — diligence treated as a calling that glorified God, thrift prized and indulgence shunned — and it was this inner faith that completed the primitive accumulation for the Industrial Revolution. Werner Sombart pointed to the external condition: North America was then vast in land and rich in resources, so anyone willing to work could grow rich in a wide-open space of expansion.\n\nYet the soil — both subjective and objective — that supported \"earning by labor\" has fundamentally reversed today.\n\nOn one side, modern consumer culture has dissolved the Puritan asceticism, and instant gratification has replaced delayed gratification. On the other, the era of frontier expansion in the physical world is long over. The world had only about one billion people in 1804, and over eight billion today; urbanization is highly saturated, and the global economy has moved from \"incremental expansion\" to \"stock competition.\" When too much labor chases finite physical resources, simply selling time and strength can no longer outrun money printing and inflation.\n\nAgainst this backdrop, the expansion of virtual wealth is no accident — it is an inevitable trend in the evolution of human society."
+        },
+        {
+          "h": "Why does virtual wealth keep growing?",
+          "p": "**First, it is a physical inevitability of overflowing productivity.** Human material production grows exponentially, but how much food one can eat, how many clothes one can wear, how large a home one can live in all have strict physical ceilings. Once basic material needs are largely met, the enormous surplus value society creates cannot all be piled into concrete and steel or consumables — it must find a container without physical boundaries. Stocks, bonds, derivatives and digital assets are, in essence, the \"reservoir\" of that overflowing productivity.\n\n**Second, virtual wealth is a discounting tool for future value.** Physical assets record \"labor already fixed in the past,\" while financial markets trade \"expectations of cash flow over the coming decades.\" As technological iteration accelerates, the expected value a leading tech company creates through algorithms, patents and global network effects far exceeds decades of profit from a traditional heavy-asset factory. The shift of wealth's form from tangible goods to intangible equity and credit instruments shows exactly that economic efficiency is rising, and that the dimension of valuation has moved from \"present stock\" to \"future increment.\"\n\nSo equating a rising share of virtual wealth with \"hollowing out the economy\" is an inertia of thought stuck in the agrarian and early industrial age."
+        },
+        {
+          "h": "What does this mean for us?",
+          "p": "Under the modern fiat monetary system, the essence of wealth has long shifted from \"how much you own in physical form\" to \"how much pricing power and distribution power you hold over core assets.\"\n\nSeeing this layer clearly is the only way to truly understand how modern financial markets run — rather than standing on the shore as an anxious spectator. For a family, it means this: clinging to a single physical asset equals silently absorbing the hidden loss of purchasing power through inflation; holding a reasonable share of globally competitive equity assets is the required lesson for resisting downward class mobility.\n\nOnly by seeing the direction of wealth's century-long migration can we decide which side to stand on.\n\n<center>—— FIN-ARK · A Safe Harbor in Turbulent Times ——</center>"
+        }
+      ]
+    },
+    {
       "id": "ark-year-review",
       "title": "The Ark's Year in Review",
       "subtitle": "Ark Insights · Ark Q&A",
@@ -1728,6 +1824,156 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
     }
   ],
   "gold": [
+    {
+      "id": "gold-tokenized-decision",
+      "title": "Can You Touch Tokenized Gold? Answer These Three Questions First",
+      "subtitle": "King of Metals · Gold · Tokenized Gold",
+      "date": "2026-12-26",
+      "summary": "Tokenized gold sounds new and safe, but it is really paper gold's paper gold — one more layer of on-chain counterparty. Before touching it, ask three questions: who backs it, where is the gold, and who owns it on-chain. If you can't answer them, beginners should stay away.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": "> Tokenized gold sounds like \"gold plus blockchain\" — the future. In reality it's paper gold's paper gold.\n\n\"Tokenized gold\" has been hot for a couple of years, and the pitch is seductive: gold on-chain, instant settlement, fractional ownership, tradable worldwide. But strip away the tech, and it is essentially one more layer of counterparty stacked on top of paper gold. Before you jump in, don't — answer three questions first."
+        },
+        {
+          "h": "1. What tokenized gold is",
+          "p": "Tokenized gold maps the \"claim\" on physical gold onto a blockchain and issues a tradable digital token. In theory, one token corresponds to a certain amount of gold; hold the token, and you hold the claim on that gold.\n\nSounds lovely — but the key word is \"in theory.\" Its relationship to paper and physical gold looks like this:\n\n- **Physical gold**: the gold is in your own hands; no one can take it.\n- **Paper gold / ETF**: the issuer promises you \"the equivalent of gold\" — one layer of counterparty.\n- **Tokenized gold**: the issuer promises \"this token corresponds to gold\" — **one more on-chain layer of counterparty on top of paper gold.**\n\nEvery added layer is one more link that can break when it's time to cash out."
+        },
+        {
+          "h": "2. Ask three questions before touching it",
+          "p": "Tokenized gold isn't categorically untouchable — but before you do, you must be able to answer these three:\n\n**1. Who backs it?**\nWho issues this token? A properly licensed institution with real audits, or an obscure project with no name behind it? If the issuer runs, your token goes to zero instantly — not even an IOU.\n\n**2. Where is the gold?**\nWhere is the physical gold that supposedly \"backs\" your token actually stored? Is there really an equal amount locked in a vault? Who audits it, and how often? Many projects \"sell more tokens than the gold in their vault,\" and collapse the moment of a run.\n\n**3. Who owns it on-chain?**\nLegally, who owns the token you hold? When it comes time to redeem for physical gold, can that on-chain address actually be cashed out? Many tokenized-gold projects write the \"redeem for physical\" clause vaguely, and only when trouble hits do you realize you hold nothing but a string of numbers."
+        },
+        {
+          "h": "3. When a small position is acceptable",
+          "p": "If you have clear, credible answers to all three (a legitimate issuer, fully collateralized physical custody, verifiable redemption), you can try a small position purely as speculation. But remember:\n\n- It is **not a hedge** — it's a speculative instrument, at least as risky as paper gold, likely more.\n- It **cannot replace physical gold** — don't imagine buying tokenized gold completes your \"hedge.\""
+        },
+        {
+          "h": "4. The conclusion",
+          "p": "Beginners should stay away. Tokenized gold is still early, in a regulatory vacuum, full of mixed quality — and if something goes wrong you have no one to claim against. If you genuinely want gold, start with physical bullion. If you must speculate, at least find the answers to those three questions first.\n\n> A project that can't tell you who backs it, where the gold is, and who owns it — don't spend your money validating it for them."
+        }
+      ]
+    },
+    {
+      "id": "gold-paper-crisis-risk",
+      "title": "Paper Gold Trades Like Physical Gold — Until a Crisis Shows It's Just Paper",
+      "subtitle": "King of Metals · Gold · Paper Gold",
+      "date": "2026-12-23",
+      "summary": "Paper gold (ETFs, account gold, gold futures) trades at the same price as physical gold in normal times, fooling you into thinking they are the same thing. But paper gold is essentially an IOU from the issuer, and in a crisis it may not be honored. The gold that protects your family must be physical; paper gold is only good for speculation.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": "> Paper gold and physical bullion trade at the same price — until a crisis reveals which one is gold and which one is paper.\n\nMany people think \"gold in my account\" and \"gold bars in my hand\" are the same thing. In normal times the prices match and move together, so for convenience they buy all paper gold. But that is precisely the danger: **paper gold's \"same price as physical\" is a peacetime illusion that evaporates the moment a crisis hits.**"
+        },
+        {
+          "h": "1. The essence of paper gold: an IOU for gold",
+          "p": "Paper gold, gold ETFs, bank account gold, and gold futures all have \"gold\" in the name, but they are fundamentally different: what you hold is not gold, but **an issuer's promise that it owes you gold**.\n\n- **Gold ETF**: you hold fund shares; it is the fund that holds (sometimes only partially) gold behind the scenes.\n- **Account gold**: a number in your bank account — the bank promises you \"the equivalent of X grams of gold.\"\n- **Gold futures**: a contract for future delivery that most people never take delivery of; they are just betting on price.\n\nWhat they all share is this: **there is a counterparty standing behind each one.** Whether your \"gold\" is honored depends on whether that counterparty stays solvent."
+        },
+        {
+          "h": "2. Why does it trade at the same price in normal times?",
+          "p": "In peacetime, paper gold and physical gold are priced almost identically, because the market trusts the issuers to make good. With better liquidity, easier trading, and no storage cost, paper gold is actually more popular.\n\nBut that \"same price\" rests on the premise that \"everything is normal.\" The moment the premise breaks, the two prices part ways."
+        },
+        {
+          "h": "3. What happens to paper gold in a crisis?",
+          "p": "A crisis is precisely when issuers, clearing systems, and banks are at their most fragile. Paper gold then steps on several landmines at once:\n\n- **Counterparty risk**: if the issuer fails, your \"gold\" may not be honored.\n- **No physical redemption**: most paper gold cannot be exchanged for physical bullion, or only at a very high threshold — exactly when you'd want to convert to bars, you can't.\n- **System dependence**: paper gold relies on banks, brokers, and clearing systems working normally — and those are the first things to seize up in a crisis.\n\nThe result: **the paper gold you thought was a hedge can turn into a number you can't cash out.** Gold was supposed to be the hard asset \"no one can freeze\" — paper gold wraps it back in a layer of \"whether someone will honor it.\""
+        },
+        {
+          "h": "4. Separate the two uses",
+          "p": "This is not a call to never touch paper gold — it's a call to separate the uses:\n\n- **Short-term trading, betting on price swings** → paper gold / ETFs are more convenient; gains and losses live in the account.\n- **Long-term defense against extreme scenarios** → only physical bullion counts.\n\nOne line to remember: **the gold that protects your family must be physical; paper gold is only good for speculation.** Treating speculation as a hedge is the most common mistake in gold allocation.\n\n> You can't see the difference in normal times, but in a crisis the IOU may not be honored. If you want a hedge, make sure part of your gold is really gold — not paper."
+        }
+      ]
+    },
+    {
+      "id": "gold-where-to-store-risk",
+      "title": "It Doesn't Matter Where You Store Gold — Except the One Risk You Should Avoid Most",
+      "subtitle": "King of Metals · Gold · Storage",
+      "date": "2026-12-20",
+      "summary": "Where you store gold matters less than whether your gold is still yours in an extreme scenario. Roosevelt once banned private gold ownership with a single executive order. If you buy gold to hedge extreme risk, you cannot think only about theft and disaster while ignoring the biggest risk of all — government confiscation.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": "> Where you store gold matters less than whether your gold is still in your hands when things go extreme.\n\nPeople agonize over whether to keep gold in Hong Kong or at home, worrying about storage fees, theft, and inheritance. But the real question to settle first is different: **in an extreme scenario, will your gold be taken from you?** It has happened before — in America, of all places, the most rule-of-law country on earth."
+        },
+        {
+          "h": "1. Roosevelt's executive order",
+          "p": "On April 5, 1933, President Franklin D. Roosevelt signed Executive Order 6102, making it illegal to \"hoard\" gold coin, gold bullion, and gold certificates within the United States. Every American had to turn in their gold to the Federal Reserve by May 1, 1933, in exchange for paper money. Refusal carried a $10,000 fine (about $200,000 today) and up to ten years in prison.\n\nThe government then revalued gold from $20.67 to $35 an ounce — **effectively devaluing the dollar by about 41% overnight, while nationalizing everyone's gold in the process.**\n\nThis happened in the country most famous for protecting private property and the rule of law. It proves a simple point: **in extreme situations, any government can restrict or even confiscate private gold holdings.** Don't tell yourself it can't happen near you."
+        },
+        {
+          "h": "2. Gold is for extreme risk — so don't hedge only half of it",
+          "p": "Why do people buy gold? For safety in extreme situations — when the currency collapses or the system seizes, there is still a hard asset to fall back on.\n\nYet most people hedge only the ordinary risks — theft, fire, inflation — while missing the bigger one: **policy risk, confiscation risk.**\n\nAnd that is a contradiction: **you buy gold to hedge extreme risk, then exclude the extreme risk itself when deciding where to store it.** If a government ever reaches the point of confiscating gold, the gold in your domestic bank's safe-deposit box and the gold in your home closet are not so different — both fall to the same decree.\n\nSo when you store gold, thinking only about \"theft and fire\" is not enough. You must factor in jurisdiction."
+        },
+        {
+          "h": "3. The real storage question: whose jurisdiction is your gold in?",
+          "p": "Where you store gold is really a question of which jurisdiction your gold falls under, and whether you can get it back when things go wrong.\n\n- **At home**: you can fend off a burglar but not a decree, and you add fire, loss, and inheritance disputes.\n- **A domestic bank box**: looks safe, but if policy tightens and withdrawals are restricted, your gold can be \"stuck.\"\n- **A step of diversification abroad** (e.g. Hong Kong): putting part of your gold in a jurisdiction with independent courts and free capital movement adds a layer of physical separation.\n\nThe difference isn't a few hundred dollars of storage fees. It's **which place lets you get your gold back when it matters most.**"
+        },
+        {
+          "h": "4. The conclusion",
+          "p": "You buy gold to give your family a floor that \"no one can take away.\" So think that phrase through all the way:\n\n1. Hold part of your gold as **physical bullion**, not all paper gold (paper gold has a counterparty behind it).\n2. **Diversify** storage locations — don't put every egg in one jurisdiction.\n3. Accept a hard truth: **there is no absolutely safe place, only the relative safety of spreading risk across different baskets.**\n\n> You buy gold to hedge extreme risk. So when you store it, don't turn a blind eye to the extreme risk itself."
+        }
+      ]
+    },
+    {
+      "id": "gold-1971-gold-standard-end",
+      "title": "That Night in 1971: Why We Can't Go Back to the Gold Standard — and Bitcoin Can't Either",
+      "subtitle": "King of Metals · Gold · Gold Standard",
+      "date": "2026-12-17",
+      "summary": "In 1971 Nixon closed the gold window, and the world switched from the gold standard to the dollar standard. Today some people long for gold and want to return to the gold standard — but a fixed-supply token can never again serve as money, and Bitcoin cannot either. Understanding that night explains why holding a little gold is insurance for your deposits.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": "> On that night in 1971, every dollar in the world went from \"a claim on gold\" to \"paper backed only by the US government.\"\n\nOn August 15, 1971, Nixon severed the dollar from gold. The night before, $35 could buy an ounce of gold; the night after, a dollar was just paper. The world switched from the gold standard to the dollar standard. Understand that night, and a great many questions about money answer themselves."
+        },
+        {
+          "h": "1. What the gold standard was: an honest but dead promise",
+          "p": "The gold standard meant the money in your hand was backed by real gold, redeemable at any time. It sounds fair and honest — a government can't print recklessly, because it couldn't produce the gold to back it.\n\nBut there lay the problem: **when an economy grows fast and wealth expands rapidly, the supply of gold barely moves.** Using a fixed-supply object as the general equivalent is like strapping a running economy into a straitjacket. When money runs short, the economy deflates and seizes up. So the gold standard collapsed not because someone cheated, but because it is inherently at war with growth itself."
+        },
+        {
+          "h": "2. What happened that night",
+          "p": "The Bretton Woods system built after World War II pegged the dollar to gold ($35 per ounce), with other currencies pegged to the dollar. In effect the world used dollars, and dollars used gold.\n\nBut America kept printing — Vietnam, welfare spending — while still promising dollars were convertible into gold. Other countries noticed, and began cashing their dollars for American gold, draining the reserves. By 1971 Nixon simply announced: no more.\n\n**This wasn't just \"America cheating.\" It was the moment every dollar-holder on earth saw their money change from a claim on gold into paper that only trusted the US government.** Money's anchor shifted from hard gold to government credit."
+        },
+        {
+          "h": "3. Why we can't go back",
+          "p": "Today plenty of people still long for gold and argue for returning to the gold standard. The instinct is honest, but the project is doomed.\n\nThe reason is one sentence: **gold's value may be stable, but its quantity is fixed — while a modern economy needs money that can expand on demand.** Every unit of growth needs a unit of liquidity, and a fixed supply of gold cannot provide it. Forcing a return would mean deflation and depression for the whole world.\n\nThe same logic applies to Bitcoin. Bitcoin's supply is capped (21 million coins), and some hail it as \"digital gold\" or \"the money of the future.\" But precisely because its supply is fixed, it can never become a general currency — **no fixed-supply token can serve as the general equivalent of a fast-growing world.**\n\nSo however much people miss gold, gold can never return to being universal money."
+        },
+        {
+          "h": "4. Then what is gold still good for?",
+          "p": "Not returning to the gold standard doesn't make gold useless. Its role has changed: **from the anchor of money to the insurance of personal wealth.**\n\nMoney's credit dilutes over time — just look at how much purchasing power today's deposits have lost since 1971. That dilution never stops. Gold can't protect growth, but it can protect the floor: it is one of the few hard assets that depends on no government's credit.\n\nSo the conclusion is not \"buy gold to get rich.\" It is this — **holding a little gold is buying insurance for the purchasing power of your deposits.** Like that night in 1971, the person holding gold had one more layer of protection than the person holding only dollars."
+        }
+      ]
+    },
+    {
+      "id": "gold-central-banks-china-russia",
+      "title": "What Central Banks Are Quietly Swapping: Why China and Russia Are Doubling Down on Gold",
+      "subtitle": "King of Metals · Gold · Central-Bank Buying",
+      "date": "2026-12-14",
+      "summary": "China and Russia are not buying gold to fight inflation — they are replacing US Treasuries as their counterparty. Understand why these two central banks are loading up, and you will see why ordinary households should hold a no-counterparty asset too.",
+      "pin": false,
+      "body": [
+        {
+          "h": "",
+          "p": "> Central banks are not buying gold out of fear of inflation. They are replacing a counterparty that can turn on them at any moment.\n\nOver the past few years, central banks around the world have been snapping up gold. Some read it as an inflation hedge. It is far more than that. China has been buying steadily, and Russia has leaned into gold hard since being sanctioned — and behind both is the same logic: gold has no default risk, while US Treasuries do."
+        },
+        {
+          "h": "1. Why China went from light to heavy",
+          "p": "For a long time, China's gold holdings looked nothing like its national power. By the end of 2025, China's official gold reserves stood at roughly 2,306 tonnes — yet they made up only about 8% of its foreign-exchange reserves. The global average is around 15%, and the United States sits above 70%.\n\nWhat that means is simple: the overwhelming share of China's reserves is dollar assets, mostly US Treasuries. A great power betting its wealth on paper issued by another country looks harmless in normal times — and becomes a soft spot in strategic confrontation.\n\nSo in recent years China has kept buying gold: from November 2022 to the end of 2025 it added roughly 358 tonnes. The pace has ebbed and flowed, but the direction is clear — **lay a hard asset under the renminbi and under national credit, one that depends on no counterparty.**\n\nThis ties directly to strategic rivalry with the United States. Gold is one of the few reserve assets no one can freeze. China's accumulation is preparation for renminbi internationalization, and a card it can play without depending on SWIFT or the dollar clearing system."
+        },
+        {
+          "h": "2. Russia's answer is blunter: it learned the hard way",
+          "p": "Russia was pushed into it. Since 2002 it has bought more than 1,900 tonnes of gold, and at one point gold rose above 41% of its reserves.\n\nWhy? Because after the 2014 Crimea events — and especially after the 2022 invasion — the West turned the dollar into a weapon: freezing roughly $300 billion of Russian overseas assets and cutting many of its banks out of SWIFT. Half of Russia's reserves were frozen at the stroke of a pen. In that moment Russia discovered something fundamental: **money sitting in someone else's system is ultimately someone else's money; only the gold in your own hands truly belongs to you.**\n\nSo Russia accelerated de-dollarization — cutting Treasuries while adding gold. By the end of 2025, gold made up over 40% of its reserves, far more than dollars. Sanctions only sharpened gold's status as a non-sovereign credit asset.\n\nTo be precise: from early 2026, Russia began selling small amounts of gold to plug budget gaps under fiscal strain. That is not a vote against gold — quite the opposite. **It proves gold is the last ballast a country can turn into cash when things get hard.**"
+        },
+        {
+          "h": "3. Central-bank buying is not the same as personal buying",
+          "p": "Plenty of people chase central banks into gold. But the motives differ: central banks want a no-counterparty reserve for strategic safety; households want a last-resort insurance for the family.\n\nYet the underlying logic is identical — **when a major power is worried its assets could be frozen or diluted, an ordinary household has all the more reason to keep some hard asset no one can touch.**\n\nCentral banks hedge extreme risk for the nation. You hedge it for your family. Same logic, different scale."
+        },
+        {
+          "h": "4. Should you follow?",
+          "p": "Yes — but not blindly. Central-bank buying is not a signal to trade gold prices. It is a reminder to ask yourself one question: **does your household hold a no-counterparty floor?**\n\nMost people keep everything in deposits, funds, property, and policies — and all of these share one trait: there is an institution, a counterparty, standing behind each. If that institution fails, your money is in limbo.\n\nGold's purpose is to fill that one empty slot: a hard asset that depends on no institution and no national credit. A small slice of the family balance sheet — say 5% to 10% — is enough.\n\n> Central banks are backstopping national credit. You are backstopping your family's floor. The logic is the same — you just have to do it yourself."
+        }
+      ]
+    },
     {
       "id": "gold-5-percent",
       "title": "In 2026, as the Fiat System Loosens",

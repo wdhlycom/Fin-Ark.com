@@ -4,6 +4,7 @@ title: "破局与重生：香港的极韧生命力"
 subtitle: "方舟视点"
 date: 2026-08-10
 section: arkPilot
+wechat_status: drafted
 lang: zh
 summary: "香港是在衰退还是重生？本文从老钱退场与新钱登台、金融基本盘的稳定性、百年间每次冲击后的产业升级三个角度切入，最后回到一个实际问题：家族资产还值不值得把香港作为配置地。"
 ---

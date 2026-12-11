@@ -4,6 +4,7 @@ title: "方舟年度回顾"
 subtitle: "方舟视点 · 方舟问答"
 date: 2026-11-19
 section: arkPilot
+wechat_status: drafted
 lang: zh
 summary: "一年的读者提问其实高度集中在三个问题上：钱放在哪、怎么传给下一代、会不会被单一市场拖住。本文回顾方舟视点一年里被问得最多的疑问、我们改变了哪些判断，以及给未来一年的自己留的提醒。"
 ---
