@@ -216,6 +216,9 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
         )}
 
         <Footer onNavigate={navigate} />
+        <button onClick={goConsult} className="fixed bottom-5 right-5 z-50 rounded-full bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 text-sm font-semibold px-5 py-3 shadow-2xl hover:shadow-gold-glow transition-all">
+          回复「体检」· 随时咨询
+        </button>
         <Chatbot />
       </div>
     </LangProvider>

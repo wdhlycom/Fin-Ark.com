@@ -6,7 +6,8 @@ import { viewToPath, type View } from '../nav';
 import NavLink from './NavLink';
 import LanguageSwitcher from './LanguageSwitcher';
 
-type NavItem = { id: View; label: string; children?: SectionId[] };
+type NavChild = { label: string; href: string };
+type NavItem = { id: View; label: string; href: string; children: NavChild[] };
 
 export default function Header({
   onNavigate,
@@ -26,12 +27,25 @@ export default function Header({
   }, []);
 
   const NAV: NavItem[] = [
-    { id: 'insurance', label: t.nav.insurance },
-    { id: 'guardian', label: t.nav.guardian },
-    { id: 'arkPilot', label: t.nav.arkPilot },
-    { id: 'assetmap', label: t.nav.assetmap },
-    { id: 'topics', label: t.nav.topics },
-    { id: 'about', label: t.nav.about },
+    { id: 'arkPilot', label: '方舟视点', href: '/arkPilot', children: [
+      { label: '世界格局', href: '/arkPilot' }, { label: '汇率货币', href: '/guardian' },
+      { label: '周期风险', href: '/guardian' }, { label: '名人案例', href: '/arkPilot' } ] },
+    { id: 'assetmap', label: '资产配置', href: '/assetmap', children: [
+      { label: '配置理念', href: '/assetmap' }, { label: '黄金资产', href: '/s/gold' },
+      { label: '信托传承', href: '/trust-succession' }, { label: '家族办公室', href: '/s/trust' } ] },
+    { id: 'insurance', label: '全球保险', href: '/insurance', children: [
+      { label: '香港保险', href: '/insurance' }, { label: '新加坡保险', href: '/a/insurance/sg-insurance-overview' },
+      { label: '美国保险', href: '/a/insurance/us-iul-inheritance' }, { label: '港新对比', href: '/a/insurance/sg-us-hk-insurance-compare' } ] },
+    { id: 'topics', label: '海外房产', href: '/topics', children: [
+      { label: '香港房产', href: '/topics' }, { label: '新加坡房产', href: '/topics' },
+      { label: '房保对比', href: '/a/insurance/hk-property-to-insurance' } ] },
+    { id: 'topics', label: '资本市场', href: '/us-stock', children: [
+      { label: '香港股市', href: '/arkPilot' }, { label: '美国股市', href: '/us-stock' },
+      { label: '全球股权', href: '/arkPilot' }, { label: '新型资产', href: '/s/emerging' } ] },
+    { id: 'guardian', label: '账户流程', href: '/a/guardian/hongkong-bank-account-pass', children: [
+      { label: '银行开户', href: '/a/guardian/hongkong-bank-account-pass' },
+      { label: '账户维护', href: '/a/guardian/offshore-account-lifecycle' },
+      { label: '税务自查', href: '/a/insurance/hk-crs-tax' } ] },
   ];
 
   return (
@@ -61,14 +75,18 @@ export default function Header({
 
           <nav className="hidden lg:flex items-center gap-1">
             {NAV.map((item) => (
-              <NavLink
-                key={item.id}
-                href={viewToPath(item.id)}
-                className="px-3.5 py-2 text-sm text-slate-300 hover:text-gold-300 transition-colors relative group"
-              >
-                {item.label}
-                <span className="absolute bottom-1 left-1/2 -translate-x-1/2 w-0 h-px bg-gold-500 group-hover:w-2/3 transition-all duration-300" />
-              </NavLink>
+              <div key={item.label} className="relative group">
+                <NavLink href={item.href} className="px-3.5 py-2 text-sm text-slate-300 hover:text-gold-300 transition-colors relative inline-flex items-center gap-1">
+                  {item.label}<ChevronDown className="w-3.5 h-3.5 opacity-60" />
+                </NavLink>
+                <div className="absolute left-0 top-full pt-2 hidden group-hover:block">
+                  <div className="min-w-[150px] rounded-xl border border-slate-800 bg-navy-950/95 backdrop-blur-xl p-2 shadow-2xl">
+                    {item.children.map((c) => (
+                      <NavLink key={c.label} href={c.href} className="block px-3 py-2 text-sm text-slate-300 hover:text-gold-300 hover:bg-navy-800/60 rounded-lg">{c.label}</NavLink>
+                    ))}
+                  </div>
+                </div>
+              </div>
             ))}
           </nav>
 
@@ -94,8 +112,8 @@ export default function Header({
             <nav className="flex flex-col gap-1">
               {NAV.map((item) => (
                 <NavLink
-                  key={item.id}
-                  href={viewToPath(item.id)}
+                  key={item.label}
+                  href={item.href}
                   onClick={() => setMobileOpen(false)}
                   className="px-4 py-3 text-left text-sm text-slate-300 hover:text-gold-300 hover:bg-navy-800/50 rounded-lg transition-colors"
                 >
