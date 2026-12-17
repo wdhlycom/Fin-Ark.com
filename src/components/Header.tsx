@@ -16,7 +16,8 @@ export default function Header({
   onNavigate: (v: View) => void;
   onConsult: () => void;
 }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
+  const zh = lang === 'zh';
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -27,25 +28,25 @@ export default function Header({
   }, []);
 
   const NAV: NavItem[] = [
-    { id: 'arkPilot', label: '方舟视点', href: '/arkPilot', children: [
-      { label: '世界格局', href: '/arkPilot' }, { label: '汇率货币', href: '/guardian' },
-      { label: '周期风险', href: '/guardian' }, { label: '名人案例', href: '/arkPilot' } ] },
-    { id: 'assetmap', label: '资产配置', href: '/assetmap', children: [
-      { label: '配置理念', href: '/assetmap' }, { label: '黄金资产', href: '/s/gold' },
-      { label: '信托传承', href: '/trust-succession' }, { label: '家族办公室', href: '/s/trust' } ] },
-    { id: 'insurance', label: '全球保险', href: '/insurance', children: [
-      { label: '香港保险', href: '/insurance' }, { label: '新加坡保险', href: '/a/insurance/sg-insurance-overview' },
-      { label: '美国保险', href: '/a/insurance/us-iul-inheritance' }, { label: '港新对比', href: '/a/insurance/sg-us-hk-insurance-compare' } ] },
-    { id: 'topics', label: '海外房产', href: '/topics', children: [
-      { label: '香港房产', href: '/topics' }, { label: '新加坡房产', href: '/topics' },
-      { label: '房保对比', href: '/a/insurance/hk-property-to-insurance' } ] },
-    { id: 'topics', label: '资本市场', href: '/us-stock', children: [
-      { label: '香港股市', href: '/arkPilot' }, { label: '美国股市', href: '/us-stock' },
-      { label: '全球股权', href: '/arkPilot' }, { label: '新型资产', href: '/s/emerging' } ] },
-    { id: 'guardian', label: '账户流程', href: '/a/guardian/hongkong-bank-account-pass', children: [
-      { label: '银行开户', href: '/a/guardian/hongkong-bank-account-pass' },
-      { label: '账户维护', href: '/a/guardian/offshore-account-lifecycle' },
-      { label: '税务自查', href: '/a/insurance/hk-crs-tax' } ] },
+    { id: 'arkPilot', label: zh ? '方舟视点' : 'Ark View', href: '/arkPilot', children: [
+      { label: zh ? '世界格局' : 'World Order', href: '/arkPilot' }, { label: zh ? '汇率货币' : 'Currencies', href: '/guardian' },
+      { label: zh ? '周期风险' : 'Cycle Risk', href: '/guardian' }, { label: zh ? '名人案例' : 'Case Studies', href: '/arkPilot' } ] },
+    { id: 'assetmap', label: zh ? '资产配置' : 'Allocation', href: '/assetmap', children: [
+      { label: zh ? '配置理念' : 'Principles', href: '/assetmap' }, { label: zh ? '黄金资产' : 'Gold', href: '/s/gold' },
+      { label: zh ? '信托传承' : 'Trusts', href: '/trust-succession' }, { label: zh ? '家族办公室' : 'Family Office', href: '/s/trust' } ] },
+    { id: 'insurance', label: zh ? '全球保险' : 'Global Insurance', href: '/insurance', children: [
+      { label: zh ? '香港保险' : 'Hong Kong', href: '/insurance' }, { label: zh ? '新加坡保险' : 'Singapore', href: '/a/insurance/sg-insurance-overview' },
+      { label: zh ? '美国保险' : 'United States', href: '/a/insurance/us-iul-inheritance' }, { label: zh ? '港新对比' : 'HK vs SG vs US', href: '/a/insurance/sg-us-hk-insurance-compare' } ] },
+    { id: 'topics', label: zh ? '海外房产' : 'Overseas Property', href: '/topics', children: [
+      { label: zh ? '香港房产' : 'Hong Kong Property', href: '/topics' }, { label: zh ? '新加坡房产' : 'Singapore Property', href: '/topics' },
+      { label: zh ? '房保对比' : 'Property vs Policy', href: '/a/insurance/hk-property-to-insurance' } ] },
+    { id: 'topics', label: zh ? '资本市场' : 'Capital Markets', href: '/us-stock', children: [
+      { label: zh ? '香港股市' : 'Hong Kong Stocks', href: '/arkPilot' }, { label: zh ? '美国股市' : 'US Stocks', href: '/us-stock' },
+      { label: zh ? '全球股权' : 'Global Equities', href: '/arkPilot' }, { label: zh ? '新型资产' : 'Emerging Assets', href: '/s/emerging' } ] },
+    { id: 'guardian', label: zh ? '账户流程' : 'Account Guide', href: '/a/guardian/hongkong-bank-account-pass', children: [
+      { label: zh ? '银行开户' : 'Bank Accounts', href: '/a/guardian/hongkong-bank-account-pass' },
+      { label: zh ? '账户维护' : 'Account Care', href: '/a/guardian/offshore-account-lifecycle' },
+      { label: zh ? '税务自查' : 'CRS Check', href: '/a/insurance/hk-crs-tax' } ] },
   ];
 
   return (
@@ -111,14 +112,27 @@ export default function Header({
           <div className="lg:hidden pb-4 animate-fade-in">
             <nav className="flex flex-col gap-1">
               {NAV.map((item) => (
-                <NavLink
-                  key={item.label}
-                  href={item.href}
-                  onClick={() => setMobileOpen(false)}
-                  className="px-4 py-3 text-left text-sm text-slate-300 hover:text-gold-300 hover:bg-navy-800/50 rounded-lg transition-colors"
-                >
-                  {item.label}
-                </NavLink>
+                <div key={item.label}>
+                  <NavLink
+                    href={item.href}
+                    onClick={() => setMobileOpen(false)}
+                    className="block px-4 py-3 text-left text-sm font-medium text-slate-100 hover:text-gold-300 hover:bg-navy-800/50 rounded-lg transition-colors"
+                  >
+                    {item.label}
+                  </NavLink>
+                  <div className="flex flex-wrap gap-1 px-4 pb-2">
+                    {item.children.map((c) => (
+                      <NavLink
+                        key={c.label}
+                        href={c.href}
+                        onClick={() => setMobileOpen(false)}
+                        className="px-2.5 py-1.5 text-xs text-slate-400 hover:text-gold-300 hover:bg-navy-800/50 rounded-md transition-colors"
+                      >
+                        {c.label}
+                      </NavLink>
+                    ))}
+                  </div>
+                </div>
               ))}
               <button
                 onClick={() => {

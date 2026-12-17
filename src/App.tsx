@@ -216,8 +216,8 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
         )}
 
         <Footer onNavigate={navigate} />
-        <button onClick={goConsult} className="fixed bottom-5 right-5 z-50 rounded-full bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 text-sm font-semibold px-5 py-3 shadow-2xl hover:shadow-gold-glow transition-all">
-          回复「体检」· 随时咨询
+        <button onClick={goConsult} className="fixed bottom-24 right-6 z-40 rounded-full bg-navy-900/95 border border-gold-500/60 text-gold-300 text-sm font-semibold px-5 py-3 shadow-2xl hover:bg-navy-800 transition-all">
+          {lang === 'zh' ? '回复「体检」· 随时咨询' : 'Policy Check · Consult'}
         </button>
         <Chatbot />
       </div>
