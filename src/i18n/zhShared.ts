@@ -11,7 +11,7 @@ export const ZH_SHARED: Omit<Dict, 'articles'> = {
     account: '账户流程',
     assetmap: '资产地图',
     about: '关于方舟',
-    topics: '专题系列',
+    topics: '系列专题',
     consult: '私人咨询',
     langLabel: '语言',
   },

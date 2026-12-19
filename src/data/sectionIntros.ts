@@ -11,31 +11,31 @@ import type { Lang, SectionId } from '../i18n';
 export const SECTION_INTROS: Record<Lang, Partial<Record<SectionId, string>>> = {
   zh: {
     insurance:
-      '香港储蓄险的核心不是收益率，而是把一部分家庭资产换成跨主权、跨币种、能长期持有的现金流容器。本栏目按认知、产品、功能、配置、落地五层展开：先讲清谁能买、找谁买、买什么，再拆开分红实现率、IRR 与保单货币的真实口径，最后讨论保费融资、保单拆分与跨境传承。文中判断以香港保险业监管局的公开规则为准，不写具体公司名，也不构成任何产品要约。',
+      '储蓄型保险是金融方舟的主业。本板块按香港、新加坡、美国与港新对比展开：香港是主战场，新加坡适合传承与身份规划，美国以对比教育为主。先看支柱文《全球保险地图》，再看香港基础概述与主流产品，最后用免费保单体检拆清三数。',
     allocation:
-      '家族信托、保险金信托与遗嘱，解决的是同一件事的不同环节：谁持有、谁受益、什么时候给、按什么条件给。本栏目对比三者的设立门槛、每年成本与可执行性，重点说明资产量级不到门槛时更现实的替代做法，以及香港与新加坡在设立地、税务与合规要求上的差别。文中不推荐具体机构，判断依据放在香港金融管理局等公开资料。',
+      '资产配置的顺序比产品重要：先搭保守底仓，再谈进攻。保险与信托是基础配置，黄金是兜底，房产与资本市场是价格合适时才加的进攻层。本板块先讲配置理念，再进入黄金、信托与家族办公室——理念立不住，后面的工具都用错。',
     property:
-      '实物黄金的价值不在涨幅，而在它不依赖任何发行人的兑付承诺。本栏目讨论家庭该留多少黄金兜底、纸黄金与实物金条在极端情境下的差别，以及香港银行保险箱、新加坡自由港金库与家中保管各自的保管风险、费用与取用限制。也覆盖代币化黄金的底层权属问题：持有人拿到的是金条，还是一纸对发行方的债权。',
+      '海外房产在配置里是长期抗通胀的实物资产，不是短线投机。香港、新加坡有独特的地域与制度优势，但持有成本、税费与流动性代价必须先算清。本板块讲清房产在底仓之上的位置，价格合适时入手，不承诺升值。',
     capital:
-      'Web3、比特币与数字人民币常被混为一谈，实际对应三套不同的信任机制：去中心化记账、不依赖发行人的稀缺资产，以及主权数字货币。本栏目用一张坐标系把它们分开，说明各自适用的场景、托管方式与合规边界，并解释为什么这类资产更适合作为小比例配置，而不是家庭资产的底座。',
+      '资本市场是方舟的进攻层：港股、美股、全球股权与新型资产分工不同，波动也不同。进攻层的前提是底仓已稳、仓位有纪律。本板块讲清每一层适合谁、风险在哪，以及它和保险底仓怎么配合。',
     viewpoint:
-      '宏观数据、利率变化与政策风声，最后都要落回一个具体问题：家庭资产里有多少绑在单一市场、单一货币上。本栏目用结构化视角记录存款利率、汇率、房产税与香港保险市场的阶段性观察，把噪音和真正会改变配置决策的信号分开。文章按日期排列，属于持续更新的观察笔记，不构成投资建议。',
+      '产品会过时，格局判断决定产品该不该买。本板块先看世界格局、汇率货币与周期风险，再落回一个家庭问题：资产有多少绑在单一市场、单一货币上。观点文负责把问题看清，每篇最后都落到一个可执行动作，而不是停在热闹。',
     account:
-      '从通胀、周期、认知偏差到代际传承，财富缩水很少来自一次暴跌，更多来自长期没有对冲的单一结构。本系列按四辑展开：财富观觉醒、离岸与香港、名人启示录、工具与架构，用具体人物与真实事件，拆开「低耦合资产」这个思路的来龙去脉，以及普通家庭能用到哪一层。',
+      '账户是跨境配置的地基：没有合规、可持续维护的账户，保险、房产与证券都落不了地。本板块按银行开户、账户维护、税务自查展开，讲清开户逻辑、防关户要点与CRS申报边界，不教绕规则。',
   },
   en: {
     insurance:
-      'Hong Kong savings insurance is not really about headline returns. It is about moving part of a family balance sheet into a long-duration cash-flow container that sits outside a single jurisdiction and a single currency. This section is organised in five layers: who can buy, who you actually buy from, what the contract contains, how it fits an allocation, and what settlement looks like in practice. We separate guaranteed cash value from non-guaranteed dividends, explain how fulfilment ratios and IRR are calculated, and cover premium financing, policy splitting and cross-border succession. Judgements follow public rules from the Hong Kong Insurance Authority. No company names, no product offers.',
+      'Savings insurance is Fin-Ark’s core business. Hong Kong is the main arena, Singapore suits succession and residency planning, the US is covered mainly for comparison. Start with the global insurance map, then Hong Kong basics and flagship products, and use the free policy check to see the three numbers clearly.',
     allocation:
-      'A family trust, an insurance trust and a will answer different parts of the same question: who holds the assets, who benefits, when they receive them, and under what conditions. This section compares setup thresholds, annual running costs and practical enforceability, then looks at what works for families below the usual minimum. It also sets out the differences between Hong Kong and Singapore on domicile, tax treatment and compliance obligations. We do not recommend specific providers. The reasoning is anchored to public material from the Hong Kong Monetary Authority.',
+      'Order matters more than products: build the conservative base first, then talk about offence. Insurance and trusts form the foundation, gold is the backstop, property and capital markets are added only at the right price. Principles first, then gold, trusts and family offices.',
     property:
-      'The point of physical gold is not price appreciation. It is that the asset does not depend on any issuer keeping a promise. This section covers how much gold a household should hold as a final reserve, how paper gold differs from allocated bars when markets seize up, and what bank safe-deposit boxes in Hong Kong, free-port vaults in Singapore and home storage each cost and each risk. It also examines tokenised gold and the question that matters most: does the holder own a bar, or a claim on the issuer.',
+      'Overseas property is a long-term, inflation-resistant real asset in an allocation, not a short-term trade. Hong Kong and Singapore have distinctive geographic and institutional advantages, but holding costs, taxes and illiquidity must be counted first. Bought at the right price; appreciation is never promised.',
     capital:
-      'Web3, Bitcoin and central-bank digital currencies are often discussed as one thing. They rest on three different trust models: decentralised record-keeping, scarcity without an issuer, and sovereign digital money. This section maps them onto one coordinate system, sets out the use cases, custody arrangements and compliance boundaries of each, and explains why they belong in a small satellite allocation rather than at the base of a family portfolio.',
+      'Capital markets are the offensive layer: Hong Kong stocks, US stocks, global equities and emerging assets each play a different role with different volatility. Offence only works once the base is stable and position sizing is disciplined.',
     viewpoint:
-      'Macro data, rate decisions and policy rumours only matter insofar as they answer one household question: how much of the family balance sheet is tied to a single market and a single currency. This section records structured observations on deposit rates, FX, property taxation and the Hong Kong insurance market, and separates noise from signals that would actually change an allocation. Entries are dated notes that are updated over time, not investment advice.',
+      'Products expire; judgement about the world order decides whether a product should be bought at all. This section looks at geopolitics, currencies and cycle risk first, then returns to one household question: how much of the balance sheet is tied to a single market and currency.',
     account:
-      'Wealth rarely disappears in one crash. More often it erodes because a single structure was left unhedged for years. Across four parts - mindset, offshore and Hong Kong, case studies of well-known figures, and the tools and architecture - this series uses concrete people and real events to unpack what low-coupling assets mean, and how far an ordinary household can realistically take the idea.',
+      'Accounts are the foundation of cross-border allocation: without a compliant, maintainable account, insurance, property and securities cannot land. Bank account opening, account care and CRS tax self-checks, with clear compliance boundaries.',
   },
   es: {
     insurance:

@@ -295,6 +295,11 @@ export default function ArticlePage({
                 }}
                 className={`theme-card group block w-full text-left p-6 ${theme.frameClass}${cat ? ' cat-frame' : ''}`}
               >
+                {article.pin && (article.order ?? 99) === 0 && (
+                  <span className="inline-flex items-center gap-1.5 mb-3 mr-2 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-gold-500 text-navy-950">
+                    {lang === 'zh' ? '板块支柱文 · 先读这篇' : 'Pillar · Read First'}
+                  </span>
+                )}
                 {cat && (
                   <span
                     className="inline-flex items-center gap-1.5 mb-3 px-2.5 py-1 rounded-full text-[11px] font-medium border"

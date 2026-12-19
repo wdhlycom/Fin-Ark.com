@@ -36,16 +36,13 @@ export default function TopicsIndexPage({ onConsult }: { onConsult: () => void }
             系列专题
           </h1>
           <p className="mt-5 text-slate-300 leading-[1.85] text-[15px] md:text-base max-w-3xl">
-            站内同一主题的文章会聚成一张<strong className="text-slate-100">系列专题</strong>页（有独立网址，方便一次看全），
-            下面是全部清单。
+            同一主题的文章聚成专题页一次看全：守护者觉醒是按顺序连载的品牌系列，其余按主题聚合。下面是全部清单。
           </p>
         </header>
 
         {/* ── 系列专题 ─────────────────────────────────── */}
-        <section className="mt-12">
-          <h2 className="font-serif-display text-xl md:text-2xl text-white">系列专题</h2>
-          <p className="mt-2 text-sm text-slate-500">按搜索意图聚合，每张页有独立网址、命中一个长尾词族。</p>
-          <div className="mt-5 grid gap-4 md:grid-cols-2">
+        <section className="mt-10">
+          <div className="grid gap-4 md:grid-cols-2">
             {TOPIC_PAGES.map((tp) => {
               const copy = topicCopy(tp.id, lang);
               const theme = getTheme(tp.section);
