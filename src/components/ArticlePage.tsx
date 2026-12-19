@@ -114,7 +114,7 @@ export default function ArticlePage({
             {article.body.map((sec, i) => (
               <section key={i} className="animate-fade-up" style={{ animationDelay: `${i * 60}ms` }}>
                 {sec.h && <h2 className="font-serif-display text-xl md:text-2xl text-gold-200">{sec.h}</h2>}
-                <div className={`mt-3 text-slate-300 leading-[1.85] text-base md:text-[17px] md-body ${sec.h ? '' : 'mt-0'}`}>
+                <div className={`mt-3 text-slate-300 leading-[1.9] text-[17px] md-body ${sec.h ? '' : 'mt-0'}`}>
                   <ReactMarkdown rehypePlugins={[rehypeRaw]}>{sec.p}</ReactMarkdown>
                 </div>
               </section>
@@ -226,6 +226,7 @@ export default function ArticlePage({
           {t.articlePage.backLabel}
         </NavLink>
 
+        <img src={`/sections/${section}.webp`} alt="" className="mt-8 w-full aspect-[16/9] object-cover rounded-2xl border border-slate-800" loading="lazy" onError={(e)=>{(e.target as HTMLImageElement).style.display='none';}} />
         <div className="mt-8">
           <SectionHeader
             section={section}

@@ -19,7 +19,7 @@ export type TopicPage = {
   /** 站点内唯一 id（= URL 路径段，如 'gold-storage'） */
   id: string;
   /** 归属板块（用于取主题色 / 卡片样式） */
-  section: 'allocation' | 'insurance' | 'capital';
+  section: 'viewpoint' | 'allocation' | 'insurance' | 'capital';
   /** 聚合的文章 id 列表（跨语言用同一 id 配对，与全站约定一致） */
   articleIds: string[];
 };
@@ -41,6 +41,39 @@ export type TopicCopy = {
 
 /** 全站已注册的主题页（后续加专题只在这里追加，无需改代码） */
 export const TOPIC_PAGES: TopicPage[] = [
+  {
+    id: 'guardian',
+    section: 'viewpoint',
+    articleIds: [
+      'wealth-ark-uncertain-era',
+      'mass-extinction-survival-guide',
+      'wealth-foundation-is-force',
+      'banality-evil-wealth-shrink',
+      'civilization-bull-bear-cycle',
+      'offshore-mindset-primer',
+      'low-trust-defense-strategy',
+      'hongkong-antifragile-first-stop',
+      'rmb-rate-hidden-erosion',
+      'hk-linked-rate-stability',
+      'credit-money-endgame-gold-dollar',
+      'uk-gilt-safety-illusion',
+      'buy-borrow-die-policy-financing',
+      'family-office-core-logic',
+      'tax-planning-crs-era',
+      'single-asset-death-trap',
+      'fund-industry-harvest-trap',
+      'cyclical-investing-iron-rule',
+      'wealth-inheritance-trust-solution',
+      'hongkong-bank-account-pass',
+      'usd-policy-legal-shield',
+      'talent-visa-asset-strategy',
+      'antifragile-portfolio-blueprint',
+      'offshore-account-lifecycle',
+      'cross-generational-firewall',
+      'asset-checkup-ten-metrics',
+      'next-decade-wealth-guard',
+    ],
+  },
   {
     id: 'gold-storage',
     section: 'allocation',
@@ -100,7 +133,6 @@ export const TOPIC_PAGES: TopicPage[] = [
       'hk-premium-financing',
       'buy-borrow-die-policy-financing',
       'us-iul-premium-financing',
-      'fx-dividend-cross-hedge',
       'usd-policy-legal-shield',
     ],
   },
@@ -133,6 +165,26 @@ export function getTopicPage(id: string): TopicPage | undefined {
 /** 主题页文案（按语言；es/ar 缺失时回退 en，与全站多语言约定一致）。 */
 export function topicCopy(id: string, lang: Lang): TopicCopy {
   const table: Record<string, Partial<Record<Lang, TopicCopy>>> = {
+    'guardian': {
+      zh: {
+        nav: '守护者的觉醒',
+        title: '守护者的觉醒：不确定时代的财富守护系列',
+        subtitle: '守护者系列 · 27讲 · 按编号阅读',
+        intro:
+          '不确定时代，如何守护家庭财富不缩水、不被冻结、不被传承卡住？本系列按创作编号串联27讲，分四辑：第一辑财富观觉醒（01-07），从反脆弱启蒙到低信任防御；第二辑离岸与香港（08-12、21、23、25），讲汇率、货币终局与离岸落地；第四辑工具与架构（13-15、17-20、22、24、27-28、30），从保单融资、家族信托到CRS与资产体检，把守护落成可执行的架构。建议按编号顺序读。',
+        description:
+          '守护者的觉醒系列27讲：财富观觉醒、离岸与香港、工具与架构，从世界观到可落地的家庭财富守护架构，按编号串联阅读。',
+      },
+      en: {
+        nav: 'Awakening of the Guardian',
+        title: 'The Awakening of the Guardian: Guarding Family Wealth in an Uncertain Era',
+        subtitle: 'Guardian Series · 27 chapters · Read in order',
+        intro:
+          'How do you keep family wealth from shrinking, freezing, or getting stuck in succession? This 27-chapter series runs in numbered order across three volumes: Awakening Mindset (01-07), Offshore & Hong Kong (08-12, 21, 23, 25), and Tools & Architecture (13-15, 17-20, 22, 24, 27-28, 30) — from worldview to executable architecture. Read in sequence.',
+        description:
+          'The Awakening of the Guardian: 27 chapters on guarding family wealth, from mindset and offshore landing to trusts, CRS and asset checkups.',
+      },
+    },
     'gold-storage': {
       zh: {
         nav: '金属之王',

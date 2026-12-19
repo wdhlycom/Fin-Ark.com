@@ -28,7 +28,7 @@ export default function Header({
   }, []);
 
   const NAV: NavItem[] = ([
-    ['viewpoint','方舟视点','Ark View',[['world-order','世界格局','World Order'],['currencies','汇率货币','Currencies'],['cycle-risk','周期风险','Cycle Risk'],['outside-views','他山之石','Outside Views']]],
+    ['viewpoint','方舟视点','Ark View',[['world-order','世界格局','World Order'],['currencies','汇率货币','Currencies'],['__topics__','系列专题','Series'],['outside-views','他山之石','Outside Views']]],
     ['allocation','资产配置','Allocation',[['principles','配置理念','Principles'],['gold','黄金资产','Gold'],['trust','信托传承','Trusts'],['family-office','家族办公室','Family Office']]],
     ['insurance','全球保险','Global Insurance',[['hong-kong','香港保险','Hong Kong'],['singapore','新加坡保险','Singapore'],['united-states','美国保险','United States'],['comparison','港新对比','Comparison']]],
     ['property','海外房产','Overseas Property',[['hong-kong-property','香港房产','Hong Kong Property'],['singapore-property','新加坡房产','Singapore Property'],['property-vs-insurance','房保对比','Property vs Policy']]],
@@ -36,7 +36,7 @@ export default function Header({
     ['account','账户流程','Account Guide',[['bank-account','银行开户','Bank Accounts'],['account-care','账户维护','Account Care'],['tax-crs','税务自查','Tax & CRS']]],
   ] as const).map(([id, z, e, kids]) => ({
     id: id as View, label: zh ? z : e, href: `/${id}`,
-    children: kids.map(([slug, cz, ce]) => ({ label: zh ? cz : ce, href: `/${id}/${slug}` })),
+    children: kids.map(([slug, cz, ce]) => ({ label: zh ? cz : ce, href: slug === '__topics__' ? '/topics' : `/${id}/${slug}` })),
   }));
 
   return (
