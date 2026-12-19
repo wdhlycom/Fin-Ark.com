@@ -11,6 +11,7 @@ order: 4
 lang: en
 ---
 
+![The Full Landscape of Hong Kong's Insurance](/articles/hk-savings-overview-hero.webp)
 
 ## 1. Why can Hong Kong rank first-tier globally in insurance?
 

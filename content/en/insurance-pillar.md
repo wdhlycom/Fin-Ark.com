@@ -4,7 +4,7 @@ title: "The Global Insurance Map: How Hong Kong, Singapore and the US Divide the
 subtitle: "Global Insurance · Section Overview"
 date: 2026-12-20
 section: insurance
-category: comparison
+category: hong-kong
 summary: "Hong Kong, Singapore and the US are not a ranking but a division of labour: Hong Kong is the starting point for most mainland families, Singapore is a second landing spot once a global layout exists, and US insurance mainly serves high-net-worth families with a real US connection. Positioning, thresholds, who each suits, and the reading order on this site."
 pin: true
 order: 0

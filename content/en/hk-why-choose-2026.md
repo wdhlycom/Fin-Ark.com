@@ -11,6 +11,7 @@ order: 5
 lang: en
 ---
 
+![Hong Kong Savings Insurance in 2026: What's Actually Changed](/pillars/insurance-1.webp)
 
 ## 1. Why do insurance assets stay steadier when the storm hits?
 

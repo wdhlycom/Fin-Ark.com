@@ -9,6 +9,7 @@ summary: "The linked exchange rate is not a fixed number but an automatic adjust
 lang: en
 ---
 
+![The Mystery of the Linked Exchange Rate](/articles/cat-currencies.webp)
 
 > The Hong Kong dollar isn't an IOU, but a delivery receipt for USD assets. That receipt has never failed in forty years.
 

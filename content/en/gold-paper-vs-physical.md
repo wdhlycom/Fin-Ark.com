@@ -9,6 +9,7 @@ summary: "Paper gold and allocated bars carry different risks: one is a claim on
 lang: en
 ---
 
+![Paper Gold vs Physical Bullion](/pillars/allocation-2.webp)
 
 ## 1. "Buying gold" may not be what you think
 

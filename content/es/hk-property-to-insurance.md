@@ -4,7 +4,7 @@ title: "¿Por qué vender vivienda y contratar un seguro?"
 subtitle: "Academia de Seguros de Hong Kong · El relevo de activos cuando baja la marea inmobiliaria"
 date: 2026-08-01
 section: property
-category: property-vs-insurance
+category: hong-kong-property
 summary: "Que una casa pase de «activo que genera ingresos» a «pasivo atrapado» suele estar a una sola crisis de liquidez."
 lang: es
 ---

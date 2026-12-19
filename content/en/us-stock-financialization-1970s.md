@@ -9,6 +9,8 @@ lang: en
 summary: "In the 1970s, America was mired in stagflation — a stalling real economy, soaring fiscal deficits and social tensions at the breaking point. Facing a crisis of legitimacy, Washington did not choose painful internal austerity. Instead it launched a top-level institutional redesign called 'capitalizing the crisis' — deregulating finance and opening the gates to foreign capital, turning domestic economic pain into a financial expansion shared by global capital."
 ---
 
+![Stagflation, Deficits and Unrest: How America Reversed Its Fate with a 'Financialization Gamble' Fifty Years Ago](/pillars/capital-2.webp)
+
 > Today's vast US equity system is not the product of natural growth — it is a top-level design born from a crisis response fifty years ago.
 
 Turn the clock back to the 1970s. America — and the Western world at large — was living through the gravest crisis since World War II: the Bretton Woods system collapsed, two oil shocks hit back to back, and the economy sank into "stagflation" — prices soaring while factories closed, unemployment climbed, and ordinary people's real labor income stagnated or fell. At the same time, to sustain welfare spending and geopolitical competition, the fiscal deficit ballooned and a debt crisis loomed.

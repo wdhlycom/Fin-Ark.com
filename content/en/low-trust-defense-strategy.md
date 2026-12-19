@@ -9,6 +9,7 @@ summary: "The smarter the rich, the more they build an asset network that depend
 lang: en
 ---
 
+![What Is a Low-Trust Defense Strategy?](/sections/allocation.webp)
 
 > The smarter the rich, the more they build an asset network that depends on no one and no single system. It sounds cold, but it's something this twenty-year finance veteran has repeatedly verified.
 

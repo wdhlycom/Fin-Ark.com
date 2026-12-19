@@ -10,6 +10,8 @@ lang: en
 summary: "Tokenized gold sounds new and safe, but it is really paper gold's paper gold — one more layer of on-chain counterparty. Before touching it, ask three questions: who backs it, where is the gold, and who owns it on-chain. If you can't answer them, beginners should stay away."
 ---
 
+![Can You Touch Tokenized Gold? Answer These Three Questions First](/pillars/allocation-2.webp)
+
 > Tokenized gold sounds like "gold plus blockchain" — the future. In reality it's paper gold's paper gold.
 
 "Tokenized gold" has been hot for a couple of years, and the pitch is seductive: gold on-chain, instant settlement, fractional ownership, tradable worldwide. But strip away the tech, and it is essentially one more layer of counterparty stacked on top of paper gold. Before you jump in, don't — answer three questions first.

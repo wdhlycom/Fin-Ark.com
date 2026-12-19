@@ -9,6 +9,7 @@ summary: "What does Web3 liquidity mean, and does it belong in a family balance 
 lang: en
 ---
 
+![Under a Compliance Framework](/pillars/capital-2.webp)
 
 ## 1. What exactly is Web3's "liquidity"?
 

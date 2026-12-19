@@ -9,6 +9,7 @@ summary: "The 6%-7% on the proposal is an illustrated long-horizon IRR, not an a
 lang: en
 ---
 
+![Hong Kong Savings Insurance IRR: The 6% That Is Not Guaranteed](/articles/hk-insurance-basics-hero.webp)
 
 ## 1. IRR isn't magic, it's time
 

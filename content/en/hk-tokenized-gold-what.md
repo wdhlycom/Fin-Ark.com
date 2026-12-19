@@ -9,6 +9,8 @@ lang: en
 summary: "It isn't buying gold and walking away — it's adding a traceable on-chain record to gold already held in bank custody."
 ---
 
+!['What Is Hong Kong’s](/pillars/allocation-2.webp)
+
 ## 1. First, be clear: what this "tokenized gold" actually does
 
 On November 2, 2026, at Hong Kong FinTech Week, a "tokenized gold × tokenized deposits" cross-bank transaction landed, widely reported as "Hong Kong's first." Many people assumed this means ordinary people can now buy gold tokens — **it doesn't.**

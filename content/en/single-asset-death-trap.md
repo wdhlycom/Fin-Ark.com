@@ -9,6 +9,7 @@ summary: "The cruelest aesthetics in financial markets is to lift a person onto 
 lang: en
 ---
 
+![The Single-Instrument Death Trap](/sections/viewpoint.webp)
 
 > The cruelest aesthetics in financial markets is to lift a person onto a pedestal, then pull the pedestal away before their eyes. Twenty years in finance, the more I see, the clearer one thing: those who bet on a single instrument often lose not to the market, but to their own stubborn refusal to admit error.
 

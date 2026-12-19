@@ -9,6 +9,7 @@ summary: "Claims speed depends on product type: savings policies rarely involve 
 lang: en
 ---
 
+![Is Hong Kong Insurance Claims Fast?](/pillars/insurance-1.webp)
 
 ## 1. Most asked, most misunderstood
 

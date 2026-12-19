@@ -9,6 +9,7 @@ summary: "Hong Kong dividend fulfilment ratios compare dividends actually paid w
 lang: en
 ---
 
+![How Are Dividend Fulfilment Ratios Calculated?](/pillars/insurance-1.webp)
 
 ## 1. The dividend fulfillment ratio is the most-asked and most-misleading metric
 

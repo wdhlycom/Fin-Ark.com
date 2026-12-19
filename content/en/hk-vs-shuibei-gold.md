@@ -9,6 +9,8 @@ lang: en
 summary: "Hong Kong moves up to the financial infrastructure layer; Shuibei stays in the industrial and consumer layer. It's a division of labor, not competition."
 ---
 
+![Hong Kong Is Becoming a Gold Reserve Center](/pillars/allocation-2.webp)
+
 ## 1. Hong Kong doesn't want a "bigger jewelry market"
 
 Hong Kong is moving toward a **global gold reserve, clearing, and pricing center** — not restarting a jewelry wholesale business. From the policy address and the Financial Services and Treasury Bureau's and HKMA's statements, the keywords are:

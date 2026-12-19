@@ -9,6 +9,7 @@ summary: "US premium financing is more common than in Hong Kong: you fund part o
 lang: en
 ---
 
+![US Insurance Premium Financing](/pillars/insurance-2.webp)
 
 ## 1. Premium financing is more common in the US
 

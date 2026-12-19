@@ -9,6 +9,7 @@ summary: "The most terrifying wealth shrinkage isn't a crash — it's the slow b
 lang: en
 ---
 
+![The Banality of Evil and Wealth Shrinkage](/articles/cat-world.webp)
 
 > The most terrifying wealth shrinkage isn't a crash — it's the slow boil of a frog in warm water.
 

@@ -9,6 +9,7 @@ summary: "UK gilts were long treated as the safest asset, but a run on credit us
 lang: en
 ---
 
+![Asset Safety Through UK Gilts](/articles/cat-world.webp)
 
 > Gilts are, in many minds, the very symbol of "safe." Yet in 2022, Britain taught the whole world a lesson.
 

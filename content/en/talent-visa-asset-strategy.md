@@ -9,6 +9,7 @@ summary: "After Hong Kong launched the 'High Talent Pass' and 'Quality Migrant' 
 lang: en
 ---
 
+![Top Talent Status: Identity Is Just a Means](/articles/cat-bank.webp)
 
 > After Hong Kong launched the "High Talent Pass" and "Quality Migrant" schemes, hundreds of thousands of mainland elites applied for Hong Kong resident status. Yet some busy themselves with renewals, padding days, forgetting to ask: what is this status actually for?
 

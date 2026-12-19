@@ -9,6 +9,7 @@ summary: "Most buyers hear "switch currencies" and assume it is free and instant
 lang: en
 ---
 
+![Multi-Currency Savings Insurance: The Switch Nobody Explains](/pillars/insurance-1.webp)
 
 ## 1. We're all carrying a "hidden risk"
 

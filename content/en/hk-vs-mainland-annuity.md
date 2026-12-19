@@ -9,6 +9,7 @@ summary: "The first line of the illustration looks similar. Thirty years later t
 lang: en
 ---
 
+![HK Annuity vs Mainland Annuity: Where the Gap Opens](/articles/hk-savings-overview-hero.webp)
 
 ## 1. Wind the clock to 30 years out
 

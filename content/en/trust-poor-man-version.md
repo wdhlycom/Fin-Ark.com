@@ -9,6 +9,7 @@ summary: "A Hong Kong policy is called the poor man's family trust because it de
 lang: en
 ---
 
+![Why Call an HK Policy a Poor Man's Trust?](/pillars/allocation-1.webp)
 
 ## 1. Where "the poor man's family trust" came from
 

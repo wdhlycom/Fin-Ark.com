@@ -9,6 +9,7 @@ summary: "Buy, Borrow, Die describes paying part of a premium, borrowing the res
 lang: en
 ---
 
+![Buy, Borrow, Die](/pillars/insurance-1.webp)
 
 > The wealth code of the ultra-rich is really just three words: buy, borrow, die. Not a joke — it's a precisely designed financial architecture.
 

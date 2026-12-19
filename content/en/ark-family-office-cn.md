@@ -9,6 +9,7 @@ summary: "The family-office dream can be huge, but the first real step is usuall
 lang: en
 ---
 
+![Family Offices in China: A Grand Ideal](/articles/cat-family-office.webp)
 
 ## 1. "Family office" became a buzzword
 

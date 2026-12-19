@@ -51,7 +51,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![What Are CRS Reporting Duties for HK Policies?](/pillars/account-2.webp)"
         },
         {
           "h": "1. What is CRS, and why does it make people nervous",
@@ -90,7 +90,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> After great trouble opening an offshore account, it gets permanently closed over one non-compliant transfer. This red line, many only feel the pain after stepping on it.\n\nA client specifically flew to Hong Kong and finally got the account open. He thought, with money offshore and a card in hand, all was well.\n\nI have to pour cold water. Successful account opening is only the first step of the long march."
+          "p": "![Lifeline Management of Offshore Accounts](/articles/cat-bank.webp)\n\n> After great trouble opening an offshore account, it gets permanently closed over one non-compliant transfer. This red line, many only feel the pain after stepping on it.\n\nA client specifically flew to Hong Kong and finally got the account open. He thought, with money offshore and a card in hand, all was well.\n\nI have to pour cold water. Successful account opening is only the first step of the long march."
         },
         {
           "h": "An offshore account isn't a lawless enclave; it's a lifeline requiring high-frequency maintenance.",
@@ -117,7 +117,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> After Hong Kong launched the \"High Talent Pass\" and \"Quality Migrant\" schemes, hundreds of thousands of mainland elites applied for Hong Kong resident status. Yet some busy themselves with renewals, padding days, forgetting to ask: what is this status actually for?\n\nA friend sighed to me recently. For the renewal, he's shuttling exhausting between two places, stuffing projects, padding residence days.\n\nI asked what he's after. He froze."
+          "p": "![Top Talent Status: Identity Is Just a Means](/articles/cat-bank.webp)\n\n> After Hong Kong launched the \"High Talent Pass\" and \"Quality Migrant\" schemes, hundreds of thousands of mainland elites applied for Hong Kong resident status. Yet some busy themselves with renewals, padding days, forgetting to ask: what is this status actually for?\n\nA friend sighed to me recently. For the renewal, he's shuttling exhausting between two places, stuffing projects, padding residence days.\n\nI asked what he's after. He froze."
         },
         {
           "h": "Many have put the cart before the horse. Identity is only a means; asset security is the end.",
@@ -156,7 +156,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Many mainland friends simplistically understand \"opening a Hong Kong account\" as: one more card that can swipe and hold foreign currency. This understanding vastly underestimates the account's strategic value.\n\nIn the cross-border asset-allocation framework, a compliant Hong Kong offshore account is a family's \"global asset hub\" and also a layer of \"legal buffer.\"\n\n🔑 **1. Why need an \"offshore account\" hub**\n\nImagine assets all in local currency, all domestic:\n\n- When the local currency depreciates, purchasing power shrinks with it;\n- Domestic investment options are limited; to buy US stocks, global bonds, multinational insurance, there's no compliant channel;\n- Once local risks like business debt or marital change hit, assets lack a layer of \"geographic isolation.\"\n\nThe Hong Kong account's meaning is to open one more door for assets, add one more cushion.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. Three core functions of a Hong Kong account**"
+          "p": "![The Logic of Opening a Hong Kong Bank Account](/articles/cat-bank.webp)\n\n> Many mainland friends simplistically understand \"opening a Hong Kong account\" as: one more card that can swipe and hold foreign currency. This understanding vastly underestimates the account's strategic value.\n\nIn the cross-border asset-allocation framework, a compliant Hong Kong offshore account is a family's \"global asset hub\" and also a layer of \"legal buffer.\"\n\n🔑 **1. Why need an \"offshore account\" hub**\n\nImagine assets all in local currency, all domestic:\n\n- When the local currency depreciates, purchasing power shrinks with it;\n- Domestic investment options are limited; to buy US stocks, global bonds, multinational insurance, there's no compliant channel;\n- Once local risks like business debt or marital change hit, assets lack a layer of \"geographic isolation.\"\n\nThe Hong Kong account's meaning is to open one more door for assets, add one more cushion.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. Three core functions of a Hong Kong account**"
         },
         {
           "h": "Multi-currency settlement and FX hedging. A Hong Kong account can freely hold USD, HKD, EUR, GBP, and other major currencies. This means: when the local currency has depreciation pressure, you don't need to \"predict the rate\" — just naturally distribute part of your assets across multiple currencies; if the local currency falls, the USD portion holds value relatively. Hedging's essence isn't betting on rate direction, but not putting eggs in one currency basket.",
@@ -175,7 +175,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> The old offshore era of hiding and concealing money is dead. Compliant global allocation is just beginning.\n\nTwenty years in finance, reviewing firsthand foreign-media intelligence daily. I must state seriously: the old offshore era of \"hiding and concealing\" money is thoroughly over.\n\nNow the \"sky-net\" woven by CRS (automatic global exchange of financial-account information) and tax transparency has spread. Any thought of simply \"hiding\" to escape regulation is as fragile as paper before digital tracking.\n\nMaster Nao, dissecting \"The Sovereign Individual\" and \"Underlying Games,\" mentioned many times: smart people never oppose trends; they like to \"arbitrage by riding the rules.\" In the compliant-transparent era, high-net-worth preservers must thoroughly update their bedrock mindset and understand Hong Kong asset allocation's brand-new logic.\n\n🔑 **1. CRS that penetrates everything: the invisibility trick fails**\n\nFirst, what is CRS. It's like a \"one-click joint defense\" among global financial systems.\n\nIn the past, opening an account in Hong Kong, the mainland tax authority didn't know. Now under the CRS agreement, Hong Kong's banks and brokers regularly and automatically package account balances, interest, dividends, etc., and exchange them to the tax-resident jurisdiction (i.e., the mainland). Information is extremely symmetric; assets have nowhere to hide.\n\nSome fake experts advise: go to a small island that didn't join CRS, or a loosely regulated place. This is typical \"turkey thinking.\" In a turbulent era of tightening global credit, funds flowing to the margins, low-trust jurisdictions to dodge regulation often end worse — either scammed, or frozen for inability to prove source."
+          "p": "![The New Logic of Hong Kong Asset Allocation](/pillars/account-2.webp)\n\n> The old offshore era of hiding and concealing money is dead. Compliant global allocation is just beginning.\n\nTwenty years in finance, reviewing firsthand foreign-media intelligence daily. I must state seriously: the old offshore era of \"hiding and concealing\" money is thoroughly over.\n\nNow the \"sky-net\" woven by CRS (automatic global exchange of financial-account information) and tax transparency has spread. Any thought of simply \"hiding\" to escape regulation is as fragile as paper before digital tracking.\n\nMaster Nao, dissecting \"The Sovereign Individual\" and \"Underlying Games,\" mentioned many times: smart people never oppose trends; they like to \"arbitrage by riding the rules.\" In the compliant-transparent era, high-net-worth preservers must thoroughly update their bedrock mindset and understand Hong Kong asset allocation's brand-new logic.\n\n🔑 **1. CRS that penetrates everything: the invisibility trick fails**\n\nFirst, what is CRS. It's like a \"one-click joint defense\" among global financial systems.\n\nIn the past, opening an account in Hong Kong, the mainland tax authority didn't know. Now under the CRS agreement, Hong Kong's banks and brokers regularly and automatically package account balances, interest, dividends, etc., and exchange them to the tax-resident jurisdiction (i.e., the mainland). Information is extremely symmetric; assets have nowhere to hide.\n\nSome fake experts advise: go to a small island that didn't join CRS, or a loosely regulated place. This is typical \"turkey thinking.\" In a turbulent era of tightening global credit, funds flowing to the margins, low-trust jurisdictions to dodge regulation often end worse — either scammed, or frozen for inability to prove source."
         },
         {
           "h": "True high-end tax planning never centers on \"hiding,\" but on changing asset attributes and restructuring jurisdiction.",
@@ -196,7 +196,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Tokenized gold sounds like \"gold plus blockchain\" — the future. In reality it's paper gold's paper gold.\n\n\"Tokenized gold\" has been hot for a couple of years, and the pitch is seductive: gold on-chain, instant settlement, fractional ownership, tradable worldwide. But strip away the tech, and it is essentially one more layer of counterparty stacked on top of paper gold. Before you jump in, don't — answer three questions first."
+          "p": "![Can You Touch Tokenized Gold? Answer These Three Questions First](/pillars/allocation-2.webp)\n\n> Tokenized gold sounds like \"gold plus blockchain\" — the future. In reality it's paper gold's paper gold.\n\n\"Tokenized gold\" has been hot for a couple of years, and the pitch is seductive: gold on-chain, instant settlement, fractional ownership, tradable worldwide. But strip away the tech, and it is essentially one more layer of counterparty stacked on top of paper gold. Before you jump in, don't — answer three questions first."
         },
         {
           "h": "1. What tokenized gold is",
@@ -227,7 +227,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Paper gold and physical bullion trade at the same price — until a crisis reveals which one is gold and which one is paper.\n\nMany people think \"gold in my account\" and \"gold bars in my hand\" are the same thing. In normal times the prices match and move together, so for convenience they buy all paper gold. But that is precisely the danger: **paper gold's \"same price as physical\" is a peacetime illusion that evaporates the moment a crisis hits.**"
+          "p": "![Paper Gold Trades Like Physical Gold — Until a Crisis Shows It's Just Paper](/pillars/allocation-2.webp)\n\n> Paper gold and physical bullion trade at the same price — until a crisis reveals which one is gold and which one is paper.\n\nMany people think \"gold in my account\" and \"gold bars in my hand\" are the same thing. In normal times the prices match and move together, so for convenience they buy all paper gold. But that is precisely the danger: **paper gold's \"same price as physical\" is a peacetime illusion that evaporates the moment a crisis hits.**"
         },
         {
           "h": "1. The essence of paper gold: an IOU for gold",
@@ -294,7 +294,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Where you store gold matters less than whether your gold is still in your hands when things go extreme.\n\nPeople agonize over whether to keep gold in Hong Kong or at home, worrying about storage fees, theft, and inheritance. But the real question to settle first is different: **in an extreme scenario, will your gold be taken from you?** It has happened before — in America, of all places, the most rule-of-law country on earth."
+          "p": "![It Doesn't Matter Where You Store Gold — Except the One Risk You Should Avoid Most](/articles/cat-gold.webp)\n\n> Where you store gold matters less than whether your gold is still in your hands when things go extreme.\n\nPeople agonize over whether to keep gold in Hong Kong or at home, worrying about storage fees, theft, and inheritance. But the real question to settle first is different: **in an extreme scenario, will your gold be taken from you?** It has happened before — in America, of all places, the most rule-of-law country on earth."
         },
         {
           "h": "1. Roosevelt's executive order",
@@ -325,7 +325,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> On that night in 1971, every dollar in the world went from \"a claim on gold\" to \"paper backed only by the US government.\"\n\nOn August 15, 1971, Nixon severed the dollar from gold. The night before, $35 could buy an ounce of gold; the night after, a dollar was just paper. The world switched from the gold standard to the dollar standard. Understand that night, and a great many questions about money answer themselves."
+          "p": "![That Night in 1971: Why We Can't Go Back to the Gold Standard — and Bitcoin Can't Either](/pillars/allocation-2.webp)\n\n> On that night in 1971, every dollar in the world went from \"a claim on gold\" to \"paper backed only by the US government.\"\n\nOn August 15, 1971, Nixon severed the dollar from gold. The night before, $35 could buy an ounce of gold; the night after, a dollar was just paper. The world switched from the gold standard to the dollar standard. Understand that night, and a great many questions about money answer themselves."
         },
         {
           "h": "1. What the gold standard was: an honest but dead promise",
@@ -356,7 +356,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Central banks are not buying gold out of fear of inflation. They are replacing a counterparty that can turn on them at any moment.\n\nOver the past few years, central banks around the world have been snapping up gold. Some read it as an inflation hedge. It is far more than that. China has been buying steadily, and Russia has leaned into gold hard since being sanctioned — and behind both is the same logic: gold has no default risk, while US Treasuries do."
+          "p": "![What Central Banks Are Quietly Swapping: Why China and Russia Are Doubling Down on Gold](/articles/cat-gold.webp)\n\n> Central banks are not buying gold out of fear of inflation. They are replacing a counterparty that can turn on them at any moment.\n\nOver the past few years, central banks around the world have been snapping up gold. Some read it as an inflation hedge. It is far more than that. China has been buying steadily, and Russia has leaned into gold hard since being sanctioned — and behind both is the same logic: gold has no default risk, while US Treasuries do."
         },
         {
           "h": "1. Why China went from light to heavy",
@@ -387,7 +387,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![In 2026, as the Fiat System Loosens](/pillars/allocation-2.webp)"
         },
         {
           "h": "1. Why gold is always remembered in a crisis",
@@ -422,7 +422,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Is Gold an Investment or Insurance?](/pillars/allocation-2.webp)"
         },
         {
           "h": "1. We've misused the word \"investment\"",
@@ -461,7 +461,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Paper Gold vs Physical Bullion](/pillars/allocation-2.webp)"
         },
         {
           "h": "1. \"Buying gold\" may not be what you think",
@@ -500,7 +500,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Why Do China's Family Offices Go Offshore?](/articles/cat-family-office.webp)"
         },
         {
           "h": "1. The real need behind the family-office hype",
@@ -535,7 +535,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Why Call an HK Policy a Poor Man's Trust?](/pillars/allocation-1.webp)"
         },
         {
           "h": "1. Where \"the poor man's family trust\" came from",
@@ -570,7 +570,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![When Do You Actually Need a Family Trust?](/articles/cat-trust.webp)"
         },
         {
           "h": "1. A trust isn't \"open it if you can afford it\"",
@@ -605,7 +605,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "A fiduciary is someone who is legally required to put your interests ahead of their own. Most people selling financial products are not. The word gets used loosely in wealth management, so the useful question is not \"is this person trustworthy\" but \"does the contract actually impose a fiduciary duty\"."
+          "p": "![Fiduciary Services: Who Actually Owes You a Duty](/articles/cat-trust.webp)\n\nA fiduciary is someone who is legally required to put your interests ahead of their own. Most people selling financial products are not. The word gets used loosely in wealth management, so the useful question is not \"is this person trustworthy\" but \"does the contract actually impose a fiduciary duty\"."
         },
         {
           "h": "What does fiduciary actually mean?",
@@ -644,7 +644,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Gold Storage in Hong Kong: The Two Options and the One Mistake](/pillars/allocation-2.webp)"
         },
         {
           "h": "1. Bought physical gold — where to put it is a question",
@@ -683,7 +683,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Singapore VCC Setup Cost: The Annual Bill Nobody Quotes](/articles/cat-trust.webp)"
         },
         {
           "h": "1. What a VCC is, and why it got so hot",
@@ -718,7 +718,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Insurance Trust vs Will: The Step Most Families Get Wrong](/articles/cat-trust.webp)"
         },
         {
           "h": "1. Succession isn't just one way",
@@ -753,7 +753,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Hong Kong Is Becoming a Gold Reserve Center](/pillars/allocation-2.webp)"
         },
         {
           "h": "1. Hong Kong doesn't want a \"bigger jewelry market\"",
@@ -792,7 +792,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Can Retail Investors Buy Tokenized Gold?](/pillars/allocation-2.webp)"
         },
         {
           "h": "1. The conclusion first: retail investors can't buy it today",
@@ -831,7 +831,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "!['What Is Hong Kong’s](/pillars/allocation-2.webp)"
         },
         {
           "h": "1. First, be clear: what this \"tokenized gold\" actually does",
@@ -866,7 +866,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "!['Beyond the](/sections/allocation.webp)"
         },
         {
           "h": "1. The era of \"anything you buy goes up\" is over",
@@ -901,7 +901,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Why Is Hong Kong Building a Gold Hub?](/pillars/allocation-2.webp)"
         },
         {
           "h": "1. First, get the positioning straight: what game is Hong Kong playing?",
@@ -940,7 +940,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Family Offices in China: A Grand Ideal](/articles/cat-family-office.webp)"
         },
         {
           "h": "1. \"Family office\" became a buzzword",
@@ -975,7 +975,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Trusts Aren't Mysterious](/articles/cat-trust.webp)"
         },
         {
           "h": "1. Trusts have been mythologized",
@@ -1010,7 +1010,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Gold Just Hit a Record High](/articles/cat-gold.webp)"
         },
         {
           "h": "1. After a record high, the panic always returns",
@@ -1045,7 +1045,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![The Three Tiers of Offshore Asset Allocation](/sections/allocation.webp)"
         },
         {
           "h": "1. Don't overthink \"offshore\"",
@@ -1080,7 +1080,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Wealth defense isn't theoretical. Lay out your asset list, run it against these ten metrics, and see how many points you score.\n\nOver the past twenty-odd pieces, we've gone from cross-border allocation across macro cycles, down to the micro level of equity top-layers and offshore account anti-money-laundering red lines, and on to the cross-generational firewalls of trusts and policies.\n\nA friend who runs a business used to nod along enthusiastically while listening, then go right back to piling his money at the mouth of the storm. That's the easiest mistake for many high-net-worth clients.\n\nAs a closing hands-on piece, today we skip the theory and compress those complex legal, financial, and compliance boundaries into one asset-safety checkup sheet of ten core metrics.\n\n🔑 **1. Why assets need a regular checkup**\n\nIn the old one-way-up economic cycle, the only metric for wealth was growth speed. Bigger appetite, higher leverage, and scale multiplied.\n\nBut now, with onshore rate cuts, complex geopolitics, and a global tax and AML net (CRS, FATCA) tightening across the board, the core metric of wealth has shifted to **survivability**.\n\nMany bosses wait until their onshore business is in trouble, or on the eve of a huge debt lawsuit, to think about opening an overseas account and moving assets out. The result is often \"fraudulent transfer\" — assets pierced by law, even stepping on criminal red lines."
+          "p": "![Asset Checkup](/pillars/allocation-1.webp)\n\n> Wealth defense isn't theoretical. Lay out your asset list, run it against these ten metrics, and see how many points you score.\n\nOver the past twenty-odd pieces, we've gone from cross-border allocation across macro cycles, down to the micro level of equity top-layers and offshore account anti-money-laundering red lines, and on to the cross-generational firewalls of trusts and policies.\n\nA friend who runs a business used to nod along enthusiastically while listening, then go right back to piling his money at the mouth of the storm. That's the easiest mistake for many high-net-worth clients.\n\nAs a closing hands-on piece, today we skip the theory and compress those complex legal, financial, and compliance boundaries into one asset-safety checkup sheet of ten core metrics.\n\n🔑 **1. Why assets need a regular checkup**\n\nIn the old one-way-up economic cycle, the only metric for wealth was growth speed. Bigger appetite, higher leverage, and scale multiplied.\n\nBut now, with onshore rate cuts, complex geopolitics, and a global tax and AML net (CRS, FATCA) tightening across the board, the core metric of wealth has shifted to **survivability**.\n\nMany bosses wait until their onshore business is in trouble, or on the eve of a huge debt lawsuit, to think about opening an overseas account and moving assets out. The result is often \"fraudulent transfer\" — assets pierced by law, even stepping on criminal red lines."
         },
         {
           "h": "Real risk avoidance always happens in the clear, innocent period.",
@@ -1099,7 +1099,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Dumping money on your children all at once is the worst kind of succession. A real firewall lets money flow slowly, along a designed path.\n\nAn old friend recently sighed to me. He worked hard all his life for his money; by his simple thinking, isn't it done once he leaves it all to the kids after he's gone?\n\nTwenty years in finance, I've seen too many families in chaos at the very moment of wealth handover. I must say something cold: before modern law and a complex social environment, transferring large cash or equity to the next generation at once is often not love, but disaster.\n\nThe reason the rich can pass wealth past three generations isn't that the second generation is smarter. It's that they know how to build a precise **cross-generational firewall** between wealth and human nature.\n\n🔑 **1. Before the second generation loom three wealth-devouring beasts**\n\nLarge wealth crashing unprotected into the next generation's hands usually hits three systemic risks.\n\n- Marriage change. If you wire thirty million cash straight into the child's account, once the child divorces, this money is highly likely deemed marital joint property, split legally in half. A life's hard work gets divided with a \"stranger\" with no blood tie.\n- Entrepreneurial impulse and squandering. What the second generation fears most isn't lying flat, but \"starting a business with grand ambition.\" Young people lacking life's hard lessons, given huge capital, often become quality leeks for high-risk projects. Tens of millions can be lost in just two or three years.\n- Inter-generational property fights. In multi-child families facing large inheritance, if the law hasn't cut off human greed, it often evolves into a family tragedy of lawsuits.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. Traditional tools: the defense line gets pierced**\n\nSomeone might think, just write a will, no?\n\nA will can designate who gets what, but can't control \"how it's spent.\" The moment the will executes, assets still transfer to the children at once. The marriage, startup, and squandering risks above — it guards against none.\n\nWhat about onshore civil agreements? Easily intervened by humanitarian rulings; facing debt claims, the isolation function is minimal.\n\n<center>✦ ✦ ✦</center>\n\n⚖️ **3. Advanced wealth guarding: the two valves of a Hong Kong policy**\n\nDuan Yongping used \"mentor-disciple culture\" to constrain disciples. For ordinary guardians of tens-of-millions-level assets, a more replicable approach is to use the underlying trust architecture and cross-generational functions of a Hong Kong savings-dividend policy.\n\nModern Hong Kong high-net-worth policies have, technically, two extremely hard-core \"valve designs.\""
+          "p": "![The Cross-Generational Firewall](/pillars/allocation-1.webp)\n\n> Dumping money on your children all at once is the worst kind of succession. A real firewall lets money flow slowly, along a designed path.\n\nAn old friend recently sighed to me. He worked hard all his life for his money; by his simple thinking, isn't it done once he leaves it all to the kids after he's gone?\n\nTwenty years in finance, I've seen too many families in chaos at the very moment of wealth handover. I must say something cold: before modern law and a complex social environment, transferring large cash or equity to the next generation at once is often not love, but disaster.\n\nThe reason the rich can pass wealth past three generations isn't that the second generation is smarter. It's that they know how to build a precise **cross-generational firewall** between wealth and human nature.\n\n🔑 **1. Before the second generation loom three wealth-devouring beasts**\n\nLarge wealth crashing unprotected into the next generation's hands usually hits three systemic risks.\n\n- Marriage change. If you wire thirty million cash straight into the child's account, once the child divorces, this money is highly likely deemed marital joint property, split legally in half. A life's hard work gets divided with a \"stranger\" with no blood tie.\n- Entrepreneurial impulse and squandering. What the second generation fears most isn't lying flat, but \"starting a business with grand ambition.\" Young people lacking life's hard lessons, given huge capital, often become quality leeks for high-risk projects. Tens of millions can be lost in just two or three years.\n- Inter-generational property fights. In multi-child families facing large inheritance, if the law hasn't cut off human greed, it often evolves into a family tragedy of lawsuits.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. Traditional tools: the defense line gets pierced**\n\nSomeone might think, just write a will, no?\n\nA will can designate who gets what, but can't control \"how it's spent.\" The moment the will executes, assets still transfer to the children at once. The marriage, startup, and squandering risks above — it guards against none.\n\nWhat about onshore civil agreements? Easily intervened by humanitarian rulings; facing debt claims, the isolation function is minimal.\n\n<center>✦ ✦ ✦</center>\n\n⚖️ **3. Advanced wealth guarding: the two valves of a Hong Kong policy**\n\nDuan Yongping used \"mentor-disciple culture\" to constrain disciples. For ordinary guardians of tens-of-millions-level assets, a more replicable approach is to use the underlying trust architecture and cross-generational functions of a Hong Kong savings-dividend policy.\n\nModern Hong Kong high-net-worth policies have, technically, two extremely hard-core \"valve designs.\""
         },
         {
           "h": "Mechanism 1: unlimited insured replacement.",
@@ -1122,7 +1122,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Earlier pieces covered single-asset risk, the traps in funds, where we stand in the cycle, the armor of trusts and insurance, and the role of accounts and residency. This time, let's put the theory into a concrete number.\n\nI tell friends all the time: stop asking what to buy. Ask how to structure it first.\n\nStructure it well, and you'll sleep through the storm."
+          "p": "![The Antifragile Portfolio](/sections/allocation.webp)\n\n> Earlier pieces covered single-asset risk, the traps in funds, where we stand in the cycle, the armor of trusts and insurance, and the role of accounts and residency. This time, let's put the theory into a concrete number.\n\nI tell friends all the time: stop asking what to buy. Ask how to structure it first.\n\nStructure it well, and you'll sleep through the storm."
         },
         {
           "h": "At its core, antifragility comes from Taleb's barbell strategy.",
@@ -1165,7 +1165,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> \"Wealth never survives three generations\" is often treated as a sigh. But it's actually a cold phenomenon that's been repeatedly tallied — not a curse, but the inevitable result of a stack of loopholes.\n\nI've seen too many families where the money thins out as it's passed along. The problem usually isn't in the operating; it's in those three unavoidable holes.\n\n🔑 **1. The three real loopholes of \"wealth never survives three generations\"**\n\n**Debt recovery.** Once children grow up and start businesses, invest, or guarantee loans, they may incur debt. Once in debt, assets directly registered under the child's name can be forcibly executed by the court and auctioned to pay it off.\n\n**Marital-property division.** If assets are in the child's personal name, a divorce can carve off a sizable portion — in many jurisdictions, property acquired during marriage is treated as joint property. What someone worked hard to save could be halved by a single marriage choice of their child.\n\n**The heir's unrestrained spending.** An heir without financial schooling, facing a sudden large sum, often spends faster than you'd imagine. \"Overnight-inheritance-style succession\" has produced too many tragedies.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. Why traditional \"transfer-style succession\" can't hold**\n\nMany people's understanding of succession is \"just transfer the house, stocks, and cash directly to the children.\" The fatal point of this approach: **ownership transfers completely to the children.**\n\nOnce ownership is the children's, all three loopholes above are wide open — creditors can chase, spouses can divide, the person themselves can spend. Someone thinks they're \"passing on wealth,\" but is actually handing the assets over bare.\n\n<center>✦ ✦ ✦</center>\n\n⚖️ **3. The technical solution of a Hong Kong family trust**\n\nThe Hong Kong family trust rests on a core design of the **common-law system** (rooted in the British legal tradition, inherited by Hong Kong, emphasizing precedent and the spirit of contract): **the separation of ownership and beneficial rights.**\n\nThe structure isn't complex: the settlor transfers assets into the trust; the trust is held by the trustee with ownership and managed per the contract; the children, as beneficiaries, receive proceeds under conditions.\n\nThe key point: **the assets no longer belong to the settlor, nor to the children, but to the legal entity of the \"trust\" itself.**\n\nCreditors, ex-spouses — none can directly reach the assets inside the trust. Because what they'd have to sue is a \"legal shell with no natural person,\" and they can't reach any specific individual's pocket."
+          "p": "![The Trap of Wealth Succession](/pillars/allocation-2.webp)\n\n> \"Wealth never survives three generations\" is often treated as a sigh. But it's actually a cold phenomenon that's been repeatedly tallied — not a curse, but the inevitable result of a stack of loopholes.\n\nI've seen too many families where the money thins out as it's passed along. The problem usually isn't in the operating; it's in those three unavoidable holes.\n\n🔑 **1. The three real loopholes of \"wealth never survives three generations\"**\n\n**Debt recovery.** Once children grow up and start businesses, invest, or guarantee loans, they may incur debt. Once in debt, assets directly registered under the child's name can be forcibly executed by the court and auctioned to pay it off.\n\n**Marital-property division.** If assets are in the child's personal name, a divorce can carve off a sizable portion — in many jurisdictions, property acquired during marriage is treated as joint property. What someone worked hard to save could be halved by a single marriage choice of their child.\n\n**The heir's unrestrained spending.** An heir without financial schooling, facing a sudden large sum, often spends faster than you'd imagine. \"Overnight-inheritance-style succession\" has produced too many tragedies.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. Why traditional \"transfer-style succession\" can't hold**\n\nMany people's understanding of succession is \"just transfer the house, stocks, and cash directly to the children.\" The fatal point of this approach: **ownership transfers completely to the children.**\n\nOnce ownership is the children's, all three loopholes above are wide open — creditors can chase, spouses can divide, the person themselves can spend. Someone thinks they're \"passing on wealth,\" but is actually handing the assets over bare.\n\n<center>✦ ✦ ✦</center>\n\n⚖️ **3. The technical solution of a Hong Kong family trust**\n\nThe Hong Kong family trust rests on a core design of the **common-law system** (rooted in the British legal tradition, inherited by Hong Kong, emphasizing precedent and the spirit of contract): **the separation of ownership and beneficial rights.**\n\nThe structure isn't complex: the settlor transfers assets into the trust; the trust is held by the trustee with ownership and managed per the contract; the children, as beneficiaries, receive proceeds under conditions.\n\nThe key point: **the assets no longer belong to the settlor, nor to the children, but to the legal entity of the \"trust\" itself.**\n\nCreditors, ex-spouses — none can directly reach the assets inside the trust. Because what they'd have to sue is a \"legal shell with no natural person,\" and they can't reach any specific individual's pocket."
         },
         {
           "h": "Three core functions:",
@@ -1184,7 +1184,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Top families never buy wealth-management products. What they build is a wealth cabinet spanning generations.\n\nA client once poured out his frustration to me: he went to the most elite private bank on the mainland, bought a pile of supposedly exclusive products with a ten-million threshold, and in the end his assets still shrank sharply with the cycle.\n\nTwenty years in finance, and I'll say an uncomfortable industry truth: the vast majority of institutions essentially earn commissions by \"selling pills.\" They're eyeing this quarter's sales target, not some family's survival over the next thirty years.\n\nFamilies like Rockefeller, Li Ka-shing, and Rothschild saw through this long ago. They don't stake their fate on any single wealth manager; they build a completely independent wealth hub of their own — the family office (Family Office, or \"FO\").\n\n🔑 **1. The family office: the \"private cabinet\" of top-tier wealth**\n\nThink of family wealth as a nation. Ordinary people, when a problem arises, go hire temporary labor; setting up a family office is like forming your own \"ministry of finance,\" \"legal department,\" and \"strategic planning academy.\"\n\nIt doesn't just manage financial assets — it coordinates tax planning, legal isolation, identity planning, even next-generation successor education.\n\nMaster Nao, discussing \"The Sovereign Individual\" and \"Antifragile,\" mentioned: in turbulent times, the only way for an individual to resist systemic extraction is to make oneself \"institutionalized.\" The family office is the ultimate form of \"individual institutionalization\" — pulling scattered global real estate, equity, cash, and insurance into one unified structure under the highest legal protection.\n\n🌏 **2. The three logics of a top family's \"heirloom\"**\n\nA family office doesn't chase the highest returns; it trusts only cold \"risk aversion\" and \"cross-cycle inheritance.\"\n\n- Logic one: chief-architect mindset (double isolation). Ordinary people buy assets in their own name; the moment a domestic business hits a debt dispute, assets are frozen and liquidated instantly. A family office's first step is \"separating ownership from beneficial interest\": set up an offshore trust and holding company, ownership goes to the trust structure, beneficiaries are family members. Legally \"owning nothing\" yet \"controlling everything.\" This is the ultimate firewall against single-jurisdiction risk.\n- Logic two: global heterogeneous-asset buyer (breaking resonance). Someone with a mainland company earning tens of millions a year in profit, who also buys a pile of domestic stocks and property — that's not allocation, that's \"one-way long.\" A family office uses offshore centers like Hong Kong to cut wealth into the global capital market: US Treasuries, global core real estate, gold, cross-border large policies. When one local \"mass extinction\" hits, the other pillars still spit out cash flow.\n- Logic three: cross-generational cost hedging (eliminating friction). What the rich hate most isn't loss, it's friction cost. High estate taxes, capital-gains taxes, compliance costs — these are the biggest assassins of inheritance. A family office uses the tax rules of different countries and regions daily (legal, compliant regulatory arbitrage), through policy financing and offshore-company nesting, compressing inheritance loss to nearly zero.\n\n⚖️ **3. Hong Kong: the \"institutional stronghold\" of global family offices**\n\nSingapore and Hong Kong have each pulled out all the stops in recent years to attract family offices. But in my view, for mainland high-net-worth preservers, Hong Kong remains the most perfect, most practical golden window.\n\nThe Hong Kong SAR government rolled out hardcore tax-exemption rules — qualifying family investment holding vehicles can be exempt from profits tax; paired with the Top Talent and High Talent schemes, it achieves synchronized offshore-ization of \"identity + assets.\"\n\nMore crucially, Hong Kong's common-law system and mature trust-law framework have been validated by centuries of international capital. Setting up a family office or using institutional-grade financial instruments here grants you the same spec of legal protection as the Li Ka-shing family.\n\n💡 **4. Without $100 million, you can still borrow the family-office logic**\n\nMany hear \"family office\" and think it's a game for those worth tens of millions of dollars and up. Another cognitive misconception.\n\nThe single-family office (SFO) threshold is indeed extremely high, but modern finance has evolved \"family-office-grade tools\" like the multi-family office (MFO).\n\nThe \"large USD policy + offshore trust deed\" combination I build for clients in Hong Kong every day is essentially a \"micro family office\":\n\n- It has the trust's functions of targeted, quantified, cross-generational inheritance;\n- It has the policy's asset-isolation and high-leverage financing functions;\n- It simultaneously enjoys Hong Kong's common-law highest-tier private-property protection.\n\nNo need to hire your own team of lawyers and accountants — just plug into Hong Kong's mature offshore ecosystem, and you instantly wear the exact same asset bulletproof vest as the top tycoons.\n\nTwenty years in finance, I've seen enough of the sudden rise and fall of the newly rich. Those who pinned their faith on specific product returns eventually became sacrifices to the era's cycle; those who learned to build asset structures with \"cabinet thinking\" truly earned the ticket to the future. Guarding wealth isn't betting on the next get-rich track — it's building, where the rules are hardest and safest, an institutional castle for the \"heirloom\" that stands firm through any storm.\n\n<center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>\n\n*Next, we tackle a reality no one can avoid: the CRS and the era of tax transparency. Under the sunlight, what is the new logic of Hong Kong asset allocation?*\n\n---\n\n**Free policy check**: Reply \"体检\" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide."
+          "p": "![The Underlying Logic of Family Offices](/articles/cat-trust.webp)\n\n> Top families never buy wealth-management products. What they build is a wealth cabinet spanning generations.\n\nA client once poured out his frustration to me: he went to the most elite private bank on the mainland, bought a pile of supposedly exclusive products with a ten-million threshold, and in the end his assets still shrank sharply with the cycle.\n\nTwenty years in finance, and I'll say an uncomfortable industry truth: the vast majority of institutions essentially earn commissions by \"selling pills.\" They're eyeing this quarter's sales target, not some family's survival over the next thirty years.\n\nFamilies like Rockefeller, Li Ka-shing, and Rothschild saw through this long ago. They don't stake their fate on any single wealth manager; they build a completely independent wealth hub of their own — the family office (Family Office, or \"FO\").\n\n🔑 **1. The family office: the \"private cabinet\" of top-tier wealth**\n\nThink of family wealth as a nation. Ordinary people, when a problem arises, go hire temporary labor; setting up a family office is like forming your own \"ministry of finance,\" \"legal department,\" and \"strategic planning academy.\"\n\nIt doesn't just manage financial assets — it coordinates tax planning, legal isolation, identity planning, even next-generation successor education.\n\nMaster Nao, discussing \"The Sovereign Individual\" and \"Antifragile,\" mentioned: in turbulent times, the only way for an individual to resist systemic extraction is to make oneself \"institutionalized.\" The family office is the ultimate form of \"individual institutionalization\" — pulling scattered global real estate, equity, cash, and insurance into one unified structure under the highest legal protection.\n\n🌏 **2. The three logics of a top family's \"heirloom\"**\n\nA family office doesn't chase the highest returns; it trusts only cold \"risk aversion\" and \"cross-cycle inheritance.\"\n\n- Logic one: chief-architect mindset (double isolation). Ordinary people buy assets in their own name; the moment a domestic business hits a debt dispute, assets are frozen and liquidated instantly. A family office's first step is \"separating ownership from beneficial interest\": set up an offshore trust and holding company, ownership goes to the trust structure, beneficiaries are family members. Legally \"owning nothing\" yet \"controlling everything.\" This is the ultimate firewall against single-jurisdiction risk.\n- Logic two: global heterogeneous-asset buyer (breaking resonance). Someone with a mainland company earning tens of millions a year in profit, who also buys a pile of domestic stocks and property — that's not allocation, that's \"one-way long.\" A family office uses offshore centers like Hong Kong to cut wealth into the global capital market: US Treasuries, global core real estate, gold, cross-border large policies. When one local \"mass extinction\" hits, the other pillars still spit out cash flow.\n- Logic three: cross-generational cost hedging (eliminating friction). What the rich hate most isn't loss, it's friction cost. High estate taxes, capital-gains taxes, compliance costs — these are the biggest assassins of inheritance. A family office uses the tax rules of different countries and regions daily (legal, compliant regulatory arbitrage), through policy financing and offshore-company nesting, compressing inheritance loss to nearly zero.\n\n⚖️ **3. Hong Kong: the \"institutional stronghold\" of global family offices**\n\nSingapore and Hong Kong have each pulled out all the stops in recent years to attract family offices. But in my view, for mainland high-net-worth preservers, Hong Kong remains the most perfect, most practical golden window.\n\nThe Hong Kong SAR government rolled out hardcore tax-exemption rules — qualifying family investment holding vehicles can be exempt from profits tax; paired with the Top Talent and High Talent schemes, it achieves synchronized offshore-ization of \"identity + assets.\"\n\nMore crucially, Hong Kong's common-law system and mature trust-law framework have been validated by centuries of international capital. Setting up a family office or using institutional-grade financial instruments here grants you the same spec of legal protection as the Li Ka-shing family.\n\n💡 **4. Without $100 million, you can still borrow the family-office logic**\n\nMany hear \"family office\" and think it's a game for those worth tens of millions of dollars and up. Another cognitive misconception.\n\nThe single-family office (SFO) threshold is indeed extremely high, but modern finance has evolved \"family-office-grade tools\" like the multi-family office (MFO).\n\nThe \"large USD policy + offshore trust deed\" combination I build for clients in Hong Kong every day is essentially a \"micro family office\":\n\n- It has the trust's functions of targeted, quantified, cross-generational inheritance;\n- It has the policy's asset-isolation and high-leverage financing functions;\n- It simultaneously enjoys Hong Kong's common-law highest-tier private-property protection.\n\nNo need to hire your own team of lawyers and accountants — just plug into Hong Kong's mature offshore ecosystem, and you instantly wear the exact same asset bulletproof vest as the top tycoons.\n\nTwenty years in finance, I've seen enough of the sudden rise and fall of the newly rich. Those who pinned their faith on specific product returns eventually became sacrifices to the era's cycle; those who learned to build asset structures with \"cabinet thinking\" truly earned the ticket to the future. Guarding wealth isn't betting on the next get-rich track — it's building, where the rules are hardest and safest, an institutional castle for the \"heirloom\" that stands firm through any storm.\n\n<center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>\n\n*Next, we tackle a reality no one can avoid: the CRS and the era of tax transparency. Under the sunlight, what is the new logic of Hong Kong asset allocation?*\n\n---\n\n**Free policy check**: Reply \"体检\" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide."
         }
       ]
     },
@@ -1199,7 +1199,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> The smarter the rich, the more they build an asset network that depends on no one and no single system. It sounds cold, but it's something this twenty-year finance veteran has repeatedly verified.\n\nTwenty years in finance, I've received countless clients worth over a hundred million.\n\nThere's an interesting pattern: the more self-made the top tycoon, the lower their trust threshold toward others.\n\nThis \"low trust\" isn't paranoid personality. It's a survival-defense mechanism evolved in complex social games.\n\n<center>✦ ✦ ✦</center>\n\n🔑 **1. The smart don't stake their fortune on others' \"conscience\"**\n\nMaster Nao, in videos like \"Smarter but Poorer?\", discussed one thing. Ordinary people often die from blind trust in institutions, platforms, even some wealth manager. The truly smart never entrust asset safety to anyone's conscience or promise.\n\nWhat we want to discuss today is this \"low-trust defense\" — how to build a wealth system that runs automatically even under the most extreme environment.\n\nIn one sentence: depend not on anyone's promise, but on bedrock physical logic and legal rigidity.\n\nThere's a simple split. If a product says expected return 10%, it's consuming the holder's trust. If a system says no matter what happens, this money legally belongs only to him — that's providing bedrock defense.\n\nThe awakening of high-net-worth crowds often begins with disillusionment toward \"rule by man,\" turning toward reliance on \"rule of law contracts.\"\n\n<center>✦ ✦ ✦</center>"
+          "p": "![What Is a Low-Trust Defense Strategy?](/sections/allocation.webp)\n\n> The smarter the rich, the more they build an asset network that depends on no one and no single system. It sounds cold, but it's something this twenty-year finance veteran has repeatedly verified.\n\nTwenty years in finance, I've received countless clients worth over a hundred million.\n\nThere's an interesting pattern: the more self-made the top tycoon, the lower their trust threshold toward others.\n\nThis \"low trust\" isn't paranoid personality. It's a survival-defense mechanism evolved in complex social games.\n\n<center>✦ ✦ ✦</center>\n\n🔑 **1. The smart don't stake their fortune on others' \"conscience\"**\n\nMaster Nao, in videos like \"Smarter but Poorer?\", discussed one thing. Ordinary people often die from blind trust in institutions, platforms, even some wealth manager. The truly smart never entrust asset safety to anyone's conscience or promise.\n\nWhat we want to discuss today is this \"low-trust defense\" — how to build a wealth system that runs automatically even under the most extreme environment.\n\nIn one sentence: depend not on anyone's promise, but on bedrock physical logic and legal rigidity.\n\nThere's a simple split. If a product says expected return 10%, it's consuming the holder's trust. If a system says no matter what happens, this money legally belongs only to him — that's providing bedrock defense.\n\nThe awakening of high-net-worth crowds often begins with disillusionment toward \"rule by man,\" turning toward reliance on \"rule of law contracts.\"\n\n<center>✦ ✦ ✦</center>"
         },
         {
           "h": "2. Anxiety is the body sounding an alarm",
@@ -1222,7 +1222,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Ordinary people pursue owning more; top tycoons pursue unbundling everything — two completely different wealth cognitions.\n\nTwenty years scraping in finance, I found something interesting: ordinary people seek \"owning,\" top tycoons seek \"decoupling.\"\n\nAn ordinary person's wealth is typically highly \"coupled\": where they live, there their money is deposited, there their business is, all legal and currency risks locked onto the same latitude.\n\nBut those who truly passed wealth across cycles share a trait: extremely strong \"offshore thinking.\" They understand that in this turbulent era, body and wealth, identity and assets, must achieve physical and logical double \"decoupling.\""
+          "p": "![Offshore Thinking Primer](/sections/allocation.webp)\n\n> Ordinary people pursue owning more; top tycoons pursue unbundling everything — two completely different wealth cognitions.\n\nTwenty years scraping in finance, I found something interesting: ordinary people seek \"owning,\" top tycoons seek \"decoupling.\"\n\nAn ordinary person's wealth is typically highly \"coupled\": where they live, there their money is deposited, there their business is, all legal and currency risks locked onto the same latitude.\n\nBut those who truly passed wealth across cycles share a trait: extremely strong \"offshore thinking.\" They understand that in this turbulent era, body and wealth, identity and assets, must achieve physical and logical double \"decoupling.\""
         },
         {
           "h": "1. 🔑 Mistaking \"moving money away\" for offshore is the biggest misunderstanding",
@@ -1299,7 +1299,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![What Can China Learn From Japan's Lost 30 Years?](/sections/viewpoint.webp)"
         },
         {
           "h": "1. A mirror worth looking into seriously",
@@ -1334,7 +1334,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Writing these thirty pieces, I'm not trying to scare anyone, nor to sell anxiety. I only want to tell the lessons understood only after the fact, ahead of time, to those who still have time to hear them.\n\nI'm Master Nao. With thirty pieces of text dissected, we've seen through the cold yet clear truths of wealth together.\n\nIn this finale, I want to gather the preceding content into four principles you can remember after leaving.\n\n🔑 **1. Four truths carved into cognition**"
+          "p": "![The Next Decade: How We Guard Wealth](/articles/cat-world.webp)\n\n> Writing these thirty pieces, I'm not trying to scare anyone, nor to sell anxiety. I only want to tell the lessons understood only after the fact, ahead of time, to those who still have time to hear them.\n\nI'm Master Nao. With thirty pieces of text dissected, we've seen through the cold yet clear truths of wealth together.\n\nIn this finale, I want to gather the preceding content into four principles you can remember after leaving.\n\n🔑 **1. Four truths carved into cognition**"
         },
         {
           "h": "The bedrock of finance is force and rules, not book numbers.",
@@ -1369,7 +1369,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Howard Marks, founder of Oaktree, wrote a much-quoted line in \"The Cycle\": \"We may not know exactly where the future is headed, but we must know where we stand today.\" This line exposes the most common mistake: using up-cycle strategy to ram against down-cycle reality.\n\nTwenty years in finance, my deepening realization is: a sense of position is worth more than prediction.\n\n🔑 **1. Why \"sense of position\" beats \"prediction\"**\n\nNo one can precisely predict next year's rates, house prices, or exchange rates. But we can judge: roughly the first or second half of the cycle, expansion or clearing.\n\nA life analogy:\n\n- If the whole street is queuing to buy homes and sales offices need connections, that's likely the overheated-price stage. What to think then isn't \"buy or miss out,\" but \"is the risk premium still enough.\"\n- If those around talk \"cash is king\" and assets are unwanted, that's often near the cycle bottom. What to think then isn't \"will it get worse,\" but \"which assets are mispriced.\"\n\nSense of position decides action.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. Three dimensions of the current macro cycle**\n\nBreak the cycle into three interlinked things:\n\n- **Debt cycle:** past — leveraged expansion, asset prices soaring; present — debt deleveraging, bankruptcy clearing.\n- **Rate cycle:** past — high local-currency rates, high real-economy capital returns; present — local currency entering a long-rate-cut channel, low rates normalizing.\n- **Globalization cycle:** past — supply-chain globalization, low trade friction; present — geopolitical restructuring, tariffs and capital transparency intensifying.\n\nThese three happening together means we're at a node of **structural switch**, not an ordinary fluctuation.\n\n**Debt cycle: from levering-up to deleveraging.** In the high-growth era, businesses and families got used to amplifying returns with borrowed money. But when overall leverage tops out, repayment pressure forces \"balance-sheet shrinking\" — selling assets, cutting debt, contracting investment. The most typical feature of this stage: asset prices are no longer priced by \"future imagination\" but by \"who will catch the falling knife.\"\n\n**Rate cycle: from high to long-term decline.** Once local currency enters a rate-cut channel, deposit and fixed-income returns fall, forcing capital to seek other homes; but low rates often come with weakened economic expectations. Together, market swings get more frequent.\n\n**Globalization cycle: from open to restructuring.** Tariffs, supply-chain reshoring, cross-border capital information exchange (like CRS) — all raise the cost of \"cross-border arbitrage.\" The loose environment where \"you could put money in any corner\" is tightening.\n\n<center>✦ ✦ ✦</center>\n\n⚖️ **3. An action guide for our current position**\n\nWe're at the key node transitioning from \"asset expansion\" to \"asset defense and stock reconstruction.\"\n\nAt this position, the core operating logic is:\n\n- **Lower leverage:** don't use borrowed money to bet on uncertainty.\n- **Shrink risk exposure:** reduce the share of high-volatility, low-liquidity assets.\n- **Recall high-risk investments:** don't invest in what you don't know; don't invest in what you don't understand.\n- **Settle into constant assets:** move a good portion of funds into offshore \"constant assets\" with the hardest rule-of-law protection and most stable cash flow. They may not rise the fastest, but they keep a family from being eliminated in a headwind.\n\n<center>✦ ✦ ✦</center>\n\n🏛️ **4. Four actionable conclusions**\n\n- **Don't apply high-growth-era experience to today:** the past twenty years' effective \"buy property to get rich\" doesn't mean the next twenty will work the same.\n- **First think clearly which side of the cycle we stand on:** use leverage in expansion, keep cash in clearing.\n- **Treat survival as the first goal:** in a down cycle, staying alive matters ten times more than fast money.\n- **Use structure against the unknown:** we can't control the cycle, but we can control whether our assets have a \"breakwater.\"\n\nThe cycle shows no mercy, but structure can block some wind for us.\n\n<center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>\n\n*Next, let's talk about what every family must eventually face: the traps of wealth succession. Why is a Hong Kong trust a widely validated solution?*\n\n---\n\n**Free policy check**: Reply \"体检\" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide."
+          "p": "![The Iron Rule of Cyclical Investing](/sections/viewpoint.webp)\n\n> Howard Marks, founder of Oaktree, wrote a much-quoted line in \"The Cycle\": \"We may not know exactly where the future is headed, but we must know where we stand today.\" This line exposes the most common mistake: using up-cycle strategy to ram against down-cycle reality.\n\nTwenty years in finance, my deepening realization is: a sense of position is worth more than prediction.\n\n🔑 **1. Why \"sense of position\" beats \"prediction\"**\n\nNo one can precisely predict next year's rates, house prices, or exchange rates. But we can judge: roughly the first or second half of the cycle, expansion or clearing.\n\nA life analogy:\n\n- If the whole street is queuing to buy homes and sales offices need connections, that's likely the overheated-price stage. What to think then isn't \"buy or miss out,\" but \"is the risk premium still enough.\"\n- If those around talk \"cash is king\" and assets are unwanted, that's often near the cycle bottom. What to think then isn't \"will it get worse,\" but \"which assets are mispriced.\"\n\nSense of position decides action.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. Three dimensions of the current macro cycle**\n\nBreak the cycle into three interlinked things:\n\n- **Debt cycle:** past — leveraged expansion, asset prices soaring; present — debt deleveraging, bankruptcy clearing.\n- **Rate cycle:** past — high local-currency rates, high real-economy capital returns; present — local currency entering a long-rate-cut channel, low rates normalizing.\n- **Globalization cycle:** past — supply-chain globalization, low trade friction; present — geopolitical restructuring, tariffs and capital transparency intensifying.\n\nThese three happening together means we're at a node of **structural switch**, not an ordinary fluctuation.\n\n**Debt cycle: from levering-up to deleveraging.** In the high-growth era, businesses and families got used to amplifying returns with borrowed money. But when overall leverage tops out, repayment pressure forces \"balance-sheet shrinking\" — selling assets, cutting debt, contracting investment. The most typical feature of this stage: asset prices are no longer priced by \"future imagination\" but by \"who will catch the falling knife.\"\n\n**Rate cycle: from high to long-term decline.** Once local currency enters a rate-cut channel, deposit and fixed-income returns fall, forcing capital to seek other homes; but low rates often come with weakened economic expectations. Together, market swings get more frequent.\n\n**Globalization cycle: from open to restructuring.** Tariffs, supply-chain reshoring, cross-border capital information exchange (like CRS) — all raise the cost of \"cross-border arbitrage.\" The loose environment where \"you could put money in any corner\" is tightening.\n\n<center>✦ ✦ ✦</center>\n\n⚖️ **3. An action guide for our current position**\n\nWe're at the key node transitioning from \"asset expansion\" to \"asset defense and stock reconstruction.\"\n\nAt this position, the core operating logic is:\n\n- **Lower leverage:** don't use borrowed money to bet on uncertainty.\n- **Shrink risk exposure:** reduce the share of high-volatility, low-liquidity assets.\n- **Recall high-risk investments:** don't invest in what you don't know; don't invest in what you don't understand.\n- **Settle into constant assets:** move a good portion of funds into offshore \"constant assets\" with the hardest rule-of-law protection and most stable cash flow. They may not rise the fastest, but they keep a family from being eliminated in a headwind.\n\n<center>✦ ✦ ✦</center>\n\n🏛️ **4. Four actionable conclusions**\n\n- **Don't apply high-growth-era experience to today:** the past twenty years' effective \"buy property to get rich\" doesn't mean the next twenty will work the same.\n- **First think clearly which side of the cycle we stand on:** use leverage in expansion, keep cash in clearing.\n- **Treat survival as the first goal:** in a down cycle, staying alive matters ten times more than fast money.\n- **Use structure against the unknown:** we can't control the cycle, but we can control whether our assets have a \"breakwater.\"\n\nThe cycle shows no mercy, but structure can block some wind for us.\n\n<center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>\n\n*Next, let's talk about what every family must eventually face: the traps of wealth succession. Why is a Hong Kong trust a widely validated solution?*\n\n---\n\n**Free policy check**: Reply \"体检\" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide."
         }
       ]
     },
@@ -1384,7 +1384,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Someone held public funds, famous private funds, and bank wealth products for years — then pulled out the year-end statement and found something absurd: the fund company sends good-news reports every year, yet their own principal shrank. This divergence isn't accidental; it's the inevitability of the industry's underlying structure.\n\nI often tell friends: the fund business has a contradiction you can't get around.\n\n🔑 **1. The root conflict of interest**\n\nInvestors hope for asset appreciation. But a fund company's revenue mainly comes from \"scale,\" not \"performance.\"\n\nAs long as assets under management (the jargon is AUM) are large enough, even if the fund's net value is cut in half, the company still collects a fixed management fee of about 1.2%–1.5% a year.\n\nThis means: the more it falls, the more reluctant holders are to cut losses, the more scale stays put, and the more securely the fund company collects its money. **For many people, their interests were never the same as the company's, from day one.**\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. Three underlying logics of the harvest**"
+          "p": "![Why Don't Wealth Products Make Money?](/pillars/viewpoint-1.webp)\n\n> Someone held public funds, famous private funds, and bank wealth products for years — then pulled out the year-end statement and found something absurd: the fund company sends good-news reports every year, yet their own principal shrank. This divergence isn't accidental; it's the inevitability of the industry's underlying structure.\n\nI often tell friends: the fund business has a contradiction you can't get around.\n\n🔑 **1. The root conflict of interest**\n\nInvestors hope for asset appreciation. But a fund company's revenue mainly comes from \"scale,\" not \"performance.\"\n\nAs long as assets under management (the jargon is AUM) are large enough, even if the fund's net value is cut in half, the company still collects a fixed management fee of about 1.2%–1.5% a year.\n\nThis means: the more it falls, the more reluctant holders are to cut losses, the more scale stays put, and the more securely the fund company collects its money. **For many people, their interests were never the same as the company's, from day one.**\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. Three underlying logics of the harvest**"
         },
         {
           "h": "Scale orientation (the AUM model).",
@@ -1415,7 +1415,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> The cruelest aesthetics in financial markets is to lift a person onto a pedestal, then pull the pedestal away before their eyes. Twenty years in finance, the more I see, the clearer one thing: those who bet on a single instrument often lose not to the market, but to their own stubborn refusal to admit error.\n\nThe 2017 \"Bitcoin fork war\" is one I often use as a specimen.\n\nBack then Wu Jihan, with the miner camp (the BCH faction), went at it with the Core dev team (the BTC faction). The fuse was tiny: whether to increase the block size. Yet both sides deployed hundreds of millions in computing power, capital, and public opinion, launching computing-power attacks on each other, mutually draining each other's network blood.\n\n🔑 **1. Why do people easily obsess over a single instrument?**\n\nMany, after making big money in one track — real estate, China-concept stocks, a certain stock, a certain coin — easily mistake \"phase-dividend\" for \"I've seen through the truth.\"\n\nSo they stake 90%+ of their net worth on one instrument long-term.\n\nThis isn't isolated. In behavioral finance it has three names:\n\n- **Overconfidence**: a few correct calls, and a person takes luck for skill;\n- **Sunk-cost fallacy**: the deeper the hole, the harder to admit the direction was wrong;\n- **Narrative dependence**: people need a \"story\" to soothe anxiety, and a single instrument often carries its own moving narrative — \"world-changing tech,\" \"core assets always rise.\"\n\nWhen the story overrides the data, judgment starts to distort.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. Three fatal risks of a single instrument**"
+          "p": "![The Single-Instrument Death Trap](/sections/viewpoint.webp)\n\n> The cruelest aesthetics in financial markets is to lift a person onto a pedestal, then pull the pedestal away before their eyes. Twenty years in finance, the more I see, the clearer one thing: those who bet on a single instrument often lose not to the market, but to their own stubborn refusal to admit error.\n\nThe 2017 \"Bitcoin fork war\" is one I often use as a specimen.\n\nBack then Wu Jihan, with the miner camp (the BCH faction), went at it with the Core dev team (the BTC faction). The fuse was tiny: whether to increase the block size. Yet both sides deployed hundreds of millions in computing power, capital, and public opinion, launching computing-power attacks on each other, mutually draining each other's network blood.\n\n🔑 **1. Why do people easily obsess over a single instrument?**\n\nMany, after making big money in one track — real estate, China-concept stocks, a certain stock, a certain coin — easily mistake \"phase-dividend\" for \"I've seen through the truth.\"\n\nSo they stake 90%+ of their net worth on one instrument long-term.\n\nThis isn't isolated. In behavioral finance it has three names:\n\n- **Overconfidence**: a few correct calls, and a person takes luck for skill;\n- **Sunk-cost fallacy**: the deeper the hole, the harder to admit the direction was wrong;\n- **Narrative dependence**: people need a \"story\" to soothe anxiety, and a single instrument often carries its own moving narrative — \"world-changing tech,\" \"core assets always rise.\"\n\nWhen the story overrides the data, judgment starts to distort.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. Three fatal risks of a single instrument**"
         },
         {
           "h": "The black swan can't be predicted.",
@@ -1442,7 +1442,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Gilts are, in many minds, the very symbol of \"safe.\" Yet in 2022, Britain taught the whole world a lesson.\n\nA friend who works in fixed income once told me: as long as the state doesn't fall, the debt doesn't die.\n\nThat holds in most years. But in September 2022, that former \"empire on which the sun never set\" — the birthplace of global financial rules — gave high-net-worth investors a brutal fall. UK gilts (government bonds) suffered an unprecedented sell-off, at one point pushing the pension system to the edge of collapse.\n\n🔑 **1. Even the safest debt can collapse in an instant**\n\nThe trigger was the government's \"mini-budget\" at the time.\n\nThe logical hole was plain: they wanted to spend big while sharply cutting revenue, with the gap filled entirely by issuing debt. The market took one look, saw debt growing far faster than the ability to repay, and voted with its feet."
+          "p": "![Asset Safety Through UK Gilts](/articles/cat-world.webp)\n\n> Gilts are, in many minds, the very symbol of \"safe.\" Yet in 2022, Britain taught the whole world a lesson.\n\nA friend who works in fixed income once told me: as long as the state doesn't fall, the debt doesn't die.\n\nThat holds in most years. But in September 2022, that former \"empire on which the sun never set\" — the birthplace of global financial rules — gave high-net-worth investors a brutal fall. UK gilts (government bonds) suffered an unprecedented sell-off, at one point pushing the pension system to the edge of collapse.\n\n🔑 **1. Even the safest debt can collapse in an instant**\n\nThe trigger was the government's \"mini-budget\" at the time.\n\nThe logical hole was plain: they wanted to spend big while sharply cutting revenue, with the gap filled entirely by issuing debt. The market took one look, saw debt growing far faster than the ability to repay, and voted with its feet."
         },
         {
           "h": "A run on credit often isn't about the state going bankrupt — it's about losing confidence in \"how interest rates are priced.\"",
@@ -1465,7 +1465,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Where Do Deposit Rates Finally Bottom Out?](/articles/cat-currencies.webp)"
         },
         {
           "h": "1. Risk-free yield is disappearing",
@@ -1500,7 +1500,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> As global sovereign debt rushes toward a historic peak, is there even one item in that asset list that is true hard currency?\n\nTwenty years in finance, I must do a deep review of first-hand foreign-media intelligence every day.\n\nRecently I saw a signal that made global think tanks' backs go cold: the scale of global sovereign debt has reached a critical point never before seen in human history.\n\nMaster Nao, in videos like \"The Endgame of Fiat Money,\" repeated a cold line: all fiat money, ultimately, is fated to return to zero. The only difference is whether it collapses like free fall or dissolves like a melting glacier.\n\n<center>✦ ✦ ✦</center>\n\n🔥 **1. The illusion of fiat money: a game with no finish line**\n\nToday's paper money is no longer wealth itself. It is a power to tax.\n\nThe state, by printing money, levies an invisible inflation tax on everyone clutching cash. When debt grows too high to repay, the only way is to print more to dilute it.\n\nThis is why money earned through desperate work loses purchasing power at 5%–10% a year. In financial logic, holding only a single fiat currency is playing a game with negative expected value.\n\n<center>✦ ✦ ✦</center>"
+          "p": "![The Endgame of Fiat Money](/sections/viewpoint.webp)\n\n> As global sovereign debt rushes toward a historic peak, is there even one item in that asset list that is true hard currency?\n\nTwenty years in finance, I must do a deep review of first-hand foreign-media intelligence every day.\n\nRecently I saw a signal that made global think tanks' backs go cold: the scale of global sovereign debt has reached a critical point never before seen in human history.\n\nMaster Nao, in videos like \"The Endgame of Fiat Money,\" repeated a cold line: all fiat money, ultimately, is fated to return to zero. The only difference is whether it collapses like free fall or dissolves like a melting glacier.\n\n<center>✦ ✦ ✦</center>\n\n🔥 **1. The illusion of fiat money: a game with no finish line**\n\nToday's paper money is no longer wealth itself. It is a power to tax.\n\nThe state, by printing money, levies an invisible inflation tax on everyone clutching cash. When debt grows too high to repay, the only way is to print more to dilute it.\n\nThis is why money earned through desperate work loses purchasing power at 5%–10% a year. In financial logic, holding only a single fiat currency is playing a game with negative expected value.\n\n<center>✦ ✦ ✦</center>"
         },
         {
           "h": "2. Gold: the honest money across millennia",
@@ -1527,7 +1527,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Break and Rebirth: Hong Kong's Extreme](/sections/viewpoint.webp)"
         },
         {
           "h": "1. Old money exits, new money steps on stage",
@@ -1558,7 +1558,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> The Hong Kong dollar isn't an IOU, but a delivery receipt for USD assets. That receipt has never failed in forty years.\n\nSomeone asked me what the ultimate stabilizer for mainland wealth really is.\n\nMy answer is always the same: understand Hong Kong's linked exchange-rate system.\n\nTwenty years as a finance veteran, and I've found most people's understanding of Hong Kong assets still stuck on yields and policy dividends. That's far too surface. The true value of Hong Kong assets isn't in how much they earn you, but in the cold, hard monetary-credit architecture behind them that's been running for over forty years.\n\n<center>✦ ✦ ✦</center>\n\n🏛️ **1. The anchor: in your hand, an IOU or a receipt?**\n\nFirst, a foundational concept: all fiat currencies are essentially an IOU.\n\nThe RMB is backed by the state's credit, its tax-collection capacity, and economic growth. It's a managed floating system; its price can be adjusted per macro needs.\n\nThe USD is backed by global hegemony, military power, and oil-settlement rights. It's the universally acknowledged anchor of global wealth.\n\nSo what is the HKD?\n\nSince 1983, Hong Kong has run a linked exchange-rate system, essentially turning the HKD into a USD token. The note-issuing banks — Bank of China, HSBC, Standard Chartered — for every 7.8 HKD they issue, must deposit one USD with the Hong Kong Monetary Authority as collateral, in exchange for a Certificate of Indebtedness.\n\nThis means: behind every circulating HKD, there's 100% physical USD sitting in the vault as backing.\n\nHolding HKD assets — Hong Kong policies, deposits, funds — what you hold is no longer that flexibly-adjustable IOU, but a delivery receipt for USD assets. This peg lifts the asset, at the foundational level, from a soft currency into hard currency.\n\n<center>✦ ✦ ✦</center>"
+          "p": "![The Mystery of the Linked Exchange Rate](/articles/cat-currencies.webp)\n\n> The Hong Kong dollar isn't an IOU, but a delivery receipt for USD assets. That receipt has never failed in forty years.\n\nSomeone asked me what the ultimate stabilizer for mainland wealth really is.\n\nMy answer is always the same: understand Hong Kong's linked exchange-rate system.\n\nTwenty years as a finance veteran, and I've found most people's understanding of Hong Kong assets still stuck on yields and policy dividends. That's far too surface. The true value of Hong Kong assets isn't in how much they earn you, but in the cold, hard monetary-credit architecture behind them that's been running for over forty years.\n\n<center>✦ ✦ ✦</center>\n\n🏛️ **1. The anchor: in your hand, an IOU or a receipt?**\n\nFirst, a foundational concept: all fiat currencies are essentially an IOU.\n\nThe RMB is backed by the state's credit, its tax-collection capacity, and economic growth. It's a managed floating system; its price can be adjusted per macro needs.\n\nThe USD is backed by global hegemony, military power, and oil-settlement rights. It's the universally acknowledged anchor of global wealth.\n\nSo what is the HKD?\n\nSince 1983, Hong Kong has run a linked exchange-rate system, essentially turning the HKD into a USD token. The note-issuing banks — Bank of China, HSBC, Standard Chartered — for every 7.8 HKD they issue, must deposit one USD with the Hong Kong Monetary Authority as collateral, in exchange for a Certificate of Indebtedness.\n\nThis means: behind every circulating HKD, there's 100% physical USD sitting in the vault as backing.\n\nHolding HKD assets — Hong Kong policies, deposits, funds — what you hold is no longer that flexibly-adjustable IOU, but a delivery receipt for USD assets. This peg lifts the asset, at the foundational level, from a soft currency into hard currency.\n\n<center>✦ ✦ ✦</center>"
         },
         {
           "h": "2. Automatic adjustment: winning without fighting",
@@ -1581,7 +1581,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Some feel, as long as the RMB sits there undiminished, it's safe. But in the exchange-rate game, the number didn't move, yet purchasing power may have quietly shrunk by half.\n\nTwenty years in finance, I've seen too many clients whose understanding of \"wealth\" still stops at nominal value.\n\nThey open the banking app daily, see that string of numbers unchanged, even a few cents more in interest, and feel secure.\n\nPrecisely this security hides the biggest risk. The exchange rate is wealth's invisible butcher knife.\n\n<center>✦ ✦ ✦</center>\n\n⚖️ **1. The Mundell Triangle: the inescapable impossible trinity**\n\nIn international finance there's a famous impossible trinity: a country cannot simultaneously hold capital free flow, monetary-policy independence, and exchange-rate stability.\n\nChina chose some combination of the first two. The price: to preserve monetary sovereignty and some exchange-rate management, it must strictly physically isolate capital flows.\n\nThis wall — who does it most favor? State debt, and large enterprises.\n\nWho does it most disfavor? Every individual holder whose money is locked in the closed pool.\n\nWhen global dollars enter a rate-hike cycle and the spread widens, because of the wall, capital can't get out to chase high yields. It can only watch the pool's water silently drained by exchange depreciation and inflation. This is the most blunt face of the \"banality of evil\" at the exchange-rate level.\n\n<center>✦ ✦ ✦</center>"
+          "p": "![Are Your](/pillars/viewpoint-2.webp)\n\n> Some feel, as long as the RMB sits there undiminished, it's safe. But in the exchange-rate game, the number didn't move, yet purchasing power may have quietly shrunk by half.\n\nTwenty years in finance, I've seen too many clients whose understanding of \"wealth\" still stops at nominal value.\n\nThey open the banking app daily, see that string of numbers unchanged, even a few cents more in interest, and feel secure.\n\nPrecisely this security hides the biggest risk. The exchange rate is wealth's invisible butcher knife.\n\n<center>✦ ✦ ✦</center>\n\n⚖️ **1. The Mundell Triangle: the inescapable impossible trinity**\n\nIn international finance there's a famous impossible trinity: a country cannot simultaneously hold capital free flow, monetary-policy independence, and exchange-rate stability.\n\nChina chose some combination of the first two. The price: to preserve monetary sovereignty and some exchange-rate management, it must strictly physically isolate capital flows.\n\nThis wall — who does it most favor? State debt, and large enterprises.\n\nWho does it most disfavor? Every individual holder whose money is locked in the closed pool.\n\nWhen global dollars enter a rate-hike cycle and the spread widens, because of the wall, capital can't get out to chase high yields. It can only watch the pool's water silently drained by exchange depreciation and inflation. This is the most blunt face of the \"banality of evil\" at the exchange-rate level.\n\n<center>✦ ✦ ✦</center>"
         },
         {
           "h": "2. The essence of exchange rate: a contest of who's-less-bad",
@@ -1604,7 +1604,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Wind extinguishes a candle, yet feeds a fire. Taleb's line lands especially sharp when applied to wealth.\n\nHong Kong is precisely many Chinese families' first stop toward antifragility.\n\nTaleb wrote in \"Antifragile\": wind puts out the candle, yet makes the fire burn stronger.\n\nMost people's asset structures are like that faint candle. Seemingly stable, yet extremely dependent on a gentle environment. Once the wind shifts — exchange-rate swings, policy adjustments, geopolitical shocks — that candle can go out anytime.\n\nThe real wealth-preserver must learn to turn assets into fire.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **1. The barbell strategy: hold the floor, then go hunting**\n\nThe barbell strategy is the core tool of \"antifragility.\"\n\nOne end extremely conservative, holding nine-tenths of the floor; the other end extremely aggressive, betting one-tenth on high-odds opportunities. The middle, those asymmetric risk-reward medium products, are simply abandoned.\n\nYet on the mainland, many stake 100% of their wealth entirely on real estate or single-currency assets. If Taleb saw it, he'd probably say: this isn't wealth management, it's running naked.\n\nHong Kong's value lies precisely in providing that \"extremely conservative\" pivot of the barbell. Taking out a Hong Kong USD policy, opening an offshore account — not to bet on returns. Through heterogeneity of the legal environment and currency diversification, you build a \"can't-die\" floor for the family.\n\nAs long as this floor stands, no matter how the domestic business fluctuates, the family always keeps the seed to relight the fire.\n\n<center>✦ ✦ ✦</center>"
+          "p": "![Why Is Hong Kong the First Stop?](/articles/cat-world.webp)\n\n> Wind extinguishes a candle, yet feeds a fire. Taleb's line lands especially sharp when applied to wealth.\n\nHong Kong is precisely many Chinese families' first stop toward antifragility.\n\nTaleb wrote in \"Antifragile\": wind puts out the candle, yet makes the fire burn stronger.\n\nMost people's asset structures are like that faint candle. Seemingly stable, yet extremely dependent on a gentle environment. Once the wind shifts — exchange-rate swings, policy adjustments, geopolitical shocks — that candle can go out anytime.\n\nThe real wealth-preserver must learn to turn assets into fire.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **1. The barbell strategy: hold the floor, then go hunting**\n\nThe barbell strategy is the core tool of \"antifragility.\"\n\nOne end extremely conservative, holding nine-tenths of the floor; the other end extremely aggressive, betting one-tenth on high-odds opportunities. The middle, those asymmetric risk-reward medium products, are simply abandoned.\n\nYet on the mainland, many stake 100% of their wealth entirely on real estate or single-currency assets. If Taleb saw it, he'd probably say: this isn't wealth management, it's running naked.\n\nHong Kong's value lies precisely in providing that \"extremely conservative\" pivot of the barbell. Taking out a Hong Kong USD policy, opening an offshore account — not to bet on returns. Through heterogeneity of the legal environment and currency diversification, you build a \"can't-die\" floor for the family.\n\nAs long as this floor stands, no matter how the domestic business fluctuates, the family always keeps the seed to relight the fire.\n\n<center>✦ ✦ ✦</center>"
         },
         {
           "h": "2. Negative confirmation: after excluding, only Hong Kong remains",
@@ -1627,7 +1627,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Geography no longer decides the direction of destiny, yet is quietly deciding the boundary of wealth safety.\n\nTwenty years doing macro, I often have a thought: civilization itself has bull-bear cycles.\n\nIn a \"bull market,\" civilization shows as open, expanding rule of law, technological dividends, rising individual rights; in a \"bear market,\" it's power contracting, rules blurring, and intensified \"extraction\" of individual wealth.\n\nSomeone once asked me: in turbulent times, how does an individual cross the cycle?\n\nThe answer hides in a prophecy book from over twenty years ago — \"The Sovereign Individual.\" It says: in the information age, geography is losing its control over \"destiny,\" yet gaining the highest deciding power over \"wealth safety.\""
+          "p": "![The Bull-Bear Cycles of Civilization](/pillars/viewpoint-1.webp)\n\n> Geography no longer decides the direction of destiny, yet is quietly deciding the boundary of wealth safety.\n\nTwenty years doing macro, I often have a thought: civilization itself has bull-bear cycles.\n\nIn a \"bull market,\" civilization shows as open, expanding rule of law, technological dividends, rising individual rights; in a \"bear market,\" it's power contracting, rules blurring, and intensified \"extraction\" of individual wealth.\n\nSomeone once asked me: in turbulent times, how does an individual cross the cycle?\n\nThe answer hides in a prophecy book from over twenty years ago — \"The Sovereign Individual.\" It says: in the information age, geography is losing its control over \"destiny,\" yet gaining the highest deciding power over \"wealth safety.\""
         },
         {
           "h": "1. 🌏 The leap from \"attachment\" to \"decoupling\"",
@@ -1662,7 +1662,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> The most terrifying wealth shrinkage isn't a crash — it's the slow boil of a frog in warm water.\n\nThere's a term in sociology called \"the banality of evil.\"\n\nWhen Hannah Arendt observed the post-WWII trials, she argued: the deepest disasters are often not caused by a few devils, but by countless ordinary people who never think, who only \"follow orders\" and \"do things by the book,\" pushing together.\n\nIn the financial world, there also lives a kind of \"banality of evil.\""
+          "p": "![The Banality of Evil and Wealth Shrinkage](/articles/cat-world.webp)\n\n> The most terrifying wealth shrinkage isn't a crash — it's the slow boil of a frog in warm water.\n\nThere's a term in sociology called \"the banality of evil.\"\n\nWhen Hannah Arendt observed the post-WWII trials, she argued: the deepest disasters are often not caused by a few devils, but by countless ordinary people who never think, who only \"follow orders\" and \"do things by the book,\" pushing together.\n\nIn the financial world, there also lives a kind of \"banality of evil.\""
         },
         {
           "h": "It doesn't shout, doesn't crash — it just silently carries the purchasing power out of your pocket.",
@@ -1705,7 +1705,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> The foundation of wealth was never diligence, nor vision. It is a force many are unwilling to look straight at — force.\n\nIn finance circles, most people talk about K-lines, interest rates, PE multiples.\n\nBut after twenty years, I'm more and more convinced: if you can't see through the \"logic of violence\" behind wealth, the numbers in your hand may just be temporary passers-by deposited under your name."
+          "p": "![The Foundation of Wealth Is 'Force'](/pillars/viewpoint-1.webp)\n\n> The foundation of wealth was never diligence, nor vision. It is a force many are unwilling to look straight at — force.\n\nIn finance circles, most people talk about K-lines, interest rates, PE multiples.\n\nBut after twenty years, I'm more and more convinced: if you can't see through the \"logic of violence\" behind wealth, the numbers in your hand may just be temporary passers-by deposited under your name."
         },
         {
           "h": "What truly defines \"belonging\" was never effort — it's having someone guard this wealth for you.",
@@ -1744,7 +1744,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> The logic of \"buy property blind, expand frantically\" enriched a generation over the past decades. But as the tide recedes, some people's boats are quietly taking on water.\n\nAn old friend in manufacturing, having tea with me last year, calculated an account.\n\nHe said over 90% of his net worth was all on factories, local-currency deposits, and expanded reproduction. \"In an up-cycle, this is concentrated betting, explosive power astounding,\" he smiled bitterly, \"but in this wind and wave, my boat probably can't take it.\""
+          "p": "![Survival Guide for the Mass-Extinction Era](/pillars/viewpoint-1.webp)\n\n> The logic of \"buy property blind, expand frantically\" enriched a generation over the past decades. But as the tide recedes, some people's boats are quietly taking on water.\n\nAn old friend in manufacturing, having tea with me last year, calculated an account.\n\nHe said over 90% of his net worth was all on factories, local-currency deposits, and expanded reproduction. \"In an up-cycle, this is concentrated betting, explosive power astounding,\" he smiled bitterly, \"but in this wind and wave, my boat probably can't take it.\""
         },
         {
           "h": "This isn't an isolated case; it's a whole generation's \"concentration risk.\"",
@@ -1787,7 +1787,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![The RMB Is Back at 7.3](/articles/cat-currencies.webp)"
         },
         {
           "h": "1. A number you might be ignoring",
@@ -1822,7 +1822,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> As the tide recedes, the rules that once made a generation rich are crumbling. This isn't alarmism — it's an old hand of twenty years in finance wanting to talk with fellow travelers about the things that truly decide the safety of wealth.\n\nLast autumn, an old friend asked me out for tea. He runs three factories in the Yangtze River Delta, net worth over a hundred million.\n\nThat afternoon, he couldn't sit still. \"I'm not worried about not making money,\" he said. \"I suddenly realized that everything for the whole family — the factories, the equity, the deposits, even my son's education path — is tied to the same boat. What if that boat takes on water?\"\n\nHe paused, then added: \"And what if the boat doesn't just take on water — what if it simply capsizes?\"\n\n🔑 **1. This isn't paranoia. This is clarity.**\n\nA lot of people would think such a thought is needlessly gloomy.\n\nBut I've done twenty years in finance, and I've seen too many people only think about how to pile money higher, never about — where exactly does this pile of money stand? If the foundation itself isn't solid, the higher you pile, the faster it falls.\n\nWhat that friend asked wasn't anxiety. It was a real question wealth had ignored for twenty years.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. The tide is receding**\n\nWhen Xu Xin invested in JD and made 160x, a reporter asked how she did it. She answered with four words: the dividend of cognition.\n\nBut the dividend of cognition has a flip side. Most people's wealth shrinks not because they did something wrong, but because they never realized the rules had already changed. The logic of the past thirty years — buy property with eyes closed, expand aggressively, catch the wind — did make a generation rich. But now, the tide has receded.\n\nIn the last three years, those once most dazzling business stars have, one after another, run into trouble. Not because they weren't smart enough, but because the ground beneath their feet — institutions, currency, the rule of law — was undergoing a quiet, massive reshuffle.\n\nMy daily work is plugging into primary sources from the world's top think tanks and foreign media. If you only watch local news, you see one picture. Open the window to the outside, and you see a completely different one. The gap between those two pictures is what I want to talk about today.\n\n<center>✦ ✦ ✦</center>\n\n⚖️ **3. Before the storm hit, some had already moved their boat**\n\nOver twenty years, I've seen batches of clients off.\n\nSome took the advice and, before the storm, moved part of their assets to safe ground. The storm came; they were unharmed.\n\nSome thought I was crying wolf, and kept all their eggs in one basket. The storm came; their names appeared in the news — not in the finance section, but the society section.\n\nSo I'll lay out that outside picture in the most direct way. No softening, no discounts.\n\nThis series updates four installments a month. We won't talk much about \"get-rich secrets,\" and we don't sell financial products. What we discuss are the underlying questions that truly shape the fate of wealth:\n\n- Where exactly does my money stand?\n- In a critical moment, will that place's laws protect me, or betray me?\n- When currency devalues and policy turns, does my wealth have a second, even a third layer of insurance?\n- Does my next generation have a wealth structure that can truly inherit across generations?\n\n<center>✦ ✦ ✦</center>\n\n🏛️ **4. What we're looking for is \"fellow travelers\"**\n\nThose who can hear these questions, who keep a healthy suspicion of today's \"stability,\" who in the quiet of a late night have flashed the same thought as my friend — those are the \"fellow travelers\" I'm looking for.\n\nThis isn't a series that teaches you to make money. It's a series that teaches you \"you can choose not to chase money you don't want to earn\" — and \"protect the money you've already made.\"\n\nWe aren't looking for more money. We're looking for a harbor that won't sink in the storm.\n\nWelcome to \"The Guardian's Awakening.\"\n\n<center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>\n\n*Next, we'll take apart a thinker's cold law: why, in this era, putting all your eggs in one basket becomes so fragile it can't take a hit. Taleb's \"antifragile\" and \"barbell strategy\" are precisely the anti-storm matrix prepared for high-net-worth families.*\n\n---\n\n**Free policy check**: Reply \"体检\" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide."
+          "p": "![The Wealth Ark of an Age of Uncertainty](/articles/cat-world.webp)\n\n> As the tide recedes, the rules that once made a generation rich are crumbling. This isn't alarmism — it's an old hand of twenty years in finance wanting to talk with fellow travelers about the things that truly decide the safety of wealth.\n\nLast autumn, an old friend asked me out for tea. He runs three factories in the Yangtze River Delta, net worth over a hundred million.\n\nThat afternoon, he couldn't sit still. \"I'm not worried about not making money,\" he said. \"I suddenly realized that everything for the whole family — the factories, the equity, the deposits, even my son's education path — is tied to the same boat. What if that boat takes on water?\"\n\nHe paused, then added: \"And what if the boat doesn't just take on water — what if it simply capsizes?\"\n\n🔑 **1. This isn't paranoia. This is clarity.**\n\nA lot of people would think such a thought is needlessly gloomy.\n\nBut I've done twenty years in finance, and I've seen too many people only think about how to pile money higher, never about — where exactly does this pile of money stand? If the foundation itself isn't solid, the higher you pile, the faster it falls.\n\nWhat that friend asked wasn't anxiety. It was a real question wealth had ignored for twenty years.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. The tide is receding**\n\nWhen Xu Xin invested in JD and made 160x, a reporter asked how she did it. She answered with four words: the dividend of cognition.\n\nBut the dividend of cognition has a flip side. Most people's wealth shrinks not because they did something wrong, but because they never realized the rules had already changed. The logic of the past thirty years — buy property with eyes closed, expand aggressively, catch the wind — did make a generation rich. But now, the tide has receded.\n\nIn the last three years, those once most dazzling business stars have, one after another, run into trouble. Not because they weren't smart enough, but because the ground beneath their feet — institutions, currency, the rule of law — was undergoing a quiet, massive reshuffle.\n\nMy daily work is plugging into primary sources from the world's top think tanks and foreign media. If you only watch local news, you see one picture. Open the window to the outside, and you see a completely different one. The gap between those two pictures is what I want to talk about today.\n\n<center>✦ ✦ ✦</center>\n\n⚖️ **3. Before the storm hit, some had already moved their boat**\n\nOver twenty years, I've seen batches of clients off.\n\nSome took the advice and, before the storm, moved part of their assets to safe ground. The storm came; they were unharmed.\n\nSome thought I was crying wolf, and kept all their eggs in one basket. The storm came; their names appeared in the news — not in the finance section, but the society section.\n\nSo I'll lay out that outside picture in the most direct way. No softening, no discounts.\n\nThis series updates four installments a month. We won't talk much about \"get-rich secrets,\" and we don't sell financial products. What we discuss are the underlying questions that truly shape the fate of wealth:\n\n- Where exactly does my money stand?\n- In a critical moment, will that place's laws protect me, or betray me?\n- When currency devalues and policy turns, does my wealth have a second, even a third layer of insurance?\n- Does my next generation have a wealth structure that can truly inherit across generations?\n\n<center>✦ ✦ ✦</center>\n\n🏛️ **4. What we're looking for is \"fellow travelers\"**\n\nThose who can hear these questions, who keep a healthy suspicion of today's \"stability,\" who in the quiet of a late night have flashed the same thought as my friend — those are the \"fellow travelers\" I'm looking for.\n\nThis isn't a series that teaches you to make money. It's a series that teaches you \"you can choose not to chase money you don't want to earn\" — and \"protect the money you've already made.\"\n\nWe aren't looking for more money. We're looking for a harbor that won't sink in the storm.\n\nWelcome to \"The Guardian's Awakening.\"\n\n<center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>\n\n*Next, we'll take apart a thinker's cold law: why, in this era, putting all your eggs in one basket becomes so fragile it can't take a hit. Taleb's \"antifragile\" and \"barbell strategy\" are precisely the anti-storm matrix prepared for high-net-worth families.*\n\n---\n\n**Free policy check**: Reply \"体检\" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide."
         }
       ]
     }
@@ -1900,7 +1900,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "summary": "Hong Kong, Singapore and the US are not a ranking but a division of labour: Hong Kong is the starting point for most mainland families, Singapore is a second landing spot once a global layout exists, and US insurance mainly serves high-net-worth families with a real US connection. Positioning, thresholds, who each suits, and the reading order on this site.",
       "pin": true,
       "order": 0,
-      "category": "comparison",
+      "category": "hong-kong",
       "body": [
         {
           "h": "",
@@ -2108,7 +2108,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Hong Kong Savings Insurance in 2026: What's Actually Changed](/pillars/insurance-1.webp)"
         },
         {
           "h": "1. Why do insurance assets stay steadier when the storm hits?",
@@ -2140,7 +2140,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![The Full Landscape of Hong Kong's Insurance](/articles/hk-savings-overview-hero.webp)"
         },
         {
           "h": "1. Why can Hong Kong rank first-tier globally in insurance?",
@@ -2167,11 +2167,11 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "date": "2026-11-07",
       "summary": "Understanding the differences among the three markets matters far more than blindly believing any one market's promotion.",
       "pin": false,
-      "category": "comparison",
+      "category": "singapore",
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Singapore IUL vs US IUL vs Hong Kong Dividend](/pillars/insurance-2.webp)"
         },
         {
           "h": "1. Three markets, three signals",
@@ -2206,7 +2206,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Singapore Insurance: Why Is the Threshold](/articles/hk-vs-sg-insurance-card.webp)"
         },
         {
           "h": "1. Why Singapore insurance is favored",
@@ -2241,11 +2241,11 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "date": "2026-10-24",
       "summary": "Buying cover in the US versus Hong Kong differs on three costs: time, ongoing holding and exit. This piece compares in-person requirements, maintenance expenses and surrender flexibility, then gives a framework based on life stage and asset scale.",
       "pin": false,
-      "category": "comparison",
+      "category": "united-states",
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Insuring in the US vs Hong Kong: How to Choose?](/pillars/insurance-2.webp)"
         },
         {
           "h": "1. Two offshore destinations, two life stages",
@@ -2288,7 +2288,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![How Are Dividend Fulfilment Ratios Calculated?](/pillars/insurance-1.webp)"
         },
         {
           "h": "1. The dividend fulfillment ratio is the most-asked and most-misleading metric",
@@ -2323,7 +2323,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![US Insurance Premium Financing](/pillars/insurance-2.webp)"
         },
         {
           "h": "1. Premium financing is more common in the US",
@@ -2358,7 +2358,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![IUL: Is It Right for You?](/pillars/insurance-1.webp)"
         },
         {
           "h": "1. What an IUL is",
@@ -2397,7 +2397,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![HK Annuity vs Mainland Annuity: Where the Gap Opens](/articles/hk-savings-overview-hero.webp)"
         },
         {
           "h": "1. Wind the clock to 30 years out",
@@ -2436,7 +2436,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![From Application to Activation](/articles/hk-savings-overview-hero.webp)"
         },
         {
           "h": "1. Why lay the process out clearly",
@@ -2475,7 +2475,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Premium Financing: The Three Who Should, and One Who Should Not](/articles/hk-insurance-basics-hero.webp)"
         },
         {
           "h": "1. What is premium financing",
@@ -2514,7 +2514,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Is Hong Kong Insurance Claims Fast?](/pillars/insurance-1.webp)"
         },
         {
           "h": "1. Most asked, most misunderstood",
@@ -2553,7 +2553,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Hong Kong vs Mainland Life Insurance: The Difference That Decides Everything](/articles/hk-savings-overview-hero.webp)"
         },
         {
           "h": "1. Similar name, not necessarily similar use",
@@ -2592,7 +2592,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Hong Kong Savings Insurance IRR: The 6% That Is Not Guaranteed](/articles/hk-insurance-basics-hero.webp)"
         },
         {
           "h": "1. IRR isn't magic, it's time",
@@ -2631,7 +2631,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Mention insurance, and most people's minds jump to four words: paid only if something happens. Yet inside Hong Kong's offshore financial system, a large USD savings-dividend policy is far more than insurance.\n\nLast year, a mainland friend was chatting with me. He said the policy his family held was bought only thinking about \"just in case.\"\n\nI laughed as I listened. He'd misunderstood what this thing really is."
+          "p": "![The USD Policy: A Legal Shield](/articles/hk-insurance-basics-hero.webp)\n\n> Mention insurance, and most people's minds jump to four words: paid only if something happens. Yet inside Hong Kong's offshore financial system, a large USD savings-dividend policy is far more than insurance.\n\nLast year, a mainland friend was chatting with me. He said the policy his family held was bought only thinking about \"just in case.\"\n\nI laughed as I listened. He'd misunderstood what this thing really is."
         },
         {
           "h": "It isn't insurance. It's a long-term asset wearing legal armor.",
@@ -2682,7 +2682,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Why Do Onshore Clients Keep Buying HK Insurance?](/articles/hk-insurance-basics-hero.webp)"
         },
         {
           "h": "1. A set of counterintuitive data",
@@ -2717,7 +2717,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Multi-Currency Savings Insurance: The Switch Nobody Explains](/pillars/insurance-1.webp)"
         },
         {
           "h": "1. We're all carrying a \"hidden risk\"",
@@ -2756,7 +2756,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> The wealth code of the ultra-rich is really just three words: buy, borrow, die. Not a joke — it's a precisely designed financial architecture.\n\nOrdinary people ponder earning, saving, spending. But an old friend who's done years in Central's private banking told me the rich think completely backwards.\n\nThey first buy quality assets that appreciate across cycles (Buy); then pledge those assets to a bank, borrowing low-cost cash flow to live and reinvest (Borrow); finally, a high-value life-insurance tax-free payout settles the loan, leaving the net assets to the next generation (Die).\n\nIn this loop, the one who pushes leverage to the extreme is called \"premium financing.\"\n\n🔑 **1. Policy financing: buying insurance with the bank's money**\n\nPut simply, it's \"using the bank's money to buy quality insurance assets.\"\n\nThink of a mortgage: put 30% down, the bank covers 70%, the house is yours. Policy financing works the same, except what you buy isn't property — easily regulated and illiquid — but a large offshore cash-value policy."
+          "p": "![Buy, Borrow, Die](/pillars/insurance-1.webp)\n\n> The wealth code of the ultra-rich is really just three words: buy, borrow, die. Not a joke — it's a precisely designed financial architecture.\n\nOrdinary people ponder earning, saving, spending. But an old friend who's done years in Central's private banking told me the rich think completely backwards.\n\nThey first buy quality assets that appreciate across cycles (Buy); then pledge those assets to a bank, borrowing low-cost cash flow to live and reinvest (Borrow); finally, a high-value life-insurance tax-free payout settles the loan, leaving the net assets to the next generation (Die).\n\nIn this loop, the one who pushes leverage to the extreme is called \"premium financing.\"\n\n🔑 **1. Policy financing: buying insurance with the bank's money**\n\nPut simply, it's \"using the bank's money to buy quality insurance assets.\"\n\nThink of a mortgage: put 30% down, the bank covers 70%, the house is yours. Policy financing works the same, except what you buy isn't property — easily regulated and illiquid — but a large offshore cash-value policy."
         },
         {
           "h": "Pay 20% to 30% as the \"down payment\"; the remaining 70% to 80% is lent directly by a Hong Kong bank to the insurer.",
@@ -2775,7 +2775,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Deconstructing Hong Kong Savings Insurance's](/articles/hk-savings-overview-hero.webp)"
         },
         {
           "h": "1. The pain of inheritance is often not the money, but the \"division\"",
@@ -2856,7 +2856,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Property-Tax Rumors Are Stirring Again](/pillars/property-2.webp)"
         },
         {
           "h": "1. The faith in \"bricks\" is loosening",
@@ -2887,11 +2887,11 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "date": "2026-08-01",
       "summary": "A house turning from 'income-generating asset' to 'trapped liability' is often just one liquidity crisis away.",
       "pin": false,
-      "category": "property-vs-insurance",
+      "category": "hong-kong-property",
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Why Do Wealthy Families Buy HK Insurance?](/sections/property.webp)"
         },
         {
           "h": "1. A fact unfolding right now",
@@ -2928,7 +2928,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Under a Compliance Framework](/pillars/capital-2.webp)"
         },
         {
           "h": "1. What exactly is Web3's \"liquidity\"?",
@@ -2963,7 +2963,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Why Are Institutions Buying Bitcoin?](/pillars/capital-2.webp)"
         },
         {
           "h": "1. Where the phrase \"digital gold\" came from",
@@ -2998,7 +2998,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Bitcoin, Ethereum, and the Coins Dismissed as](/articles/cat-emerging.webp)"
         },
         {
           "h": "What problem was Bitcoin actually trying to solve?",
@@ -3029,7 +3029,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![The Digital Yuan and Bitcoin](/articles/cat-emerging.webp)"
         },
         {
           "h": "How do the digital yuan and Bitcoin actually differ?",
@@ -3060,7 +3060,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": ""
+          "p": "![Blockchain, Crypto, Web3](/articles/cat-emerging.webp)"
         },
         {
           "h": "Why do we need a \"trust intermediary\"?",
@@ -3131,7 +3131,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Around-the-clock trading isn't to make your order convenient — it's to pump liquidity around the clock.\n\nRecently, global financial markets saw a landmark institutional signal: multiple major US exchanges, including Nasdaq, are accelerating a \"five days a week, 23 hours a day\" trading mechanism.\n\nOn the surface, it only caters to the habits of retail and quantitative traders. But viewed against the \"rigid bubble\" and global stock competition, it is a carefully designed battle for global liquidity."
+          "p": "![Five Days a Week, 23 Hours a Day: US Stocks Turn On 'All-Day Pumping' — How Should You Place Your Wealth?](/articles/cat-us-stocks.webp)\n\n> Around-the-clock trading isn't to make your order convenient — it's to pump liquidity around the clock.\n\nRecently, global financial markets saw a landmark institutional signal: multiple major US exchanges, including Nasdaq, are accelerating a \"five days a week, 23 hours a day\" trading mechanism.\n\nOn the surface, it only caters to the habits of retail and quantitative traders. But viewed against the \"rigid bubble\" and global stock competition, it is a carefully designed battle for global liquidity."
         },
         {
           "h": "Why is this an all-day \"financial pump\"?",
@@ -3158,7 +3158,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Today's vast US equity system is not the product of natural growth — it is a top-level design born from a crisis response fifty years ago.\n\nTurn the clock back to the 1970s. America — and the Western world at large — was living through the gravest crisis since World War II: the Bretton Woods system collapsed, two oil shocks hit back to back, and the economy sank into \"stagflation\" — prices soaring while factories closed, unemployment climbed, and ordinary people's real labor income stagnated or fell. At the same time, to sustain welfare spending and geopolitical competition, the fiscal deficit ballooned and a debt crisis loomed.\n\nPublic trust in government hit rock bottom, and society faced a serious legitimacy crisis. Washington had only two roads: cut welfare and raise taxes through austerity — political suicide — or find a new wealth-creation mechanism that could plug both the fiscal and livelihood holes without touching domestic vested interests.\n\nSociologist Greta Krippner, in *Capitalizing on Crisis: The Political Origins of the Rise of Finance*, pinpointed America's way out: since the real economy and labor distribution could no longer resolve social conflict, deregulate finance and shift the crisis into the capital markets to be digested there."
+          "p": "![Stagflation, Deficits and Unrest: How America Reversed Its Fate with a 'Financialization Gamble' Fifty Years Ago](/pillars/capital-2.webp)\n\n> Today's vast US equity system is not the product of natural growth — it is a top-level design born from a crisis response fifty years ago.\n\nTurn the clock back to the 1970s. America — and the Western world at large — was living through the gravest crisis since World War II: the Bretton Woods system collapsed, two oil shocks hit back to back, and the economy sank into \"stagflation\" — prices soaring while factories closed, unemployment climbed, and ordinary people's real labor income stagnated or fell. At the same time, to sustain welfare spending and geopolitical competition, the fiscal deficit ballooned and a debt crisis loomed.\n\nPublic trust in government hit rock bottom, and society faced a serious legitimacy crisis. Washington had only two roads: cut welfare and raise taxes through austerity — political suicide — or find a new wealth-creation mechanism that could plug both the fiscal and livelihood holes without touching domestic vested interests.\n\nSociologist Greta Krippner, in *Capitalizing on Crisis: The Political Origins of the Rise of Finance*, pinpointed America's way out: since the real economy and labor distribution could no longer resolve social conflict, deregulate finance and shift the crisis into the capital markets to be digested there."
         },
         {
           "h": "How was this \"financialization\" actually implemented?",
@@ -3181,7 +3181,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> US stocks can fall — but no one at the table wants them to.\n\nFor years, countless analysts waved the P/E ratio as a warning: US valuations are unsustainably high, the bubble could burst at any moment. The result: every pullback became a buying opportunity, and the index kept making new highs through the volatility.\n\nTo make sense of this, one core concept is required: the **rigid bubble**.\n\n\"Rigid\" does not mean the bubble itself is hard — it means the country's entire economic structure, political system and social livelihood have formed an irreversible, deep dependence on it. Just as some economies once depended on real estate, the moment this bubble is pierced, what follows is not an ordinary market correction but a systemic social crisis. So policymakers and market heavyweights not only dare not pop it — they must deploy every tool to prop it up."
+          "p": "![Why Won't US Stocks Fall? The Four-Way Interest Loop Behind the \\](/pillars/capital-1.webp)\n\n> US stocks can fall — but no one at the table wants them to.\n\nFor years, countless analysts waved the P/E ratio as a warning: US valuations are unsustainably high, the bubble could burst at any moment. The result: every pullback became a buying opportunity, and the index kept making new highs through the volatility.\n\nTo make sense of this, one core concept is required: the **rigid bubble**.\n\n\"Rigid\" does not mean the bubble itself is hard — it means the country's entire economic structure, political system and social livelihood have formed an irreversible, deep dependence on it. Just as some economies once depended on real estate, the moment this bubble is pierced, what follows is not an ordinary market correction but a systemic social crisis. So policymakers and market heavyweights not only dare not pop it — they must deploy every tool to prop it up."
         },
         {
           "h": "Why are all four forces staked on the same K-line?",
@@ -3204,7 +3204,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "body": [
         {
           "h": "",
-          "p": "> Property steps down and equities take the crown — not a bubble, but the inevitable migration of wealth's form across three centuries.\n\nOpen an American household's balance sheet, and a historic turning point comes into view.\n\nFed data shows that US households now hold $74 trillion in listed stocks and mutual funds — 37.8% of household net worth, the highest since the end of World War II — decisively overtaking real estate (about $49 trillion) in second place. Close to 60% of American households hold stocks directly or indirectly through retirement or personal accounts.\n\nThis means a modern American's wealth accumulation is deeply bound to capital markets from birth, through work, to retirement. Chinese households spent the past two decades leaning heavily on real estate as a store of value, while across the ocean the migration from \"bricks\" to \"equities\" was already complete.\n\nMany people are baffled, even alarmed: a stock is just a string of electronic symbols, the real economy is slowing, yet markets keep hitting new highs — isn't this a grand illusion untethered from gravity?\n\nTo answer that, the timeline must be stretched back across three centuries of modern capitalism."
+          "p": "![Property Steps Down, US Stocks Crowned at $74 Trillion: Why \\](/articles/cat-us-stocks.webp)\n\n> Property steps down and equities take the crown — not a bubble, but the inevitable migration of wealth's form across three centuries.\n\nOpen an American household's balance sheet, and a historic turning point comes into view.\n\nFed data shows that US households now hold $74 trillion in listed stocks and mutual funds — 37.8% of household net worth, the highest since the end of World War II — decisively overtaking real estate (about $49 trillion) in second place. Close to 60% of American households hold stocks directly or indirectly through retirement or personal accounts.\n\nThis means a modern American's wealth accumulation is deeply bound to capital markets from birth, through work, to retirement. Chinese households spent the past two decades leaning heavily on real estate as a store of value, while across the ocean the migration from \"bricks\" to \"equities\" was already complete.\n\nMany people are baffled, even alarmed: a stock is just a string of electronic symbols, the real economy is slowing, yet markets keep hitting new highs — isn't this a grand illusion untethered from gravity?\n\nTo answer that, the timeline must be stretched back across three centuries of modern capitalism."
         },
         {
           "h": "Why has the era of \"earning by labor\" ended?",

@@ -9,6 +9,8 @@ lang: en
 summary: "The push by Nasdaq and other US exchanges toward 'five days a week, 23 hours a day' trading is no mere technical upgrade — it is a battle for liquidity across global time zones. In an age of stock competition, market competition has become a brutal zero-sum game. Facing a 'capital-devouring giant' that keeps absorbing global funds, individual investors can only defend their purchasing power by breaking free of geographic and asset-class obsessions."
 ---
 
+![Five Days a Week, 23 Hours a Day: US Stocks Turn On 'All-Day Pumping' — How Should You Place Your Wealth?](/articles/cat-us-stocks.webp)
+
 > Around-the-clock trading isn't to make your order convenient — it's to pump liquidity around the clock.
 
 Recently, global financial markets saw a landmark institutional signal: multiple major US exchanges, including Nasdaq, are accelerating a "five days a week, 23 hours a day" trading mechanism.

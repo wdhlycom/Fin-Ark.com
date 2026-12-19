@@ -9,6 +9,7 @@ summary: "Under CRS, is a Hong Kong policy reported, and does reporting mean bac
 lang: en
 ---
 
+![What Are CRS Reporting Duties for HK Policies?](/pillars/account-2.webp)
 
 ## 1. What is CRS, and why does it make people nervous
 

@@ -261,7 +261,7 @@ export default function ArticlePage({
         {/* 板块正文导语：把本栏目覆盖的具体问题写清楚，解决列表页正文过薄 */}
         {intro && (
           <section className="mt-8">
-            <p className="text-slate-300 leading-[1.9] text-[15px] md:text-base">{intro}</p>
+            <p className="text-slate-300 leading-[1.9] text-[17px]">{intro}</p>
           </section>
         )}
 
@@ -295,7 +295,13 @@ export default function ArticlePage({
               : [link];
           })}
         </nav>
-        {articles.length === 0 && <p className="mt-10 text-slate-400">{lang === 'zh' ? '本栏目内容筹备中，敬请期待。' : 'Content for this category is coming soon.'}</p>}
+        {articles.length === 0 && (
+          <div className="theme-card mt-10 p-8 text-center">
+            <p className="font-serif-display text-2xl text-white">{lang === 'zh' ? '本栏目内容筹备中' : 'Content in preparation'}</p>
+            <p className="mt-3 text-[15px] text-slate-400 leading-[1.85]">{lang === 'zh' ? '这一类内容正在撰写，先读本板块支柱文建立整体框架，新文上线后会归入这里。' : 'Articles for this category are being written. Start with the section pillar for the overall framework.'}</p>
+            {pillar && <NavLink href={articleToPath(section, pillar.slug || pillar.id)} style={vars} className="mt-5 inline-flex items-center gap-2 text-sm card-cta">{lang === 'zh' ? '先读板块支柱文' : 'Read the section pillar'}<ArrowRight className="w-4 h-4" /></NavLink>}
+          </div>
+        )}
 
         <div className="mt-10 space-y-4">
           {listArticles.map((article) => {

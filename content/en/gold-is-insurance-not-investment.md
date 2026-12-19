@@ -9,6 +9,7 @@ summary: "You wouldn't say 'this insurance was a loss' just because your car ins
 lang: en
 ---
 
+![Is Gold an Investment or Insurance?](/pillars/allocation-2.webp)
 
 ## 1. We've misused the word "investment"
 

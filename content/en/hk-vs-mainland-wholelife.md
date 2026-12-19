@@ -9,6 +9,7 @@ summary: "Mainland increasing whole-life and Hong Kong savings insurance sound s
 lang: en
 ---
 
+![Hong Kong vs Mainland Life Insurance: The Difference That Decides Everything](/articles/hk-savings-overview-hero.webp)
 
 ## 1. Similar name, not necessarily similar use
 

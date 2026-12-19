@@ -9,6 +9,7 @@ summary: "A wealth ark in an uncertain decade is a structure that does not depen
 lang: en
 ---
 
+![The Wealth Ark of an Age of Uncertainty](/articles/cat-world.webp)
 
 > As the tide recedes, the rules that once made a generation rich are crumbling. This isn't alarmism — it's an old hand of twenty years in finance wanting to talk with fellow travelers about the things that truly decide the safety of wealth.
 

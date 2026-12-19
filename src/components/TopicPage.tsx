@@ -50,7 +50,7 @@ export default function TopicPage({
   return (
     <div className="relative min-h-screen pt-28 pb-24" style={{ background: theme.pageBg }}>
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
-      <div className="relative max-w-[900px] mx-auto px-6 lg:px-10">
+      <div className="relative max-w-[1000px] mx-auto px-6 lg:px-10">
         <nav aria-label="breadcrumb" className="flex flex-wrap items-center gap-2 text-sm text-slate-400">
           <NavLink
             href="/"
@@ -85,10 +85,10 @@ export default function TopicPage({
             <FileText className="w-3.5 h-3.5" />
             {copy.subtitle}
           </span>
-          <h1 className="mt-5 font-serif-display text-3xl md:text-4xl text-white leading-tight text-balance">
+          <h1 className="mt-5 font-serif-display text-4xl md:text-5xl text-white leading-tight text-balance">
             {copy.title}
           </h1>
-          <p className="mt-6 text-slate-300 leading-[1.85] text-[15px] md:text-base max-w-3xl">
+          <p className="mt-6 text-slate-300 leading-[1.9] text-[17px] max-w-3xl">
             {copy.intro}
           </p>
 
@@ -109,13 +109,15 @@ export default function TopicPage({
           </div>
         </header>
 
+        <img src={`/sections/${topic.section}.webp`} alt="" className="mt-10 w-full aspect-[16/9] object-cover rounded-2xl border border-slate-800" loading="lazy" onError={(e)=>{(e.target as HTMLImageElement).style.display='none';}} />
+
         {/* ── 专题正文（支柱页主体，目前仅中文） ─────────── */}
         {copy.body && (
           <section className="mt-12">
-            <p dir="auto" className="text-slate-200 leading-[1.9] text-[15px] md:text-base">
+            <p dir="auto" className="text-slate-200 leading-[1.9] text-[17px]">
               {copy.body.lead}
             </p>
-            <div className="mt-10 space-y-9">
+            <div className="mt-12 space-y-14">
               {copy.body.sections.map((sec) => (
                 <div key={sec.heading}>
                   <h2 dir="auto" className="font-serif-display text-xl md:text-2xl text-white leading-snug">
@@ -125,7 +127,7 @@ export default function TopicPage({
                     <p
                       key={i}
                       dir="auto"
-                      className="mt-3 text-slate-300 leading-[1.9] text-[15px] md:text-base"
+                      className="mt-4 text-slate-300 leading-[1.9] text-[17px]"
                     >
                       {p}
                     </p>
@@ -139,13 +141,13 @@ export default function TopicPage({
         <div className="mt-10 h-px hairline" />
 
         {/* ── 聚合文章卡 ───────────────────────────────── */}
-        <div className="mt-10 grid gap-4 md:grid-cols-2">
+        <div className="mt-12 grid gap-8 md:grid-cols-2">
           {articles.map(({ section, a }) => (
             <NavLink
               key={a.id}
               href={articleToPath(section, a.slug || a.id)}
               style={vars}
-              className={`theme-card group block p-5 ${theme.frameClass}`}
+              className={`theme-card group block p-8 ${theme.frameClass}`}
             >
               <div className="flex items-center justify-between gap-3">
                 <span className="inline-flex items-center gap-1.5 text-xs text-slate-500">
@@ -157,12 +159,12 @@ export default function TopicPage({
                   {a.date}
                 </span>
               </div>
-              <h2 className="mt-3 font-serif-display text-lg text-white leading-snug group-hover:text-gold-200 transition-colors">
+              <h2 className="mt-4 font-serif-display text-xl md:text-2xl text-white leading-snug group-hover:text-gold-200 transition-colors">
                 {a.title}
               </h2>
               {a.subtitle && <div className="mt-1.5 text-xs card-sub opacity-80">{a.subtitle}</div>}
               {a.summary && (
-                <p className="mt-2.5 text-sm text-slate-400 leading-relaxed line-clamp-2">{a.summary}</p>
+                <p className="mt-3 text-[15px] text-slate-400 leading-[1.85] line-clamp-3">{a.summary}</p>
               )}
               <div className="mt-4 flex items-center gap-1.5 text-sm card-cta">
                 {t.articlePage.readMore}
@@ -178,7 +180,7 @@ export default function TopicPage({
             <h2 className="font-serif-display text-xl text-white">
               {t.articlePage.listTitle}
             </h2>
-            <div className="mt-5 grid gap-3 md:grid-cols-2">
+            <div className="mt-8 grid gap-8 md:grid-cols-2">
               {relatedTopics(topicId).map((tp) => {
                 const tc = topicCopy(tp.id, lang);
                 return (
@@ -186,12 +188,12 @@ export default function TopicPage({
                     key={tp.id}
                     href={topicToPath(tp.id)}
                     style={vars}
-                    className="theme-card group block p-5"
+                    className="theme-card group block p-8"
                   >
                     <div className="text-xs tracking-[0.15em] uppercase" style={{ color: theme.accent }}>
                       {tc.subtitle}
                     </div>
-                    <h3 className="mt-2 font-serif-display text-base text-white leading-snug">
+                    <h3 className="mt-3 font-serif-display text-xl text-white leading-snug">
                       {tc.title}
                     </h3>
                     <div className="mt-3 flex items-center gap-1.5 text-sm card-cta">

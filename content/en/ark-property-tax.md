@@ -9,6 +9,7 @@ summary: "A shift in asset form isn't fundamentally swapping one container for a
 lang: en
 ---
 
+![Property-Tax Rumors Are Stirring Again](/pillars/property-2.webp)
 
 ## 1. The faith in "bricks" is loosening
 

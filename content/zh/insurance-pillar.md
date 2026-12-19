@@ -4,7 +4,7 @@ title: "全球保险地图：香港、新加坡、美国怎么分工"
 subtitle: "全球保险 · 板块总览"
 date: 2026-12-20
 section: insurance
-category: comparison
+category: hong-kong
 summary: "香港、新加坡、美国不是谁更好，而是分工不同：香港是多数内地家庭的起点，新加坡是已有全球布局后的第二落点，美国保险主要服务有美国关联的高净值家庭。本文讲清三地定位、门槛和适合人群，并给出本站的阅读顺序。"
 pin: true
 order: 0

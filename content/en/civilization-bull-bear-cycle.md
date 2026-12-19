@@ -9,6 +9,7 @@ summary: "Geography no longer decides the direction of destiny, yet is quietly d
 lang: en
 ---
 
+![The Bull-Bear Cycles of Civilization](/pillars/viewpoint-1.webp)
 
 > Geography no longer decides the direction of destiny, yet is quietly deciding the boundary of wealth safety.
 

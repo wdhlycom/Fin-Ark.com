@@ -4,10 +4,11 @@ title: "为什么不少家庭卖掉国内房产后，常把香港储蓄险当作
 subtitle: "港险学院 · 房产退潮后的资产接力"
 date: 2026-08-01
 section: property
-category: property-vs-insurance
+category: hong-kong-property
 summary: "高净值家庭出售国内房产后，为什么常把香港储蓄险当作第一站？本文先确认这一现象，再拆开房产与保单在流动性、现金流和传承上的底层差别，最后说明它只是第一站而非唯一站的配置思路。"
 ---
 
+![为什么不少家庭卖掉国内房产后，常把香港储蓄险当作第一站？](/sections/property.webp)
 
 ## 一、一个正在发生的事实
 

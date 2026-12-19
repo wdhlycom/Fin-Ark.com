@@ -9,6 +9,7 @@ summary: "Currency erosion rarely shows up in the account balance; it shows up i
 lang: en
 ---
 
+![Are Your](/pillars/viewpoint-2.webp)
 
 > Some feel, as long as the RMB sits there undiminished, it's safe. But in the exchange-rate game, the number didn't move, yet purchasing power may have quietly shrunk by half.
 

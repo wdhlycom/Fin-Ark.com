@@ -4,10 +4,11 @@ title: "新加坡 IUL vs 美国 IUL vs 香港分红险"
 subtitle: "港险学院 · 一张图看懂三市场定位"
 date: 2026-11-07
 section: insurance
-category: comparison
+category: singapore
 summary: "新加坡 IUL、美国 IUL 与香港分红险，对应三个市场、三种监管与货币逻辑。本文用一张对比表分开保证比例、币种、持有成本与传承功能，最后归到一句判断：先看自己要解决的是哪一类问题。"
 ---
 
+![新加坡 IUL vs 美国 IUL vs 香港分红险](/pillars/insurance-2.webp)
 
 ## 一、三个市场，三种信号
 

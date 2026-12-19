@@ -10,6 +10,8 @@ lang: en
 summary: "In 1971 Nixon closed the gold window, and the world switched from the gold standard to the dollar standard. Today some people long for gold and want to return to the gold standard — but a fixed-supply token can never again serve as money, and Bitcoin cannot either. Understanding that night explains why holding a little gold is insurance for your deposits."
 ---
 
+![That Night in 1971: Why We Can't Go Back to the Gold Standard — and Bitcoin Can't Either](/pillars/allocation-2.webp)
+
 > On that night in 1971, every dollar in the world went from "a claim on gold" to "paper backed only by the US government."
 
 On August 15, 1971, Nixon severed the dollar from gold. The night before, $35 could buy an ounce of gold; the night after, a dollar was just paper. The world switched from the gold standard to the dollar standard. Understand that night, and a great many questions about money answer themselves.

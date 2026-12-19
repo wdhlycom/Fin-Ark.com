@@ -10,6 +10,8 @@ lang: en
 summary: "China and Russia are not buying gold to fight inflation — they are replacing US Treasuries as their counterparty. Understand why these two central banks are loading up, and you will see why ordinary households should hold a no-counterparty asset too."
 ---
 
+![What Central Banks Are Quietly Swapping: Why China and Russia Are Doubling Down on Gold](/articles/cat-gold.webp)
+
 > Central banks are not buying gold out of fear of inflation. They are replacing a counterparty that can turn on them at any moment.
 
 Over the past few years, central banks around the world have been snapping up gold. Some read it as an inflation hedge. It is far more than that. China has been buying steadily, and Russia has leaned into gold hard since being sanctioned — and behind both is the same logic: gold has no default risk, while US Treasuries do.

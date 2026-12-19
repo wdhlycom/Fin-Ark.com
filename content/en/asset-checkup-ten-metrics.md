@@ -9,6 +9,7 @@ summary: "Ten metrics you can check yourself: concentration, currency mix, liqui
 lang: en
 ---
 
+![Asset Checkup](/pillars/allocation-1.webp)
 
 > Wealth defense isn't theoretical. Lay out your asset list, run it against these ten metrics, and see how many points you score.
 

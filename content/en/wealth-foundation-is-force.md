@@ -9,6 +9,7 @@ summary: "What defines who wealth belongs to is not effort but an enforceable ru
 lang: en
 ---
 
+![The Foundation of Wealth Is 'Force'](/pillars/viewpoint-1.webp)
 
 > The foundation of wealth was never diligence, nor vision. It is a force many are unwilling to look straight at — force.
 

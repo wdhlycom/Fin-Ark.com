@@ -9,6 +9,7 @@ summary: "Why call Hong Kong the first stop for antifragility? This piece works 
 lang: en
 ---
 
+![Why Is Hong Kong the First Stop?](/articles/cat-world.webp)
 
 > Wind extinguishes a candle, yet feeds a fire. Taleb's line lands especially sharp when applied to wealth.
 

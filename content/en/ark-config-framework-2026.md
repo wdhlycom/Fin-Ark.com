@@ -9,6 +9,7 @@ summary: 'The deciding factor in allocation was never "calling the next trend" â
 lang: en
 ---
 
+!['Beyond the](/sections/allocation.webp)
 
 ## 1. The era of "anything you buy goes up" is over
 

@@ -9,6 +9,7 @@ summary: "Over the next two decades, will my family still have a foundation not 
 lang: en
 ---
 
+![The RMB Is Back at 7.3](/articles/cat-currencies.webp)
 
 ## 1. A number you might be ignoring
 

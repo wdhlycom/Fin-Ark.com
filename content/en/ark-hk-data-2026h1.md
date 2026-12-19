@@ -9,6 +9,7 @@ summary: "The more emotional the debate around a field, the more we need a struc
 lang: en
 ---
 
+![Why Do Onshore Clients Keep Buying HK Insurance?](/articles/hk-insurance-basics-hero.webp)
 
 ## 1. A set of counterintuitive data
 

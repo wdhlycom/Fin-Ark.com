@@ -9,6 +9,7 @@ summary: "How long does a Hong Kong savings policy take from application to acti
 lang: en
 ---
 
+![From Application to Activation](/articles/hk-savings-overview-hero.webp)
 
 ## 1. Why lay the process out clearly
 

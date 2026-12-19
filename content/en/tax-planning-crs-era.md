@@ -9,6 +9,7 @@ summary: "Tax planning under CRS is not about hiding assets but changing their l
 lang: en
 ---
 
+![The New Logic of Hong Kong Asset Allocation](/pillars/account-2.webp)
 
 > The old offshore era of hiding and concealing money is dead. Compliant global allocation is just beginning.
 

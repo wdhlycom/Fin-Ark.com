@@ -9,6 +9,7 @@ summary: "Blockchain was never meant for speculating on coins — it's a whole n
 lang: en
 ---
 
+![Blockchain, Crypto, Web3](/articles/cat-emerging.webp)
 
 ## Why do we need a "trust intermediary"?
 

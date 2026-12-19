@@ -8,6 +8,7 @@ category: hong-kong
 summary: "演示表第一行数字差不多，30 年后差出来的却是货币和分红机制。把两条现金价值曲线摊开，才知道差距从哪一年来、需要什么前提。"
 ---
 
+![香港年金 HK Annuity：30 年后差的不只是收益](/articles/hk-savings-overview-hero.webp)
 
 ## 一、把时钟拨到 30 年后
 

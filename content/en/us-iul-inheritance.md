@@ -9,6 +9,7 @@ summary: "Is an indexed universal life policy right for you? This piece explains
 lang: en
 ---
 
+![IUL: Is It Right for You?](/pillars/insurance-1.webp)
 
 ## 1. What an IUL is
 

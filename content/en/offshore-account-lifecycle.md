@@ -9,6 +9,7 @@ summary: "After great trouble opening an offshore account, it gets permanently c
 lang: en
 ---
 
+![Lifeline Management of Offshore Accounts](/articles/cat-bank.webp)
 
 > After great trouble opening an offshore account, it gets permanently closed over one non-compliant transfer. This red line, many only feel the pain after stepping on it.
 

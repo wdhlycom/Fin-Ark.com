@@ -10,6 +10,7 @@ pin: true
 order: 4
 ---
 
+![香港保险市场全景图——谁能买、找谁买、买什么，一个框架讲清楚](/articles/hk-savings-overview-hero.webp)
 
 ## 一、香港为什么能成为全球保险业的第一梯队？
 

@@ -9,6 +9,7 @@ summary: "These three tools are not alternatives. Control, cash flow and intent 
 lang: en
 ---
 
+![Insurance Trust vs Will: The Step Most Families Get Wrong](/articles/cat-trust.webp)
 
 ## 1. Succession isn't just one way
 

@@ -9,6 +9,7 @@ summary: "When institutions start putting Bitcoin on their allocation sheets, th
 lang: en
 ---
 
+![Why Are Institutions Buying Bitcoin?](/pillars/capital-2.webp)
 
 ## 1. Where the phrase "digital gold" came from
 

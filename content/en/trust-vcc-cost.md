@@ -9,6 +9,7 @@ summary: "The setup invoice is the small number. The recurring annual bill is wh
 lang: en
 ---
 
+![Singapore VCC Setup Cost: The Annual Bill Nobody Quotes](/articles/cat-trust.webp)
 
 ## 1. What a VCC is, and why it got so hot
 

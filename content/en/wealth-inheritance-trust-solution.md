@@ -9,6 +9,7 @@ summary: "The common trap in succession is assuming that writing down your wishe
 lang: en
 ---
 
+![The Trap of Wealth Succession](/pillars/allocation-2.webp)
 
 > "Wealth never survives three generations" is often treated as a sigh. But it's actually a cold phenomenon that's been repeatedly tallied — not a curse, but the inevitable result of a stack of loopholes.
 

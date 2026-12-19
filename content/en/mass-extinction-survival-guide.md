@@ -9,6 +9,7 @@ summary: "The logic of 'buy property blind, expand frantically' enriched a gener
 lang: en
 ---
 
+![Survival Guide for the Mass-Extinction Era](/pillars/viewpoint-1.webp)
 
 > The logic of "buy property blind, expand frantically" enriched a generation over the past decades. But as the tide recedes, some people's boats are quietly taking on water.
 

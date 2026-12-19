@@ -9,6 +9,7 @@ summary: "Many mainland friends simplistically understand 'opening a Hong Kong a
 lang: en
 ---
 
+![The Logic of Opening a Hong Kong Bank Account](/articles/cat-bank.webp)
 
 > Many mainland friends simplistically understand "opening a Hong Kong account" as: one more card that can swipe and hold foreign currency. This understanding vastly underestimates the account's strategic value.
 

@@ -742,7 +742,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-11-07",
       "summary": "Entender las diferencias entre los tres mercados importa mucho más que creer ciegamente en la promoción de cualquiera de ellos.",
       "pin": false,
-      "category": "comparison",
+      "category": "singapore",
       "body": [
         {
           "h": "",
@@ -772,7 +772,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-10-24",
       "summary": "Asegurarse en EE.UU. o en Hong Kong se diferencia en tres costes: tiempo, tenencia y salida. Este artículo compara requisitos de presencia, gastos de mantenimiento y flexibilidad de rescate, y ofrece un marco de decisión según etapa vital y tamaño del patrimonio.",
       "pin": false,
-      "category": "comparison",
+      "category": "united-states",
       "body": [
         {
           "h": "",
@@ -1703,7 +1703,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-08-01",
       "summary": "Que una casa pase de «activo que genera ingresos» a «pasivo atrapado» suele estar a una sola crisis de liquidez.",
       "pin": false,
-      "category": "property-vs-insurance",
+      "category": "hong-kong-property",
       "body": [
         {
           "h": "",

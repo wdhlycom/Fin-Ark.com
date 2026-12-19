@@ -9,6 +9,7 @@ summary: "A family office is not a team of managers hired to beat the market. It
 lang: en
 ---
 
+![The Underlying Logic of Family Offices](/articles/cat-trust.webp)
 
 > Top families never buy wealth-management products. What they build is a wealth cabinet spanning generations.
 

@@ -18,7 +18,7 @@ export default function TopicsIndexPage({ onConsult }: { onConsult: () => void }
   return (
     <div className="relative min-h-screen pt-28 pb-24 bg-[#0B0F17]">
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
-      <div className="relative max-w-[900px] mx-auto px-6 lg:px-10">
+      <div className="relative max-w-[1100px] mx-auto px-6 lg:px-10">
         <NavLink
           href="/"
           className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-gold-300 transition-colors"
@@ -32,17 +32,17 @@ export default function TopicsIndexPage({ onConsult }: { onConsult: () => void }
             <BookOpen className="w-3.5 h-3.5" />
             {t.nav.topics}
           </span>
-          <h1 className="mt-5 font-serif-display text-3xl md:text-4xl text-white leading-tight text-balance">
+          <h1 className="mt-5 font-serif-display text-4xl md:text-5xl text-white leading-tight text-balance">
             系列专题
           </h1>
-          <p className="mt-5 text-slate-300 leading-[1.85] text-[15px] md:text-base max-w-3xl">
+          <p className="mt-5 text-slate-300 leading-[1.9] text-[17px] max-w-3xl">
             同一主题的文章聚成专题页一次看全：守护者觉醒是按顺序连载的品牌系列，其余按主题聚合。下面是全部清单。
           </p>
         </header>
 
         {/* ── 系列专题 ─────────────────────────────────── */}
-        <section className="mt-10">
-          <div className="grid gap-4 md:grid-cols-2">
+        <section className="mt-14">
+          <div className="grid gap-8 md:grid-cols-2">
             {TOPIC_PAGES.map((tp) => {
               const copy = topicCopy(tp.id, lang);
               const theme = getTheme(tp.section);
@@ -52,17 +52,17 @@ export default function TopicsIndexPage({ onConsult }: { onConsult: () => void }
                   key={tp.id}
                   href={topicToPath(tp.id)}
                   style={vars}
-                  className="theme-card group block p-5"
+                  className="theme-card group block p-8"
                 >
                   <div className="flex items-center gap-2 text-xs tracking-[0.15em] uppercase" style={{ color: theme.accent }}>
                     <FileText className="w-3.5 h-3.5 shrink-0" />
                     {copy.subtitle}
                   </div>
-                  <h3 className="mt-2.5 font-serif-display text-lg text-white leading-snug group-hover:text-gold-200 transition-colors">
+                  <h3 className="mt-3 font-serif-display text-2xl text-white leading-snug group-hover:text-gold-200 transition-colors">
                     {copy.title}
                   </h3>
-                  <p className="mt-2 text-sm text-slate-400 leading-relaxed line-clamp-3">{copy.intro}</p>
-                  <div className="mt-3 flex items-center justify-between text-xs text-slate-500">
+                  <p className="mt-3 text-[15px] text-slate-400 leading-[1.85] line-clamp-3">{copy.intro}</p>
+                  <div className="mt-5 flex items-center justify-between text-sm text-slate-500">
                     <span>{t.nav[tp.section]} · {tp.articleIds.length} {t.articlePage.listTitle}</span>
                     <span className="inline-flex items-center gap-1 text-sm card-cta">
                       {t.articlePage.readMore}

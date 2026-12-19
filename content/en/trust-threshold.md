@@ -9,6 +9,7 @@ summary: "At what asset level does a family trust become worth it? This piece se
 lang: en
 ---
 
+![When Do You Actually Need a Family Trust?](/articles/cat-trust.webp)
 
 ## 1. A trust isn't "open it if you can afford it"
 

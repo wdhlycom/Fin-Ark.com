@@ -9,6 +9,8 @@ lang: en
 summary: "Right now this is an interbank wholesale settlement pilot, not a secondary market retail investors can freely trade."
 ---
 
+![Can Retail Investors Buy Tokenized Gold?](/pillars/allocation-2.webp)
+
 ## 1. The conclusion first: retail investors can't buy it today
 
 Hong Kong's "tokenized gold" is currently an **interbank pilot**, not a secondary market where retail investors can freely buy and sell. It is a different thing from a "gold trading platform."

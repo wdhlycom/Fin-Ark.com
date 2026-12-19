@@ -35,7 +35,7 @@ export default function AboutPage({
             {a.introTitle}
           </h1>
         </div>
-        <p className="mt-6 text-slate-300 text-base md:text-lg leading-[1.9] max-w-3xl">
+        <p className="mt-6 text-slate-300 text-[17px] leading-[1.9] max-w-3xl">
           {a.introBody}
         </p>
 
@@ -56,7 +56,7 @@ export default function AboutPage({
                 </span>
               </div>
               <div className="mt-0.5 text-sm text-slate-500">{author.org}</div>
-              <p className="mt-3 text-sm md:text-[15px] text-slate-300 leading-[1.85]">
+              <p className="mt-3 text-[17px] text-slate-300 leading-[1.9]">
                 {author.bio}
               </p>
             </div>
@@ -77,7 +77,7 @@ export default function AboutPage({
                 </span>
                 <div className="text-lg font-semibold text-white">{s.t}</div>
               </div>
-              <p className="mt-3 text-sm text-slate-400 leading-relaxed">{s.d}</p>
+              <p className="mt-3 text-[15px] text-slate-400 leading-[1.85]">{s.d}</p>
             </div>
           ))}
         </div>
@@ -108,7 +108,7 @@ export default function AboutPage({
                     open ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
                   }`}
                 >
-                  <p className="px-6 pb-5 text-sm text-slate-400 leading-relaxed">{f.a}</p>
+                  <p className="px-6 pb-5 text-[15px] text-slate-400 leading-[1.9]">{f.a}</p>
                 </div>
               </div>
             );

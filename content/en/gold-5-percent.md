@@ -9,6 +9,7 @@ summary: "When all paper assets bet on 'the future will be better,' gold bets on
 lang: en
 ---
 
+![In 2026, as the Fiat System Loosens](/pillars/allocation-2.webp)
 
 ## 1. Why gold is always remembered in a crisis
 

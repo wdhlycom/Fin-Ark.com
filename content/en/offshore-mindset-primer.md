@@ -9,6 +9,7 @@ summary: "Ordinary people pursue owning more; top tycoons pursue unbundling ever
 lang: en
 ---
 
+![Offshore Thinking Primer](/sections/allocation.webp)
 
 > Ordinary people pursue owning more; top tycoons pursue unbundling everything — two completely different wealth cognitions.
 

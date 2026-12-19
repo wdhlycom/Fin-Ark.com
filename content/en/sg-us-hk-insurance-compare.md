@@ -4,11 +4,12 @@ title: "Singapore IUL vs US IUL vs Hong Kong Dividend"
 subtitle: "HK Insurance Academy · One Chart to See the Three Markets' Positioning"
 date: 2026-11-07
 section: insurance
-category: comparison
+category: singapore
 summary: "Understanding the differences among the three markets matters far more than blindly believing any one market's promotion."
 lang: en
 ---
 
+![Singapore IUL vs US IUL vs Hong Kong Dividend](/pillars/insurance-2.webp)
 
 ## 1. Three markets, three signals
 

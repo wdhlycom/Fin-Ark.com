@@ -9,6 +9,8 @@ lang: en
 summary: "American households now hold $74 trillion in listed stocks and mutual funds, overtaking $49 trillion in real estate as the primary store of wealth. Why is the rising share of virtual wealth not an economic disease, but an inevitability once human productivity breaks through physical limits? This article stretches across three hundred years of history to explain the underlying logic of wealth's migration from bricks to equities."
 ---
 
+![Property Steps Down, US Stocks Crowned at $74 Trillion: Why \](/articles/cat-us-stocks.webp)
+
 > Property steps down and equities take the crown — not a bubble, but the inevitable migration of wealth's form across three centuries.
 
 Open an American household's balance sheet, and a historic turning point comes into view.

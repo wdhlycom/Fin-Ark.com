@@ -16,12 +16,11 @@ export const SECTION_CATEGORIES: Record<SectionId, CategoryDef[]> = {
     { slug: 'hong-kong', zh: '香港保险', en: 'Hong Kong Insurance' },
     { slug: 'singapore', zh: '新加坡保险', en: 'Singapore Insurance' },
     { slug: 'united-states', zh: '美国保险', en: 'US Insurance' },
-    { slug: 'comparison', zh: '港新对比', en: 'Market Comparison' },
   ],
   property: [
     { slug: 'hong-kong-property', zh: '香港房产', en: 'Hong Kong Property' },
     { slug: 'singapore-property', zh: '新加坡房产', en: 'Singapore Property' },
-    { slug: 'property-vs-insurance', zh: '房保对比', en: 'Property vs Policy' },
+    { slug: 'us-property', zh: '美国房产', en: 'US Property' },
   ],
   capital: [
     { slug: 'hk-stocks', zh: '香港股市', en: 'Hong Kong Stocks' },

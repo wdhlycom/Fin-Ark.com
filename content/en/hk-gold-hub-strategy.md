@@ -9,6 +9,8 @@ lang: en
 summary: "Hong Kong putting gold into its first five-year plan isn't about jewelry — it's about filling a gap in offshore RMB safe-haven assets amid global de-dollarization."
 ---
 
+![Why Is Hong Kong Building a Gold Hub?](/pillars/allocation-2.webp)
+
 ## 1. First, get the positioning straight: what game is Hong Kong playing?
 
 In September 2026, Hong Kong published its first Economic and Social Development Five-Year Plan (2026–2030). Gold sits near the front of that plan — **"develop a commodity trading ecosystem with gold as an entry point."**

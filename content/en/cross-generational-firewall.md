@@ -9,6 +9,7 @@ summary: "Handing everything to children at once is often the weakest form of su
 lang: en
 ---
 
+![The Cross-Generational Firewall](/pillars/allocation-1.webp)
 
 > Dumping money on your children all at once is the worst kind of succession. A real firewall lets money flow slowly, along a designed path.
 

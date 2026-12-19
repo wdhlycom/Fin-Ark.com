@@ -9,6 +9,7 @@ summary: "A trust is a tool, not a status symbol. This guide uses one decision d
 lang: en
 ---
 
+![Trusts Aren't Mysterious](/articles/cat-trust.webp)
 
 ## 1. Trusts have been mythologized
 

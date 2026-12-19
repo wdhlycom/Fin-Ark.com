@@ -9,6 +9,7 @@ summary: 'Howard Marks, founder of Oaktree, wrote a much-quoted line in "The Cyc
 lang: en
 ---
 
+![The Iron Rule of Cyclical Investing](/sections/viewpoint.webp)
 
 > Howard Marks, founder of Oaktree, wrote a much-quoted line in "The Cycle": "We may not know exactly where the future is headed, but we must know where we stand today." This line exposes the most common mistake: using up-cycle strategy to ram against down-cycle reality.
 

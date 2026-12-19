@@ -4,11 +4,12 @@ title: "Why Do Wealthy Families Buy HK Insurance?"
 subtitle: "HK Insurance Academy · The Asset Relay After the Property Tide Recedes"
 date: 2026-08-01
 section: property
-category: property-vs-insurance
+category: hong-kong-property
 summary: "A house turning from 'income-generating asset' to 'trapped liability' is often just one liquidity crisis away."
 lang: en
 ---
 
+![Why Do Wealthy Families Buy HK Insurance?](/sections/property.webp)
 
 ## 1. A fact unfolding right now
 

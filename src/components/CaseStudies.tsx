@@ -143,7 +143,7 @@ function ModalSection({
         {icon}
         {label}
       </div>
-      <p className={`mt-2.5 text-sm leading-[1.85] ${accent ? 'text-gold-200/90' : 'text-slate-300'}`}>
+      <p className={`mt-2.5 text-[15px] leading-[1.9] ${accent ? 'text-gold-200/90' : 'text-slate-300'}`}>
         {value}
       </p>
     </div>

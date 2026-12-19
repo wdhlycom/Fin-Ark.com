@@ -9,6 +9,7 @@ summary: "Singapore insurance thresholds have risen around residency, source of 
 lang: en
 ---
 
+![Singapore Insurance: Why Is the Threshold](/articles/hk-vs-sg-insurance-card.webp)
 
 ## 1. Why Singapore insurance is favored
 

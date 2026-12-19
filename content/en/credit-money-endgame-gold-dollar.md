@@ -9,6 +9,7 @@ summary: "As global sovereign debt rushes toward a historic peak, is there even 
 lang: en
 ---
 
+![The Endgame of Fiat Money](/sections/viewpoint.webp)
 
 > As global sovereign debt rushes toward a historic peak, is there even one item in that asset list that is true hard currency?
 

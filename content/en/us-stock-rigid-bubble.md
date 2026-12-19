@@ -9,6 +9,8 @@ lang: en
 summary: "Is the US market a bull or a bear? Under the 'rigid bubble' framework, the old labels no longer apply. When the pensions of nearly 60% of American households, the White House's electoral odds, and Wall Street's trillions in fees are all staked on the same K-line, the system forms a self-reinforcing loop of interest. This article dissects the four forces propping up US stocks, and pinpoints where the real flaw lies."
 ---
 
+![Why Won't US Stocks Fall? The Four-Way Interest Loop Behind the \](/pillars/capital-1.webp)
+
 > US stocks can fall — but no one at the table wants them to.
 
 For years, countless analysts waved the P/E ratio as a warning: US valuations are unsustainably high, the bubble could burst at any moment. The result: every pullback became a buying opportunity, and the index kept making new highs through the volatility.

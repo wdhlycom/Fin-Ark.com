@@ -9,6 +9,7 @@ summary: "The hard part of succession is often division, not money. This guide u
 lang: en
 ---
 
+![Deconstructing Hong Kong Savings Insurance's](/articles/hk-savings-overview-hero.webp)
 
 ## 1. The pain of inheritance is often not the money, but the "division"
 

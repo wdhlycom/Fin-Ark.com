@@ -9,6 +9,7 @@ summary: "Every major cryptocurrency was born to solve a real problem — they a
 lang: en
 ---
 
+![Bitcoin, Ethereum, and the Coins Dismissed as](/articles/cat-emerging.webp)
 
 ## What problem was Bitcoin actually trying to solve?
 

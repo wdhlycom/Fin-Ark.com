@@ -9,6 +9,7 @@ summary: "Earlier pieces covered single-asset risk, fund traps, where we stand i
 lang: en
 ---
 
+![The Antifragile Portfolio](/sections/allocation.webp)
 
 > Earlier pieces covered single-asset risk, the traps in funds, where we stand in the cycle, the armor of trusts and insurance, and the role of accounts and residency. This time, let's put the theory into a concrete number.
 

@@ -9,6 +9,7 @@ summary: "Where you keep physical gold matters as much as how much you buy. This
 lang: en
 ---
 
+![Gold Storage in Hong Kong: The Two Options and the One Mistake](/pillars/allocation-2.webp)
 
 ## 1. Bought physical gold — where to put it is a question
 

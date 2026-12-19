@@ -9,6 +9,7 @@ summary: "Offshore allocation isn't about whose tools are more sophisticated —
 lang: en
 ---
 
+![The Three Tiers of Offshore Asset Allocation](/sections/allocation.webp)
 
 ## 1. Don't overthink "offshore"
 

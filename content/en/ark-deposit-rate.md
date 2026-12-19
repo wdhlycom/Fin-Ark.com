@@ -9,6 +9,7 @@ summary: "When short-term risk-free yield goes to zero, real safety comes from l
 lang: en
 ---
 
+![Where Do Deposit Rates Finally Bottom Out?](/articles/cat-currencies.webp)
 
 ## 1. Risk-free yield is disappearing
 

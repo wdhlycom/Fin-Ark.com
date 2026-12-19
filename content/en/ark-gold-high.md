@@ -9,6 +9,7 @@ summary: "After a record high, the question is what role gold plays rather than 
 lang: en
 ---
 
+![Gold Just Hit a Record High](/articles/cat-gold.webp)
 
 ## 1. After a record high, the panic always returns
 

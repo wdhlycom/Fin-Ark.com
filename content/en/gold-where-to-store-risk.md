@@ -10,6 +10,8 @@ lang: en
 summary: "Where you store gold matters less than whether your gold is still yours in an extreme scenario. Roosevelt once banned private gold ownership with a single executive order. If you buy gold to hedge extreme risk, you cannot think only about theft and disaster while ignoring the biggest risk of all — government confiscation."
 ---
 
+![It Doesn't Matter Where You Store Gold — Except the One Risk You Should Avoid Most](/articles/cat-gold.webp)
+
 > Where you store gold matters less than whether your gold is still in your hands when things go extreme.
 
 People agonize over whether to keep gold in Hong Kong or at home, worrying about storage fees, theft, and inheritance. But the real question to settle first is different: **in an extreme scenario, will your gold be taken from you?** It has happened before — in America, of all places, the most rule-of-law country on earth.

@@ -9,6 +9,8 @@ summary: "A fiduciary is legally required to put your interest above their own â
 lang: en
 ---
 
+![Fiduciary Services: Who Actually Owes You a Duty](/articles/cat-trust.webp)
+
 A fiduciary is someone who is legally required to put your interests ahead of their own. Most people selling financial products are not. The word gets used loosely in wealth management, so the useful question is not "is this person trustworthy" but "does the contract actually impose a fiduciary duty".
 
 ## What does fiduciary actually mean?

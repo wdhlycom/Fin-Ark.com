@@ -9,6 +9,7 @@ summary: "The difference between the digital yuan and Bitcoin isn't which is bet
 lang: en
 ---
 
+![The Digital Yuan and Bitcoin](/articles/cat-emerging.webp)
 
 ## How do the digital yuan and Bitcoin actually differ?
 

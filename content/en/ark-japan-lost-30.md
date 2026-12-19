@@ -9,6 +9,7 @@ summary: "The real risk isn't what assets you hold — it's that all your assets
 lang: en
 ---
 
+![What Can China Learn From Japan's Lost 30 Years?](/sections/viewpoint.webp)
 
 ## 1. A mirror worth looking into seriously
 

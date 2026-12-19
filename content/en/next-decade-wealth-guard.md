@@ -9,6 +9,7 @@ summary: "Writing these thirty pieces, I'm not trying to scare anyone, nor to se
 lang: en
 ---
 
+![The Next Decade: How We Guard Wealth](/articles/cat-world.webp)
 
 > Writing these thirty pieces, I'm not trying to scare anyone, nor to sell anxiety. I only want to tell the lessons understood only after the fact, ahead of time, to those who still have time to hear them.
 

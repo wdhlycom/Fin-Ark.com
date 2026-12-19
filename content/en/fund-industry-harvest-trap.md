@@ -9,6 +9,7 @@ summary: "Someone held public funds, famous private funds, and bank wealth produ
 lang: en
 ---
 
+![Why Don't Wealth Products Make Money?](/pillars/viewpoint-1.webp)
 
 > Someone held public funds, famous private funds, and bank wealth products for years — then pulled out the year-end statement and found something absurd: the fund company sends good-news reports every year, yet their own principal shrank. This divergence isn't accidental; it's the inevitability of the industry's underlying structure.
 

@@ -9,6 +9,7 @@ summary: "Why do Chinese family offices keep ending up offshore? This piece star
 lang: en
 ---
 
+![Why Do China's Family Offices Go Offshore?](/articles/cat-family-office.webp)
 
 ## 1. The real need behind the family-office hype
 

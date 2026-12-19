@@ -9,6 +9,7 @@ summary: "Mention insurance, and most people's minds jump to four words: paid on
 lang: en
 ---
 
+![The USD Policy: A Legal Shield](/articles/hk-insurance-basics-hero.webp)
 
 > Mention insurance, and most people's minds jump to four words: paid only if something happens. Yet inside Hong Kong's offshore financial system, a large USD savings-dividend policy is far more than insurance.
 

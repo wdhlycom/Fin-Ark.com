@@ -10,6 +10,8 @@ lang: en
 summary: "Paper gold (ETFs, account gold, gold futures) trades at the same price as physical gold in normal times, fooling you into thinking they are the same thing. But paper gold is essentially an IOU from the issuer, and in a crisis it may not be honored. The gold that protects your family must be physical; paper gold is only good for speculation."
 ---
 
+![Paper Gold Trades Like Physical Gold — Until a Crisis Shows It's Just Paper](/pillars/allocation-2.webp)
+
 > Paper gold and physical bullion trade at the same price — until a crisis reveals which one is gold and which one is paper.
 
 Many people think "gold in my account" and "gold bars in my hand" are the same thing. In normal times the prices match and move together, so for convenience they buy all paper gold. But that is precisely the danger: **paper gold's "same price as physical" is a peacetime illusion that evaporates the moment a crisis hits.**

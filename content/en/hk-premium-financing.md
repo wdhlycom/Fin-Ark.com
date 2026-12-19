@@ -9,6 +9,7 @@ summary: "Premium financing looks like cheap leverage until the rate moves or th
 lang: en
 ---
 
+![Premium Financing: The Three Who Should, and One Who Should Not](/articles/hk-insurance-basics-hero.webp)
 
 ## 1. What is premium financing
 

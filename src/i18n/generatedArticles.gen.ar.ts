@@ -742,7 +742,7 @@ export const GENERATED_ARTICLES_ar: Record<string, Article[]> = {
       "date": "2026-11-07",
       "summary": "IUL سنغافورة وIUL أمريكا وتأمين الأرباح في هونغ كونغ: ثلاثة أسواق وثلاثة منطق تنظيمي وعملات مختلفة. يضع هذا المقال جدول مقارنة للجزء المضمون والعملة وتكلفة الاحتفاظ ووظائف التوريث، ثم يلخّص الحكم في سؤال واحد: أي مشكلة تريد حلها.",
       "pin": false,
-      "category": "comparison",
+      "category": "singapore",
       "body": [
         {
           "h": "",
@@ -772,7 +772,7 @@ export const GENERATED_ARTICLES_ar: Record<string, Article[]> = {
       "date": "2026-10-24",
       "summary": "يختلف التأمين في أمريكا عنه في هونغ كونغ في ثلاث تكاليف: الوقت، والاحتفاظ، والخروج. يقارن هذا المقال متطلبات الحضور الشخصي ومصروفات الصيانة ومرونة الفسخ، ثم يقدّم إطار قرار بحسب المرحلة العمرية وحجم الأصول.",
       "pin": false,
-      "category": "comparison",
+      "category": "united-states",
       "body": [
         {
           "h": "",
@@ -1703,7 +1703,7 @@ export const GENERATED_ARTICLES_ar: Record<string, Article[]> = {
       "date": "2026-08-01",
       "summary": "تحوّل المنزل من «أصل مدرٍّ للدخل» إلى «التزام محاصر» لا يفصله عنك غالباً سوى أزمة سيولة واحدة.",
       "pin": false,
-      "category": "property-vs-insurance",
+      "category": "hong-kong-property",
       "body": [
         {
           "h": "",

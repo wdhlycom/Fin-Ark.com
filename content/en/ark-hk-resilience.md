@@ -9,6 +9,8 @@ lang: en
 summary: "Is Hong Kong declining, or undergoing a profound rebirth? The answer lies in its century-old DNA — a wealth safe harbor that squeezes out bubbles and upgrades itself with every external shock."
 ---
 
+![Break and Rebirth: Hong Kong's Extreme](/sections/viewpoint.webp)
+
 ## 1. Old money exits, new money steps on stage
 
 What propped up Hong Kong's high property prices in the past was a high-leverage model. On the way up it amplified wealth; on the way down it amplified debt. The traditional property families being forced to deleverage is the elimination of an old model — not a shake in the financial foundation.
