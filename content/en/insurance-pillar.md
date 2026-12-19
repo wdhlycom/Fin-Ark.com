@@ -12,6 +12,8 @@ order: 0
 
 ## 1. The conclusion first: three markets, three roles
 
+![Hong Kong, Singapore and US insurance map](/pillars/insurance-1.webp)
+
 The wrong question about offshore insurance is "which market is best?" The better question is: **given my asset scale, currency needs and where my family actually lives, where should the first step land?**
 
 - **Hong Kong**: relatively friendly thresholds, rich product features, close to the mainland. It is the starting point for most families' cross-border allocation, and Fin-Ark's home ground;
@@ -29,6 +31,8 @@ For mainland families, Hong Kong participating savings insurance earns its place
 Who it suits: middle-class families with overseas planning awareness, and families who want part of their long-term money diversified away from a single market. With a moderate budget and a first cross-border step, this is usually the smoothest place to begin.
 
 Suggested reading order: start with [Hong Kong Insurance Basics: Understand the Market Before the Products](/en/a/insurance/hk-insurance-basics), then [Hong Kong Flagship Savings Overview: Nine Series and Their Strengths](/en/a/insurance/hk-savings-overview).
+
+![Three generations under protection](/pillars/insurance-2.webp)
 
 ## 3. Singapore: the second landing spot, bought for jurisdiction and currency diversification
 

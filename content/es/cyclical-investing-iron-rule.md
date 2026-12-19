@@ -4,7 +4,7 @@ title: "La regla de hierro de la inversión cíclica"
 subtitle: "El Despertar del Guardián · Reglas de Hierro del Ciclo"
 date: 2026-08-19
 section: viewpoint
-category: cycle-risk
+category: world-order
 summary: "Howard Marks, fundador de Oaktree, escribió una frase muy citada en «El Ciclo»: «Puede que no sepamos exactamente hacia dónde va el futuro, pero...»"
 lang: es
 ---

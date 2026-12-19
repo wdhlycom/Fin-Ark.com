@@ -212,6 +212,28 @@ export default function ArticlePage({
     );
   }
 
+
+  const pillar = allArticles.find((a) => a.pin && (a.order ?? 99) === 0);
+  const showPillarTop = !!pillar && (!categorySlug || pillar.category === categorySlug);
+  const listArticles = showPillarTop ? articles.filter((a) => a.id !== pillar!.id) : articles;
+  const sectionTopics = topicsForSection(section);
+  const topTopics = categorySlug ? sectionTopics.filter((tp) => tp.category === categorySlug) : [];
+  const topicCard = (tp: (typeof sectionTopics)[number]) => {
+    const tc = topicCopy(tp.id, lang);
+    return (
+      <NavLink key={tp.id} href={topicToPath(tp.id)} style={vars} className="theme-card group block w-full text-left p-6 mt-4">
+        <div className="flex items-center gap-2 text-xs tracking-[0.15em] uppercase" style={{ color: theme.accent }}>
+          <Layers className="w-3.5 h-3.5" />{tc.subtitle}
+        </div>
+        <h2 className="mt-2 font-serif-display text-xl md:text-2xl text-white leading-snug">{tc.title}</h2>
+        <p className="mt-2.5 text-sm text-slate-400 leading-relaxed line-clamp-2">{tc.intro}</p>
+        <div className="mt-4 flex items-center gap-2 text-sm card-cta">
+          {t.articlePage.readMore}<ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+        </div>
+      </NavLink>
+    );
+  };
+
   // List view（板块文章列表视图）
   return (
     <div className="relative min-h-screen pt-28 pb-24" style={{ background: theme.pageBg }}>
@@ -243,41 +265,40 @@ export default function ArticlePage({
           </section>
         )}
 
+        {/* 支柱文整幅大卡：紧贴板块说明下方，一级板块页唯一突出项；二级分类页仅在支柱文属该分类时置顶 */}
+        {showPillarTop && pillar && (
+          <NavLink href={articleToPath(section, pillar.slug || pillar.id)} style={vars} className="theme-card group block w-full text-left p-7 mt-8 border-gold-500/50">
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-gold-500 text-navy-950">
+              {lang === 'zh' ? '板块支柱文 · 先读这篇' : 'Pillar · Read First'}
+            </span>
+            <h2 className="mt-4 font-serif-display text-2xl md:text-3xl text-white leading-snug">{pillar.title}</h2>
+            <div className="mt-2 text-sm card-sub opacity-80">{pillar.subtitle}</div>
+            {pillar.summary && <p className="mt-3 text-[15px] text-slate-300 leading-relaxed">{pillar.summary}</p>}
+            <div className="mt-5 flex items-center gap-2 text-sm card-cta">
+              {t.articlePage.readMore}<ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+            </div>
+          </NavLink>
+        )}
+
+        {/* 二级分类页：该分类对应专题卡置顶 */}
+        {topTopics.length > 0 && <div className="mt-4">{topTopics.map(topicCard)}</div>}
+
         <nav className="mt-8 flex flex-wrap gap-2" aria-label="categories">
           <NavLink href={viewToPath(section)} className={`px-3 py-1.5 rounded-full text-sm border ${!categorySlug ? 'border-gold-500 text-gold-300' : 'border-slate-700 text-slate-400'}`}>{lang === 'zh' ? '全部' : 'All'}</NavLink>
-          {SECTION_CATEGORIES[section].map((c) => (
-            <NavLink key={c.slug} href={`/${section}/${c.slug}`} className={`px-3 py-1.5 rounded-full text-sm border ${categorySlug === c.slug ? 'border-gold-500 text-gold-300' : 'border-slate-700 text-slate-400'}`}>{lang === 'zh' ? c.zh : c.en}</NavLink>
-          ))}
+          {SECTION_CATEGORIES[section].flatMap((c) => {
+            const link = (
+              <NavLink key={c.slug} href={`/${section}/${c.slug}`} className={`px-3 py-1.5 rounded-full text-sm border ${categorySlug === c.slug ? 'border-gold-500 text-gold-300' : 'border-slate-700 text-slate-400'}`}>{lang === 'zh' ? c.zh : c.en}</NavLink>
+            );
+            // 方舟视点标签与导航二级一致：世界格局/汇率货币/系列专题/他山之石
+            return section === 'viewpoint' && c.slug === 'currencies'
+              ? [link, <NavLink key="__topics__" href="/topics" className="px-3 py-1.5 rounded-full text-sm border border-slate-700 text-slate-400">{lang === 'zh' ? '系列专题' : 'Series'}</NavLink>]
+              : [link];
+          })}
         </nav>
         {articles.length === 0 && <p className="mt-10 text-slate-400">{lang === 'zh' ? '本栏目内容筹备中，敬请期待。' : 'Content for this category is coming soon.'}</p>}
-        {/* 专题入口（topic hub）：把同一搜索意图的文章聚成专题，精准命中长尾词 */}
-        {topicsForSection(section).map((tp) => {
-          const tc = topicCopy(tp.id, lang);
-          return (
-            <NavLink
-              key={tp.id}
-              href={topicToPath(tp.id)}
-              style={vars}
-              className="theme-card group block w-full text-left p-6 mt-8"
-            >
-              <div className="flex items-center gap-2 text-xs tracking-[0.15em] uppercase" style={{ color: theme.accent }}>
-                <Layers className="w-3.5 h-3.5" />
-                {tc.subtitle}
-              </div>
-              <h2 className="mt-2 font-serif-display text-xl md:text-2xl text-white leading-snug">
-                {tc.title}
-              </h2>
-              <p className="mt-2.5 text-sm text-slate-400 leading-relaxed line-clamp-2">{tc.intro}</p>
-              <div className="mt-4 flex items-center gap-2 text-sm card-cta">
-                {t.articlePage.readMore}
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </div>
-            </NavLink>
-          );
-        })}
 
         <div className="mt-10 space-y-4">
-          {articles.map((article) => {
+          {listArticles.map((article) => {
             const cat = article.category ? { borderSoft: 'rgba(245,197,24,0.35)', border: '#F5C518', pillBg: 'rgba(245,197,24,0.08)', pillText: '#FDE68A' } : null;
             return (
               <NavLink
@@ -328,6 +349,30 @@ export default function ArticlePage({
             );
           })}
         </div>
+
+
+        {/* 一级板块页专题区：移到文章列表之后，按二级分类分组标注 */}
+        {!categorySlug && sectionTopics.length > 0 && (
+          <section className="mt-14">
+            <h2 className="font-serif-display text-xl text-gold-200">{lang === 'zh' ? '系列专题' : 'Topic Series'}</h2>
+            {SECTION_CATEGORIES[section].map((c) => {
+              const group = sectionTopics.filter((tp) => tp.category === c.slug);
+              if (!group.length) return null;
+              return (
+                <div key={c.slug} className="mt-6">
+                  <div className="text-xs tracking-[0.15em] uppercase text-slate-500">{lang === 'zh' ? c.zh : c.en}</div>
+                  {group.map(topicCard)}
+                </div>
+              );
+            })}
+            {sectionTopics.filter((tp) => tp.category === '__topics__').length > 0 && (
+              <div className="mt-6">
+                <div className="text-xs tracking-[0.15em] uppercase text-slate-500">{lang === 'zh' ? '系列专题' : 'Series'}</div>
+                {sectionTopics.filter((tp) => tp.category === '__topics__').map(topicCard)}
+              </div>
+            )}
+          </section>
+        )}
 
         <FunnelCTA t={t} onConsult={onConsult} />
       </div>

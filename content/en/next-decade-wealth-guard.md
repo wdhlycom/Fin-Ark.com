@@ -4,7 +4,7 @@ title: "The Next Decade: How We Guard Wealth"
 subtitle: "Guardian's Awakening · Decade-Long Guardianship"
 date: 2026-08-30
 section: viewpoint
-category: cycle-risk
+category: world-order
 summary: "Writing these thirty pieces, I'm not trying to scare anyone, nor to sell anxiety."
 lang: en
 ---

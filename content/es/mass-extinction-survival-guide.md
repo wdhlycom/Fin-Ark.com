@@ -4,7 +4,7 @@ title: "Guía de supervivencia para la era de la"
 subtitle: "El Despertar del Guardián · Ilustración Antifrágil"
 date: 2026-08-02
 section: viewpoint
-category: cycle-risk
+category: world-order
 summary: "La lógica de «comprar pisos a ojos cerrados, expandirse frenéticamente» enriqueció a una generación en las últimas décadas."
 lang: es
 ---

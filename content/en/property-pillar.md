@@ -12,6 +12,8 @@ order: 0
 
 ## 1. Positioning first: property is a real-asset base, not a return engine
 
+![Hong Kong and Singapore waterfront homes at night](/pillars/property-1.webp)
+
 Overseas property is often miscast in cross-border allocation. It is not a short-term trading tool, and it is not a deposit substitute with guaranteed appreciation. It is closer to a **long-held real asset**: it has use value, possible rental cash flow, and a price that moves with the city's economy and inflation over time — but it is slow to sell, expensive to hold, and directly exposed to policy.
 
 Sequence therefore matters: build the conservative base and liquidity arrangements with tools such as insurance first, then consider property when the price is right. Putting everything into one overseas home is the same mistake as putting everything into any single asset — handing your outcome to one variable.
@@ -26,6 +28,8 @@ These two cities are worth watching not because "prices will rise" but because o
 - **Fit with family plans**: children's schooling, work radius and future living arrangements can make one property serve both use and allocation.
 
 Hong Kong is close to the mainland, so viewing, contracting and day-to-day management involve less friction. Singapore's stability reputation is strong, but the tax threshold for foreign buyers is materially higher, and the full cost must be calculated to the last line before committing. Current taxes, mortgage terms and purchase eligibility in both cities should always be checked against the latest official rules, not estimated from experience a few years old.
+
+![Property versus policy balance](/pillars/property-2.webp)
 
 ## 3. Holding costs and illiquidity: do this maths before buying
 

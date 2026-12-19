@@ -1162,7 +1162,7 @@ export const GENERATED_ARTICLES_ar: Record<string, Article[]> = {
       "date": "2026-08-30",
       "summary": "حماية الثروة في العقد القادم لا تعتمد على دقة التوقع، بل على فك الاقتران المادي بين الإقامة والأصول ونقاط الضعف. يطرح هذا المقال ثلاث قواعد: عدم الولاء لأصل أو عملة واحدة، وجعل الامتثال شرطاً للنجاة، وإبقاء مسار مفتوح للظروف القصوى.",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",
@@ -1177,7 +1177,7 @@ export const GENERATED_ARTICLES_ar: Record<string, Article[]> = {
       "date": "2026-08-19",
       "summary": "كتب هوارد ماركس، مؤسس أوكتري، عبارة تُنقل كثيراً في «الدورة»: «قد لا نعرف إلى أين يتجه المستقبل بالضبط، لكن...»",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",
@@ -1192,7 +1192,7 @@ export const GENERATED_ARTICLES_ar: Record<string, Article[]> = {
       "date": "2026-08-18",
       "summary": "احتفظ البعض بصناديق عامة وصناديق خاصة شهيرة ومنتجات مصرفية لسنوات، ثم اكتشف عند كشف الحساب شيئاً سخيفاً: الشركة تبعث بتقارير مفرحة كل عام، بينما رأس ماله هو يتقلص.",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",
@@ -1207,7 +1207,7 @@ export const GENERATED_ARTICLES_ar: Record<string, Article[]> = {
       "date": "2026-08-17",
       "summary": "خطورة الأصل الواحد ليست في احتمال هبوطه، بل في حدوث ثلاثة أمور معاً: تعذّر توقع الصدمة، وجفاف السيولة فجأة، والانزلاق النفسي إلى تصعيد الالتزام. يفكّك هذا المقال الطبقات الثلاث ويبيّن أن غاية التنويع هي الحفاظ على حق الاختيار.",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",
@@ -1222,7 +1222,7 @@ export const GENERATED_ARTICLES_ar: Record<string, Article[]> = {
       "date": "2026-08-12",
       "summary": "ظلت السندات البريطانية تُعدّ أكثر الأصول أمناً، لكن تزعزع الثقة يبدأ غالباً من فقدان اليقين في تسعير أسعار الفائدة لا من إفلاس الدولة. يستخدم هذا المقال الواقعة لبيان الافتراضات الكامنة خلف أي أصل يُسمّى «آمناً».",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",
@@ -1350,7 +1350,7 @@ export const GENERATED_ARTICLES_ar: Record<string, Article[]> = {
       "date": "2026-08-04",
       "summary": "نادراً ما تختفي الثروة في انهيار واحد؛ بل يتآكل التضخم من القدرة الشرائية بصمت. يتتبع هذا المقال ثلاث خطوط هي الجمود المعرفي، وفقاعة المعلومات، وانزياح المعيار الذي نقيس به، ويوضح معنى وضع جزء من الأصول خارج نظام واحد.",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",
@@ -1425,7 +1425,7 @@ export const GENERATED_ARTICLES_ar: Record<string, Article[]> = {
       "date": "2026-08-02",
       "summary": "الخطر في عصر الانقراض الجماعي ليس بجعة سوداء بعينها، بل تركز جيل كامل في السوق والعملة وفئة الأصول ذاتها. يشرح هذا المقال لماذا يكلّف الهدوء المؤقت أكثر مما يبدو، ولماذا تكون المخاطر المتوسطة أشدها.",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",

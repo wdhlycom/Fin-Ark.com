@@ -1162,7 +1162,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-08-30",
       "summary": "Al escribir estas treinta piezas no trato de asustar a nadie ni de vender ansiedad.",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",
@@ -1177,7 +1177,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-08-19",
       "summary": "Howard Marks, fundador de Oaktree, escribió una frase muy citada en «El Ciclo»: «Puede que no sepamos exactamente hacia dónde va el futuro, pero...»",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",
@@ -1192,7 +1192,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-08-18",
       "summary": "Alguien mantuvo fondos públicos, fondos privados famosos y productos bancarios durante años, y al mirar el extracto anual descubrió algo absurdo: la gestora manda buenas noticias cada año, pero su capital menguó.",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",
@@ -1207,7 +1207,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-08-17",
       "summary": "La estética más cruel de los mercados financieros es subir a una persona a un pedestal y luego retirarle el pedestal ante sus ojos.",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",
@@ -1222,7 +1222,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-08-12",
       "summary": "Los gilts británicos se consideraron durante años el activo más seguro, pero una corrida de crédito suele empezar por la pérdida de confianza en cómo se fijan los tipos, no por la quiebra de un Estado. Este artículo usa ese episodio para mostrar los supuestos detrás de cualquier activo «seguro».",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",
@@ -1350,7 +1350,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-08-04",
       "summary": "El encogimiento de riqueza más aterrador no es un desplome: es la cocción lenta de la rana en agua tibia.",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",
@@ -1425,7 +1425,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-08-02",
       "summary": "La lógica de «comprar pisos a ojos cerrados, expandirse frenéticamente» enriqueció a una generación en las últimas décadas.",
       "pin": false,
-      "category": "cycle-risk",
+      "category": "world-order",
       "body": [
         {
           "h": "",

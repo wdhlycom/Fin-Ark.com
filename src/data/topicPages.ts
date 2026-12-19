@@ -20,6 +20,8 @@ export type TopicPage = {
   id: string;
   /** 归属板块（用于取主题色 / 卡片样式） */
   section: 'viewpoint' | 'allocation' | 'insurance' | 'capital';
+  /** 对应二级导航分类 slug（专题卡按二级分类置顶/分组）；系列专题用 '__topics__' */
+  category: string;
   /** 聚合的文章 id 列表（跨语言用同一 id 配对，与全站约定一致） */
   articleIds: string[];
 };
@@ -44,6 +46,7 @@ export const TOPIC_PAGES: TopicPage[] = [
   {
     id: 'guardian',
     section: 'viewpoint',
+    category: '__topics__',
     articleIds: [
       'wealth-ark-uncertain-era',
       'mass-extinction-survival-guide',
@@ -77,6 +80,7 @@ export const TOPIC_PAGES: TopicPage[] = [
   {
     id: 'gold-storage',
     section: 'allocation',
+    category: 'gold',
     articleIds: [
       'gold-central-banks-china-russia',
       'gold-1971-gold-standard-end',
@@ -97,6 +101,7 @@ export const TOPIC_PAGES: TopicPage[] = [
   {
     id: 'trust-succession',
     section: 'allocation',
+    category: 'trust',
     articleIds: [
       'trust-vs-insurance-vs-will',
       'trust-threshold',
@@ -114,6 +119,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     // 加权排名 44.19（全站最差），是「有展示、无点击」里最值得用专题页承接的一组。
     id: 'dividend-fulfillment',
     section: 'insurance',
+    category: 'hong-kong',
     articleIds: [
       'ark-dividend-rate',
       'hk-compound-irr',
@@ -128,6 +134,7 @@ export const TOPIC_PAGES: TopicPage[] = [
     // whole life insurance(4) / 保單融資(3) / 保單抵押(3)，9 词 72 展示、加权 43.73 名。
     id: 'multi-currency-savings',
     section: 'insurance',
+    category: 'hong-kong',
     articleIds: [
       'hk-multi-currency-account',
       'hk-premium-financing',
@@ -139,6 +146,7 @@ export const TOPIC_PAGES: TopicPage[] = [
   {
     id: 'us-stock',
     section: 'capital',
+    category: 'us-stocks',
     articleIds: [
       'us-stock-wealth-migration',
       'us-stock-rigid-bubble',

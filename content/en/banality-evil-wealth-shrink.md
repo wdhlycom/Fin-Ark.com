@@ -4,7 +4,7 @@ title: "The Banality of Evil and Wealth Shrinkage"
 subtitle: "Guardian's Awakening · Cognitive Traps"
 date: 2026-08-04
 section: viewpoint
-category: cycle-risk
+category: world-order
 summary: "The most terrifying wealth shrinkage isn't a crash — it's the slow boil of a frog in warm water."
 lang: en
 ---

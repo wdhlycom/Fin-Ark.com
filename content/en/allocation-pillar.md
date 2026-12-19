@@ -12,6 +12,8 @@ order: 0
 
 The most common allocation failure is not picking the wrong product. It is the wrong sequence: rushing into equities before the foundation exists, chasing returns before basic protection is in place, concentrating everything in one market and calling it investing.
 
+![Layered asset pyramid](/pillars/allocation-1.webp)
+
 Fin-Ark's framework fits in one sentence: **build the foundation before going on offense.** Every article in this section hangs off that sentence.
 
 ## 1. Layers: assign jobs to money before choosing tools
@@ -42,6 +44,8 @@ At larger asset sizes, trusts join the foundation. They solve what insurance can
 - [Trusts Aren't Mysterious](/en/a/allocation/ark-trust-not-mystery): demystify the concept first;
 - [Insurance Trust vs Will: The Step Most Families Get Wrong](/en/a/allocation/trust-vs-insurance-vs-will): what each tool actually solves;
 - [When Do You Actually Need a Family Trust?](/en/a/allocation/trust-threshold): do the threshold arithmetic before building structures.
+
+![Insurance, gold, property and equities in layers](/pillars/allocation-2.webp)
 
 ## 3. Backstop: where gold fits
 

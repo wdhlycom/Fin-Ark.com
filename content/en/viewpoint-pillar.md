@@ -5,12 +5,14 @@ subtitle: "Ark Viewpoint · Section Guide"
 date: 2026-12-20
 section: viewpoint
 category: world-order
-summary: "Before choosing any product, get three things clear: where the world order is heading, what currency your money really is, and which stage of life your family is in. Ark Viewpoint is organized along these three lines — world order, currencies, and cycle risk. This article is the section's reading map."
+summary: "Before choosing any product, get three things clear: where the world order is heading, what currency your money really is, and which stage of life your family is in. Ark Viewpoint is organized along these three lines — world order, currencies, series and outside views. This article is the section's reading map."
 pin: true
 order: 0
 ---
 
 Many families allocate in the wrong order: they fall for a product first, then go looking for reasons. The illustrated returns look good, a friend just bought in, the salesperson says places are limited — and after all that reasoning, the most basic question remains unanswered: does this money belong in this country, this currency, at this moment?
+
+![An ark facing the horizon through rough seas](/pillars/viewpoint-1.webp)
 
 The Ark Viewpoint section exists to fill that gap. It sells no products. It does one thing: help you read the big picture before talking about products. Get the picture wrong, and even the most carefully chosen product is just optimization in the wrong direction.
 
@@ -37,6 +39,8 @@ This line covers the renminbi and purchasing power, how Hong Kong's linked excha
 - [The Mystery of the Linked Exchange Rate](/en/a/viewpoint/hk-linked-rate-stability): how the Hong Kong dollar stays pegged to the US dollar, and at what cost.
 
 At family level the conclusion is plain: if you have certain future spending in a foreign currency — tuition, relocation, overseas property, retirement — matching part of your assets to that currency in advance is hedging, not speculation. Conversely, holding heavy foreign-currency assets with no foreign-currency needs exposes you to volatility you never needed. Needs first, currency second.
+
+![World map with currency routes](/pillars/viewpoint-2.webp)
 
 ## 3. Cycles: your family has a cycle too
 

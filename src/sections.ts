@@ -4,7 +4,6 @@ export const SECTION_CATEGORIES: Record<SectionId, CategoryDef[]> = {
   viewpoint: [
     { slug: 'world-order', zh: '世界格局', en: 'World Order' },
     { slug: 'currencies', zh: '汇率货币', en: 'Currencies' },
-    { slug: 'cycle-risk', zh: '周期风险', en: 'Cycle Risk' },
     { slug: 'outside-views', zh: '他山之石', en: 'Outside Views' },
   ],
   allocation: [

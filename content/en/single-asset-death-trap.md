@@ -4,7 +4,7 @@ title: "The Single-Instrument Death Trap"
 subtitle: "Guardian's Awakening · Single Instrument"
 date: 2026-08-17
 section: viewpoint
-category: cycle-risk
+category: world-order
 summary: "The cruelest aesthetics in financial markets is to lift a person onto a pedestal, then pull the pedestal away before their eyes."
 lang: en
 ---

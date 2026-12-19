@@ -19,7 +19,7 @@ export const SECTION_INTROS: Record<Lang, Partial<Record<SectionId, string>>> = 
     capital:
       '资本市场是方舟的进攻层：港股、美股、全球股权与新型资产分工不同，波动也不同。进攻层的前提是底仓已稳、仓位有纪律。本板块讲清每一层适合谁、风险在哪，以及它和保险底仓怎么配合。',
     viewpoint:
-      '产品会过时，格局判断决定产品该不该买。本板块先看世界格局、汇率货币与周期风险，再落回一个家庭问题：资产有多少绑在单一市场、单一货币上。观点文负责把问题看清，每篇最后都落到一个可执行动作，而不是停在热闹。',
+      '产品会过时，格局判断决定产品该不该买。本板块先看世界格局、汇率货币与系列专题，再落回一个家庭问题：资产有多少绑在单一市场、单一货币上。观点文负责把问题看清，每篇最后都落到一个可执行动作，而不是停在热闹。',
     account:
       '账户是跨境配置的地基：没有合规、可持续维护的账户，保险、房产与证券都落不了地。本板块按银行开户、账户维护、税务自查展开，讲清开户逻辑、防关户要点与CRS申报边界，不教绕规则。',
   },
@@ -33,7 +33,7 @@ export const SECTION_INTROS: Record<Lang, Partial<Record<SectionId, string>>> = 
     capital:
       'Capital markets are the offensive layer: Hong Kong stocks, US stocks, global equities and emerging assets each play a different role with different volatility. Offence only works once the base is stable and position sizing is disciplined.',
     viewpoint:
-      'Products expire; judgement about the world order decides whether a product should be bought at all. This section looks at geopolitics, currencies and cycle risk first, then returns to one household question: how much of the balance sheet is tied to a single market and currency.',
+      'Products expire; judgement about the world order decides whether a product should be bought at all. This section looks at geopolitics, currencies and our series first, then returns to one household question: how much of the balance sheet is tied to a single market and currency.',
     account:
       'Accounts are the foundation of cross-border allocation: without a compliant, maintainable account, insurance, property and securities cannot land. Bank account opening, account care and CRS tax self-checks, with clear compliance boundaries.',
   },

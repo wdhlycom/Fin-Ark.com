@@ -4,7 +4,7 @@ title: "Survival Guide for the Mass-Extinction Era"
 subtitle: "Guardian's Awakening · Antifragile Enlightenment"
 date: 2026-08-02
 section: viewpoint
-category: cycle-risk
+category: world-order
 summary: "The logic of 'buy property blind, expand frantically' enriched a generation over the past decades."
 lang: en
 ---

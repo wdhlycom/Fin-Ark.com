@@ -12,6 +12,8 @@ order: 0
 
 ## 1. Positioning first: the growth layer is not the base
 
+![Exchanges and rising market curve](/pillars/capital-1.webp)
+
 Fin-Ark's order of allocation is deliberate: first build a conservative base with tools such as savings insurance, covering long-term certainty and intergenerational arrangements; then consider property; capital markets sit in the growth layer, tasked with pursuing long-term growth.
 
 This is not a dismissal of equities — it is a division of labour. The base exists so that a family's long-term plans are not derailed whatever markets do. The growth layer exists to share in corporate earnings and global economic growth, within a volatility budget the family can genuinely tolerate. The most common household mistake is using growth-layer money as if it were the base: in a bull market insurance looks too slow and base money migrates into stocks; when the bear market arrives, selling is forced at low prices and the long-term plan unravels.
@@ -31,6 +33,8 @@ Before any money enters capital markets, ask three questions: How many years unt
 **Global equities** address single-market risk: spreading equity exposure across countries and regions so the family's wealth is not bet on one economy and one currency. For most households, broad index vehicles are more realistic than stock-picking, on both cost and discipline.
 
 **Emerging assets**, such as Bitcoin and other crypto assets, are far more volatile than equities, with different regulatory and custody risks. Fin-Ark's stance: understand them, participate in small size if at all, and keep the position small enough that a total loss would not damage the family's plans. See [Why Are Institutions Buying Bitcoin?](/en/a/capital/emerging-btc-digital-gold) and our primer on [blockchain, crypto and Web3](/en/a/capital/emerging-blockchain-basics).
+
+![Global equity network](/pillars/capital-2.webp)
 
 ## 3. Volatility is the entry fee; position size is the brake
 

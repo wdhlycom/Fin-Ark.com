@@ -4,7 +4,7 @@ title: "从英国国债，看资产安全"
 subtitle: "守护觉醒 · 安全幻觉"
 date: 2026-08-12
 section: viewpoint
-category: cycle-risk
+category: world-order
 summary: "英国国债一度被当作最安全的资产，但信用的挤兑往往不是因为国家要破产，而是市场对利率定价失去信心。本文借这段经历说明「安全资产」是有前提的，并解释制度与币种分散能做什么、不能做什么。"
 ---
 

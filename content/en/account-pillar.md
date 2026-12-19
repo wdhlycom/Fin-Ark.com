@@ -12,6 +12,8 @@ order: 0
 
 ## 1. Why accounts are the foundation
 
+![Bank doors and a golden key](/pillars/account-1.webp)
+
 Many families discussing cross-border allocation ask first which insurance policy or which stock to buy, and only later discover the bottleneck is the account: How are premiums paid? Where do withdrawals land? How are property sale proceeds received? What funds the brokerage account? Every step needs a compliant, stable offshore bank account in the client's own name.
 
 An account provides three things: a **channel**, so funds move through legitimate paths; **currencies**, so USD, HKD and other currencies can be held and settled without last-minute conversion; and **records**, since bank statements are the base material for evidencing source of funds and supporting tax filings later. If the foundation is shaky, everything built on it wobbles.
@@ -26,6 +28,8 @@ Rejections and requests for more documents are usually not bad luck — the bank
 - **Proportionality**: account type and expected flows broadly matching your income and asset scale.
 
 Exact documents and procedures vary by bank and personal circumstances, and policies change; the bank's current requirements govern. Our breakdown: [The Logic of Opening a Hong Kong Bank Account](/en/a/account/hongkong-bank-account-pass); on how residency pathways relate to asset planning, see [Talent Schemes Are a Means, Not the End](/en/a/account/talent-visa-asset-strategy). A warning: any offer of "guaranteed account opening", nominee accounts or borrowing someone else's account carries compliance and fund-safety risks — do not participate.
+
+![Passport, bank card and tax documents](/pillars/account-2.webp)
 
 ## 3. Maintenance: opening is only the start
 

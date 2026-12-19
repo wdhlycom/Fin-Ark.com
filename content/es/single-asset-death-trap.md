@@ -4,7 +4,7 @@ title: "La estética trágica de los mercados financieros"
 subtitle: "El Despertar del Guardián · Instrumento Único"
 date: 2026-08-17
 section: viewpoint
-category: cycle-risk
+category: world-order
 summary: "La estética más cruel de los mercados financieros es subir a una persona a un pedestal y luego retirarle el pedestal ante sus ojos."
 lang: es
 ---

@@ -4,7 +4,7 @@ title: "La próxima década"
 subtitle: "El Despertar del Guardián · Custodia de una Década"
 date: 2026-08-30
 section: viewpoint
-category: cycle-risk
+category: world-order
 summary: "Al escribir estas treinta piezas no trato de asustar a nadie ni de vender ansiedad."
 lang: es
 ---

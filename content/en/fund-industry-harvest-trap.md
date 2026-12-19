@@ -4,7 +4,7 @@ title: "Why Don't Wealth Products Make Money?"
 subtitle: "Guardian's Awakening · Fund Harvesting"
 date: 2026-08-18
 section: viewpoint
-category: cycle-risk
+category: world-order
 summary: "Someone held public funds, famous private funds, and bank wealth products for years — then pulled out the year-end statement and found something absurd: the fund company sends good-news reports every year, yet their own principal shrank."
 lang: en
 ---
