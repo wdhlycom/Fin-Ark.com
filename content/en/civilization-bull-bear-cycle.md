@@ -3,7 +3,8 @@ id: "civilization-bull-bear-cycle"
 title: "The Bull-Bear Cycles of Civilization"
 subtitle: "Guardian's Awakening · Civilizational Cycles"
 date: 2026-08-05
-section: guardian
+section: viewpoint
+category: world-order
 summary: "Geography no longer decides the direction of destiny, yet is quietly deciding the boundary of wealth safety."
 lang: en
 ---
@@ -74,3 +75,7 @@ Wealth safety begins the moment a person realizes the existence of "the wall," a
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, into practice: what is "offshore mindset"? Why are top tycoons decoupling "identity" and "assets"? And how does an ordinary person knock on that door?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

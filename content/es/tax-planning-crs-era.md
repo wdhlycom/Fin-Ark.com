@@ -3,7 +3,8 @@ id: "tax-planning-crs-era"
 title: "Planificación fiscal en la era de la"
 subtitle: "El Despertar del Guardián · La Era CRS"
 date: 2026-08-15
-section: guardian
+section: account
+category: tax-crs
 summary: "La planificación fiscal bajo CRS no consiste en esconder activos, sino en cambiar su naturaleza jurídica y la jurisdicción que los rige. Este artículo explica qué prácticas dejaron de funcionar con el intercambio de información y qué pueden aún hacer legítimamente pólizas y fideicomisos."
 lang: es
 ---

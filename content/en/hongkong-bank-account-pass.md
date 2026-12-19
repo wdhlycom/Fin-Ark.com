@@ -3,7 +3,8 @@ id: "hongkong-bank-account-pass"
 title: "The Logic of Opening a Hong Kong Bank Account"
 subtitle: "Guardian's Awakening · Bank Account Opening"
 date: 2026-08-21
-section: guardian
+section: account
+category: bank-account
 summary: "Many mainland friends simplistically understand 'opening a Hong Kong account' as: one more card that can swipe and hold foreign currency."
 lang: en
 ---
@@ -59,3 +60,7 @@ Enter the door compliantly, and you stay in it long.
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, a deep breakdown of a frequently misunderstood tool: the USD policy. Why is its legal nature a true shield?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

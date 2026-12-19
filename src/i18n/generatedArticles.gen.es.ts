@@ -3,843 +3,7 @@
 import type { Article } from './types';
 
 export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
-  "guardian": [
-    {
-      "id": "next-decade-wealth-guard",
-      "title": "La próxima década",
-      "subtitle": "El Despertar del Guardián · Custodia de una Década",
-      "date": "2026-08-30",
-      "summary": "Al escribir estas treinta piezas no trato de asustar a nadie ni de vender ansiedad.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Al escribir estas treinta piezas no trato de asustar a nadie ni de vender ansiedad: solo quiero contar, por adelantado, las lecciones que normalmente se entienden demasiado tarde, a quienes aún tienen tiempo de oírlas. Este cierre de temporada condensa la serie en cuatro verdades —la fuerza y las reglas como cimiento, el desacoplamiento físico, la desconfianza del instrumento único y el cumplimiento como único pasaporte— y recuerda que cuidar la riqueza nunca fue huir, sino gestión antifrágil racional."
-        }
-      ]
-    },
-    {
-      "id": "fellow-travelers-expert-branding",
-      "title": "A los compañeros de camino",
-      "subtitle": "El Despertar del Guardián · Identidad Profesional",
-      "date": "2026-08-29",
-      "summary": "Una nota a los compañeros de camino: defender el patrimonio es más difícil que crearlo, porque no recibe aplausos y rara vez se verifica en el momento. Este artículo explica por qué no nombramos proveedores ni prometemos rentabilidades, y por qué explicar con claridad es parte del trabajo.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Cuidar la riqueza es mucho más difícil que crearla: crear depende del coraje y el momento; cuidar depende de la estructura y la disciplina. En esta pieza, el Maestro Nao se presenta, explica por qué solo habla de lógica y datos, y deja claro que cada familia es distinta: un plan útil nunca se copia de un artículo, sino que nace de mirar tu situación concreta uno a uno."
-        }
-      ]
-    },
-    {
-      "id": "asset-checkup-ten-metrics",
-      "title": "Chequeo de activos",
-      "subtitle": "El Despertar del Guardián · Chequeo de Activos",
-      "date": "2026-08-28",
-      "summary": "Diez indicadores que puedes revisar por tu cuenta: concentración, mezcla de monedas, liquidez, apalancamiento, designación de beneficiarios y más. La idea central es que la prevención real se hace mientras los mercados están en calma, no cuando llega la tensión.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "La defensa de la riqueza no es teórica: extiende tu lista de activos, pásala por estas diez métricas y mira cuántos puntos sumas. Este artículo comprime las fronteras legales, financieras y de cumplimiento en un autotest de cien puntos que mide desde el riesgo de mezcla de cuentas hasta el cortafuegos intergeneracional, para ver con claridad si tu riqueza está sana."
-        }
-      ]
-    },
-    {
-      "id": "cross-generational-firewall",
-      "title": "El cortafuegos intergeneracional y la sucesión",
-      "subtitle": "El Despertar del Guardián · Sucesión Intergeneracional",
-      "date": "2026-08-27",
-      "summary": "Entregarlo todo de una vez a los hijos suele ser la peor forma de sucesión. Este artículo desglosa dos mecanismos de las pólizas que sustituyen parcialmente a un fideicomiso —la sustitución ilimitada de asegurado y las opciones de pago de la prestación por fallecimiento— y para qué estructuras familiares sirve cada uno.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Volcar el dinero de golpe a los hijos es la peor forma de sucesión; un cortafuegos de verdad deja que el dinero fluya despacio, por un cauce diseñado. Este artículo enfrenta los tres «monstruos devoradores» que acechan a la segunda generación —matrimonio, emprendimiento y disputas entre herederos— y explica cómo las dos válvulas de la póliza de Hong Kong, el cambio ilimitado de asegurado y el pago fraccionado, los mantienen a raya."
-        }
-      ]
-    },
-    {
-      "id": "fx-dividend-cross-hedge",
-      "title": "Dividendos de divisas y arbitraje de cobertura",
-      "subtitle": "El Despertar del Guardián · Cobertura de Divisas",
-      "date": "2026-08-26",
-      "summary": "En la asignación global, la mayor variable muchas veces no es la tasa de retorno, sino la cobertura de divisas que la mayoría ni siquiera sabe que existe.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "En la asignación global, la mayor variable muchas veces no es la tasa de retorno, sino la cobertura de divisas que la mayoría ni siquiera sabe que existe. Este artículo explica el acantilado de poder adquisitivo de la moneda única, el modelo de arbitraje natural entre HKD y USD, y la válvula de cambio multidivisa de las grandes pólizas, con la proporción áurea 7-3 como regla de aterrizaje."
-        }
-      ]
-    },
-    {
-      "id": "offshore-account-lifecycle",
-      "title": "Gestión de la línea de vida de las cuentas",
-      "subtitle": "El Despertar del Guardián · La Línea de Vida de la Cuenta",
-      "date": "2026-08-25",
-      "summary": "Tras abrir con gran esfuerzo una cuenta offshore, se cierra definitivamente por una sola transferencia no cumplidora.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Tras abrir con gran esfuerzo una cuenta offshore, se cierra definitivamente por una sola transferencia no cumplidora; una línea roja que muchos solo sienten cuando ya la han pisado. Este artículo enumera las cuatro líneas rojas de cierre que jamás hay que tocar y las tres reglas de mantenimiento —constancia de activos, transferencias entre cuentas propias y cadena de comportamiento coherente— para que la cuenta no te falle en el momento crítico."
-        }
-      ]
-    },
-    {
-      "id": "antifragile-portfolio-blueprint",
-      "title": "La cartera antifrágil",
-      "subtitle": "El Despertar del Guardián · Plano de Asignación",
-      "date": "2026-08-24",
-      "summary": "Las entregas anteriores cubrieron el riesgo del activo único, la trampa de los fondos, dónde estamos en el ciclo, la armadura de fideicomisos y pólizas, y el papel de cuentas y residencia. Esta concreta la teoría en números.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Las entregas anteriores cubrieron el riesgo del activo único, la trampa de los fondos, dónde estamos en el ciclo, la armadura de fideicomisos y pólizas, y el papel de cuentas y residencia; ésta concreta la teoría en números. Tomando un patrimonio invertible de 20 millones de RMB, el artículo dibuja una barra 70/30 con extremo defensivo y extremo ofensivo, y advierte que es un ejemplo, no una plantilla."
-        }
-      ]
-    },
-    {
-      "id": "talent-visa-asset-strategy",
-      "title": "Estatus de Alto Talento / Migrante de Calidad y",
-      "subtitle": "El Despertar del Guardián · Identidad y Activos",
-      "date": "2026-08-23",
-      "summary": "Tras el lanzamiento de los programas «Pase de Alto Talento» y «Migrante de Calidad» de Hong Kong, cientos de miles de élites del continente solicitaron la residencia.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Tras el lanzamiento de los programas «Pase de Alto Talento» y «Migrante de Calidad» de Hong Kong, cientos de miles de élites del continente solicitaron la residencia; pero algunos se afanan en renovaciones y días de estancia olvidando la pregunta: ¿para qué sirve realmente ese estatus? Este artículo recuerda que la identidad es solo un medio, mientras que la diversificación de jurisdicción de los activos y la redundancia de la familia son el fin."
-        }
-      ]
-    },
-    {
-      "id": "usd-policy-legal-shield",
-      "title": "La póliza en USD, desmontada",
-      "subtitle": "El Despertar del Guardián · La Póliza en USD",
-      "date": "2026-08-22",
-      "summary": "Menciona «seguro» y la mente de la mayoría salta a cuatro palabras: solo se paga si algo ocurre.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Menciona «seguro» y la mente de la mayoría salta a cuatro palabras: solo se paga si algo ocurre; sin embargo, dentro del sistema financiero offshore de Hong Kong, una gran póliza de ahorro-dividendo en USD es mucho más que un seguro. Este artículo descompone sus atributos financieros y, sobre todo, sus atributos legales —aislamiento de propiedad, alma de fideicomiso incorporada y cambio ilimitado de asegurado— que la convierten en un escudo, no en una lanza."
-        }
-      ]
-    },
-    {
-      "id": "hongkong-bank-account-pass",
-      "title": "La lógica de abrir una cuenta bancaria en Hong",
-      "subtitle": "El Despertar del Guardián · Apertura de Cuenta Bancaria",
-      "date": "2026-08-21",
-      "summary": "Muchos amigos del continente entienden de forma simplista «abrir una cuenta en Hong Kong» como: una tarjeta más que puede pasar y tener divisas.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Muchos amigos del continente entienden de forma simplista «abrir una cuenta en Hong Kong» como: una tarjeta más que puede pasar y tener divisas; esa lectura subestima enormemente su valor estratégico. Este artículo explica las tres funciones centrales —liquidación multidivisa, conexión a los mercados globales y nodo de salida de capital cumplidor— y por qué lo difícil no es abrir la cuenta, sino mantenerla."
-        }
-      ]
-    },
-    {
-      "id": "wealth-inheritance-trust-solution",
-      "title": "La trampa de la sucesión patrimonial",
-      "subtitle": "El Despertar del Guardián · Herencia mediante Fideicomiso",
-      "date": "2026-08-20",
-      "summary": "La trampa habitual de la sucesión es creer que escribir la voluntad ya cierra el asunto. Este artículo separa tres funciones del fideicomiso —control, condiciones de entrega y protección del beneficiario— y distingue qué partes puede cubrir una póliza y cuáles exigen una estructura formal.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "«La riqueza nunca sobrevive tres generaciones» suele tratarse como un suspiro, pero en realidad es un fenómeno frío y repetidamente constatado: el resultado inevitable de un montón de agujeros. Este artículo identifica esos tres agujeros —reclamación de deudas, división de bienes matrimoniales y derroche del heredero— y muestra cómo el fideicomiso familiar de Hong Kong los sella separando propiedad y beneficio."
-        }
-      ]
-    },
-    {
-      "id": "cyclical-investing-iron-rule",
-      "title": "La regla de hierro de la inversión cíclica",
-      "subtitle": "El Despertar del Guardián · Reglas de Hierro del Ciclo",
-      "date": "2026-08-19",
-      "summary": "Howard Marks, fundador de Oaktree, escribió una frase muy citada en «El Ciclo»: «Puede que no sepamos exactamente hacia dónde va el futuro, pero...»",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "«Puede que no sepamos exactamente hacia dónde va el futuro, pero debemos saber dónde estamos hoy», escribió Howard Marks en «El Ciclo». Este artículo aplica esa idea a tres ciclos —deuda, tipos y globalización— para situarnos en un nodo de cambio estructural, y propone una guía de acción: bajar el apalancamiento, reducir la exposición al riesgo y asentarse en activos constantes."
-        }
-      ]
-    },
-    {
-      "id": "fund-industry-harvest-trap",
-      "title": "Las reglas ocultas de cosecha de la industria",
-      "subtitle": "El Despertar del Guardián · La Cosecha de los Fondos",
-      "date": "2026-08-18",
-      "summary": "Alguien mantuvo fondos públicos, fondos privados famosos y productos bancarios durante años, y al mirar el extracto anual descubrió algo absurdo: la gestora manda buenas noticias cada año, pero su capital menguó.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Alguien mantuvo fondos públicos, fondos privados famosos y productos bancarios durante años, y al mirar el extracto anual descubrió algo absurdo: la gestora manda buenas noticias cada año, pero su capital menguó. Este artículo revela el conflicto de intereses de fondo de la industria —se cobra por «escala», no por «rendimiento»— y por qué el preservador debe contar primero las comisiones y poner la defensa antes que el ataque."
-        }
-      ]
-    },
-    {
-      "id": "single-asset-death-trap",
-      "title": "La estética trágica de los mercados financieros",
-      "subtitle": "El Despertar del Guardián · Instrumento Único",
-      "date": "2026-08-17",
-      "summary": "La estética más cruel de los mercados financieros es subir a una persona a un pedestal y luego retirarle el pedestal ante sus ojos.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "La estética más cruel de los mercados financieros es subir a una persona a un pedestal y luego retirarle el pedestal ante sus ojos. Este artículo disecciona por qué la gente se obsesiona con un solo instrumento, los tres riesgos fatales del «todo a una carta» y por qué la asignación —en lugar de la selección— es la única forma de no morir por un único error."
-        }
-      ]
-    },
-    {
-      "id": "certain-arbitrage-rate-spread",
-      "title": "Arbitraje de certeza",
-      "subtitle": "El Despertar del Guardián · Arbitraje de Certeza",
-      "date": "2026-08-16",
-      "summary": "El arbitraje de certeza no apuesta por la dirección, sino que captura una diferencia medible entre dos tasas o dos regímenes. Este artículo explica de dónde sale el diferencial, qué condiciones deben cumplirse y los riesgos de financiación, divisa y plazo que esconde una rentabilidad aparentemente segura.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Los verdaderamente ricos no apuestan a las predicciones; hacen una sola cosa: arbitraje de certeza, ganando de forma estable sobre los diferenciales institucionales. Este artículo desmonta los tres pasos del juego seguro —financiarse barato en el continente, conmutar en Hong Kong y rentar en activos offshore— y por qué la ventana para completar esa jugada se estrecha con cada recorte de tipos."
-        }
-      ]
-    },
-    {
-      "id": "tax-planning-crs-era",
-      "title": "Planificación fiscal en la era de la",
-      "subtitle": "El Despertar del Guardián · La Era CRS",
-      "date": "2026-08-15",
-      "summary": "La planificación fiscal bajo CRS no consiste en esconder activos, sino en cambiar su naturaleza jurídica y la jurisdicción que los rige. Este artículo explica qué prácticas dejaron de funcionar con el intercambio de información y qué pueden aún hacer legítimamente pólizas y fideicomisos.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "La vieja era offshore de esconder y ocultar dinero ha muerto; la asignación global cumplidora apenas comienza. Este artículo explica cómo el CRS hace inútil el truco de la invisibilidad y por qué la nueva lógica de Hong Kong no es «esconder», sino cambiar la naturaleza de los activos y reestructurar la jurisdicción fiscal dentro de la plena transparencia."
-        }
-      ]
-    },
-    {
-      "id": "family-office-core-logic",
-      "title": "La lógica subyacente del family office",
-      "subtitle": "El Despertar del Guardián · Family Office",
-      "date": "2026-08-14",
-      "summary": "Un family office no es un equipo de gestores contratado para batir al mercado: su función real es reunir en una sola mesa las decisiones de inversión, fiscalidad, legales y sucesorias. Este artículo explica el coste de coordinación que elimina y las alternativas más ligeras por debajo de su umbral.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Las grandes familias nunca compran productos de gestión patrimonial; lo que construyen es un gabinete de riqueza que atraviesa generaciones. Este artículo explica las tres lógicas del «patrimonio heredado» —doble aislamiento, ruptura de la resonancia y cobertura de costes intergeneracional— y cómo Hong Kong se ha convertido en la fortaleza institucional de los family offices globales."
-        }
-      ]
-    },
-    {
-      "id": "buy-borrow-die-policy-financing",
-      "title": "Comprar, pedir prestado, morir",
-      "subtitle": "El Despertar del Guardián · Financiación de Pólizas",
-      "date": "2026-08-13",
-      "summary": "El código de riqueza de los superricos es en realidad solo tres palabras: comprar, pedir prestado, morir.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "> El código de riqueza de los superricos es en realidad solo tres palabras: comprar, pedir prestado, morir. No es broma: es una arquitectura financiera diseñada con precisión.\n\nLa gente común piensa en ganar, ahorrar, gastar. Pero un viejo amigo que pasó años en la banca privada de Central me dijo que los ricos piensan al revés por completo.\n\nPrimero compran activos de calidad que se revalorizan a través de los ciclos (Comprar); luego los pignoran ante un banco, tomando prestado flujo de caja barato para vivir y reinvertir (Pedir prestado); por último, un seguro de vida de alto valor liquida el préstamo libre de impuestos, dejando los activos netos a la siguiente generación (Morir).\n\nEn este ciclo, el que lleva el apalancamiento al extremo se llama «financiación de primas».\n\n🔑 **1. Financiación de pólizas: comprar seguros con el dinero del banco**\n\nEn pocas palabras, es «usar el dinero del banco para comprar activos de seguro de calidad».\n\nPiensa en una hipoteca: pones el 30 % de entrada, el banco cubre el 70 % y la casa es tuya. La financiación de pólizas funciona igual, salvo que lo que compras no es un inmueble —fácilmente regulable e ilíquido— sino una gran póliza offshore con valor en efectivo."
-        },
-        {
-          "h": "Paga del 20 % al 30 % como «entrada»; el 70 % al 80 % restante lo presta directamente un banco de Hong Kong a la aseguradora.",
-          "p": "En el momento en que la póliza entra en vigor, el alto valor en efectivo y la prestación por fallecimiento quedan establecidos al instante. La lógica detrás es exactamente el «juego asimétrico» que el Maestro Nao repite en «Probabilidad y odds» —los ricos nunca apuestan; solo juegan «coste limitado, rendimiento cierto, apalancamiento altísimo»: jugadas seguras.\n\n🌏 **2. La fórmula de arbitraje: capturar el «dividendo del diferencial de interés» del banco**\n\n¿Por qué un banco prestaría tanto para ayudar a un cliente a comprar seguros? Bajo el maduro sistema de derecho anglosajón de Hong Kong y su infraestructura financiera internacional, las pólizas de alto valor en efectivo son tratadas por los bancos como una «garantía casi-efectivo» de riesgo extremadamente bajo.\n\nHong Kong opera un tipo de cambio vinculado, con el HKD profundamente anclado a activos en USD, por lo que aquí disfrutas del entorno global de tipos bajos del USD offshore. De aquí surge la fórmula central de los ricos: la rentabilidad por dividendos de la póliza debe superar la tasa del préstamo bancario.\n\n- Lado del activo (aseguradora): las multinacionales usan asignación global de activos —bonos del Tesoro de EE. UU., el S&P 500, el mejor inmobiliario comercial— para dar a la póliza un dividendo proyectado estable a largo plazo, normalmente en torno al 5 %–6 %.\n- Lado del pasivo (préstamo bancario): la tasa se ancla por encima del HIBOR o el SOFR, añadiendo solo un diferencial muy pequeño. En ciclos de tipos bajos, el coste de endeudarse se mantiene competitivamente bajo durante años.\n\nLo que se gana es un «diferencial de interés neto» que se capitaliza durante décadas. Usar el dinero del banco para amplificar tus propios activos, pagando un interés muy por debajo de la tasa de crecimiento del activo. Este «arbitraje a manos vacías» del sistema no puede replicarse onshore, donde la moneda es única y la liquidez alta.\n\n💡 **3. Triple defensa: comprar, pedir prestado y morir gestionan cada uno una porción**\n\nPara el guardián de la riqueza, la financiación de pólizas no es solo una herramienta de dinero: es un «sistema de defensa antifrágil».\n\n- Aislamiento de activos (Comprar): la póliza es un activo offshore, estrechamente protegido por el sistema de derecho anglosajón de Hong Kong, naturalmente resistente a las reclamaciones de deuda. Si el negocio doméstico quiebra, esa gran póliza bloqueada en Hong Kong es la leña familiar que nadie puede tocar.\n- Liberación de liquidez (Pedir prestado): la gente común compra seguros y el dinero queda bloqueado; los ricos, mediante la financiación de pólizas, obtienen tanto una prestación por fallecimiento de decenas o incluso cientos de millones, como efectivo líquido devuelto por el banco. El dinero no desapareció; solo adoptó una postura más segura, listo para refluir al negocio o capturar la ganga de un cisne negro global.\n- Sucesión libre de impuestos (Morir): la mayoría de los países catalogan las prestaciones de las pólizas como «exentas» de impuestos de sucesiones y de plusvalías. Cuando llegue el día, las prestaciones se activan automáticamente, primero liquidando el préstamo bancario; el enorme efectivo libre de impuestos restante va, 100 % punto a punto, al beneficiario designado.\n\n📌 **4. Romper la mediocre visión de los activos**\n\nVeinte años en el sector me han mostrado a demasiados ricos del continente que, al ganar dinero, corren a comprar torres de oficinas y mansiones. Creen que eso es un activo, pero en un mercado bajista de recesión macro, se están convirtiendo en pasivos: altos impuestos, baja liquidez y revaloración constante.\n\nEl verdadero pensamiento offshore es, como el capital multinacional, encontrar un «punto de apoyo del apalancamiento» donde las reglas sean las más humildes y duras del mundo.\n\nLa financiación de pólizas de Hong Kong es una herramienta de primer nivel al alcance de las familias chinas de alto patrimonio. Permite, sin inmovilizar grandes cantidades de capital propio, completar el gran salto de «activos en moneda local a activos offshore en USD».\n\nMientras el dinero fiduciario se encamina a su final y la incertidumbre alcanza el máximo, algunos aún luchan contra la inflación a cuerpo descubierto, mientras otros ya han transferido el riesgo mediante sistemas y herramientas. «Comprar, pedir prestado, morir» no es una leyenda; es el juego real que se disputa a diario en las torres de oficinas de Central. A través de la financiación de pólizas de Hong Kong, compras el aval del banco sobre el activo, un cortafuegos transjurisdiccional y un apalancamiento de bajo coste que permite a la familia transmitir su riqueza durante generaciones.\n\n<center>—— El Arca Financiera · Puerto Seguro en Tiempos Turbulentos ——</center>\n\n*En la próxima, entramos en el «núcleo» de las grandes familias: el family office. ¿Cuál es su lógica subyacente y cuánto puede tomar prestado la gente común?*"
-        }
-      ]
-    },
-    {
-      "id": "uk-gilt-safety-illusion",
-      "title": "La seguridad a través de los gilts británicos",
-      "subtitle": "El Despertar del Guardián · La Ilusión de Seguridad",
-      "date": "2026-08-12",
-      "summary": "Los gilts británicos se consideraron durante años el activo más seguro, pero una corrida de crédito suele empezar por la pérdida de confianza en cómo se fijan los tipos, no por la quiebra de un Estado. Este artículo usa ese episodio para mostrar los supuestos detrás de cualquier activo «seguro».",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Los gilts son, en la mente de muchos, el mismísimo símbolo de lo «seguro»; sin embargo, en 2022, Reino Unido dio una lección al mundo entero. Este artículo usa aquel desplome para mostrar que la seguridad no proviene de «qué tienes», sino de la cobertura entre jurisdicciones, y por qué Hong Kong permite construir una cartera de crédito «multisoberano» en lugar de atarlo todo a un solo país."
-        }
-      ]
-    },
-    {
-      "id": "credit-money-endgame-gold-dollar",
-      "title": "El final del dinero fiduciario",
-      "subtitle": "El Despertar del Guardián · El Fin del Dinero",
-      "date": "2026-08-11",
-      "summary": "Mientras la deuda soberana global corre hacia un pico histórico, ¿queda siquiera un elemento en esa lista de activos que sea moneda dura de verdad?",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Mientras la deuda soberana global corre hacia un pico histórico, ¿queda siquiera un elemento en esa lista de activos que sea moneda dura de verdad? Este artículo repasa el ilusorio «juego sin meta» del dinero fiduciario y propone una formación del guardián tipo 4-4-2: activos en USD como núcleo, oro como defensa dura y una pequeña apuesta asimétrica para capturar el desbordamiento del sistema."
-        }
-      ]
-    },
-    {
-      "id": "hk-linked-rate-stability",
-      "title": "El misterio del tipo de cambio vinculado",
-      "subtitle": "El Despertar del Guardián · El Tipo de Cambio Vinculado",
-      "date": "2026-08-10",
-      "summary": "El dólar de Hong Kong no es un pagaré, sino un recibo de entrega de activos en USD.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "El dólar de Hong Kong no es un pagaré, sino un recibo de entrega de activos en USD; y ese recibo no ha fallado en cuarenta años. Este artículo explica cómo el sistema de tipo de cambio vinculado convierte el HKD en un token del USD con respaldo del 100 % y por qué ese mecanismo de ajuste automático es la última muralla de seguridad patrimonial para el continente."
-        }
-      ]
-    },
-    {
-      "id": "rmb-rate-hidden-erosion",
-      "title": "El tipo de cambio del RMB, explicado a fondo",
-      "subtitle": "El Despertar del Guardián · La Verdad del Tipo de Cambio",
-      "date": "2026-08-09",
-      "summary": "La erosión cambiaria rara vez aparece en el saldo de la cuenta: aparece en el poder de compra real. Este artículo separa la riqueza nominal de lo que efectivamente se puede adquirir y explica por qué mirar solo la cifra principal subestima un riesgo lento y prolongado.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Algunos sienten que, mientras el RMB siga ahí sin menguar, están a salvo; pero en el juego del tipo de cambio, la cifra no se movió y aun así el poder adquisitivo pudo haberse reducido a la mitad en silencio. Partiendo del «trilema imposible» de Mundell, este artículo explica por qué el tipo de cambio es el cuchillo de carnicero invisible de la riqueza y cómo Hong Kong permite cambiar el «ancla» hacia el USD."
-        }
-      ]
-    },
-    {
-      "id": "hongkong-antifragile-first-stop",
-      "title": "Practicar la antifragilidad",
-      "subtitle": "El Despertar del Guardián · Hong Kong, Primera Escala",
-      "date": "2026-08-08",
-      "summary": "¿Por qué llamar a Hong Kong la primera parada de la antifragilidad? Este artículo procede por confirmación negativa, descartando alternativas una a una, y sostiene que la ventaja restante no es la rentabilidad sino la elección asimétrica entre sistemas legales y monedas, con sus límites.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "> El viento apaga la vela, pero aviva el fuego. La frase de Taleb cae con especial agudeza cuando se aplica a la riqueza.\n\nHong Kong es, precisamente, la primera escala de muchas familias chinas hacia la antifragilidad.\n\nTaleb escribió en «Antifrágil»: el viento apaga la vela, pero hace arder el fuego con más fuerza.\n\nLas estructuras de activos de la mayoría son como esa tenue vela. Aparentemente estables, son extremadamente dependientes de un entorno apacible. En cuanto el viento cambia —oscilaciones del tipo de cambio, ajustes de política, choques geopolíticos— esa vela puede apagarse en cualquier momento.\n\nEl verdadero preservador de riqueza debe aprender a convertir sus activos en fuego.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **1. La estrategia de barra: asegurar el suelo y salir a cazar**\n\nLa estrategia de barra es la herramienta central de la «antifragilidad».\n\nUn extremo extremadamente conservador, que sostiene nueve décimas del suelo; el otro extremo extremadamente agresivo, que apuesta una décima a oportunidades de altas probabilidades. El centro, esos productos intermedios con riesgo-rendimiento asimétrico, simplemente se abandona.\n\nSin embargo, en el continente, muchos apuestan el 100 % de su riqueza enteramente en inmuebles o activos en una sola moneda. Si Taleb lo viera, probablemente diría: esto no es gestión patrimonial, es correr desnudo.\n\nEl valor de Hong Kong reside precisamente en aportar ese pivote «extremadamente conservador» de la barra. Sacar una póliza en USD de Hong Kong, abrir una cuenta offshore —no para apostar a la rentabilidad. Mediante la heterogeneidad del entorno legal y la diversificación de divisas, construyes un suelo «imposible de matar» para la familia.\n\nMientras ese suelo se mantenga, por mucho que fluctúe el negocio doméstico, la familia conserva siempre la semilla para reavivar el fuego.\n\n<center>✦ ✦ ✦</center>"
-        },
-        {
-          "h": "2. Confirmación negativa: tras descartar, solo queda Hong Kong",
-          "p": "Taleb también dijo: el conocimiento obtenido por eliminación es mucho más fiable que el obtenido por afirmación.\n\nUsar la eliminación para ver la salida de los grandes patrimonios:\n\n- ¿Sin activos offshore? Equivale a estar largo en una sola dirección sobre el riesgo de una sola moneda; cuando los ciclos macro se alternen, eso es irresponsable.\n- ¿Ir a Europa/América? Un coste fiscal y unas barreras culturales altísimos a menudo te erosionan mediante las reglas antes de protegerte del riesgo.\n- ¿Ir al Sudeste Asiático? La solidez del sustrato legal es cuestionable; carece de un aval crediticio que resista los ciclos.\n\nTacha esas opciones y la respuesta restante es clara. Hong Kong es la única posición financiera elevada que ofrece a la vez la protección del derecho anglosajón (common law), activos denominados en USD, un coste de mantenimiento extremadamente bajo y la mayor proximidad a tu presencia física.\n\nNo porque Hong Kong sea perfecto, sino porque, bajo la lógica antifrágil, es la elección óptima.\n\n<center>✦ ✦ ✦</center>"
-        },
-        {
-          "h": "3. Usar la volatilidad: la ventaja asimétrica de lo offshore",
-          "p": "La verdadera antifragilidad consiste en beneficiarse de la volatilidad.\n\nCuando los activos de una persona están todos en una sola moneda, cada depreciación drena directamente su poder adquisitivo. Pero con activos en USD o fondos de asignación global preposicionados en Hong Kong, la situación se invierte.\n\nCuando la moneda local se debilita, el poder adquisitivo de sus activos offshore sube en términos relativos; cuando los activos de calidad del continente caen a mínimos de valoración por problemas de liquidez, su «pólvora seca» guardada en Hong Kong —ese efectivo— puede refluir con calma para comprar gangas.\n\nReservar en la seguridad, cazar en la volatilidad. Estas ocho palabras son el secreto de la prosperidad duradera de los grandes magnates.\n\n<center>✦ ✦ ✦</center>\n\n🔑 **4. Redundancia: no es desperdicio, sino la rueda de repuesto de la supervivencia**\n\nEn un sistema antifrágil, la redundancia es vital.\n\nLa naturaleza dio a los humanos dos riñones, no por capricho, sino por contingencia.\n\nMuchos amigos de alto patrimonio que abren cuentas, asignan activos y solicitan el estatus de Alto Talento en Hong Kong están, en esencia, creando redundancia en sus vidas:\n\n- Aunque el negocio prospere, conservar una cuenta de respaldo.\n- Aunque haya buena salud, mantener cobertura de enfermedades críticas con reclamación global.\n- Aunque no haya plan de emigrar, obtener una segunda identidad que permita cruzar en cualquier momento.\n\nEsta redundancia parece una molestia en tiempos normales. Pero en el instante en que aterriza un cisne negro, es la única arca.\n\n<center>✦ ✦ ✦</center>\n\nVeinte años en el sector me han hecho ver con claridad la crueldad del mercado financiero.\n\nLos frágiles son cosechados en la volatilidad; los antifrágiles renacen en ella.\n\nHong Kong, como primera escala de la familia china hacia la antifragilidad, no deriva su valor de ganar esos pocos puntos porcentuales extra. Mediante la triple reducción de dimensión de la institución, la ley y la moneda, convierte los activos de una frágil vela en un rugiente fuego que cabalga el viento.\n\n<center>—— El Arca Financiera · Puerto Seguro en Tiempos Turbulentos ——</center>\n\n*En la próxima, explicamos a fondo uno de los números más malinterpretados: el tipo de cambio del RMB. ¿Por qué los activos que creías estables pueden estar «encogiéndose» en silencio?*"
-        }
-      ]
-    },
-    {
-      "id": "low-trust-defense-strategy",
-      "title": "Descifrar la «defensa de baja confianza»",
-      "subtitle": "El Despertar del Guardián · Defensa de Baja Confianza",
-      "date": "2026-08-07",
-      "summary": "Cuanto más inteligente es el rico, más construye una red de activos que no depende de nadie ni de un solo sistema.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Cuanto más inteligente es el rico, más construye una red de activos que no depende de nadie ni de un solo sistema. Este artículo desmonta la «defensa de baja confianza»: por qué los más listos no apuestan su fortuna a la conciencia de nadie, y por qué Hong Kong es un sistema nacido precisamente para quienes «no confían en nadie», blindando la riqueza con reglas en lugar de favores."
-        }
-      ]
-    },
-    {
-      "id": "offshore-mindset-primer",
-      "title": "Manual de mentalidad offshore",
-      "subtitle": "El Despertar del Guardián · Pensamiento Offshore",
-      "date": "2026-08-06",
-      "summary": "La gente común persigue poseer más; los grandes magnates persiguen desacoplar todo: dos cogniciones de riqueza completamente distintas.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "La gente común persigue «poseer»; los grandes magnates persiguen «desacoplar». Este artículo explica qué es realmente la mentalidad offshore —no sacar dinero a escondidas, sino arbitraje regulatorio y cobertura de riesgo— y por qué Hong Kong es la primera escala, de menor coste y mayor cercanía, para practicarla en la vida real."
-        }
-      ]
-    },
-    {
-      "id": "civilization-bull-bear-cycle",
-      "title": "Los ciclos alcista-bajista de la civilización",
-      "subtitle": "El Despertar del Guardián · Ciclos Civilizatorios",
-      "date": "2026-08-05",
-      "summary": "La geografía ya no decide la dirección del destino, pero está decidiendo en silencio la frontera de la seguridad de la riqueza.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "La geografía ya no decide la dirección del destino, pero está decidiendo en silencio la frontera de la seguridad de la riqueza. Apoyado en «El individuo soberano», este artículo explica cómo distinguir el «mercado alcista» del «mercado bajista» de la civilización y por qué Hong Kong es el punto de conmutación natural para que el inversor chino desacople cuerpo y riqueza de un único ciclo geográfico."
-        }
-      ]
-    },
-    {
-      "id": "banality-evil-wealth-shrink",
-      "title": "La banalidad del mal y el encogimiento de la",
-      "subtitle": "El Despertar del Guardián · Trampas Cognitivas",
-      "date": "2026-08-04",
-      "summary": "El encogimiento de riqueza más aterrador no es un desplome: es la cocción lenta de la rana en agua tibia.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "El encogimiento de riqueza más aterrador no es un desplome: es la cocción lenta de la rana en agua tibia. Partiendo del concepto de Hannah Arendt sobre la «banalidad del mal», este artículo muestra cómo la mediocridad cognitiva, la burbuja de información y la deriva del anclaje monetario vacían silenciosamente el poder adquisitivo, y por qué asignar en Hong Kong es una rebelión personal contra esa banalidad."
-        }
-      ]
-    },
-    {
-      "id": "es-guardian-01",
-      "title": "El arca de la riqueza en tiempos de",
-      "subtitle": "El Despertar del Guardián · Prólogo",
-      "date": "2026-08-04",
-      "summary": "El arca de la riqueza en tiempos de incertidumbre es una estructura que no depende de un solo mercado, una sola moneda ni una sola institución. Esta primera entrega presenta los tres soportes: colchón de liquidez, jurisdicciones dispersas y un plan sucesorio que siga funcionando bajo presión.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "> Cuando la marea baja, las reglas que enriquecieron a una generación se están rompiendo. No es catastrofismo: es un veterano de veinte años en las finanzas que quiere hablar con los suyos de lo que de verdad decide la seguridad del patrimonio.\n\nEl otoño pasado, un viejo amigo me invitó a tomar té. Tiene tres fábricas en la Ciudad de México y un patrimonio de más de cien millones.\n\nAquella tarde no paraba de moverse en su silla. —No me preocupa no ganar dinero —me dijo—, lo que me asustó fue darme cuenta de que todo lo de la familia —las fábricas, las acciones, los ahorros, hasta el camino educativo de los hijos— está atado al mismo barco. ¿Y si ese barco hace agua?\n\nHizo una pausa y añadió: —Y si en vez de hacer agua, el barco se voltea de una vez?\n\n🔑 **I. Esto no es alarmismo, es lucidez**\n\nMucha gente cree que este tipo de pensamiento es demasiado pesimista.\n\nLlevo veinte años en las finanzas y he visto a demasiada gente preocuparse solo por apilar más dinero, sin preguntarse nunca dónde descansa ese montón. Si la base no es firme, cuanto más alto apiles, más rápido caerá.\n\nLo que mi amigo planteó no era ansiedad, sino la pregunta real que la riqueza ha ignorado durante veinte años.\n\n🌏 **II. La marea está bajando**\n\nLa lógica con la que Latinoamérica construyó riqueza durante treinta años —divisas de recursos, sustitución de importaciones, revalorización inmobiliaria— sí enriqueció a toda una generación. Pero hoy, los ciclos monetarios, los relevos políticos y la reestructuración de las cadenas globales están haciendo que esas reglas viejas pierdan validez en silencio.\n\nEn los últimos años, varias de las familias de negocios más brillantes han ido cayendo una tras otra. No por falta de inteligencia, sino porque el suelo bajo sus pies —moneda, Estado de derecho, geopolítica— está viviendo un reordenamiento silencioso y profundo.\n\n⚖️ **III. Antes de la tormenta, algunos ya movieron el barco**\n\nDurante veinte años he despedido a cliente tras cliente.\n\nAlgunos escucharon y, antes de la tormenta, movieron una parte de sus activos a lugares seguros: dólares, offshore, estructuras intergeneracionales. Llegó la tormenta y salieron ilesos.\n\nOtros creyeron que exageraba y dejaron todos los huevos en la misma canasta. Llegó la tormenta y sus nombres aparecieron en las noticias —no en la sección de finanzas, sino en la de sucesos.\n\nPor eso voy a contar, de la forma más directa, cómo se ve el panorama afuera. Sin filtros, sin rebajas.\n\n🏛️ **IV. A quienes buscamos: compañeros de ruta**\n\nQuien entienda estas preguntas, mantenga una desconfianza sana hacia la \"estabilidad\" de hoy y, a solas en la madrugada, haya tenido el mismo pensamiento que mi amigo, ese es el \"compañero de ruta\" que busco.\n\nEsto no es una serie para enseñarte a ganar dinero. Es una serie para enseñarte que \"puedes decidir no ganar el dinero que no quieres\" y que \"hay que proteger el dinero que ya ganaste\".\n\nNo buscamos más dinero. Buscamos un puerto que no se hunda en la tormenta.\n\nBienvenido a «El Despertar del Guardián» (edición en español).\n\n<center>—— El Arca Financiera · Puerto Seguro en Tiempos Turbulentos ——</center>\n\n*En el próximo artículo desglosaremos la fría lógica de un pensador: por qué poner todos los huevos en la misma canasta es hoy más frágil que nunca.*"
-        }
-      ]
-    },
-    {
-      "id": "es-guardian-02",
-      "title": "Introducción a la mentalidad offshore",
-      "subtitle": "El Despertar del Guardián · Parte 2",
-      "date": "2026-08-04",
-      "summary": "Confundir offshore con «sacar el dinero» es el error más extendido. Esta introducción explica el desacople entre identidad y patrimonio: el objetivo no es mudar fondos, sino conservar capacidad de elección cuando las circunstancias cambian, y por qué basta con una estructura pequeña en otra jurisdicción.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "> Atar \"de qué país soy\" con \"dónde está mi dinero\" es la configuración por defecto de la gente común. Las grandes familias soltaron ese nudo hace mucho.\n\n🔗 **I. Un lazo que pasa desapercibido**\n\nLa mayoría de las familias latinoamericanas tienen la identidad, los impuestos, los activos y la educación de los hijos atados a un mismo pasaporte y a una misma zona monetaria.\n\nEs lo natural. Pero ahí está el riesgo: si surge una crisis cambiaria local, un giro de política o una conmoción social, tu identidad, tus ingresos y tus ahorros reciben el golpe al mismo tiempo, porque descansan sobre el mismo suelo.\n\n🧩 **II. Qué es la \"desvinculación\"**\n\nLa desvinculación (decoupling) consiste en separar, con mesura, esas dimensiones:\n\n- **La identidad** no tiene por qué ser una sola: una segunda ciudadanía o una residencia de larga duración abre a la familia otro punto de apoyo.\n- **Los activos** no tienen por qué ser solo en moneda local: una parte en dólares, offshore y bajo distintas jurisdicciones.\n- **La siguiente generación** no tiene por qué seguir solo el camino local: educación, carrera y vida con opciones internacionales abiertas.\n\nNo se trata de huir. Se trata de que, ante cualquier tormenta aislada, la familia tenga otros puntos de apoyo que no se caigan.\n\n🌉 **III. Casos reales de familias latinoamericanas**\n\nUn empresario colombiano mantiene parte de sus utilidades en una póliza en dólares en Hong Kong; su hijo estudia con la green card estadounidense; la familia conserva un pie en Miami.\n\nSus palabras: —No dejo de querer a mi país. Lo que no puedo es apostar el destino de toda mi familia a un solo guion.\n\nEsa es la desvinculación: hace posible que \"querer a tu país\" y \"protegerse\" dejen de ser opciones excluyentes.\n\n⚓ **IV. De la mentalidad a las herramientas**\n\nLa mentalidad offshore no es palabrería. Aterriza en herramientas concretas:\n\n- Pólizas en dólares de Hong Kong (ancla en dólares, transmisión intergeneracional)\n- Oro físico (defensa de base)\n- Cuentas y estructuras offshore dentro de la legalidad\n\nLo que comparten todas ellas: una parte de tu riqueza deja de depender del riesgo único de lo local.\n\n<center>✦ ✦ ✦</center>\n\n⚓ **Vuelta al arca**\n\nLa desvinculación no es traición, es comprarle a la familia la lucidez de \"no poner todos los huevos en la misma canasta\". ¿Quieres ver cuántos de tus activos siguen atados al mismo suelo? Agenda una diagnosis 1 a 1 y lo dejamos en claro."
-        }
-      ]
-    },
-    {
-      "id": "es-guardian-03",
-      "title": "El Estado de derecho es el seguro definitivo de",
-      "subtitle": "El Despertar del Guardián · Parte 3",
-      "date": "2026-08-04",
-      "summary": "El Estado de derecho es el último seguro de cualquier asignación de activos: lo que define a quién pertenece un patrimonio no es el esfuerzo, sino una regla exigible que lo respalde. Este artículo desarrolla por qué la protección jurídica es la capa más baja de toda estructura familiar.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "> El dinero se gana, pero las reglas que lo protegen no las decides tú. Ver en qué manos están las reglas importa más que leer la tabla de rendimientos.\n\n⚖️ **I. La base que se ignora**\n\nCuando hablamos de asignación, lo primero que preguntamos es \"¿cuánto rinde\". Pero lo que de verdad decide la seguridad del patrimonio suele estar más abajo: cuando hay un conflicto, ¿de qué lado se pone la ley? Cuando cambia la política, ¿mis activos siguen protegidos?\n\nEse es el Estado de derecho: invisible, pero la base sobre la que descansa cualquier activo.\n\n🌎 **II. Lo que las familias latinoamericanas llevan en la piel**\n\nEn no pocos países de Latinoamérica, el entorno de política y leyes oscila con el ciclo político mucho más que en regiones con un Estado de derecho maduro.\n\nUna empresa puede ver sus activos congelados por una norma nueva; unos ahorros pueden quedar atrapados por el control de cambios. No por haber hecho nada malo, sino porque las reglas mismas se mueven.\n\nPor eso muchas familias llevan una parte de sus activos a donde el Estado de derecho es más previsible: no por un rendimiento mayor, sino por no ser \"reescritas de sorpresa\".\n\n🏛️ **III. El lugar especial de Hong Kong**\n\nHong Kong mantiene el sistema de common law; el espíritu del contrato, la protección de la propiedad y el marco legal para la transmisión intergeneracional son maduros y estables.\n\nUna póliza en dólares mantenida en Hong Kong goza de esa protección legal y queda fuera de los litigios locales por divorcio, deudas o herencia. No es un rendimiento mayor, es un \"no ser reescrito\" más sólido.\n\n🧭 **IV. Subir de nivel en el pensamiento**\n\nLa verdadera seguridad patrimonial no consiste en amontonar el dinero donde más rinde, sino en esto:\n\n- Una parte anclada en un entorno de Estado de derecho previsible (póliza en dólares de Hong Kong)\n- Una parte con el oro como base (oro físico)\n- Una parte con liquidez local (lo que la vida cotidiana exige)\n\nSi la base es firme, lo que se construye encima puede crecer.\n\n<center>✦ ✦ ✦</center>\n\n🛡️ **Vuelta al arca**\n\nEl seguro definitivo de la asignación de activos es el propio Estado de derecho. ¿Sobre qué clase de suelo descansa tu riqueza? Agenda una diagnosis 1 a 1 y hagamos, juntos, una \"revisión de la base\" de los activos de tu familia."
-        }
-      ]
-    },
-    {
-      "id": "wealth-foundation-is-force",
-      "title": "El cimiento de la riqueza es la «fuerza»",
-      "subtitle": "El Despertar del Guardián · La Fuerza y el Estado de Derecho",
-      "date": "2026-08-03",
-      "summary": "Lo que define a quién pertenece la riqueza no es el esfuerzo, sino una regla exigible que la respalde. Este artículo parte de la propiedad y la autoridad jurídica para explicar por qué someter la fuerza al derecho es la capa más baja de cualquier estructura patrimonial familiar.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "El cimiento de la riqueza nunca fue la diligencia ni la visión, sino una fuerza que muchos se resisten a mirar de frente: la fuerza. Este artículo explica por qué el Estado de derecho es el verdadero «seguro» de la asignación de activos y por qué Hong Kong, al situarse en la frontera de esa fuerza, se convierte en el puerto seguro natural para aislar la riqueza del capricho del poder."
-        }
-      ]
-    },
-    {
-      "id": "mass-extinction-survival-guide",
-      "title": "Guía de supervivencia para la era de la",
-      "subtitle": "El Despertar del Guardián · Ilustración Antifrágil",
-      "date": "2026-08-02",
-      "summary": "La lógica de «comprar pisos a ojos cerrados, expandirse frenéticamente» enriqueció a una generación en las últimas décadas.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "La lógica de «comprar pisos a ojos cerrados y expandirse a lo loco» enriqueció a una generación en las últimas décadas, pero cuando baja la marea, algunos barcos empiezan a hacer agua en silencio. Este artículo, inspirado en el «pavo» de Taleb, desmonta por qué el riesgo medio es el más peligroso y cómo la estrategia de barra divide los huevos hacia los dos extremos para que una familia de alto patrimonio sobreviva a los cisnes negros macroeconómicos."
-        }
-      ]
-    },
-    {
-      "id": "wealth-ark-uncertain-era",
-      "title": "El Arca de la Riqueza de una Era de",
-      "subtitle": "El Despertar del Guardián · Prólogo de la Serie",
-      "date": "2026-08-01",
-      "summary": "Cuando baja la marea, las reglas que enriquecieron a toda una generación se desmoronan.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "> Cuando la marea retrocede, las reglas que enriquecieron a toda una generación se desmoronan. Esto no es alarmismo: es un veterano con veinte años en las finanzas que quiere conversar con sus compañeros de camino sobre aquello que de verdad decide la seguridad de la riqueza.\n\nEl otoño pasado, un viejo amigo me invitó a tomar té. Dirige tres fábricas en el delta del río Yangtsé y su patrimonio supera los cien millones.\n\nEsa tarde no podía quedarse quieto. «No me preocupa no ganar dinero», dijo. «De pronto me di cuenta de que todo lo de mi familia —las fábricas, la participación, los depósitos, incluso la trayectoria educativa de mi hijo— está atado al mismo barco. ¿Y si ese barco hace agua?»\n\nHizo una pausa y añadió: «¿Y qué pasa si el barco no solo hace agua… sino que simplemente se vuelca?»\n\n🔑 **1. Esto no es paranoia. Es claridad.**\n\nMucha gente pensaría que semejante idea es un pesimismo innecesario.\n\nPero llevo veinte años en las finanzas, y he visto a demasiadas personas pensar únicamente en cómo amontonar más dinero, jamás en lo siguiente: ¿dónde se asienta exactamente ese montón de dinero? Si los cimientos no son sólidos, cuanto más alto apiles, más rápido se derrumba.\n\nLo que preguntó aquel amigo no era ansiedad. Era una pregunta real que la riqueza había ignorado durante veinte años.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. La marea está retrocediendo**\n\nCuando Xu Xin invirtió en JD y multiplicó por 160, un periodista le preguntó cómo lo hizo. Respondió con cuatro palabras: el dividendo de la cognición.\n\nPero el dividendo de la cognición tiene una cara oculta. La riqueza de la mayoría no se encoge porque hicieran algo mal, sino porque nunca se dieron cuenta de que las reglas ya habían cambiado. La lógica de los últimos treinta años —comprar pisos a ojos cerrados, expandirse con agresividad, subirse a la ola— sí enriqueció a una generación. Pero ahora la marea ha retrocedido.\n\nEn los últimos tres años, aquellas estrellas empresariales antaño más deslumbrantes han tropezado una tras otra. No por falta de inteligencia, sino porque el suelo bajo sus pies —las instituciones, la moneda, el Estado de derecho— estaba pasando por una silenciosa y masiva reorganización.\n\nMi trabajo diario es conectarme a fuentes primarias de los principales think tanks y medios extranjeros del mundo. Si solo miras las noticias locales, ves una imagen. Abre la ventana hacia fuera y verás una completamente distinta. La distancia entre esas dos imágenes es de lo que quiero hablarles hoy.\n\n<center>✦ ✦ ✦</center>\n\n⚖️ **3. Antes de que llegara la tormenta, algunos ya habían movido su barco**\n\nEn veinte años he visto partir a numerosas tandas de clientes.\n\nAlgunos siguieron el consejo y, antes de la tormenta, movieron parte de sus activos a terreno seguro. Llegó la tormenta; salieron ilesos.\n\nOtros pensaron que exageraba y mantuvieron todos los huevos en una sola cesta. Llegó la tormenta; sus nombres aparecieron en las noticias —no en la sección financiera, sino en la de sucesos.\n\nAsí que les mostraré esa imagen externa de la forma más directa. Sin suavizarla, sin descuentos.\n\nEsta serie se actualiza con cuatro entregas al mes. No hablaremos mucho de «secretos para hacerse rico», y no vendemos productos financieros. Lo que analizamos son las preguntas de fondo que de verdad moldean el destino de la riqueza:\n\n- ¿Dónde se asienta exactamente mi dinero?\n- En un momento crítico, ¿las leyes de ese lugar me protegerán o me traicionarán?\n- Cuando la moneda se devalúa y la política da un giro, ¿tiene mi riqueza una segunda, incluso una tercera capa de seguro?\n- ¿Tiene mi próxima generación una estructura patrimonial capaz de heredarse de verdad a través de las generaciones?\n\n<center>✦ ✦ ✦</center>\n\n🏛️ **4. Lo que buscamos son «compañeros de camino»**\n\nQuienes pueden oír estas preguntas, quienes mantienen una sana sospecha de la «estabilidad» de hoy, quienes en el silencio de una noche tardía han vislumbrado el mismo pensamiento que mi amigo —esos son los «compañeros de camino» que busco.\n\nNo es una serie que te enseñe a ganar dinero. Es una serie que te enseña que «puedes elegir no perseguir el dinero que no quieres ganar» — y «proteger el dinero que ya has ganado».\n\nNo buscamos más dinero. Buscamos un puerto que no se hunda en la tormenta.\n\nBienvenidos a «El Despertar del Guardián».\n\n<center>—— El Arca Financiera · Puerto Seguro en Tiempos Turbulentos ——</center>\n\n*En la próxima entrega desmontaremos la fría ley de un pensador: por qué, en esta era, poner todos los huevos en una sola cesta se vuelve tan frágil que no resiste un solo golpe. «Lo antifrágil» y la «estrategia de barra» de Taleb son precisamente la matriz anti-tormenta preparada para las familias de alto patrimonio.*"
-        }
-      ]
-    }
-  ],
-  "arkPilot": [
-    {
-      "id": "ark-year-review",
-      "title": "El año del Arca en revisión",
-      "subtitle": "Visión del Arca · Preguntas y Respuestas",
-      "date": "2026-11-19",
-      "summary": "No decidimos por ti — solo nos aseguramos de que, cuando decidas, veas el cuadro completo y no fragmentos.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "En un año de cientos —incluso miles— de conversaciones con familias, las preguntas se concentran en unas pocas: «¿ya tengo pólizas onshore, necesito seguro de Hong Kong?», «¿con estas tasas, no conviene esperar?» y «¿es una estafa el seguro de Hong Kong?». La lección más profunda es que a la mayoría no le falta información, sino una perspectiva que convierta los fragmentos en estructura. Lo que resolvimos este año no fue «cómo ganar más», sino «cómo estar más tranquilos»."
-        }
-      ]
-    },
-    {
-      "id": "ark-config-framework-2026",
-      "title": "Más allá de la era del «compra a ciegas»",
-      "subtitle": "Visión del Arca · El Telescopio Macro",
-      "date": "2026-11-09",
-      "summary": "El factor decisivo de la asignación nunca fue «acertar la próxima tendencia», sino «tener una base que aguante vaya donde vaya la tendencia».",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. La era del «compres lo que compres, sube» se acabó",
-          "p": "Dos décadas de oro inmobiliario, el auge de riqueza de internet, los altos rendimientos P2P para quienes confiaban ciegamente — mirando atrás, la riqueza de mucha gente creció gracias a los «dividendos de la era», no a la «habilidad de asignar». En 2026 estamos ante un punto de inflexión: los dividendos se desvanecen, la volatilidad sube y «comprar con los ojos cerrados» ya no funciona."
-        },
-        {
-          "h": "2. Un marco sencillo que de verdad funciona",
-          "p": "Sea cual sea el tamaño de tus activos, una asignación familiar sana necesita al menos cuatro bloques:\n\n1. **Capa base de liquidez:** efectivo para cubrir de seis meses a un año de gastos — local y seguro.\n2. **Capa defensiva:** oro físico y similares, para escenarios extremos, alrededor de un 5 %.\n3. **Capa de renta y crecimiento:** activos núcleo a largo plazo, con interés compuesto, que superen a la inflación.\n4. **Capa de oportunidad:** renta variable, alternativos y similares — asumir volatilidad a cambio de mayor rentabilidad, pero manteniendo una proporción estricta.\n\nCada bloque tiene su función; ninguno debe dominar, pero ninguno puede faltar."
-        },
-        {
-          "h": "3. Dónde encajan los activos offshore",
-          "p": "La asignación offshore —sobre todo el seguro de ahorro de Hong Kong— suele aterrizar en el bloque 3, la «capa de renta y crecimiento», como su lastre fundacional: a largo plazo, denominada en dólares, con interés compuesto. No persigue ganancias extraordinarias, pero entrega un crecimiento cierto que atraviesa los ciclos.\n\nEn cuanto al bloque 4, la capa de oportunidad, los alternativos como las cripto pueden tener un lugar, pero mantén la proporción pequeña (la regla habitual es por debajo del 3 %): su papel es el de «vanguardia», no el de «base»."
-        },
-        {
-          "h": "4. El valor de un marco no es la precisión, es la disciplina",
-          "p": "Nadie puede predecir el año que viene con exactitud. La verdadera utilidad de un marco es darte un ancla que la emoción no pueda desviar — no persigas los repuntes, no entres en pánico en las caídas, reequilibra según la estructura.\n\n> El factor decisivo de la asignación nunca fue «acertar la próxima tendencia», sino «tener una base que aguante vaya donde vaya la tendencia»."
-        },
-        {
-          "h": "5. Desde la mirada del Arca",
-          "p": "Después de 2026, la riqueza pertenece a quienes tienen un marco y disciplina, no a quienes tienen suerte.\n\n> **En una era de incertidumbre, necesitas subir cuanto antes al Arca Financiera de tu familia.**\n> [Reserva un diagnóstico de activos offshore 1 a 1 →](https://fin-ark.com/consult)"
-        }
-      ]
-    },
-    {
-      "id": "ark-family-office-cn",
-      "title": "El estado de las family offices en China",
-      "subtitle": "Visión del Arca · Preguntas y Respuestas",
-      "date": "2026-10-30",
-      "summary": "El sueño de la family office puede ser enorme, pero el primer paso real suele ser muy concreto.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "«Family office» se ha vuelto una palabra de moda en los círculos de riqueza, como si sin montar una no fueras rico de verdad. Entre el ideal y la realidad hay tres umbrales: legal-fiscal, de coste y de talento. Por eso, las familias con necesidades reales de sucesión suelen mirar al exterior — y el primer paso offshore muchas veces no es un fideicomiso complejo, sino una póliza de ahorro de Hong Kong: conforme, transparente y de umbral bajo."
-        }
-      ]
-    },
-    {
-      "id": "ark-dividend-rate",
-      "title": "Lectura en profundidad",
-      "subtitle": "Visión del Arca · La Brújula Offshore",
-      "date": "2026-10-20",
-      "summary": "La tasa de cumplimiento de dividendos compara lo efectivamente repartido con lo ilustrado al contratar. Esta guía explica el cálculo, tres errores frecuentes y cómo usarla para comparar pólizas, siguiendo las definiciones públicas de la Autoridad de Seguros de Hong Kong.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "El «ratio de cumplimiento de dividendos» es la métrica que más se pregunta y la que más confunde: mide cuánto del dividendo no garantizado demostrado se pagó de verdad (ratio = dividendos realmente pagados ÷ dividendos mostrados en la propuesta). No es lo mismo que la rentabilidad total, y un año suelto dice poco; hay que mirar la media de 5 a 10 años. Entenderlo te evita dejarte llevar por la «rentabilidad demostrada»."
-        }
-      ]
-    },
-    {
-      "id": "ark-trust-not-mystery",
-      "title": "Los fideicomisos no son un misterio",
-      "subtitle": "Visión del Arca · Preguntas y Respuestas",
-      "date": "2026-10-10",
-      "summary": "Un fideicomiso es una herramienta, no un símbolo de estatus. Esta guía usa un único esquema de decisión para mostrar cuándo hace falta, por qué la mayoría de las familias se detiene en la primera pregunta sobre el tamaño del patrimonio y dónde resulta válida la expresión «fideicomiso de los pobres».",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "«Fideicomiso familiar» se ha mitificado como privilegio de los ultrarricos, pero en realidad es solo una herramienta legal, de la misma familia que el seguro y el testamento. Tres preguntas bastan para decidir: ¿tus activos superan de sobra el umbral?, ¿tienes necesidades de distribución complejas?, y ¿estás dispuesto a pagar el mantenimiento de la estructura año tras año? Para la mayoría, la primera pregunta ya es el muro. Y «transmitir el dinero según tus deseos» no exige un fideicomiso: una póliza de ahorro de Hong Kong bien diseñada logra un efecto similar sin coste de mantenimiento."
-        }
-      ]
-    },
-    {
-      "id": "ark-gold-high",
-      "title": "El oro acaba de marcar un máximo histórico",
-      "subtitle": "Visión del Arca · El Telescopio Macro",
-      "date": "2026-09-30",
-      "summary": "Tras un máximo histórico, la pregunta no es si perseguir el precio sino qué papel cumple el oro. Este artículo trata el 5 % como ancla de reserva y no como pronóstico, explica por qué necesita un activo que genere flujo de caja y señala dos errores habituales tras las subidas.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Cuando el oro marca un récord, la pregunta «¿puedo comprar ahora?» se multiplica por diez. El oro no es un activo ofensivo para especular, sino una defensa: cerca de un 5 % de los activos familiares en oro físico como suelo. Su gran debilidad es que no produce rendimiento, y por eso necesita un socio que genere flujo de caja a largo plazo — ese papel suele recaer en la póliza de ahorro de Hong Kong. Uno quieto (el oro) y uno en movimiento (la póliza): solo juntos suman una asignación completa."
-        }
-      ]
-    },
-    {
-      "id": "ark-offshore-3levels",
-      "title": "Los tres niveles de la asignación de activos",
-      "subtitle": "Visión del Arca · La Brújula Offshore",
-      "date": "2026-09-20",
-      "summary": "La asignación offshore no va de quién tiene herramientas más sofisticadas — va de quién tiene una estructura que encaje mejor con su escala real de activos.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Hablar de activos offshore no es solo hablar de fideicomisos y family offices: la asignación offshore es un abanico con distintos umbrales, y cada nivel tiene su herramienta. El Nivel 1 es la póliza en dólares —arranca con primas de miles de dólares al año y es la «primera puerta» para la gente común—; el Nivel 2 son los activos financieros multi-mercado, y el Nivel 3 son las estructuras superiores. Para la mayoría, el Nivel 1 ya cubre el 70 % de las necesidades offshore. Saber en qué nivel estás importa más que escalar a ciegas."
-        }
-      ]
-    },
-    {
-      "id": "ark-japan-lost-30",
-      "title": "La lección de los 30 años perdidos de Japón",
-      "subtitle": "Visión del Arca · El Telescopio Macro",
-      "date": "2026-09-10",
-      "summary": "El verdadero riesgo no es qué activos tienes — es que todos tus activos cuelguen de una sola cuerda.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Los «30 años perdidos» de Japón no son solo un cuento lejano: cuando una economía entra en bajo crecimiento prolongado con precios de activos deprimidos, quienes peor lo pasan son quienes «solo tienen activos domésticos». Un solo mercado es, por naturaleza, un solo riesgo: si la renta, los activos y la moneda caen a la vez, todo se encoge. Las familias japonesas que mejor atravesaron esa época compartían un rasgo: tenían activos en el exterior. La asignación offshore no es «huir», es «diversificar» — es darle a tu patrimonio un segundo y tercer compartimento estanco."
-        }
-      ]
-    },
-    {
-      "id": "ark-hk-data-2026h1",
-      "title": "Leyendo los datos de seguros de Hong Kong del",
-      "subtitle": "Visión del Arca · La Brújula Offshore",
-      "date": "2026-08-21",
-      "summary": "Cuanto más emocional es el debate en torno a un campo, más necesitamos una mirada estructural para desmontarlo — no eslóganes para elegir bando.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. Un conjunto de datos contraintuitivos",
-          "p": "En el primer semestre de 2026, la prima nueva de los visitantes onshore que compran seguros en Hong Kong siguió subiendo, alcanzando un máximo reciente. Lo interesante: cuanto más subrayan los reguladores el «riesgo», más se llena la esfera pública de habladurías de «estafa offshore» — y aun así, más gente vota con los pies.\n\nDesafía la intuición, pero encaja con la lógica."
-        },
-        {
-          "h": "2. No es comportamiento de rebaño: la demanda es real",
-          "p": "Cobertura de divisas, activos en dólares, educación de los hijos, jubilación transfronteriza — estas necesidades no desaparecen por una sola advertencia de riesgo. Simplemente se mueven del «debate abierto» a la «asignación privada», de «publicar los recibos en Moments» a «un tema serio en la mesa familiar».\n\nHemos conocido a demasiadas familias que no fueron atraídas por nadie: hicieron las cuentas, lo pensaron bien y decidieron."
-        },
-        {
-          "h": "3. La verdadera motivación que vemos",
-          "p": "Tras conversar a fondo con decenas de familias, lo que compran nunca fue «alta rentabilidad» — quien persigue eso se pasó a operar con cripto hace tiempo. Lo que compran es **certeza**: dinero en una póliza, plasmado en un contrato, denominado en dólares, ajeno a los vaivenes de la política de un único mercado.\n\nEn una era de incertidumbre creciente, la propia «certeza» es un activo escaso."
-        },
-        {
-          "h": "4. Cuidado con dos narrativas extremas",
-          "p": "La primera es el argumento de venta de que «el seguro de Hong Kong lo cura todo»: nos oponemos con firmeza; avergüenza a toda la industria. La segunda es la etiqueta de que «todos los activos offshore son estafas»: igual de dañina, sustituye el análisis por la emoción.\n\nLa postura racional es siempre: ver su estructura, sus costes y sus límites de aplicación, y luego decidir si lo quieres — sin dejarse arrastrar por ninguno de los extremos.\n\n> Cuanto más emocional es el debate en torno a un campo, más necesitamos una mirada estructural para desmontarlo — no eslóganes para elegir bando."
-        },
-        {
-          "h": "5. Desde la mirada del Arca",
-          "p": "Los datos no mienten, pero tampoco deciden por ti. Entender la demanda que hay detrás es más útil que quedarse mirando las cifras.\n\n> **En una era de incertidumbre, necesitas subir cuanto antes al Arca Financiera de tu familia.**\n> [Reserva un diagnóstico de activos offshore 1 a 1 →](https://fin-ark.com/consult)"
-        }
-      ]
-    },
-    {
-      "id": "ark-hk-resilience",
-      "title": "Ruptura y renacimiento",
-      "subtitle": "Visión del Arca · El Telescopio Macro",
-      "date": "2026-08-10",
-      "summary": "¿Hong Kong está en declive o vive un renacimiento profundo? La respuesta está en su ADN centenario — un refugio seguro de riqueza que expulsa burbujas y se actualiza con cada sacudida externa.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "La historia de Hong Kong nunca ha crecido en aguas tranquilas: cada reestructuración industrial llegó con una gran sacudida externa, y cada salto comenzó en una tormenta. Hoy, las family offices crecen con fuerza y el RMB offshore se convierte en un motor de compensación global. Para los activos familiares, su estado de derecho y la libre circulación de capitales son el suelo más duro: sin control de cambios, con un sistema fiscal sencillo y pólizas naturalmente multidivisa. Quien solo ve el dolor a corto plazo pierde a menudo el dividendo histórico a largo plazo; quien ve la resiliencia de un siglo ya ha trazado su plan en plena tormenta."
-        }
-      ]
-    },
-    {
-      "id": "es-ark-fx-depreciation",
-      "title": "La ola de devaluación en Latinoamérica",
-      "subtitle": "Visión del Arca",
-      "date": "2026-08-04",
-      "summary": "Las olas de devaluación en Latinoamérica vuelven a plantear una pregunta concreta: cuántos dólares reales hay en el patrimonio familiar. Este artículo separa el valor nominal del poder de compra y explica por qué distribuir monedas no equivale a apostar por el tipo de cambio.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "> La devaluación no sale en titulares. Es como una gotera: para cuando te das cuenta de que el suelo está mojado, los muebles ya están arruinados.\n\n📉 **I. Actualidad: otra ronda del ciclo de devaluación**\n\nSi abres la tabla de tipos de cambio de los últimos doce meses, verás que la mayoría de las monedas locales de las grandes economías de Latinoamérica trazan una línea descendente frente al dólar. Unas caen con suavidad, otras de golpe.\n\nEl peso argentino sigue hundiéndose bajo múltiples presiones; el peso mexicano aguanta mejor, pero sus vaivenes cíclicos nunca desaparecen; las divisas de Colombia y Perú suben y bajan al ritmo de los precios de las materias primas.\n\nNo es noticia. Es el viejo guion de la economía latinoamericana, que se repite cada pocos años.\n\n🔍 **II. Análisis: el ciclo de las economías basadas en recursos**\n\nMuchos países de la región dependen en gran medida de la exportación de materias primas —petróleo, cobre, soja, litio—. Cuando la demanda global se enfría, caen los ingresos de exportación y la moneda local se resiente.\n\nHay algo más profundo: gran parte de la deuda externa está denominada en dólares, pero los ingresos se cobran en moneda local. Cuando la divisa se debilita, el costo de pagar la deuda sube solo, y se forma una espiral de \"devaluación → endeudamiento → nueva devaluación\".\n\nPor encima de todo eso planea el ciclo político. Una sola administración puede hacer que la lógica de ahorro de la anterior pierda validez de la noche a la mañana.\n\n🌊 **III. Lo que esto te quita: el poder adquisitivo se evapora en silencio**\n\n¿Qué significa para una familia común?\n\nTu sueldo, tus ahorros, tu casa: casi todo está valuado en moneda local. Si esa moneda pierde un diez y tantos por ciento frente al dólar en un año, el \"dinero seguro\" que guardabas en el banco ya perdió, en la práctica, la misma capacidad de compra.\n\nNo hiciste nada mal. Solo que tu riqueza descansa sobre un suelo que se mueve, lentamente.\n\n🧭 **IV. La salida offshore: anclar una parte de la riqueza al dólar**\n\nLa solución no es convertir todos tus ahorros en efectivo en dólares —ni es realista ni necesario.\n\nLo sensato es reservar, dentro de la asignación de activos, una porción verdaderamente anclada al dólar y pensada para mantenerse a largo plazo. Una póliza de ahorro en dólares de Hong Kong es una de esas herramientas: fija una parte del patrimonio familiar sobre el dólar y un marco legal maduro, y conserva su valor más allá de los ciclos.\n\nUna parte quieta (los activos de la vida local) y una parte en movimiento (los activos anclados al dólar): así se completa la defensa de un hogar.\n\n<center>✦ ✦ ✦</center>\n\n⚓ **V. Vuelta al arca**\n\nEn tiempos tan inciertos, conviene subir cuanto antes al arca financiera de tu familia.\n\n¿Cuántos «dólares reales» hay en tus activos? Agenda una diagnosis offshore 1 a 1 y hacemos juntos los números con claridad.\n\n*En el próximo artículo hablaremos de por qué el oro es también, para las familias latinoamericanas, ese suelo que no deberían ignorar.*"
-        }
-      ]
-    }
-  ],
-  "emerging": [
-    {
-      "id": "emerging-compliant-liquidity",
-      "title": "Bajo un marco de cumplimiento",
-      "subtitle": "Mapa de Activos · Emergente · La frontera entre dinero rápido y lento",
-      "date": "2027-03-01",
-      "summary": "¿Qué significa la liquidez de Web3 y tiene cabida en el patrimonio familiar? Este artículo define el término, fija tres fronteras de cumplimiento, muestra cuándo esa liquidez es realmente utilizable y explica por qué las stablecoins se consideran el puente entre dos sistemas.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. ¿Qué es exactamente la «liquidez» de Web3?",
-          "p": "Los activos tradicionales (inmuebles, pólizas, oro) arrastran fricción en su liquidez: vender una casa lleva meses, retirar de una póliza sigue un ciclo, convertir oro a efectivo arrastra un diferencial. La liquidez cripto es otra cosa — **24/7, global, liquidada en segundos, nunca cierra.** Es liquidez que las finanzas tradicionales no pueden ofrecer.\n\n> Web3 es dinero rápido; el seguro de Hong Kong es dinero lento. Del rápido debes saber cuándo apartarlo de la mesa; del lento debes saber cómo retenerlo."
-        },
-        {
-          "h": "2. Viéndolo con cumplimiento: tres fronteras",
-          "p": "No hablamos de «ir a por todas»; hablamos de conciencia lúcida dentro de un marco de cumplimiento:\n\n1. **Entra por canales conformes.** Participa mediante exchanges regulados y ETF institucionales; evita el over-the-counter de mercado gris y los protocolos sin regular. El cumplimiento no es una restricción — es protección.\n2. **Disciplina estricta de proporción.** Los activos alternativos (incluida la cripto) no deberían superar el 3–5 % del total. Esa proporción te mantiene «en el juego» sin romperte los huesos.\n3. **Asigna desde una perspectiva offshore.** Para familias con arreglos offshore, coloca la exposición cripto dentro de una estructura offshore conforme, formando una diversificación geográfica y de clase de activo junto al seguro de Hong Kong y el oro."
-        },
-        {
-          "h": "3. El uso real del valor de liquidez",
-          "p": "La alta liquidez no está para que «operes a diario» — te da **la libertad de salir en cualquier momento.** Quienes de verdad la usan la tratan como un «puerto para el capital oportunista»:\n\n- En un pánico de mercado, realizar rápido la cripto para captar fichas baratas en otros mercados\n- Tras las ganancias, moverlas con rapidez de los activos volátiles al seguro de Hong Kong, fijándolas en flujo de caja cierto\n- Cuando no participas, quedarte en efectivo a la espera, sin dejarte arrastrar por el FOMO\n\nLa liquidez es una herramienta, no un objetivo. Quienes se esclavizan a la liquidez y operan sin parar suelen rendir peor que quienes «compran y mantienen»."
-        },
-        {
-          "h": "4. Stablecoins: el puente que une dos mundos",
-          "p": "Este texto no puede esquivar a las **stablecoins (USDT/USDC)** — ancladas al dólar con oscilaciones mínimas, son el puente entre el mundo cripto y el fiduciario. Para las familias offshore, las stablecoins significan:\n\n- Un «carril rápido» para mover fondos transfronterizos (donde sea conforme)\n- Un amarre temporal para la exposición en dólares\n- Un tránsito colchón entre la cripto y el seguro de Hong Kong\n\nPero recuerda: una stablecoin sigue siendo parte del ecosistema cripto, no un depósito — arrastra riesgo de crédito del emisor y riesgo de cambio regulatorio. **Un puente es para cruzarlo, no para vivir en él.**"
-        },
-        {
-          "h": "5. Para cerrar",
-          "p": "El valor de liquidez de Web3 es real, pero es el valor de un «activo de vanguardia», no de la «base». Entiéndelo, úsalo en pequeñas proporciones y reconduce las ganancias al seguro de Hong Kong a tiempo — ese camino es la postura más prudente para que las familias comunes afronten el mundo nuevo bajo un marco de cumplimiento. El dinero rápido sale de la mesa; el dinero lento echa raíces."
-        }
-      ]
-    },
-    {
-      "id": "emerging-btc-digital-gold",
-      "title": "¿Por qué Bitcoin entró en las carteras?",
-      "subtitle": "Mapa de Activos · Emergente · Por qué compran las instituciones",
-      "date": "2027-02-22",
-      "summary": "Cuando las instituciones ponen Bitcoin en sus hojas de asignación, no compran un «sueño de hacerse rico» — compran «escasez que no depende de nadie».",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. De dónde salió la frase «oro digital»",
-          "p": "A menudo se llama a Bitcoin «oro digital». Esta analogía no es relleno de marketing — tiene una lógica financiera clara: **como el oro, su oferta es finita, no depende de ningún emisor, y en una era de sobreemisión fiduciaria se trata como un ancla de valor.** La única diferencia: el oro es físico, Bitcoin es digital.\n\n> Cuando las instituciones ponen Bitcoin en sus hojas de asignación, no compran un «sueño de hacerse rico» — compran «escasez que no depende de nadie»."
-        },
-        {
-          "h": "2. Tres lógicas detrás de la asignación institucional a Bitcoin",
-          "p": "**1. La escasez como cobertura de inflación.** La oferta total de Bitcoin es de 21 millones, con un halving cada cuatro años y una curva de emisión predecible. En una época de relajación ilimitada de los bancos centrales, esta escasez «escrita en matemáticas» atrae naturalmente a las instituciones.\n\n**2. Asignación de baja correlación.** La correlación de Bitcoin con acciones y bonos fluctúa por periodos, pero a largo plazo aporta la escasa «exposición alternativa» que falta en las carteras tradicionales — una asignación modesta puede mejorar el perfil riesgo-rentabilidad.\n\n**3. Cobertura del crédito soberano.** Tras el lanzamiento de los ETF de Bitcoin al contado de BlackRock y Fidelity, la «compra conforme de monedas» se volvió real. Las instituciones no apuestan a subidas de precio — apuestan a que «la moneda digital pasará a formar parte del sistema global de reservas»."
-        },
-        {
-          "h": "3. Por qué es «grado institucional» y no «grado minorista»",
-          "p": "El punto clave: las instituciones mantienen mediante **ETF y cuentas custodiadas**, resolviendo los tres dolores del minorista — custodia segura, reporting conforme, liquidez. Desde 2024, las entradas netas de los ETF de Bitcoin al contado de EE.UU. han batido récords repetidamente, marcando su paso de «activo marginal» a «activo asignable».\n\nPero nota: la «asignación» institucional suele ser solo un pequeño porcentaje de la cartera. La actitud institucional mayoritaria hacia Bitcoin es — **puedes asignar un poco, pero no puedes permitirte no estudiarlo.**"
-        },
-        {
-          "h": "4. Qué significa esto para las familias comunes",
-          "p": "Nuestra postura es clara: sí, Bitcoin es «oro digital», pero es **oro de alta volatilidad.** Para una familia común, su papel correcto es una pequeña porción de activos alternativos (no más del 3 % del total), no el pilar.\n\nMás importante es la lógica de repatriación: **el «dinero rápido» ganado con cripto debe apartarse a tiempo y verterse en el fondo más estable del seguro de Hong Kong para asegurar las ganancias.** Que la vanguardia sea vanguardia, y que la base sea base."
-        },
-        {
-          "h": "5. Para cerrar",
-          "p": "La entrada de Bitcoin en las asignaciones institucionales es un hito en la historia financiera. Nos recuerda: el mundo cambia, las fronteras de los activos se expanden. Pero cambie o no, la disciplina de asignación de las familias comunes no puede romperse — mira la tendencia con claridad, participa en pequeñas proporciones y entrega la certeza al seguro de Hong Kong. Esa es la postura lúcida para afrontar el mundo nuevo."
-        }
-      ]
-    },
-    {
-      "id": "emerging-major-cryptocurrencies",
-      "title": "Bitcoin, Ethereum y las monedas tachadas de",
-      "subtitle": "Mapa de Activos · Emergente · La verdad sobre las grandes monedas",
-      "date": "2027-02-15",
-      "summary": "Toda gran criptomoneda nació para resolver un problema real — no son estafas, son respuestas.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "¿Qué problema intentaba resolver Bitcoin en realidad?",
-          "p": "El 31 de octubre de 2008, Satoshi Nakamoto adjuntó un libro blanco a un correo. Su título: «Bitcoin: un sistema de efectivo electrónico entre pares». Fíjate — el título no contiene ninguna palabra sobre «inversión», «revalorización» o «hacerse rico».\n\n¿Qué pasó ese año? La Fed y los bancos centrales de todo el mundo imprimieron dinero frenéticamente para rescatar los mercados; los ahorros de la gente común encogieron con la inflación, mientras los bancos que causaron la crisis recibían rescates públicos. **Lo que Satoshi quería era un sistema monetario que no necesitara banco central y que no se pudiera sobreemitir.**\n\nEl diseño central de Bitcoin es simple: una oferta total de **21 millones**, nunca aumentada; producción reducida a la mitad cada cuatro años, imitando la escasez del oro; cualquiera puede ejecutar un nodo y unirse a la contabilidad, sin permiso de nadie. Su núcleo filosófico es una frase: **confío en las matemáticas, no en las personas.**\n\nQuince años después. De 10.000 BTC por dos pizzas en 2010, Bitcoin llegó a ser moneda de curso legal en El Salvador y a entrar en las asignaciones de instituciones como BlackRock. Puedes decir que su volatilidad lo hace mala moneda, puedes decir que desperdicia electricidad — pero una cosa no se puede negar: **es el primer sistema monetario descentralizado que funciona con éxito en la historia de la humanidad.** Te guste o no, desde que se lanzó el 3 de enero de 2009, esa red no ha estado caída ni un solo día.\n\nLas razones de su estigma son directas: al principio sí se usó en la «Silk Road» de la dark web para comprar drogas; sus violentos vaivenes de precio crearon grandes burbujas y quiebras; el consumo eléctrico de la minería ha sido atacado repetidamente. Pero si aboliéramos el efectivo porque se usa en delitos, o cerráramos internet porque aloja estafas — no quedaría casi nada en este mundo.\n\n> Toda gran criptomoneda nació para resolver un problema real — no son estafas, son respuestas."
-        },
-        {
-          "h": "¿Por qué a Ethereum lo llaman el «ordenador mundial»?",
-          "p": "En 2013, un ruso-canadiense de 19 años llamado Vitalik Buterin detectó un problema: Bitcoin solo podía hacer una cosa — transferir valor. Pensó: ¿y si un blockchain no solo registrara «quién envió cuánto a quién», sino que también ejecutara programas?\n\nEse es el origen del **smart contract.** Una vez desplegado el código en el blockchain, mientras se disparen las condiciones predefinidas, se ejecuta automáticamente — nadie, ni siquiera quien lo escribió, puede interferir a mitad. Ejemplo: me pediste 100 yuans prestados, a devolver en un mes con 5 % de interés. El mundo tradicional necesita un contrato y un abogado. En Ethereum, se vuelve un trozo de código que descuenta de tu cartera automáticamente en la fecha de vencimiento.\n\nLa ambición de Ethereum no es ser «un Bitcoin mejor», sino un **ordenador global descentralizado.** En ese ordenador puedes construir bancos (protocolos de préstamo DeFi), organizar empresas (DAO), emitir arte (NFT). Los desarrolladores vienen de todo el mundo; nadie necesita pedir una cuenta ni aprobación — **mientras sepas escribir código, el escenario es tuyo.**\n\nEn 2022, Ethereum completó una gran actualización llamada «the Merge» — pasó del proof-of-work, ávido de energía, al proof-of-stake, reduciendo el consumo en un **99,9 %.** Esto respondió a la crítica ambiental y allanó el camino del futuro escalado.\n\nLo peor entendido de Ethereum: muchos lo tratan como «herramienta de pago» y luego se quejan de que las gas fees son altísimas. Es como quejarse de que un vuelo a la calle de al lado para comprar verduras es caro — nunca se construyó para eso. Ethereum es infraestructura; las aplicaciones que corren sobre él son las que dan la cara al usuario."
-        },
-        {
-          "h": "Monero — ¿por qué es la más maldecida?",
-          "p": "Antes de Monero, una pregunta: ¿estarías dispuesto a hacer públicos al mundo entero todos tus registros de gasto con tarjeta?\n\nTu sueldo, tu alquiler, a quién enviaste dinero, qué días gastaste más o menos — totalmente transparente, cualquiera podría consultarlo. Seguramente te negarías. Pero esa es la situación real de Bitcoin: **el libro mayor de Bitcoin es completamente público.** El importe, la dirección del emisor y la del receptor de cada transacción — todo queda escrito on-chain. Las direcciones no se asignan directamente a nombres reales, pero en el momento en que una transacción se vincula a tu identidad real, todo tu flujo de dinero queda expuesto.\n\nMonero existe para resolver exactamente eso. Usando tres tecnologías centrales — **firmas de anillo** que ocultan al emisor, **direcciones sigilosas** que ocultan al receptor, y **RingCT** que oculta el importe — vuelve invisibles los tres elementos clave de una transacción. Esa es la intención de diseño de Monero: **hacer que el dinero digital sea de verdad parecido al efectivo, con privacidad.**\n\nCuando le pasas 100 yuanes en efectivo a un amigo, ningún tercero se entera. Monero busca exactamente eso — privacidad de nivel efectivo en el mundo digital.\n\nPor supuesto, los delincuentes lo explotaron. Los hackers de ransomware exigían Monero; los mercados de la dark web migraron de Bitcoin a Monero. **Pero la tecnología de privacidad en sí no es mala.** El efectivo también se usa en delitos, la mensajería cifrada Signal la usan los narcotraficantes, la red Tor se usa para comercio ilegal — no por eso prohibimos el efectivo, la mensajería cifrada ni el enrutamiento onion.\n\nExchanges de varios países han deslistado Monero, citando cumplimiento antilavado. Es comprensible. Pero vale la pena reflexionar: en una era donde los datos se recogen sin fondo y cada compra queda registrada, **la privacidad ha pasado de lujo a necesidad.** Monero demostró una cosa — la criptografía puede proteger la privacidad financiera de la gente común. Y la mera existencia de esta tecnología es un freno a la expansión de la vigilancia."
-        },
-        {
-          "h": "Para cerrar",
-          "p": "El miedo viene de no entender. La imagen negativa de la cripto en casa proviene en gran parte del caos de las ICO de 2017. Pero si estamos dispuestos a dedicar un poco de tiempo a leer las propias palabras de Satoshi en el libro blanco de Bitcoin, a mirar las miles de aplicaciones que corren sobre Ethereum — descubrirás que no son estafas, son distintos solucionadores de problemas.\n\nEl mundo cripto tiene sustancia real, pero su papel es de «vanguardia», no de «base». Entrega la aventura a esa porción del 3 % de activos alternativos, entrega la estabilidad al seguro de Hong Kong — esa proporción es la postura más clara para que las familias comunes afronten el mundo nuevo."
-        }
-      ]
-    },
-    {
-      "id": "emerging-cbdc-vs-crypto",
-      "title": "El yuan digital y Bitcoin",
-      "subtitle": "Mapa de Activos · Emergente · Un sistema de coordenadas para los activos digitales",
-      "date": "2027-02-08",
-      "summary": "La diferencia entre el yuan digital y Bitcoin no es cuál es mejor — es si quieres eficiencia o libertad.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "¿En qué se diferencian en realidad el yuan digital y Bitcoin?",
-          "p": "La primera pregunta de mucha gente al toparse con cripto es: el banco central chino ya está lanzando el yuan digital, entonces, ¿para qué sirve Bitcoin?\n\nEs una gran pregunta, porque aterriza justo en la línea divisoria central del mundo de los activos digitales.\n\nImagina un sistema de coordenadas bidimensional. **El eje horizontal es el «grado de descentralización»**: a la izquierda, controlado por completo por una autoridad central; a la derecha, sin control de una sola entidad. **El eje vertical es «basado en blockchain o no»**: arriba, sí; abajo, no.\n\nEl yuan digital se sienta en la **esquina superior izquierda**: muy centralizado, emitido y controlado por el banco central, técnicamente con algunos elementos de libro distribuido pero esencialmente centralizado. Detrás está el crédito del Estado — lo que confías es un texto legal y el balance del banco central.\n\nBitcoin se sienta en la **esquina inferior derecha**: plenamente descentralizado, sin emisor, red mantenida por decenas de miles de nodos en todo el mundo. Detrás están las matemáticas y la criptografía — lo que confías es el código y los mecanismos de incentivo.\n\nLos dos no compiten; son más bien **dos vías paralelas.** El objetivo del yuan digital es hacer el sistema fiduciario más eficiente — pagos más rápidos, regulación más precisa, transmisión de política monetaria más fluida. El objetivo de Bitcoin nunca fue «hacer el sistema existente más eficiente» — es **ofrecer una manera completamente distinta de almacenar y transferir valor** — independiente de cualquier nación, sin pedir permiso a nadie.\n\n> La diferencia entre el yuan digital y Bitcoin no es cuál es mejor — es si quieres eficiencia o libertad."
-        },
-        {
-          "h": "Si el yuan digital ya es bueno, ¿qué escenarios únicos tiene la cripto?",
-          "p": "Detrás de esta pregunta se esconde un supuesto oculto: que vivimos en un país con infraestructura financiera madura y moneda estable.\n\nPero 1.400 millones de adultos en el mundo **aún no tienen cuenta bancaria.** La mayoría vive en el África subsahariana, el sur de Asia y América Latina. Sin tarjetas de crédito, sin préstamos, ni siquiera una forma segura de ahorrar. Pero tienen teléfono.\n\n**Con solo un teléfono y red, cualquiera puede crear una cartera cripto en cinco minutos y recibir transferencias desde cualquier punto de la tierra.** Sin KYC, sin aprobación bancaria, sin depósito mínimo.\n\nOtro escenario: en 2022, la lira turca perdió más del 40 % en un año; al peso argentino le fue peor. ¿Qué hace la gente común de allí? Un número creciente convierte su sueldo a USDT — una stablecoin anclada 1:1 al dólar — y lo aparca en protocolos de finanzas descentralizadas por una rentabilidad anualizada. Eso suena a «gestión patrimonial», pero para ellos es una **estrategia de supervivencia para preservar el poder adquisitivo.**\n\nLuego está la remesa transfronteriza. El sistema SWIFT tradicional tarda entre 2 y 5 días hábiles en una transferencia transfronteriza, con comisiones de hasta el 10 % del importe. Con stablecoins o la red Lightning de Bitcoin, **llega en minutos, por menos del 1 % en comisiones.** En El Salvador, Bitcoin ya es moneda de curso legal — un vendedor ambulante puede cobrarte un café en Bitcoin. Esto no es ciencia ficción.\n\nUn escenario más, poco comentado: **pagos resistentes a la censura.** En 2010, tras el corte simultáneo de Visa, Mastercard y PayPal a WikiLeaks, siguió recibiendo donaciones por Bitcoin. Tras estallar la guerra en Ucrania en 2022, las donaciones cripto superaron los 200 millones de dólares, sorteando el sistema bancario tradicional y llegando al instante."
-        },
-        {
-          "h": "¿Qué tiene que ver todo esto con «especular con monedas»?",
-          "p": "Esta es la parte peor entendida.\n\nLa cripto tiene dos caras: **una capa tecnológica y una capa especulativa.** Los medios solo informan de la segunda — quién se hizo rico de la noche a la mañana, qué exchange huyó con el dinero, qué moneda se desplomó otro 90 %. Pero la capa tecnológica sigue creciendo en silencio: el protocolo de préstamos descentralizado Aave supera los 10.000 millones bloqueados; la herramienta de pago transfronterizo Strike opera en África; los NFT dejan por primera vez que los creadores ganen directamente de sus fans, sin que ninguna plataforma se lleve comisión.\n\n**Las burbujas son naturaleza humana, no culpa de la tecnología.** Cuando estalló la burbuja puntocom en 2000, el Nasdaq cayó un 78 % y quebraron incontables empresas. Pero cuando la burbuja se disipó, quedaron Amazon, Google y toda la infraestructura de la economía digital. La cripto está pasando por lo mismo."
-        },
-        {
-          "h": "Para cerrar",
-          "p": "Podemos no gustar de Bitcoin, y podemos quedarnos fuera de cualquier trading cripto. Pero si lo que te importa es **una opción financiera no controlada por una única institución** — una herramienta que deja a la gente común protegerse cuando se hunde su moneda —, entonces entenderla es más poderoso que ignorarla.\n\nPara la mayoría de las familias, los criptoactivos son «dinero rápido», no la «base». Dedica un 3 % de tu posición a mirar el futuro, aparca el 97 % en el seguro de Hong Kong para defender el presente — esa proporción es el punto de equilibrio entre la razón y la imaginación."
-        }
-      ]
-    },
-    {
-      "id": "emerging-blockchain-basics",
-      "title": "Blockchain, cripto y Web3",
-      "subtitle": "Mapa de Activos · Emergente · La lógica subyacente",
-      "date": "2027-02-01",
-      "summary": "El blockchain nunca nació para especular con monedas — es una respuesta nueva al antiguo problema de la «confianza».",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "¿Por qué necesitamos un «intermediario de confianza»?",
-          "p": "En septiembre de 2008, Lehman Brothers se desplomó y el sistema financiero global empezó a fallar en cascada. Los bancos congelaron cuentas, los gobiernos corrieron a rescatar y los depósitos de la gente común casi se esfumaron. En ese mismo momento, una persona (o un grupo) que se hacía llamar Satoshi Nakamoto escribía un libro blanco titulado: «Bitcoin: un sistema de efectivo electrónico entre pares».\n\nAntes de Bitcoin, todo intercambio de valor dependía de un intermediario: bancos que garantizan transferencias, Alipay que custodia pagos, agentes inmobiliarios que verifican títulos. Esos intermediarios existen porque no confiamos los unos en los otros. Necesitas una autoridad que lleve los libros, que confirme que «este dinero de verdad se movió de su cuenta a la tuya».\n\n**La confianza tiene un coste.** Los bancos cobran comisiones, las remesas transfronterizas tardan días, y la moneda de algunos países puede perder la mitad de su valor de la noche a la mañana. Y más importante aún: el propio intermediario puede fallar — Lehman Brothers es el ejemplo.\n\nSatoshi hizo una pregunta: **¿y si no necesitáramos intermediario? ¿Y si dejáramos que todos llevaran los libros a la vez, de modo que para manipular tuvieras que engañar a todos simultáneamente?**\n\nEso es lo que el blockchain se propone hacer.\n\n> El blockchain nunca nació para especular con monedas — es una respuesta nueva al antiguo problema de la «confianza»."
-        },
-        {
-          "h": "¿Qué obliga al blockchain a ser «honesto»?",
-          "p": "Imagina esto: 50 alumnos en una clase, cada uno con un libro de cuentas idéntico. Cada transacción — Zhang San envía a Li Si 10 yuanes — queda anotada por los 50 a la vez. Si alguien quisiera cambiar en secreto su saldo de 10 a 100, tendría que alterar a la vez los libros de más de la mitad de la clase.\n\nEn una red global de decenas de miles de ordenadores, eso es casi imposible. **No es una restricción moral, sino matemática.** El coste de hacer trampa supera con creces la ganancia de llevar los libros honestamente.\n\nEn términos técnicos, esto se llama **libro mayor distribuido**: sin servidor central, todos los nodos iguales; un **mecanismo de consenso**: todos juntos deciden qué transacción es válida; **criptografía**: las matemáticas garantizan que las firmas son reales y que la historia no se puede alterar.\n\nJunta esos tres y obtienes el blockchain. En su núcleo es una **«máquina de confianza»** — deja que un grupo de desconocidos que no se conocen intercambien valor con seguridad, sin que ninguna autoridad avale."
-        },
-        {
-          "h": "¿Qué papel juega la criptomoneda en este sistema?",
-          "p": "Una red blockchain necesita **incentivos económicos** para sostenerse. ¿Quién lleva los libros? ¿Por qué molestarse? La respuesta de Bitcoin: quienes llevan los libros ganan **Bitcoin como recompensa.**\n\nEs como una autopista que necesita peajes para mantenerse, y Bitcoin es el «peaje» de esta autopista blockchain. Todo el que ayuda a mantener la red (mineros o validadores) cambia potencia de cálculo por criptoactivos. Sin ese incentivo, una cadena pública no puede auto-organizarse ni auto-funcionar.\n\nAsí que **la criptomoneda no es todo el blockchain** — pero es la sangre indispensable de una cadena pública. Mucha gente oye «moneda» y piensa en especulación y burbujas, pero se pierde lo esencial: la moneda existe para que una red descentralizada siga funcionando, no para que te hagas rico de la noche a la mañana."
-        },
-        {
-          "h": "¿Cómo se relaciona Web3 con ambos?",
-          "p": "Web1 fue la era de «solo lectura»: solo podías ver páginas, no interactuar. Web2 fue la era de «leer y escribir»: podías publicar en Weibo, subir vídeos, escribir comentarios, pero tus datos pertenecían a las plataformas. Cada foto que subías, cada palabra que escribías, generaba valor para Facebook y WeChat, y tu única recompensa era «uso gratuito».\n\n**Web3 es la era de «leer, escribir y poseer».** Tu identidad es una dirección de cartera, no un número de teléfono. Tus creaciones se vuelven activos digitales on-chain, no un registro en un servidor. Puedes llevar tu gráfico social y tus datos de una app a otra — las plataformas ya no pueden atraparte.\n\nEl cimiento de Web3 es el **blockchain** (infraestructura de confianza), su combustible la **criptomoneda** (incentivo económico) y su alma la **descentralización** (devolver el poder de las plataformas a los individuos).\n\nNo es una solución perfecta, y no necesariamente reemplazará de golpe el sistema financiero existente. Pero representa una dirección nueva: **cuando no confíes en nadie, al menos puedes confiar en las matemáticas.**"
-        },
-        {
-          "h": "Para cerrar",
-          "p": "Explicamos todo esto no para convencerte de comprar monedas. Entender la tecnología no significa ir a por todas. Pero entenderla te mantiene con la cabeza clara en este campo ruidoso — sabiendo qué es real y qué es burbuja. Y cuando te metas en el bolsillo ese «dinero rápido» de las cripto, recuerda darle un ancla — **el seguro de Hong Kong es el activo cierto que asegura tus ganancias.**"
-        }
-      ]
-    }
-  ],
-  "gold": [
+  "allocation": [
     {
       "id": "gold-5-percent",
       "title": "En 2026, con el sistema fiduciario aflojando",
@@ -847,6 +11,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-11-28",
       "summary": "Cuando todos los activos de papel apuestan a que «el futuro será mejor», el oro apuesta a que «si viene lo peor, yo sigo aquí».",
       "pin": false,
+      "category": "gold",
       "body": [
         {
           "h": "",
@@ -881,6 +46,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-11-28",
       "summary": "No dirías «este seguro fue una pérdida» solo porque el seguro del coche nunca pagó.",
       "pin": false,
+      "category": "gold",
       "body": [
         {
           "h": "",
@@ -919,6 +85,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-11-28",
       "summary": "El verdadero refugio es algo que puedes tocar literalmente cuando golpea la crisis.",
       "pin": false,
+      "category": "gold",
       "body": [
         {
           "h": "",
@@ -951,12 +118,157 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       ]
     },
     {
+      "id": "trust-china-family-office",
+      "title": "El auge y el punto incómodo de las family",
+      "subtitle": "Mapa de Activos · Fideicomiso · Los límites de una family office local",
+      "date": "2026-11-28",
+      "summary": "¿Por qué las family offices chinas acaban siempre mirando al offshore? Este artículo parte de la demanda real detrás del auge, expone dónde se traba una oficina local por modelo de honorarios y oferta de herramientas, y qué pueden hacer antes las familias de menor tamaño.",
+      "pin": false,
+      "category": "family-office",
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. La necesidad real detrás del ruido de las family offices",
+          "p": "En los últimos años, «family office» se ha convertido en una palabra de moda en China, desde la clase media hasta los más ricos. Detrás hay un cambio genuino: la primera generación de emprendedores de la era de la reforma ha llegado en bloque a la ventana de la sucesión. La pregunta ha pasado de «¿cómo lo hago?» a «¿cómo lo conservo y lo transmito?». La necesidad es real — pero el terreno aún no está del todo listo.\n\n> Una family office no es una oficina. Es un sistema para que el dinero sobreviva a través de las generaciones. Que el sistema funcione depende del terreno."
+        },
+        {
+          "h": "2. Dónde está la incomodidad de una family office local",
+          "p": "**1. El terreno legal aún no madura.** Los fideicomisos nacionales están dominados por los «fideicomisos comerciales». La ley de mayor rango para los fideicomisos familiares —la independencia del patrimonio fideicomitido, el diferimiento fiscal— aún se está afinando, y la práctica arrastra incertidumbre real.\n\n**2. El marco fiscal no está asentado.** El impuesto de sucesiones y donaciones no se ha legislado ni gravado, pero la dirección es clara. Hasta que las reglas aterricen, muchas estructuras viven en un estado de «constituyámoslo y ya veremos».\n\n**3. Sacar activos al exterior está limitado.** Los canales conformes para mover grandes sumas offshore son escasos, dejando una brecha entre «quiero asignación global» y «el dinero no puede salir».\n\n**4. La oferta profesional se queda corta.** Los equipos que entienden de verdad lo transfronterizo, fiscal y plurijurisdiccional escasean; el mercado es desigual."
+        },
+        {
+          "h": "3. Por qué ir offshore es inevitable",
+          "p": "Precisamente por esos cuatro puntos, la mayoría de las family offices locales se topan con una realidad dura — **para hacer asignación global real y sucesión transgeneracional, no puedes evitar centros offshore como Hong Kong y Singapur.** Las razones son claras:\n\n- Las jurisdicciones de derecho común tienen un aislamiento de activos más maduro para fideicomisos y pólizas\n- Las carteras multidivisa de inversión global son algo que una cuenta continental sencillamente no puede ofrecer\n- Herramientas como el seguro de Hong Kong son la rampa de entrada offshore más rápida y de menor coste\n\nPor eso ves un camino habitual: montar una «family office» en el continente para coordinar, pero colocar de hecho las asignaciones en pólizas de Hong Kong y fideicomisos offshore. **Lo offshore no es un desvío: es el puente que tienes que cruzar.**"
+        },
+        {
+          "h": "4. Qué significa esto para las familias comunes",
+          "p": "No eres Liu Qiangdong, y no necesitas una «family office». Pero la lógica anterior también vale para ti: **usa una herramienta de umbral bajo como el seguro de Hong Kong para construir primero el «puente» de la asignación offshore.** Para cuando tus activos crezcan lo bastante como para necesitar algo más complejo, ya estarás de pie sobre el puente — no todavía en la orilla buscando el camino."
+        },
+        {
+          "h": "5. Para cerrar",
+          "p": "El auge de las family offices de China refleja la ansiedad de una generación ante la sucesión. Pero el antídoto contra la ansiedad no es perseguir la estructura más compleja, sino dar primero el paso más firme. Para la gran mayoría de las familias, el seguro de Hong Kong es ese paso — sin glamour, pero suficiente, temprano y estable."
+        }
+      ]
+    },
+    {
+      "id": "trust-poor-man-version",
+      "title": "El «fideicomiso de los pobres», explicado",
+      "subtitle": "Mapa de Activos · Fideicomiso · Los poderes tipo fideicomiso de una póliza",
+      "date": "2026-11-28",
+      "summary": "A la póliza de Hong Kong se la llama «fideicomiso familiar de los pobres» porque ofrece varias funciones sucesorias a un coste mucho menor. Este artículo confronta tres de ellas con un fideicomiso real, muestra dónde se queda corta y explica por qué la comparación de costes es decisiva.",
+      "pin": false,
+      "category": "trust",
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. De dónde viene «el fideicomiso familiar de los pobres»",
+          "p": "En los círculos de gestión patrimonial, al seguro de ahorro de Hong Kong se le llama a menudo «el fideicomiso familiar de los pobres». La frase suena dura al principio, pero apunta a un hecho: **lo que un fideicomiso hace por la sucesión, el seguro de Hong Kong lo logra en gran parte — a una fracción del coste.**\n\nVamos a desmontarlo y a ver si la afirmación se sostiene.\n\n> No toda herencia necesita la envoltura de un fideicomiso. A veces, una sola póliza basta."
+        },
+        {
+          "h": "2. Tres funciones, puestas frente a un fideicomiso",
+          "p": "**1. Distribución dirigida = la «designación de beneficiarios» del fideicomiso.** El núcleo de un fideicomiso es «dar mi dinero a quien yo quiero, como yo quiero». La designación de beneficiarios de una póliza de Hong Kong, más la división de póliza, consigue lo mismo: puedes cortar una póliza en proporciones, dar a cada hijo su parte y especificar cómo la recibe. Sin constituir fideicomiso, sin abogado.\n\n**2. Sucesión transgeneracional = el «arreglo perpetuo» del fideicomiso.** Un fideicomiso puede gestionar activos a lo largo de generaciones. El «cambio ilimitado de asegurado» de una póliza de Hong Kong deja que una póliza pase de ti a tu hijo, y luego a tu nieto, capitalizando sin interrupción, sin romperse nunca. Ese efecto de «continuidad generacional» antes solo lo tenían los fideicomisos — el seguro de Hong Kong lo regala.\n\n**3. Aislamiento del riesgo = la «protección de activos» del fideicomiso.** El aislamiento de activos es el valor central de un fideicomiso. Como activo offshore bajo la jurisdicción de Hong Kong, una póliza de Hong Kong también conlleva cierto grado de aislamiento de deudas y carácter de bien conyugal independiente: sin sucesión (probate), difícil de congelar."
+        },
+        {
+          "h": "3. Dónde se queda corto frente a un fideicomiso de verdad",
+          "p": "Para ser claros, sin exagerar: el seguro de Hong Kong no cubre los escenarios más complejos de un fideicomiso — empaquetar participación empresarial, distribución condicionada, planificación fiscal transfronteriza. Ese es el terreno del fideicomiso; el seguro no puede tocarlo.\n\nPero míralo del revés: **el 80 % de las familias sencillamente no tiene esos «escenarios complejos».** Su necesidad de sucesión es solo esto: que el dinero pase con firmeza a quien quieren, sin disputas, sin congelarse. Y resulta que ahí es exactamente donde vive el seguro de Hong Kong."
+        },
+        {
+          "h": "4. Lo que importa es la comparación de costes",
+          "p": "- Fideicomiso: honorarios de constitución por cientos de miles, más mantenimiento anual por cientos de miles, y un equipo profesional\n- Seguro de Hong Kong: sin cuota de constitución, sin cuota anual, gestionado personalmente por el titular\n\nPara el mismo efecto de «sucesión dirigida + transgeneracional + aislamiento», el coste difiere en órdenes de magnitud. Ese es el verdadero sentido de «el fideicomiso familiar de los pobres» — **no un sustituto barato, sino el rey de la relación calidad-precio.**"
+        },
+        {
+          "h": "5. Para cerrar",
+          "p": "No persigas ciegamente un fideicomiso solo porque la palabra suena sofisticada. Para la mayoría de las familias, una póliza de Hong Kong bien diseñada ya entrega el resultado de sucesión que de verdad necesitas. Cuando tu tamaño de patrimonio y tu complejidad lleguen de verdad al punto que pide un fideicomiso, te estará esperando."
+        }
+      ]
+    },
+    {
+      "id": "trust-threshold",
+      "title": "¿Cuándo hace falta un fideicomiso familiar?",
+      "subtitle": "Mapa de Activos · Fideicomiso · Un marco honesto para decidirlo",
+      "date": "2026-11-28",
+      "summary": "¿A partir de qué patrimonio compensa de verdad un fideicomiso familiar? Este artículo fija el umbral real sumando gastos de constitución, administración anual y gobierno, ofrece un marco sencillo para decidir y señala qué problemas el seguro no puede resolver.",
+      "pin": false,
+      "category": "trust",
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. Un fideicomiso no es «ábrelo si te lo puedes permitir»",
+          "p": "Muchos clientes, al oír «fideicomiso familiar», piensan de inmediato: ¿debería tener uno? Nuestra respuesta honesta — **un fideicomiso no es equipo estándar, es una herramienta para un nivel de patrimonio concreto.** Comprar un fideicomiso como si fuera un «seguro premium» suele significar gastar mucho dinero para resolver el problema más ligero.\n\n> Un fideicomiso es una herencia, pero no toda familia la necesita. Para la mayoría, una póliza de Hong Kong bien diseñada es suficiente."
+        },
+        {
+          "h": "2. Dónde está el verdadero umbral de un fideicomiso",
+          "p": "El umbral de un fideicomiso familiar tiene dos capas, «dura» y «blanda»:\n\n- **Umbral duro de constitución:** los fideicomisos familiares nacionales suelen partir de RMB 10 millones; los offshore (Hong Kong / Singapur) suelen empezar en USD 1–3 millones.\n- **Coste blando de mantenimiento:** el mantenimiento de un fideicomiso offshore parte de USD 10k–30k al año; las estructuras complejas (como el VCC de Singapur) pueden costar SGD 200k–300k anuales. Abogados, asesores fiscales, fiduciarios: todos cobran a largo plazo.\n\nEn otras palabras, un fideicomiso no es «comprar una vez», es «alimentarlo de por vida». Si tu nivel de patrimonio es demasiado bajo, el coste de mantenerlo se comerá la mayor parte de tus rendimientos."
+        },
+        {
+          "h": "3. Un marco sencillo para decidirlo",
+          "p": "Usamos tres preguntas para ayudar a los clientes a autoevaluarse:\n\n1. **¿Los activos invertibles superan los RMB 30 millones?** Por debajo de esa línea, la «necesidad» del fideicomiso es baja.\n2. **¿Existe una estructura de sucesión compleja?** Matrimonio transfronterizo, hijos extramatrimoniales, sucesión de participación empresarial — ese es el terreno natural del fideicomiso.\n3. **¿Estás dispuesto a pagar el mantenimiento a largo plazo?** Quienes tratan un fideicomiso como una «herramienta de tranquilidad» suelen subestimar su gasto permanente.\n\nSi dos de las tres respuestas son «no», solemos sugerir: **deja primero tu seguro de Hong Kong en orden; el fideicomiso puede esperar.**"
+        },
+        {
+          "h": "4. Qué resuelve un fideicomiso y el seguro no puede",
+          "p": "Dejemos claro el límite: el trío de sucesión de una póliza de Hong Kong (división de póliza, cambio de asegurado, designación de titular sucesor) cubre el 80 % de las necesidades de sucesión de las familias comunes. Pero hay escenarios en los que el fideicomiso encaja mejor —\n\n- Empaquetar y transmitir activos que no son pólizas, como participación empresarial e inmuebles\n- Distribución condicionada (p. ej., «el hijo solo cobra a los 30»)\n- Planificación fiscal compleja entre varias jurisdicciones\n\n**Fideicomiso y seguro de Hong Kong no son excluyentes; se usan por capas.** El seguro pone la base; el fideicomiso gestiona las excepciones."
+        },
+        {
+          "h": "5. Para cerrar",
+          "p": "La planificación patrimonial madura no persigue la herramienta más cara, sino la más adecuada. Un fideicomiso es excelente, pero está hecho para la «complejidad». Si tus necesidades de sucesión aún son «no complejas», una póliza de Hong Kong puede bastar. Cuando tu nivel de patrimonio y tu complejidad suban, el fideicomiso aparecerá de forma natural, en el momento que le corresponde."
+        }
+      ]
+    },
+    {
+      "id": "fiduciary-services",
+      "title": "Servicios fiduciarios: quién debe anteponer sus intereses",
+      "subtitle": "Mapa de Activos · Fideicomiso · El Deber Fiduciario en la Práctica",
+      "date": "2026-11-27",
+      "summary": "Un fiduciario está obligado por ley a anteponer tus intereses a los suyos; la mayoría de los asesores no lo está. La etiqueta se usa con ligereza: lo que decide el resultado es si el deber consta por escrito.",
+      "pin": false,
+      "category": "trust",
+      "body": [
+        {
+          "h": "",
+          "p": "Un fiduciario está obligado por ley a anteponer tus intereses a los suyos. La mayoría de quienes venden productos financieros no lo están. La palabra se usa con ligereza en la gestión patrimonial, así que la pregunta útil no es si la persona es digna de confianza, sino si el contrato impone realmente un deber fiduciario."
+        },
+        {
+          "h": "¿Qué significa fiduciary en realidad?",
+          "p": "Es un estándar legal, no un halago. Dos deberes están en el centro:\n\n- **Deber de lealtad**: ningún conflicto de interés sin revelar, ninguna comisión propia por delante de tu resultado.\n- **Deber de diligencia**: decisiones tomadas con la competencia y el cuidado de un profesional razonable.\n\nUn fideicomisario, un albacea y un asesor fiduciario con licencia están sujetos a este estándar. Un vendedor pagado por la entidad del producto, por lo general, no — por muy cálido que sea su trato."
+        },
+        {
+          "h": "¿Por qué importa la etiqueta en la gestión patrimonial?",
+          "p": "Porque la misma frase puede decirse bajo dos obligaciones distintas.\n\n«Si los mercados caen, le ayudaremos a reequilibrar.» Bajo un deber fiduciario, eso significa que el asesor debe actuar según el reequilibrio que te conviene, incluida la parte que reduce su propia comisión. Sin ese deber, la misma frase puede significar «le llamaremos y le sugeriremos algo», sin obligación de comprobar si la sugerencia encaja contigo."
+        },
+        {
+          "h": "¿De dónde surge el deber?",
+          "p": "Tres fuentes típicas, de mayor a menor fuerza:\n\n1. **Ley y regulación**: derecho de fideicomisos, sucesiones y licencias profesionales. Es la más fuerte, porque existe aunque el contrato no la mencione.\n2. **Contrato escrito**: un mandato o acuerdo de asesoría que diga explícitamente \"fiduciario\". Busca la palabra exacta; \"asesoría\" por sí sola no equivale.\n3. **Reglas del colegio profesional**: códigos de conducta que pueden imponer un estándar parecido, pero con una aplicación más débil."
+        },
+        {
+          "h": "¿Cómo comprobarlo antes de firmar?",
+          "p": "Cuatro preguntas, hechas a tiempo, ahorran más que cualquier diligencia posterior:\n\n- ¿Actúa como fiduciario en este encargo concreto? (Pide la respuesta por escrito.)\n- ¿Cómo se le paga — por mí, por el producto, o por ambos?\n- ¿Qué ocurre si su interés y el mío entran en conflicto?\n- ¿Qué ley rige esta relación?\n\nSi la primera pregunta provoca una larga explicación en lugar de un sí o un no, ya tienes la respuesta."
+        },
+        {
+          "h": "¿Qué tiene que ver con una póliza de Hong Kong?",
+          "p": "Poco en forma directa — y esa es justo la cuestión. Una póliza de ahorro es un contrato de mecánica fija: divisa, mecanismo de dividendos y calendario de valores de rescate. Esas condiciones no dependen de que alguien mantenga un buen comportamiento. Para quien no quiere apoyarse en una relación de confianza, ahí está el atractivo.\n\nUna estructura fiduciaria, en cambio, depende en gran medida de quién sea el fideicomisario y qué deberes le vinculen. La estructura nunca es más sólida que ese deber."
+        },
+        {
+          "h": "Preguntas frecuentes",
+          "p": "**¿Un asesor financiero es siempre fiduciario?**\nNo. En la mayoría de las jurisdicciones solo lo está quien tiene licencia expresa a ese estándar o actúa bajo un mandato fiduciario escrito.\n\n**¿Un fideicomisario debe ser fiduciario?**\nSí, es el núcleo de su papel. Lo relevante es qué ley rige y cómo puede exigirse el cumplimiento.\n\n**¿Basta con que el contrato diga \"fiduciario\"?**\nNo. Revisa la ley aplicable y el mecanismo de disputa. Una etiqueta sin vía de ejecución protege poco.\n\n**¿Por qué cuesta más un servicio fiduciario?**\nPorque el estándar conlleva responsabilidad real. Si ese deber tiene valor, la tarifa es el precio de que alguien responda legalmente ante ti."
+        }
+      ]
+    },
+    {
       "id": "gold-where-to-store",
       "title": "Bóveda de puerto libre de Singapur vs caja",
       "subtitle": "Mapa de Activos · Oro · Diversificación geográfica",
       "date": "2026-11-27",
       "summary": "Dónde guardar el oro físico importa tanto como cuánto comprar. Esta guía compara dos opciones offshore de custodia con la conservación doméstica, revisa seguros y límites de acceso, y plantea la pregunta que más se olvida: si en una crisis podrás disponer realmente del metal.",
       "pin": false,
+      "category": "gold",
       "body": [
         {
           "h": "",
@@ -989,12 +301,83 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       ]
     },
     {
+      "id": "trust-vcc-cost",
+      "title": "La estructura VCC de Singapur y las family",
+      "subtitle": "Mapa de Activos · Fideicomiso · Contando el coste real",
+      "date": "2026-11-27",
+      "summary": "El coste de un VCC de Singapur no es solo la factura de constitución, sino el gasto recurrente de cada año. Este artículo separa umbrales de establecimiento de costes permanentes, enumera las partidas verificables, explica a qué escala conviene y lo compara con una póliza de Hong Kong.",
+      "pin": false,
+      "category": "trust",
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. Qué es un VCC y por qué se puso tan de moda",
+          "p": "El VCC (Variable Capital Company) es una estructura de fondos que Singapur introdujo en 2020, usada a menudo como vehículo de una family office. Flexible, privado, con ventajas fiscales — durante un tiempo fue la palabra de moda en los círculos offshore. Pero bajo el ruido, lo que de verdad deberías mirar es el **libro mayor**: cuánto cuesta constituirlo y mantenerlo.\n\n> Que una estructura sea buena no depende de lo glamurosa que parezca, sino de cuánto te quita del bolsillo cada año."
+        },
+        {
+          "h": "2. El umbral de constitución: el dinero solo no lo abre",
+          "p": "Los umbrales de family office de Singapur (los esquemas de exención fiscal 13O / 13U) se han subido varias veces en los últimos años:\n\n- **13O:** el umbral de activos bajo gestión ha subido a **SGD 10 millones (unos RMB 53 millones) para empezar**, y debe crecer a SGD 20 millones en dos años.\n- **13U:** el umbral parte de **SGD 50 millones (unos RMB 260 millones)**.\n- Además exige contratar un equipo de inversión local, cumplir un ratio de inversión local y presentar informes de cumplimiento cada año.\n\nEsto no es un juguete para «familias acomodadas», es un billete de entrada para los «grandes patrimonios»."
+        },
+        {
+          "h": "3. Coste permanente: cuánto quema al año",
+          "p": "Toma como ejemplo una estructura VCC + family office. Los costes fijos anuales incluyen, aproximadamente:\n\n- Honorarios de administración del fondo: SGD 30k–80k / año\n- Auditoría y cumplimiento: SGD 20k–50k / año\n- Fiduciario y agente registrado: SGD 10k–30k / año\n- Nómina del equipo local (contratación mínima obligatoria): cientos de miles de SGD / año\n- Asesores fiscales y legales: depende de la complejidad\n\n**Cuenta rápida: un family office VCC estándar que gasta SGD 200k–300k (unos RMB 1–1,5 millones) al año en mantenimiento es la norma.**"
+        },
+        {
+          "h": "4. Compáralo con el seguro de Hong Kong",
+          "p": "Mete el mismo dinero en una póliza de ahorro de Hong Kong, en cambio:\n\n- Sin cuota de constitución, sin cuota anual de gestión\n- Sin equipo que alimentar, sin informes complejos que presentar\n- Los activos siguen siendo globales, multidivisa, heredables\n\nPara familias cuyo nivel de patrimonio está en el rango de «unos pocos millones a decenas de millones», **dejar que el dinero capitalice dentro de una póliza de Hong Kong supera con creces quemar cientos de miles al año en una estructura.**"
+        },
+        {
+          "h": "5. Para cerrar",
+          "p": "Los VCC y las family offices no son malos: sirven a los grandes patrimonios que de verdad superan el umbral. Pero para la gran mayoría de las familias, perseguir estructuras «grandiosas» demasiado pronto solo deja que el coste devore los rendimientos. Llena primero la «cuenta principal de bajo coste» del seguro de Hong Kong; cuando tu nivel suba de verdad, plantéate mejorar la estructura — ese es el ritmo firme."
+        }
+      ]
+    },
+    {
+      "id": "trust-vs-insurance-vs-will",
+      "title": "Fideicomiso vs seguro vs testamento",
+      "subtitle": "Mapa de Activos · Fideicomiso · Elegir entre las tres",
+      "date": "2026-11-27",
+      "summary": "Un fideicomiso, un seguro y un testamento atienden partes distintas de la sucesión: control, flujo de caja y expresión de la voluntad. Este artículo compara coste de constitución, velocidad de ejecución y facilidad de modificación en una tabla, y propone una combinación antes que un ganador único.",
+      "pin": false,
+      "category": "trust",
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. La sucesión no es de una sola manera",
+          "p": "Cuando se habla de «pasar el dinero a la siguiente generación», muchos solo tienen en la cabeza «hacer un testamento». Pero en realidad testamento, seguro y fideicomiso son tres llaves distintas que abren tres cerraduras distintas. Usa la cerradura equivocada y hasta la llave más cara es inútil.\n\n> Una buena planificación sucesoria no es elegir la herramienta más cara, sino colocar la herramienta correcta en el lugar correcto."
+        },
+        {
+          "h": "2. Las diferencias centrales entre las tres herramientas",
+          "p": "**Testamento**\n- A favor: simple, barato, cubre todo tipo de activos\n- En contra: pasa por sucesión (probate), lento, público, propenso a disputas\n- Encaja: un arreglo básico con estructura de activos simple y cantidad modesta\n\n**Seguro**\n- A favor: distribución automática, cero mantenimiento, aislamiento de deudas, sin probate\n- En contra: solo cubre activos de póliza, sus funciones tienen techo\n- Encaja: la «fuerza principal» de la sucesión para la gran mayoría de las familias\n\n**Fideicomiso**\n- A favor: control fuerte, distribución fina, transfronterizo, admite activos que no son pólizas\n- En contra: umbral alto, mantenimiento caro, estructura compleja\n- Encaja: familias de muy alto patrimonio con estructuras complejas"
+        },
+        {
+          "h": "3. Una tabla comparativa de eficiencia",
+          "p": "| Dimensión | Testamento | Seguro | Fideicomiso |\n|----------|------|-----------|-------|\n| Coste de constitución | Muy bajo | Bajo | Alto |\n| Coste de mantenimiento | Ninguno | Ninguno | Alto |\n| Velocidad de distribución | Lenta (probate) | Rápida (pago) | Media |\n| Privacidad | Baja (público) | Alta | Alta |\n| Precisión de control | Baja | Media | Alta |\n| Cobertura de activos | Todos | Solo póliza | Todos |"
+        },
+        {
+          "h": "4. Cómo es una combinación sensata",
+          "p": "Nuestro consejo a la mayoría de las familias — **«el testamento pone la base + la póliza hace la distribución principal + el fideicomiso gestiona las excepciones»**:\n\n- Testamento: un arreglo de suelo para los activos base, como inmuebles y cuentas\n- Seguro de Hong Kong: encierra en una póliza los activos líquidos en dólares que quieres transmitir de forma dirigida\n- Fideicomiso: cuando suban el nivel de patrimonio y la complejidad, asume las partes complejas como participación empresarial y lo transfronterizo\n\nEstas tres herramientas no compiten; son un relevo."
+        },
+        {
+          "h": "5. Para cerrar",
+          "p": "No te dejes arrastrar por el discurso de «el fideicomiso lo resuelve todo», ni te creas que «con un testamento basta». Cada herramienta tiene su terreno; usarlas en combinación es el enfoque maduro. Para el 80 % de las familias, jugar bien la «carta principal» del seguro de Hong Kong ya resuelve la mayor parte de la ansiedad sucesoria."
+        }
+      ]
+    },
+    {
       "id": "hk-vs-shuibei-gold",
       "title": "Hong Kong se vuelve centro de reserva de oro",
       "subtitle": "Mapa de Activos · Oro · Encadenado o en bolsa, no los confundas",
       "date": "2026-11-24",
       "summary": "Hong Kong sube a la capa de infraestructura financiera; Shuibei se queda en la capa industrial y de consumo. Es una división del trabajo, no una competencia.",
       "pin": false,
+      "category": "gold",
       "body": [
         {
           "h": "",
@@ -1033,6 +416,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-11-17",
       "summary": "Ahora mismo esto es un piloto mayorista interbancario de liquidación, no un mercado secundario donde el minorista pueda operar libremente.",
       "pin": false,
+      "category": "gold",
       "body": [
         {
           "h": "",
@@ -1047,10 +431,46 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-11-10",
       "summary": "No es comprar oro y marcharte — es añadir un registro on-chain trazable al oro ya custodiado por el banco.",
       "pin": false,
+      "category": "gold",
       "body": [
         {
           "h": "",
           "p": "El oro tokenizado suena a futuro, pero su mecánica es concreta: el lingote no se mueve de la custodia bancaria; sobre él se emite un token on-chain con trazabilidad. Este artículo explica, paso a paso, cómo un lingote se convierte en token y qué significa en la práctica."
+        }
+      ]
+    },
+    {
+      "id": "ark-config-framework-2026",
+      "title": "Más allá de la era del «compra a ciegas»",
+      "subtitle": "Visión del Arca · El Telescopio Macro",
+      "date": "2026-11-09",
+      "summary": "El factor decisivo de la asignación nunca fue «acertar la próxima tendencia», sino «tener una base que aguante vaya donde vaya la tendencia».",
+      "pin": false,
+      "category": "principles",
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. La era del «compres lo que compres, sube» se acabó",
+          "p": "Dos décadas de oro inmobiliario, el auge de riqueza de internet, los altos rendimientos P2P para quienes confiaban ciegamente — mirando atrás, la riqueza de mucha gente creció gracias a los «dividendos de la era», no a la «habilidad de asignar». En 2026 estamos ante un punto de inflexión: los dividendos se desvanecen, la volatilidad sube y «comprar con los ojos cerrados» ya no funciona."
+        },
+        {
+          "h": "2. Un marco sencillo que de verdad funciona",
+          "p": "Sea cual sea el tamaño de tus activos, una asignación familiar sana necesita al menos cuatro bloques:\n\n1. **Capa base de liquidez:** efectivo para cubrir de seis meses a un año de gastos — local y seguro.\n2. **Capa defensiva:** oro físico y similares, para escenarios extremos, alrededor de un 5 %.\n3. **Capa de renta y crecimiento:** activos núcleo a largo plazo, con interés compuesto, que superen a la inflación.\n4. **Capa de oportunidad:** renta variable, alternativos y similares — asumir volatilidad a cambio de mayor rentabilidad, pero manteniendo una proporción estricta.\n\nCada bloque tiene su función; ninguno debe dominar, pero ninguno puede faltar."
+        },
+        {
+          "h": "3. Dónde encajan los activos offshore",
+          "p": "La asignación offshore —sobre todo el seguro de ahorro de Hong Kong— suele aterrizar en el bloque 3, la «capa de renta y crecimiento», como su lastre fundacional: a largo plazo, denominada en dólares, con interés compuesto. No persigue ganancias extraordinarias, pero entrega un crecimiento cierto que atraviesa los ciclos.\n\nEn cuanto al bloque 4, la capa de oportunidad, los alternativos como las cripto pueden tener un lugar, pero mantén la proporción pequeña (la regla habitual es por debajo del 3 %): su papel es el de «vanguardia», no el de «base»."
+        },
+        {
+          "h": "4. El valor de un marco no es la precisión, es la disciplina",
+          "p": "Nadie puede predecir el año que viene con exactitud. La verdadera utilidad de un marco es darte un ancla que la emoción no pueda desviar — no persigas los repuntes, no entres en pánico en las caídas, reequilibra según la estructura.\n\n> El factor decisivo de la asignación nunca fue «acertar la próxima tendencia», sino «tener una base que aguante vaya donde vaya la tendencia»."
+        },
+        {
+          "h": "5. Desde la mirada del Arca",
+          "p": "Después de 2026, la riqueza pertenece a quienes tienen un marco y disciplina, no a quienes tienen suerte.\n\n> **En una era de incertidumbre, necesitas subir cuanto antes al Arca Financiera de tu familia.**\n> [Reserva un diagnóstico de activos offshore 1 a 1 →](https://fin-ark.com/consult)"
         }
       ]
     },
@@ -1061,10 +481,176 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-11-03",
       "summary": "Que Hong Kong haya metido el oro en su primer plan quinquenal no va de joyería, sino de llenar un hueco en los activos refugio en RMB offshore en plena desdolarización global.",
       "pin": false,
+      "category": "gold",
       "body": [
         {
           "h": "",
           "p": "Que Hong Kong haya incluido el oro en su primer plan quinquenal dice mucho: no busca revivir el mayorista de joyería, sino construirse como centro de reserva, compensación y fijación de precios a escala mundial. Detrás está la desdolarización global y la necesidad de activos refugio en RMB offshore. Este artículo desmonta la estrategia y lo que implica para un inversor."
+        }
+      ]
+    },
+    {
+      "id": "ark-family-office-cn",
+      "title": "El estado de las family offices en China",
+      "subtitle": "Visión del Arca · Preguntas y Respuestas",
+      "date": "2026-10-30",
+      "summary": "El sueño de la family office puede ser enorme, pero el primer paso real suele ser muy concreto.",
+      "pin": false,
+      "category": "family-office",
+      "body": [
+        {
+          "h": "",
+          "p": "«Family office» se ha vuelto una palabra de moda en los círculos de riqueza, como si sin montar una no fueras rico de verdad. Entre el ideal y la realidad hay tres umbrales: legal-fiscal, de coste y de talento. Por eso, las familias con necesidades reales de sucesión suelen mirar al exterior — y el primer paso offshore muchas veces no es un fideicomiso complejo, sino una póliza de ahorro de Hong Kong: conforme, transparente y de umbral bajo."
+        }
+      ]
+    },
+    {
+      "id": "ark-trust-not-mystery",
+      "title": "Los fideicomisos no son un misterio",
+      "subtitle": "Visión del Arca · Preguntas y Respuestas",
+      "date": "2026-10-10",
+      "summary": "Un fideicomiso es una herramienta, no un símbolo de estatus. Esta guía usa un único esquema de decisión para mostrar cuándo hace falta, por qué la mayoría de las familias se detiene en la primera pregunta sobre el tamaño del patrimonio y dónde resulta válida la expresión «fideicomiso de los pobres».",
+      "pin": false,
+      "category": "trust",
+      "body": [
+        {
+          "h": "",
+          "p": "«Fideicomiso familiar» se ha mitificado como privilegio de los ultrarricos, pero en realidad es solo una herramienta legal, de la misma familia que el seguro y el testamento. Tres preguntas bastan para decidir: ¿tus activos superan de sobra el umbral?, ¿tienes necesidades de distribución complejas?, y ¿estás dispuesto a pagar el mantenimiento de la estructura año tras año? Para la mayoría, la primera pregunta ya es el muro. Y «transmitir el dinero según tus deseos» no exige un fideicomiso: una póliza de ahorro de Hong Kong bien diseñada logra un efecto similar sin coste de mantenimiento."
+        }
+      ]
+    },
+    {
+      "id": "ark-gold-high",
+      "title": "El oro acaba de marcar un máximo histórico",
+      "subtitle": "Visión del Arca · El Telescopio Macro",
+      "date": "2026-09-30",
+      "summary": "Tras un máximo histórico, la pregunta no es si perseguir el precio sino qué papel cumple el oro. Este artículo trata el 5 % como ancla de reserva y no como pronóstico, explica por qué necesita un activo que genere flujo de caja y señala dos errores habituales tras las subidas.",
+      "pin": false,
+      "category": "gold",
+      "body": [
+        {
+          "h": "",
+          "p": "Cuando el oro marca un récord, la pregunta «¿puedo comprar ahora?» se multiplica por diez. El oro no es un activo ofensivo para especular, sino una defensa: cerca de un 5 % de los activos familiares en oro físico como suelo. Su gran debilidad es que no produce rendimiento, y por eso necesita un socio que genere flujo de caja a largo plazo — ese papel suele recaer en la póliza de ahorro de Hong Kong. Uno quieto (el oro) y uno en movimiento (la póliza): solo juntos suman una asignación completa."
+        }
+      ]
+    },
+    {
+      "id": "ark-offshore-3levels",
+      "title": "Los tres niveles de la asignación de activos",
+      "subtitle": "Visión del Arca · La Brújula Offshore",
+      "date": "2026-09-20",
+      "summary": "La asignación offshore no va de quién tiene herramientas más sofisticadas — va de quién tiene una estructura que encaje mejor con su escala real de activos.",
+      "pin": false,
+      "category": "principles",
+      "body": [
+        {
+          "h": "",
+          "p": "Hablar de activos offshore no es solo hablar de fideicomisos y family offices: la asignación offshore es un abanico con distintos umbrales, y cada nivel tiene su herramienta. El Nivel 1 es la póliza en dólares —arranca con primas de miles de dólares al año y es la «primera puerta» para la gente común—; el Nivel 2 son los activos financieros multi-mercado, y el Nivel 3 son las estructuras superiores. Para la mayoría, el Nivel 1 ya cubre el 70 % de las necesidades offshore. Saber en qué nivel estás importa más que escalar a ciegas."
+        }
+      ]
+    },
+    {
+      "id": "asset-checkup-ten-metrics",
+      "title": "Chequeo de activos",
+      "subtitle": "El Despertar del Guardián · Chequeo de Activos",
+      "date": "2026-08-28",
+      "summary": "Diez indicadores que puedes revisar por tu cuenta: concentración, mezcla de monedas, liquidez, apalancamiento, designación de beneficiarios y más. La idea central es que la prevención real se hace mientras los mercados están en calma, no cuando llega la tensión.",
+      "pin": false,
+      "category": "principles",
+      "body": [
+        {
+          "h": "",
+          "p": "La defensa de la riqueza no es teórica: extiende tu lista de activos, pásala por estas diez métricas y mira cuántos puntos sumas. Este artículo comprime las fronteras legales, financieras y de cumplimiento en un autotest de cien puntos que mide desde el riesgo de mezcla de cuentas hasta el cortafuegos intergeneracional, para ver con claridad si tu riqueza está sana."
+        }
+      ]
+    },
+    {
+      "id": "cross-generational-firewall",
+      "title": "El cortafuegos intergeneracional y la sucesión",
+      "subtitle": "El Despertar del Guardián · Sucesión Intergeneracional",
+      "date": "2026-08-27",
+      "summary": "Entregarlo todo de una vez a los hijos suele ser la peor forma de sucesión. Este artículo desglosa dos mecanismos de las pólizas que sustituyen parcialmente a un fideicomiso —la sustitución ilimitada de asegurado y las opciones de pago de la prestación por fallecimiento— y para qué estructuras familiares sirve cada uno.",
+      "pin": false,
+      "category": "principles",
+      "body": [
+        {
+          "h": "",
+          "p": "Volcar el dinero de golpe a los hijos es la peor forma de sucesión; un cortafuegos de verdad deja que el dinero fluya despacio, por un cauce diseñado. Este artículo enfrenta los tres «monstruos devoradores» que acechan a la segunda generación —matrimonio, emprendimiento y disputas entre herederos— y explica cómo las dos válvulas de la póliza de Hong Kong, el cambio ilimitado de asegurado y el pago fraccionado, los mantienen a raya."
+        }
+      ]
+    },
+    {
+      "id": "antifragile-portfolio-blueprint",
+      "title": "La cartera antifrágil",
+      "subtitle": "El Despertar del Guardián · Plano de Asignación",
+      "date": "2026-08-24",
+      "summary": "Las entregas anteriores cubrieron el riesgo del activo único, la trampa de los fondos, dónde estamos en el ciclo, la armadura de fideicomisos y pólizas, y el papel de cuentas y residencia. Esta concreta la teoría en números.",
+      "pin": false,
+      "category": "principles",
+      "body": [
+        {
+          "h": "",
+          "p": "Las entregas anteriores cubrieron el riesgo del activo único, la trampa de los fondos, dónde estamos en el ciclo, la armadura de fideicomisos y pólizas, y el papel de cuentas y residencia; ésta concreta la teoría en números. Tomando un patrimonio invertible de 20 millones de RMB, el artículo dibuja una barra 70/30 con extremo defensivo y extremo ofensivo, y advierte que es un ejemplo, no una plantilla."
+        }
+      ]
+    },
+    {
+      "id": "wealth-inheritance-trust-solution",
+      "title": "La trampa de la sucesión patrimonial",
+      "subtitle": "El Despertar del Guardián · Herencia mediante Fideicomiso",
+      "date": "2026-08-20",
+      "summary": "La trampa habitual de la sucesión es creer que escribir la voluntad ya cierra el asunto. Este artículo separa tres funciones del fideicomiso —control, condiciones de entrega y protección del beneficiario— y distingue qué partes puede cubrir una póliza y cuáles exigen una estructura formal.",
+      "pin": false,
+      "category": "principles",
+      "body": [
+        {
+          "h": "",
+          "p": "«La riqueza nunca sobrevive tres generaciones» suele tratarse como un suspiro, pero en realidad es un fenómeno frío y repetidamente constatado: el resultado inevitable de un montón de agujeros. Este artículo identifica esos tres agujeros —reclamación de deudas, división de bienes matrimoniales y derroche del heredero— y muestra cómo el fideicomiso familiar de Hong Kong los sella separando propiedad y beneficio."
+        }
+      ]
+    },
+    {
+      "id": "family-office-core-logic",
+      "title": "La lógica subyacente del family office",
+      "subtitle": "El Despertar del Guardián · Family Office",
+      "date": "2026-08-14",
+      "summary": "Un family office no es un equipo de gestores contratado para batir al mercado: su función real es reunir en una sola mesa las decisiones de inversión, fiscalidad, legales y sucesorias. Este artículo explica el coste de coordinación que elimina y las alternativas más ligeras por debajo de su umbral.",
+      "pin": false,
+      "category": "family-office",
+      "body": [
+        {
+          "h": "",
+          "p": "Las grandes familias nunca compran productos de gestión patrimonial; lo que construyen es un gabinete de riqueza que atraviesa generaciones. Este artículo explica las tres lógicas del «patrimonio heredado» —doble aislamiento, ruptura de la resonancia y cobertura de costes intergeneracional— y cómo Hong Kong se ha convertido en la fortaleza institucional de los family offices globales."
+        }
+      ]
+    },
+    {
+      "id": "low-trust-defense-strategy",
+      "title": "Descifrar la «defensa de baja confianza»",
+      "subtitle": "El Despertar del Guardián · Defensa de Baja Confianza",
+      "date": "2026-08-07",
+      "summary": "Cuanto más inteligente es el rico, más construye una red de activos que no depende de nadie ni de un solo sistema.",
+      "pin": false,
+      "category": "principles",
+      "body": [
+        {
+          "h": "",
+          "p": "Cuanto más inteligente es el rico, más construye una red de activos que no depende de nadie ni de un solo sistema. Este artículo desmonta la «defensa de baja confianza»: por qué los más listos no apuestan su fortuna a la conciencia de nadie, y por qué Hong Kong es un sistema nacido precisamente para quienes «no confían en nadie», blindando la riqueza con reglas en lugar de favores."
+        }
+      ]
+    },
+    {
+      "id": "offshore-mindset-primer",
+      "title": "Manual de mentalidad offshore",
+      "subtitle": "El Despertar del Guardián · Pensamiento Offshore",
+      "date": "2026-08-06",
+      "summary": "La gente común persigue poseer más; los grandes magnates persiguen desacoplar todo: dos cogniciones de riqueza completamente distintas.",
+      "pin": false,
+      "category": "principles",
+      "body": [
+        {
+          "h": "",
+          "p": "La gente común persigue «poseer»; los grandes magnates persiguen «desacoplar». Este artículo explica qué es realmente la mentalidad offshore —no sacar dinero a escondidas, sino arbitraje regulatorio y cobertura de riesgo— y por qué Hong Kong es la primera escala, de menor coste y mayor cercanía, para practicarla en la vida real."
         }
       ]
     },
@@ -1075,220 +661,11 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-08-04",
       "summary": "¿Por qué una familia latinoamericana debería reservar también un 5 % en oro físico? Este artículo parte de la experiencia regional de devaluación para explicar el oro como ancla que no depende de un emisor, por qué el porcentaje es una reserva y no una apuesta, y cómo combinarlo con activos que generan flujo.",
       "pin": false,
+      "category": "gold",
       "body": [
         {
           "h": "",
           "p": "> El oro no habla, pero ha acompañado a la humanidad durante cinco milenios. Está presente allí donde la moneda de cada imperio cayó a cero.\n\n🌍 **I. El sentido universal del oro**\n\nDesde los faraones egipcios hasta el Imperio inca, desde los billetes de la dinastía Ming hasta las bóvedas de los bancos centrales de hoy, el oro es la única reserva de valor que cruza civilizaciones, religiones y fronteras sin perder validez.\n\nNo depende del respaldo de ningún gobierno. Su escasez es física, no la decide una imprenta.\n\nEso tiene especial peso para las familias latinoamericanas que han vivido el colapso de su moneda local.\n\n📜 **II. La memoria inflacionaria de Latinoamérica**\n\nLos argentinos recuerdan que, por rápido que subiera el sueldo, nunca alcanzaba para seguirle el paso a los precios del supermercado.\n\nLos venezolanos recuerdan que los números seguían ahí en la cuenta bancaria, pero el poder adquisitivo se había vuelto cero.\n\nIncluso en años de inflación moderada, la capacidad de compra de la moneda local frente al dólar se pierde en silencio, generación tras generación.\n\nPrecisamente en esos momentos se ve el valor del oro: cuando se quiebra la confianza en el papel moneda, la gente vuelve a ese metal amarillo.\n\n⚖️ **III. Oro en papel vs. oro físico**\n\nMuchos compran \"oro en papel\": una cadena de dígitos en la cuenta, detrás de la cual hay una promesa del banco.\n\nEl problema es el riesgo de contraparte: el oro en papel depende de que la entidad emisora no quiebre ni incumpla. En la crisis de 2008, no pocos tenedores de \"cuentas de oro\" descubrieron que lo único que tenían era el pagaré de otro.\n\nEl oro físico es distinto. Reposa en tu mano, en tu caja fuerte; es algo tangible que no depende de la solvencia de nadie.\n\nPara quien quiere realmente un \"suelo\", el oro físico es esa última línea de defensa.\n\n🛡️ **IV. Combinarlo con el seguro de Hong Kong: lo quieto y lo activo**\n\nEl oro no genera interés ni reparte dividendos. Es un escudo, no una lanza.\n\nLo que hace crecer de verdad el patrimonio familiar son los activos que pueden capitalizar a largo plazo y generar flujo de caja —como la póliza en dólares de Hong Kong de la que hablamos una y otra vez—.\n\nPor eso nuestra recomendación nunca ha sido \"compra solo oro\", sino: deja cerca de un 5 % en oro físico como defensa de base, y coloca el resto en activos offshore que sí producen rendimiento.\n\nEl oro cuida el suelo; el seguro de Hong Kong empuja el crecimiento. Lo quieto y lo activo: así se completa la defensa y el ataque de un hogar.\n\n<center>✦ ✦ ✦</center>\n\n⚓ **Vuelta al arca**\n\nEn la incertidumbre, primero el escudo, luego la lanza. ¿Quieres ver si el \"escudo\" de tu familia tiene el grosor suficiente? Agenda una diagnosis 1 a 1 y trazamos juntos un mapa de tus activos."
-        }
-      ]
-    }
-  ],
-  "trust": [
-    {
-      "id": "trust-china-family-office",
-      "title": "El auge y el punto incómodo de las family",
-      "subtitle": "Mapa de Activos · Fideicomiso · Los límites de una family office local",
-      "date": "2026-11-28",
-      "summary": "¿Por qué las family offices chinas acaban siempre mirando al offshore? Este artículo parte de la demanda real detrás del auge, expone dónde se traba una oficina local por modelo de honorarios y oferta de herramientas, y qué pueden hacer antes las familias de menor tamaño.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. La necesidad real detrás del ruido de las family offices",
-          "p": "En los últimos años, «family office» se ha convertido en una palabra de moda en China, desde la clase media hasta los más ricos. Detrás hay un cambio genuino: la primera generación de emprendedores de la era de la reforma ha llegado en bloque a la ventana de la sucesión. La pregunta ha pasado de «¿cómo lo hago?» a «¿cómo lo conservo y lo transmito?». La necesidad es real — pero el terreno aún no está del todo listo.\n\n> Una family office no es una oficina. Es un sistema para que el dinero sobreviva a través de las generaciones. Que el sistema funcione depende del terreno."
-        },
-        {
-          "h": "2. Dónde está la incomodidad de una family office local",
-          "p": "**1. El terreno legal aún no madura.** Los fideicomisos nacionales están dominados por los «fideicomisos comerciales». La ley de mayor rango para los fideicomisos familiares —la independencia del patrimonio fideicomitido, el diferimiento fiscal— aún se está afinando, y la práctica arrastra incertidumbre real.\n\n**2. El marco fiscal no está asentado.** El impuesto de sucesiones y donaciones no se ha legislado ni gravado, pero la dirección es clara. Hasta que las reglas aterricen, muchas estructuras viven en un estado de «constituyámoslo y ya veremos».\n\n**3. Sacar activos al exterior está limitado.** Los canales conformes para mover grandes sumas offshore son escasos, dejando una brecha entre «quiero asignación global» y «el dinero no puede salir».\n\n**4. La oferta profesional se queda corta.** Los equipos que entienden de verdad lo transfronterizo, fiscal y plurijurisdiccional escasean; el mercado es desigual."
-        },
-        {
-          "h": "3. Por qué ir offshore es inevitable",
-          "p": "Precisamente por esos cuatro puntos, la mayoría de las family offices locales se topan con una realidad dura — **para hacer asignación global real y sucesión transgeneracional, no puedes evitar centros offshore como Hong Kong y Singapur.** Las razones son claras:\n\n- Las jurisdicciones de derecho común tienen un aislamiento de activos más maduro para fideicomisos y pólizas\n- Las carteras multidivisa de inversión global son algo que una cuenta continental sencillamente no puede ofrecer\n- Herramientas como el seguro de Hong Kong son la rampa de entrada offshore más rápida y de menor coste\n\nPor eso ves un camino habitual: montar una «family office» en el continente para coordinar, pero colocar de hecho las asignaciones en pólizas de Hong Kong y fideicomisos offshore. **Lo offshore no es un desvío: es el puente que tienes que cruzar.**"
-        },
-        {
-          "h": "4. Qué significa esto para las familias comunes",
-          "p": "No eres Liu Qiangdong, y no necesitas una «family office». Pero la lógica anterior también vale para ti: **usa una herramienta de umbral bajo como el seguro de Hong Kong para construir primero el «puente» de la asignación offshore.** Para cuando tus activos crezcan lo bastante como para necesitar algo más complejo, ya estarás de pie sobre el puente — no todavía en la orilla buscando el camino."
-        },
-        {
-          "h": "5. Para cerrar",
-          "p": "El auge de las family offices de China refleja la ansiedad de una generación ante la sucesión. Pero el antídoto contra la ansiedad no es perseguir la estructura más compleja, sino dar primero el paso más firme. Para la gran mayoría de las familias, el seguro de Hong Kong es ese paso — sin glamour, pero suficiente, temprano y estable."
-        }
-      ]
-    },
-    {
-      "id": "trust-poor-man-version",
-      "title": "El «fideicomiso de los pobres», explicado",
-      "subtitle": "Mapa de Activos · Fideicomiso · Los poderes tipo fideicomiso de una póliza",
-      "date": "2026-11-28",
-      "summary": "A la póliza de Hong Kong se la llama «fideicomiso familiar de los pobres» porque ofrece varias funciones sucesorias a un coste mucho menor. Este artículo confronta tres de ellas con un fideicomiso real, muestra dónde se queda corta y explica por qué la comparación de costes es decisiva.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. De dónde viene «el fideicomiso familiar de los pobres»",
-          "p": "En los círculos de gestión patrimonial, al seguro de ahorro de Hong Kong se le llama a menudo «el fideicomiso familiar de los pobres». La frase suena dura al principio, pero apunta a un hecho: **lo que un fideicomiso hace por la sucesión, el seguro de Hong Kong lo logra en gran parte — a una fracción del coste.**\n\nVamos a desmontarlo y a ver si la afirmación se sostiene.\n\n> No toda herencia necesita la envoltura de un fideicomiso. A veces, una sola póliza basta."
-        },
-        {
-          "h": "2. Tres funciones, puestas frente a un fideicomiso",
-          "p": "**1. Distribución dirigida = la «designación de beneficiarios» del fideicomiso.** El núcleo de un fideicomiso es «dar mi dinero a quien yo quiero, como yo quiero». La designación de beneficiarios de una póliza de Hong Kong, más la división de póliza, consigue lo mismo: puedes cortar una póliza en proporciones, dar a cada hijo su parte y especificar cómo la recibe. Sin constituir fideicomiso, sin abogado.\n\n**2. Sucesión transgeneracional = el «arreglo perpetuo» del fideicomiso.** Un fideicomiso puede gestionar activos a lo largo de generaciones. El «cambio ilimitado de asegurado» de una póliza de Hong Kong deja que una póliza pase de ti a tu hijo, y luego a tu nieto, capitalizando sin interrupción, sin romperse nunca. Ese efecto de «continuidad generacional» antes solo lo tenían los fideicomisos — el seguro de Hong Kong lo regala.\n\n**3. Aislamiento del riesgo = la «protección de activos» del fideicomiso.** El aislamiento de activos es el valor central de un fideicomiso. Como activo offshore bajo la jurisdicción de Hong Kong, una póliza de Hong Kong también conlleva cierto grado de aislamiento de deudas y carácter de bien conyugal independiente: sin sucesión (probate), difícil de congelar."
-        },
-        {
-          "h": "3. Dónde se queda corto frente a un fideicomiso de verdad",
-          "p": "Para ser claros, sin exagerar: el seguro de Hong Kong no cubre los escenarios más complejos de un fideicomiso — empaquetar participación empresarial, distribución condicionada, planificación fiscal transfronteriza. Ese es el terreno del fideicomiso; el seguro no puede tocarlo.\n\nPero míralo del revés: **el 80 % de las familias sencillamente no tiene esos «escenarios complejos».** Su necesidad de sucesión es solo esto: que el dinero pase con firmeza a quien quieren, sin disputas, sin congelarse. Y resulta que ahí es exactamente donde vive el seguro de Hong Kong."
-        },
-        {
-          "h": "4. Lo que importa es la comparación de costes",
-          "p": "- Fideicomiso: honorarios de constitución por cientos de miles, más mantenimiento anual por cientos de miles, y un equipo profesional\n- Seguro de Hong Kong: sin cuota de constitución, sin cuota anual, gestionado personalmente por el titular\n\nPara el mismo efecto de «sucesión dirigida + transgeneracional + aislamiento», el coste difiere en órdenes de magnitud. Ese es el verdadero sentido de «el fideicomiso familiar de los pobres» — **no un sustituto barato, sino el rey de la relación calidad-precio.**"
-        },
-        {
-          "h": "5. Para cerrar",
-          "p": "No persigas ciegamente un fideicomiso solo porque la palabra suena sofisticada. Para la mayoría de las familias, una póliza de Hong Kong bien diseñada ya entrega el resultado de sucesión que de verdad necesitas. Cuando tu tamaño de patrimonio y tu complejidad lleguen de verdad al punto que pide un fideicomiso, te estará esperando."
-        }
-      ]
-    },
-    {
-      "id": "trust-threshold",
-      "title": "¿Cuándo hace falta un fideicomiso familiar?",
-      "subtitle": "Mapa de Activos · Fideicomiso · Un marco honesto para decidirlo",
-      "date": "2026-11-28",
-      "summary": "¿A partir de qué patrimonio compensa de verdad un fideicomiso familiar? Este artículo fija el umbral real sumando gastos de constitución, administración anual y gobierno, ofrece un marco sencillo para decidir y señala qué problemas el seguro no puede resolver.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. Un fideicomiso no es «ábrelo si te lo puedes permitir»",
-          "p": "Muchos clientes, al oír «fideicomiso familiar», piensan de inmediato: ¿debería tener uno? Nuestra respuesta honesta — **un fideicomiso no es equipo estándar, es una herramienta para un nivel de patrimonio concreto.** Comprar un fideicomiso como si fuera un «seguro premium» suele significar gastar mucho dinero para resolver el problema más ligero.\n\n> Un fideicomiso es una herencia, pero no toda familia la necesita. Para la mayoría, una póliza de Hong Kong bien diseñada es suficiente."
-        },
-        {
-          "h": "2. Dónde está el verdadero umbral de un fideicomiso",
-          "p": "El umbral de un fideicomiso familiar tiene dos capas, «dura» y «blanda»:\n\n- **Umbral duro de constitución:** los fideicomisos familiares nacionales suelen partir de RMB 10 millones; los offshore (Hong Kong / Singapur) suelen empezar en USD 1–3 millones.\n- **Coste blando de mantenimiento:** el mantenimiento de un fideicomiso offshore parte de USD 10k–30k al año; las estructuras complejas (como el VCC de Singapur) pueden costar SGD 200k–300k anuales. Abogados, asesores fiscales, fiduciarios: todos cobran a largo plazo.\n\nEn otras palabras, un fideicomiso no es «comprar una vez», es «alimentarlo de por vida». Si tu nivel de patrimonio es demasiado bajo, el coste de mantenerlo se comerá la mayor parte de tus rendimientos."
-        },
-        {
-          "h": "3. Un marco sencillo para decidirlo",
-          "p": "Usamos tres preguntas para ayudar a los clientes a autoevaluarse:\n\n1. **¿Los activos invertibles superan los RMB 30 millones?** Por debajo de esa línea, la «necesidad» del fideicomiso es baja.\n2. **¿Existe una estructura de sucesión compleja?** Matrimonio transfronterizo, hijos extramatrimoniales, sucesión de participación empresarial — ese es el terreno natural del fideicomiso.\n3. **¿Estás dispuesto a pagar el mantenimiento a largo plazo?** Quienes tratan un fideicomiso como una «herramienta de tranquilidad» suelen subestimar su gasto permanente.\n\nSi dos de las tres respuestas son «no», solemos sugerir: **deja primero tu seguro de Hong Kong en orden; el fideicomiso puede esperar.**"
-        },
-        {
-          "h": "4. Qué resuelve un fideicomiso y el seguro no puede",
-          "p": "Dejemos claro el límite: el trío de sucesión de una póliza de Hong Kong (división de póliza, cambio de asegurado, designación de titular sucesor) cubre el 80 % de las necesidades de sucesión de las familias comunes. Pero hay escenarios en los que el fideicomiso encaja mejor —\n\n- Empaquetar y transmitir activos que no son pólizas, como participación empresarial e inmuebles\n- Distribución condicionada (p. ej., «el hijo solo cobra a los 30»)\n- Planificación fiscal compleja entre varias jurisdicciones\n\n**Fideicomiso y seguro de Hong Kong no son excluyentes; se usan por capas.** El seguro pone la base; el fideicomiso gestiona las excepciones."
-        },
-        {
-          "h": "5. Para cerrar",
-          "p": "La planificación patrimonial madura no persigue la herramienta más cara, sino la más adecuada. Un fideicomiso es excelente, pero está hecho para la «complejidad». Si tus necesidades de sucesión aún son «no complejas», una póliza de Hong Kong puede bastar. Cuando tu nivel de patrimonio y tu complejidad suban, el fideicomiso aparecerá de forma natural, en el momento que le corresponde."
-        }
-      ]
-    },
-    {
-      "id": "fiduciary-services",
-      "title": "Servicios fiduciarios: quién debe anteponer sus intereses",
-      "subtitle": "Mapa de Activos · Fideicomiso · El Deber Fiduciario en la Práctica",
-      "date": "2026-11-27",
-      "summary": "Un fiduciario está obligado por ley a anteponer tus intereses a los suyos; la mayoría de los asesores no lo está. La etiqueta se usa con ligereza: lo que decide el resultado es si el deber consta por escrito.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "Un fiduciario está obligado por ley a anteponer tus intereses a los suyos. La mayoría de quienes venden productos financieros no lo están. La palabra se usa con ligereza en la gestión patrimonial, así que la pregunta útil no es si la persona es digna de confianza, sino si el contrato impone realmente un deber fiduciario."
-        },
-        {
-          "h": "¿Qué significa fiduciary en realidad?",
-          "p": "Es un estándar legal, no un halago. Dos deberes están en el centro:\n\n- **Deber de lealtad**: ningún conflicto de interés sin revelar, ninguna comisión propia por delante de tu resultado.\n- **Deber de diligencia**: decisiones tomadas con la competencia y el cuidado de un profesional razonable.\n\nUn fideicomisario, un albacea y un asesor fiduciario con licencia están sujetos a este estándar. Un vendedor pagado por la entidad del producto, por lo general, no — por muy cálido que sea su trato."
-        },
-        {
-          "h": "¿Por qué importa la etiqueta en la gestión patrimonial?",
-          "p": "Porque la misma frase puede decirse bajo dos obligaciones distintas.\n\n«Si los mercados caen, le ayudaremos a reequilibrar.» Bajo un deber fiduciario, eso significa que el asesor debe actuar según el reequilibrio que te conviene, incluida la parte que reduce su propia comisión. Sin ese deber, la misma frase puede significar «le llamaremos y le sugeriremos algo», sin obligación de comprobar si la sugerencia encaja contigo."
-        },
-        {
-          "h": "¿De dónde surge el deber?",
-          "p": "Tres fuentes típicas, de mayor a menor fuerza:\n\n1. **Ley y regulación**: derecho de fideicomisos, sucesiones y licencias profesionales. Es la más fuerte, porque existe aunque el contrato no la mencione.\n2. **Contrato escrito**: un mandato o acuerdo de asesoría que diga explícitamente \"fiduciario\". Busca la palabra exacta; \"asesoría\" por sí sola no equivale.\n3. **Reglas del colegio profesional**: códigos de conducta que pueden imponer un estándar parecido, pero con una aplicación más débil."
-        },
-        {
-          "h": "¿Cómo comprobarlo antes de firmar?",
-          "p": "Cuatro preguntas, hechas a tiempo, ahorran más que cualquier diligencia posterior:\n\n- ¿Actúa como fiduciario en este encargo concreto? (Pide la respuesta por escrito.)\n- ¿Cómo se le paga — por mí, por el producto, o por ambos?\n- ¿Qué ocurre si su interés y el mío entran en conflicto?\n- ¿Qué ley rige esta relación?\n\nSi la primera pregunta provoca una larga explicación en lugar de un sí o un no, ya tienes la respuesta."
-        },
-        {
-          "h": "¿Qué tiene que ver con una póliza de Hong Kong?",
-          "p": "Poco en forma directa — y esa es justo la cuestión. Una póliza de ahorro es un contrato de mecánica fija: divisa, mecanismo de dividendos y calendario de valores de rescate. Esas condiciones no dependen de que alguien mantenga un buen comportamiento. Para quien no quiere apoyarse en una relación de confianza, ahí está el atractivo.\n\nUna estructura fiduciaria, en cambio, depende en gran medida de quién sea el fideicomisario y qué deberes le vinculen. La estructura nunca es más sólida que ese deber."
-        },
-        {
-          "h": "Preguntas frecuentes",
-          "p": "**¿Un asesor financiero es siempre fiduciario?**\nNo. En la mayoría de las jurisdicciones solo lo está quien tiene licencia expresa a ese estándar o actúa bajo un mandato fiduciario escrito.\n\n**¿Un fideicomisario debe ser fiduciario?**\nSí, es el núcleo de su papel. Lo relevante es qué ley rige y cómo puede exigirse el cumplimiento.\n\n**¿Basta con que el contrato diga \"fiduciario\"?**\nNo. Revisa la ley aplicable y el mecanismo de disputa. Una etiqueta sin vía de ejecución protege poco.\n\n**¿Por qué cuesta más un servicio fiduciario?**\nPorque el estándar conlleva responsabilidad real. Si ese deber tiene valor, la tarifa es el precio de que alguien responda legalmente ante ti."
-        }
-      ]
-    },
-    {
-      "id": "trust-vcc-cost",
-      "title": "La estructura VCC de Singapur y las family",
-      "subtitle": "Mapa de Activos · Fideicomiso · Contando el coste real",
-      "date": "2026-11-27",
-      "summary": "El coste de un VCC de Singapur no es solo la factura de constitución, sino el gasto recurrente de cada año. Este artículo separa umbrales de establecimiento de costes permanentes, enumera las partidas verificables, explica a qué escala conviene y lo compara con una póliza de Hong Kong.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. Qué es un VCC y por qué se puso tan de moda",
-          "p": "El VCC (Variable Capital Company) es una estructura de fondos que Singapur introdujo en 2020, usada a menudo como vehículo de una family office. Flexible, privado, con ventajas fiscales — durante un tiempo fue la palabra de moda en los círculos offshore. Pero bajo el ruido, lo que de verdad deberías mirar es el **libro mayor**: cuánto cuesta constituirlo y mantenerlo.\n\n> Que una estructura sea buena no depende de lo glamurosa que parezca, sino de cuánto te quita del bolsillo cada año."
-        },
-        {
-          "h": "2. El umbral de constitución: el dinero solo no lo abre",
-          "p": "Los umbrales de family office de Singapur (los esquemas de exención fiscal 13O / 13U) se han subido varias veces en los últimos años:\n\n- **13O:** el umbral de activos bajo gestión ha subido a **SGD 10 millones (unos RMB 53 millones) para empezar**, y debe crecer a SGD 20 millones en dos años.\n- **13U:** el umbral parte de **SGD 50 millones (unos RMB 260 millones)**.\n- Además exige contratar un equipo de inversión local, cumplir un ratio de inversión local y presentar informes de cumplimiento cada año.\n\nEsto no es un juguete para «familias acomodadas», es un billete de entrada para los «grandes patrimonios»."
-        },
-        {
-          "h": "3. Coste permanente: cuánto quema al año",
-          "p": "Toma como ejemplo una estructura VCC + family office. Los costes fijos anuales incluyen, aproximadamente:\n\n- Honorarios de administración del fondo: SGD 30k–80k / año\n- Auditoría y cumplimiento: SGD 20k–50k / año\n- Fiduciario y agente registrado: SGD 10k–30k / año\n- Nómina del equipo local (contratación mínima obligatoria): cientos de miles de SGD / año\n- Asesores fiscales y legales: depende de la complejidad\n\n**Cuenta rápida: un family office VCC estándar que gasta SGD 200k–300k (unos RMB 1–1,5 millones) al año en mantenimiento es la norma.**"
-        },
-        {
-          "h": "4. Compáralo con el seguro de Hong Kong",
-          "p": "Mete el mismo dinero en una póliza de ahorro de Hong Kong, en cambio:\n\n- Sin cuota de constitución, sin cuota anual de gestión\n- Sin equipo que alimentar, sin informes complejos que presentar\n- Los activos siguen siendo globales, multidivisa, heredables\n\nPara familias cuyo nivel de patrimonio está en el rango de «unos pocos millones a decenas de millones», **dejar que el dinero capitalice dentro de una póliza de Hong Kong supera con creces quemar cientos de miles al año en una estructura.**"
-        },
-        {
-          "h": "5. Para cerrar",
-          "p": "Los VCC y las family offices no son malos: sirven a los grandes patrimonios que de verdad superan el umbral. Pero para la gran mayoría de las familias, perseguir estructuras «grandiosas» demasiado pronto solo deja que el coste devore los rendimientos. Llena primero la «cuenta principal de bajo coste» del seguro de Hong Kong; cuando tu nivel suba de verdad, plantéate mejorar la estructura — ese es el ritmo firme."
-        }
-      ]
-    },
-    {
-      "id": "trust-vs-insurance-vs-will",
-      "title": "Fideicomiso vs seguro vs testamento",
-      "subtitle": "Mapa de Activos · Fideicomiso · Elegir entre las tres",
-      "date": "2026-11-27",
-      "summary": "Un fideicomiso, un seguro y un testamento atienden partes distintas de la sucesión: control, flujo de caja y expresión de la voluntad. Este artículo compara coste de constitución, velocidad de ejecución y facilidad de modificación en una tabla, y propone una combinación antes que un ganador único.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": ""
-        },
-        {
-          "h": "1. La sucesión no es de una sola manera",
-          "p": "Cuando se habla de «pasar el dinero a la siguiente generación», muchos solo tienen en la cabeza «hacer un testamento». Pero en realidad testamento, seguro y fideicomiso son tres llaves distintas que abren tres cerraduras distintas. Usa la cerradura equivocada y hasta la llave más cara es inútil.\n\n> Una buena planificación sucesoria no es elegir la herramienta más cara, sino colocar la herramienta correcta en el lugar correcto."
-        },
-        {
-          "h": "2. Las diferencias centrales entre las tres herramientas",
-          "p": "**Testamento**\n- A favor: simple, barato, cubre todo tipo de activos\n- En contra: pasa por sucesión (probate), lento, público, propenso a disputas\n- Encaja: un arreglo básico con estructura de activos simple y cantidad modesta\n\n**Seguro**\n- A favor: distribución automática, cero mantenimiento, aislamiento de deudas, sin probate\n- En contra: solo cubre activos de póliza, sus funciones tienen techo\n- Encaja: la «fuerza principal» de la sucesión para la gran mayoría de las familias\n\n**Fideicomiso**\n- A favor: control fuerte, distribución fina, transfronterizo, admite activos que no son pólizas\n- En contra: umbral alto, mantenimiento caro, estructura compleja\n- Encaja: familias de muy alto patrimonio con estructuras complejas"
-        },
-        {
-          "h": "3. Una tabla comparativa de eficiencia",
-          "p": "| Dimensión | Testamento | Seguro | Fideicomiso |\n|----------|------|-----------|-------|\n| Coste de constitución | Muy bajo | Bajo | Alto |\n| Coste de mantenimiento | Ninguno | Ninguno | Alto |\n| Velocidad de distribución | Lenta (probate) | Rápida (pago) | Media |\n| Privacidad | Baja (público) | Alta | Alta |\n| Precisión de control | Baja | Media | Alta |\n| Cobertura de activos | Todos | Solo póliza | Todos |"
-        },
-        {
-          "h": "4. Cómo es una combinación sensata",
-          "p": "Nuestro consejo a la mayoría de las familias — **«el testamento pone la base + la póliza hace la distribución principal + el fideicomiso gestiona las excepciones»**:\n\n- Testamento: un arreglo de suelo para los activos base, como inmuebles y cuentas\n- Seguro de Hong Kong: encierra en una póliza los activos líquidos en dólares que quieres transmitir de forma dirigida\n- Fideicomiso: cuando suban el nivel de patrimonio y la complejidad, asume las partes complejas como participación empresarial y lo transfronterizo\n\nEstas tres herramientas no compiten; son un relevo."
-        },
-        {
-          "h": "5. Para cerrar",
-          "p": "No te dejes arrastrar por el discurso de «el fideicomiso lo resuelve todo», ni te creas que «con un testamento basta». Cada herramienta tiene su terreno; usarlas en combinación es el enfoque maduro. Para el 80 % de las familias, jugar bien la «carta principal» del seguro de Hong Kong ya resuelve la mayor parte de la ansiedad sucesoria."
         }
       ]
     }
@@ -1302,6 +679,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "summary": "Las familias del continente que miran el seguro de ahorro de Hong Kong en 2026 deberían pesar tres cosas: moneda de la póliza, tasa de cumplimiento de dividendos y liquidez transfronteriza. Esta guía usa definiciones regulatorias públicas para diferenciarlo del seguro local y explica el supuesto de permanencia.",
       "pin": true,
       "order": 2,
+      "category": "hong-kong",
       "body": [
         {
           "h": "",
@@ -1333,6 +711,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "summary": "¿Quién puede contratar un seguro en Hong Kong, con quién se contrata y qué conviene comprar? Esta guía ofrece un marco único: por qué el mercado está en la primera división mundial, cómo se reparten el trabajo aseguradoras y canales, qué producto encaja con cada perfil y qué reglas siguen los clientes del continente.",
       "pin": true,
       "order": 1,
+      "category": "hong-kong",
       "body": [
         {
           "h": "",
@@ -1363,6 +742,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-11-07",
       "summary": "Entender las diferencias entre los tres mercados importa mucho más que creer ciegamente en la promoción de cualquiera de ellos.",
       "pin": false,
+      "category": "comparison",
       "body": [
         {
           "h": "",
@@ -1377,6 +757,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-10-31",
       "summary": "Los umbrales del seguro de Singapur han subido en residencia, origen de fondos y primas mínimas. Este artículo explica por qué gusta ese mercado, las características centrales de sus productos, dónde se movió exactamente el listón y cómo se reparte el trabajo con las pólizas de Hong Kong.",
       "pin": false,
+      "category": "singapore",
       "body": [
         {
           "h": "",
@@ -1391,6 +772,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-10-24",
       "summary": "Asegurarse en EE.UU. o en Hong Kong se diferencia en tres costes: tiempo, tenencia y salida. Este artículo compara requisitos de presencia, gastos de mantenimiento y flexibilidad de rescate, y ofrece un marco de decisión según etapa vital y tamaño del patrimonio.",
       "pin": false,
+      "category": "comparison",
       "body": [
         {
           "h": "",
@@ -1427,12 +809,28 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       ]
     },
     {
+      "id": "ark-dividend-rate",
+      "title": "Lectura en profundidad",
+      "subtitle": "Visión del Arca · La Brújula Offshore",
+      "date": "2026-10-20",
+      "summary": "La tasa de cumplimiento de dividendos compara lo efectivamente repartido con lo ilustrado al contratar. Esta guía explica el cálculo, tres errores frecuentes y cómo usarla para comparar pólizas, siguiendo las definiciones públicas de la Autoridad de Seguros de Hong Kong.",
+      "pin": false,
+      "category": "hong-kong",
+      "body": [
+        {
+          "h": "",
+          "p": "El «ratio de cumplimiento de dividendos» es la métrica que más se pregunta y la que más confunde: mide cuánto del dividendo no garantizado demostrado se pagó de verdad (ratio = dividendos realmente pagados ÷ dividendos mostrados en la propuesta). No es lo mismo que la rentabilidad total, y un año suelto dice poco; hay que mirar la media de 5 a 10 años. Entenderlo te evita dejarte llevar por la «rentabilidad demostrada»."
+        }
+      ]
+    },
+    {
       "id": "us-iul-premium-financing",
       "title": "Financiación de primas de EE.UU.",
       "subtitle": "Academia de Seguros de Hong Kong · Un espejo del apalancamiento estadounidense",
       "date": "2026-10-17",
       "summary": "La financiación de primas es más habitual en EE.UU. que en Hong Kong: aportas una parte y el banco presta el resto. Este artículo compara números entre pagar tú mismo y que pague el banco, muestra qué falla cuando se cierra el diferencial y qué revela sobre las pólizas de Hong Kong.",
       "pin": false,
+      "category": "united-states",
       "body": [
         {
           "h": "",
@@ -1447,6 +845,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-10-10",
       "summary": "¿Te conviene un IUL o seguro de vida indexado? Este artículo explica la vinculación a un índice, los topes y suelos, por qué el umbral de entrada es alto, en qué se diferencia de las pólizas participativas de Hong Kong y por qué lo incluimos igualmente en las comparaciones.",
       "pin": false,
+      "category": "united-states",
       "body": [
         {
           "h": "",
@@ -1461,6 +860,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-10-03",
       "summary": "A 30 años vista, el seguro de Hong Kong y la anualidad del continente divergen sobre todo por moneda, mecanismo de dividendos y parte garantizada, no por la primera línea de una ilustración. Este artículo compara las dos curvas de valor en efectivo y los supuestos que explican la diferencia.",
       "pin": false,
+      "category": "hong-kong",
       "body": [
         {
           "h": "",
@@ -1475,24 +875,11 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-09-26",
       "summary": "¿Cuántos días tarda una póliza de Hong Kong desde la solicitud hasta la entrada en vigor? Esta guía ofrece un cronograma estándar, señala los pasos que exigen la presencia del solicitante y enumera los tres puntos donde los expedientes se atascan con más frecuencia, con la documentación a preparar.",
       "pin": false,
+      "category": "hong-kong",
       "body": [
         {
           "h": "",
           "p": "La idea de que contratar un seguro de Hong Kong es «complicado y lleno de papeles» casi siempre nace de no conocer el proceso. En la práctica, de la solicitud a la entrada en vigor, una póliza estándar recorre unos pasos claros y acotados en el tiempo. Este artículo los ordena y te dice, con cifras, cuánto tarda cada etapa para que sepas a qué atenerte desde el primer día."
-        }
-      ]
-    },
-    {
-      "id": "hk-crs-tax",
-      "title": "En la era CRS, ¿cuáles son exactamente las",
-      "subtitle": "Academia de Seguros de Hong Kong · La verdad sobre la ansiedad de cumplimiento",
-      "date": "2026-09-19",
-      "summary": "Bajo CRS, ¿se informa una póliza de Hong Kong y supone eso pagar impuestos atrasados? Este artículo explica qué información se intercambia, en qué condición se reporta la póliza, separa la obligación de informar de la deuda tributaria y da tres principios para contratar cumpliendo la norma.",
-      "pin": false,
-      "body": [
-        {
-          "h": "",
-          "p": "El intercambio automático de información fiscal (CRS) despierta dudas legítimas entre quienes contratan seguros en Hong Kong. Lo central no es si declaras o no, sino entender qué se reporta, a quién y en qué casos. Este artículo aclara el marco para que tomes decisiones con tranquilidad y dentro de la ley."
         }
       ]
     },
@@ -1503,6 +890,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-09-12",
       "summary": "La financiación de primas consiste en aportar una parte y pedir el resto al banco, cambiando un diferencial de tipos por apalancamiento. Este artículo da un ejemplo simplificado, dice a quién conviene y a quién no, y detalla tres riesgos: subida de tipos, requerimientos de garantía y descalce de divisas.",
       "pin": false,
+      "category": "hong-kong",
       "body": [
         {
           "h": "",
@@ -1541,6 +929,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-09-05",
       "summary": "La rapidez de un siniestro depende del tipo de producto: las pólizas de ahorro casi nunca generan un reclamo, mientras que las de enfermedad crítica y salud sí. Este artículo separa ambos casos, aclara qué miden realmente los plazos citados y señala una cláusula que los profesionales revisan primero.",
       "pin": false,
+      "category": "hong-kong",
       "body": [
         {
           "h": "",
@@ -1555,6 +944,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-08-29",
       "summary": "La vida entera creciente del continente y el seguro de ahorro de Hong Kong se parecen en el nombre, pero no resuelven lo mismo. Este artículo separa valor garantizado y no garantizado, moneda y liquidez, y propone combinarlos por uso en lugar de elegir uno solo.",
       "pin": false,
+      "category": "hong-kong",
       "body": [
         {
           "h": "",
@@ -1593,6 +983,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-08-22",
       "summary": "El 6 %–7 % que se cita para el seguro de ahorro de Hong Kong es una TIR ilustrada a largo plazo, no una rentabilidad anual garantizada. Este artículo explica de dónde sale la cifra, por qué difieren los productos del continente y por qué el rescate anticipado es el verdadero enemigo del interés compuesto.",
       "pin": false,
+      "category": "hong-kong",
       "body": [
         {
           "h": "",
@@ -1625,12 +1016,63 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       ]
     },
     {
+      "id": "usd-policy-legal-shield",
+      "title": "La póliza en USD, desmontada",
+      "subtitle": "El Despertar del Guardián · La Póliza en USD",
+      "date": "2026-08-22",
+      "summary": "Menciona «seguro» y la mente de la mayoría salta a cuatro palabras: solo se paga si algo ocurre.",
+      "pin": false,
+      "category": "hong-kong",
+      "body": [
+        {
+          "h": "",
+          "p": "Menciona «seguro» y la mente de la mayoría salta a cuatro palabras: solo se paga si algo ocurre; sin embargo, dentro del sistema financiero offshore de Hong Kong, una gran póliza de ahorro-dividendo en USD es mucho más que un seguro. Este artículo descompone sus atributos financieros y, sobre todo, sus atributos legales —aislamiento de propiedad, alma de fideicomiso incorporada y cambio ilimitado de asegurado— que la convierten en un escudo, no en una lanza."
+        }
+      ]
+    },
+    {
+      "id": "ark-hk-data-2026h1",
+      "title": "Leyendo los datos de seguros de Hong Kong del",
+      "subtitle": "Visión del Arca · La Brújula Offshore",
+      "date": "2026-08-21",
+      "summary": "Cuanto más emocional es el debate en torno a un campo, más necesitamos una mirada estructural para desmontarlo — no eslóganes para elegir bando.",
+      "pin": false,
+      "category": "hong-kong",
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. Un conjunto de datos contraintuitivos",
+          "p": "En el primer semestre de 2026, la prima nueva de los visitantes onshore que compran seguros en Hong Kong siguió subiendo, alcanzando un máximo reciente. Lo interesante: cuanto más subrayan los reguladores el «riesgo», más se llena la esfera pública de habladurías de «estafa offshore» — y aun así, más gente vota con los pies.\n\nDesafía la intuición, pero encaja con la lógica."
+        },
+        {
+          "h": "2. No es comportamiento de rebaño: la demanda es real",
+          "p": "Cobertura de divisas, activos en dólares, educación de los hijos, jubilación transfronteriza — estas necesidades no desaparecen por una sola advertencia de riesgo. Simplemente se mueven del «debate abierto» a la «asignación privada», de «publicar los recibos en Moments» a «un tema serio en la mesa familiar».\n\nHemos conocido a demasiadas familias que no fueron atraídas por nadie: hicieron las cuentas, lo pensaron bien y decidieron."
+        },
+        {
+          "h": "3. La verdadera motivación que vemos",
+          "p": "Tras conversar a fondo con decenas de familias, lo que compran nunca fue «alta rentabilidad» — quien persigue eso se pasó a operar con cripto hace tiempo. Lo que compran es **certeza**: dinero en una póliza, plasmado en un contrato, denominado en dólares, ajeno a los vaivenes de la política de un único mercado.\n\nEn una era de incertidumbre creciente, la propia «certeza» es un activo escaso."
+        },
+        {
+          "h": "4. Cuidado con dos narrativas extremas",
+          "p": "La primera es el argumento de venta de que «el seguro de Hong Kong lo cura todo»: nos oponemos con firmeza; avergüenza a toda la industria. La segunda es la etiqueta de que «todos los activos offshore son estafas»: igual de dañina, sustituye el análisis por la emoción.\n\nLa postura racional es siempre: ver su estructura, sus costes y sus límites de aplicación, y luego decidir si lo quieres — sin dejarse arrastrar por ninguno de los extremos.\n\n> Cuanto más emocional es el debate en torno a un campo, más necesitamos una mirada estructural para desmontarlo — no eslóganes para elegir bando."
+        },
+        {
+          "h": "5. Desde la mirada del Arca",
+          "p": "Los datos no mienten, pero tampoco deciden por ti. Entender la demanda que hay detrás es más útil que quedarse mirando las cifras.\n\n> **En una era de incertidumbre, necesitas subir cuanto antes al Arca Financiera de tu familia.**\n> [Reserva un diagnóstico de activos offshore 1 a 1 →](https://fin-ark.com/consult)"
+        }
+      ]
+    },
+    {
       "id": "hk-multi-currency-account",
       "title": "La cuenta multidivisa del seguro de Hong Kong",
       "subtitle": "Academia de Seguros de Hong Kong · Una póliza con foso cambiario incorporado",
       "date": "2026-08-15",
       "summary": "La cuenta multidivisa responde al riesgo oculto de tener todo el patrimonio en una sola moneda. Este artículo explica qué significa la multidivisa dentro de una póliza, entre qué divisas puede cambiarse, en qué se diferencia de una conversión de divisas normal y qué familias la necesitan de verdad.",
       "pin": false,
+      "category": "hong-kong",
       "body": [
         {
           "h": "",
@@ -1663,19 +1105,597 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       ]
     },
     {
+      "id": "buy-borrow-die-policy-financing",
+      "title": "Comprar, pedir prestado, morir",
+      "subtitle": "El Despertar del Guardián · Financiación de Pólizas",
+      "date": "2026-08-13",
+      "summary": "El código de riqueza de los superricos es en realidad solo tres palabras: comprar, pedir prestado, morir.",
+      "pin": false,
+      "category": "united-states",
+      "body": [
+        {
+          "h": "",
+          "p": "> El código de riqueza de los superricos es en realidad solo tres palabras: comprar, pedir prestado, morir. No es broma: es una arquitectura financiera diseñada con precisión.\n\nLa gente común piensa en ganar, ahorrar, gastar. Pero un viejo amigo que pasó años en la banca privada de Central me dijo que los ricos piensan al revés por completo.\n\nPrimero compran activos de calidad que se revalorizan a través de los ciclos (Comprar); luego los pignoran ante un banco, tomando prestado flujo de caja barato para vivir y reinvertir (Pedir prestado); por último, un seguro de vida de alto valor liquida el préstamo libre de impuestos, dejando los activos netos a la siguiente generación (Morir).\n\nEn este ciclo, el que lleva el apalancamiento al extremo se llama «financiación de primas».\n\n🔑 **1. Financiación de pólizas: comprar seguros con el dinero del banco**\n\nEn pocas palabras, es «usar el dinero del banco para comprar activos de seguro de calidad».\n\nPiensa en una hipoteca: pones el 30 % de entrada, el banco cubre el 70 % y la casa es tuya. La financiación de pólizas funciona igual, salvo que lo que compras no es un inmueble —fácilmente regulable e ilíquido— sino una gran póliza offshore con valor en efectivo."
+        },
+        {
+          "h": "Paga del 20 % al 30 % como «entrada»; el 70 % al 80 % restante lo presta directamente un banco de Hong Kong a la aseguradora.",
+          "p": "En el momento en que la póliza entra en vigor, el alto valor en efectivo y la prestación por fallecimiento quedan establecidos al instante. La lógica detrás es exactamente el «juego asimétrico» que el Maestro Nao repite en «Probabilidad y odds» —los ricos nunca apuestan; solo juegan «coste limitado, rendimiento cierto, apalancamiento altísimo»: jugadas seguras.\n\n🌏 **2. La fórmula de arbitraje: capturar el «dividendo del diferencial de interés» del banco**\n\n¿Por qué un banco prestaría tanto para ayudar a un cliente a comprar seguros? Bajo el maduro sistema de derecho anglosajón de Hong Kong y su infraestructura financiera internacional, las pólizas de alto valor en efectivo son tratadas por los bancos como una «garantía casi-efectivo» de riesgo extremadamente bajo.\n\nHong Kong opera un tipo de cambio vinculado, con el HKD profundamente anclado a activos en USD, por lo que aquí disfrutas del entorno global de tipos bajos del USD offshore. De aquí surge la fórmula central de los ricos: la rentabilidad por dividendos de la póliza debe superar la tasa del préstamo bancario.\n\n- Lado del activo (aseguradora): las multinacionales usan asignación global de activos —bonos del Tesoro de EE. UU., el S&P 500, el mejor inmobiliario comercial— para dar a la póliza un dividendo proyectado estable a largo plazo, normalmente en torno al 5 %–6 %.\n- Lado del pasivo (préstamo bancario): la tasa se ancla por encima del HIBOR o el SOFR, añadiendo solo un diferencial muy pequeño. En ciclos de tipos bajos, el coste de endeudarse se mantiene competitivamente bajo durante años.\n\nLo que se gana es un «diferencial de interés neto» que se capitaliza durante décadas. Usar el dinero del banco para amplificar tus propios activos, pagando un interés muy por debajo de la tasa de crecimiento del activo. Este «arbitraje a manos vacías» del sistema no puede replicarse onshore, donde la moneda es única y la liquidez alta.\n\n💡 **3. Triple defensa: comprar, pedir prestado y morir gestionan cada uno una porción**\n\nPara el guardián de la riqueza, la financiación de pólizas no es solo una herramienta de dinero: es un «sistema de defensa antifrágil».\n\n- Aislamiento de activos (Comprar): la póliza es un activo offshore, estrechamente protegido por el sistema de derecho anglosajón de Hong Kong, naturalmente resistente a las reclamaciones de deuda. Si el negocio doméstico quiebra, esa gran póliza bloqueada en Hong Kong es la leña familiar que nadie puede tocar.\n- Liberación de liquidez (Pedir prestado): la gente común compra seguros y el dinero queda bloqueado; los ricos, mediante la financiación de pólizas, obtienen tanto una prestación por fallecimiento de decenas o incluso cientos de millones, como efectivo líquido devuelto por el banco. El dinero no desapareció; solo adoptó una postura más segura, listo para refluir al negocio o capturar la ganga de un cisne negro global.\n- Sucesión libre de impuestos (Morir): la mayoría de los países catalogan las prestaciones de las pólizas como «exentas» de impuestos de sucesiones y de plusvalías. Cuando llegue el día, las prestaciones se activan automáticamente, primero liquidando el préstamo bancario; el enorme efectivo libre de impuestos restante va, 100 % punto a punto, al beneficiario designado.\n\n📌 **4. Romper la mediocre visión de los activos**\n\nVeinte años en el sector me han mostrado a demasiados ricos del continente que, al ganar dinero, corren a comprar torres de oficinas y mansiones. Creen que eso es un activo, pero en un mercado bajista de recesión macro, se están convirtiendo en pasivos: altos impuestos, baja liquidez y revaloración constante.\n\nEl verdadero pensamiento offshore es, como el capital multinacional, encontrar un «punto de apoyo del apalancamiento» donde las reglas sean las más humildes y duras del mundo.\n\nLa financiación de pólizas de Hong Kong es una herramienta de primer nivel al alcance de las familias chinas de alto patrimonio. Permite, sin inmovilizar grandes cantidades de capital propio, completar el gran salto de «activos en moneda local a activos offshore en USD».\n\nMientras el dinero fiduciario se encamina a su final y la incertidumbre alcanza el máximo, algunos aún luchan contra la inflación a cuerpo descubierto, mientras otros ya han transferido el riesgo mediante sistemas y herramientas. «Comprar, pedir prestado, morir» no es una leyenda; es el juego real que se disputa a diario en las torres de oficinas de Central. A través de la financiación de pólizas de Hong Kong, compras el aval del banco sobre el activo, un cortafuegos transjurisdiccional y un apalancamiento de bajo coste que permite a la familia transmitir su riqueza durante generaciones.\n\n<center>—— El Arca Financiera · Puerto Seguro en Tiempos Turbulentos ——</center>\n\n*En la próxima, entramos en el «núcleo» de las grandes familias: el family office. ¿Cuál es su lógica subyacente y cuánto puede tomar prestado la gente común?*"
+        }
+      ]
+    },
+    {
       "id": "es-hk-dollar-bulwark",
       "title": "Pólizas en dólares como rompeolas",
       "subtitle": "Academia de Seguros HK",
       "date": "2026-08-04",
       "summary": "Las familias latinoamericanas usan pólizas en dólares como rompeolas frente a la devaluación de su moneda local. Este artículo explica qué protege realmente ese dólar, qué costes y plazos implica mantener la póliza, y por qué no sustituye a una distribución más amplia de divisas.",
       "pin": false,
+      "category": "hong-kong",
       "body": [
         {
           "h": "",
           "p": "> Cuando la moneda local pierde decenas de por ciento en un año, la acumulación de varias generaciones se escapa en silencio. No es una profecía: es la realidad que viven hoy muchas familias en Latinoamérica.\n\nEl año pasado, en la Ciudad de México, un amigo de la industria me invitó a tomar té. Su fábrica da trabajo a más de trescientas personas y la vida le iba cómoda.\n\nMe hizo una pregunta sencilla: —Cada año gano, pero ¿por qué lo que ahorro rinde para menos cosas?\n\nMiré la curva del peso. Ese año volvió a resbalar bastante frente al dólar.\n\n🔑 **I. La ansiedad común de las familias latinoamericanas**\n\nSi has vivido en Buenos Aires, Caracas o Bogotá, conoces esa sensación: los números del sueldo suben, pero lo del súper se encarece a otra velocidad.\n\nLos argentinos conocieron una inflación anual de tres dígitos. Los venezolanos vieron el ahorro de toda una vida convertido en papel inservible. Incluso en Chile o Perú, relativamente estables, el poder adquisitivo de la moneda local frente al dólar se pierde en silencio, generación tras generación.\n\nNo es cosa de un solo gobierno. Economías de recursos, ciclos de deuda externa, relevos políticos: esas fuerzas se suman y dotan a los \"activos en moneda local\" de una incertidumbre de fábrica.\n\nHemos visto a demasiadas familias empobrecerse no por haber hecho nada malo, sino porque todo su dinero descansaba sobre el mismo suelo que se mueve.\n\n🌏 **II. Por qué el dólar y no los activos locales**\n\nEl dólar no es el dinero perfecto. Pero ha sido el ancla del comercio y las reservas mundiales durante ochenta años.\n\nPara las familias latinoamericanas, tener una parte de activos en dólares no es especular: es comprarle al patrimonio un \"seguro de poder adquisitivo\". Cuando la moneda local cae, esa parte sigue en su sitio.\n\nLa pregunta es otra: ¿cómo puede una familia común mantener, de forma legal y estable, activos en dólares a largo plazo?\n\nEl depósito bancario rinde poco y sigue dentro del mismo sistema; la bolsa estadounidense exige abrir cuenta con complicaciones y es volátil; el inmueble transfronterizo tiene mala liquidez. Hace falta una herramienta que ancle el dólar, se mantenga entre generaciones y goce de un Estado de derecho maduro.\n\n⚖️ **III. Las tres ventajas de la póliza en dólares de Hong Kong**\n\nAquí es donde el seguro de ahorro de Hong Kong puede ayudar:\n\n- **Monedas múltiples**: la póliza puede mantenerse en dólares, en moneda de Hong Kong y otras divisas; algunos productos permiten cambiar de moneda, lo que ya es una cobertura cambiaria.\n- **Transmisión intergeneracional**: con la \"división de la póliza\" y el \"asegurado sucesor\", un solo contrato se reparte con claridad entre los hijos y se evitan los litigios y trámites de un testamento.\n- **Carácter legal**: Hong Kong mantiene el sistema de common law; la póliza goza de esa protección y queda fuera de los litigios locales por divorcio o deudas.\n\nNo promete hacerte rico de la noche a la mañana. Promete algo más modesto: anclar una parte del patrimonio familiar, con firmeza, sobre el dólar y el Estado de derecho.\n\n🏛️ **IV. Un caso real**\n\nUn empresario mexicano, con un pago anual de decenas de miles de dólares, cambió por una póliza de ahorro en dólares de Hong Kong un capital que iba a dejar madurar en un banco local.\n\nSus palabras fueron directas: —No espero que me haga rico. Solo quiero que, dentro de veinte años, este dinero siga siendo dinero, y no una fila de números encogidos.\n\n<center>✦ ✦ ✦</center>\n\n🛡️ **V. Vuelta al arca: el primer paso de la asignación offshore**\n\nNo te instamos a abandonar tus activos locales. Solo sugerimos esto: allí donde puede llegar la tormenta, deja primero un bote salvavidas para la familia.\n\nLa póliza en dólares de Hong Kong es, para muchas familias latinoamericanas, el primer paso de la asignación offshore: sencilla, legal y transmisible.\n\nSi también quieres ver cuántos \"dólares reales\" hay en los activos de tu familia, agenda una diagnosis offshore 1 a 1. Juntos, convertiremos la incertidumbre en algo que se puede planificar.\n\n*En el próximo artículo desmenuzaremos con datos la ola de devaluación en Latinoamérica y veremos cuánto riesgo cambiario esconden tus activos.*"
         }
       ]
+    }
+  ],
+  "viewpoint": [
+    {
+      "id": "ark-japan-lost-30",
+      "title": "La lección de los 30 años perdidos de Japón",
+      "subtitle": "Visión del Arca · El Telescopio Macro",
+      "date": "2026-09-10",
+      "summary": "El verdadero riesgo no es qué activos tienes — es que todos tus activos cuelguen de una sola cuerda.",
+      "pin": false,
+      "category": "world-order",
+      "body": [
+        {
+          "h": "",
+          "p": "Los «30 años perdidos» de Japón no son solo un cuento lejano: cuando una economía entra en bajo crecimiento prolongado con precios de activos deprimidos, quienes peor lo pasan son quienes «solo tienen activos domésticos». Un solo mercado es, por naturaleza, un solo riesgo: si la renta, los activos y la moneda caen a la vez, todo se encoge. Las familias japonesas que mejor atravesaron esa época compartían un rasgo: tenían activos en el exterior. La asignación offshore no es «huir», es «diversificar» — es darle a tu patrimonio un segundo y tercer compartimento estanco."
+        }
+      ]
     },
+    {
+      "id": "next-decade-wealth-guard",
+      "title": "La próxima década",
+      "subtitle": "El Despertar del Guardián · Custodia de una Década",
+      "date": "2026-08-30",
+      "summary": "Al escribir estas treinta piezas no trato de asustar a nadie ni de vender ansiedad.",
+      "pin": false,
+      "category": "cycle-risk",
+      "body": [
+        {
+          "h": "",
+          "p": "Al escribir estas treinta piezas no trato de asustar a nadie ni de vender ansiedad: solo quiero contar, por adelantado, las lecciones que normalmente se entienden demasiado tarde, a quienes aún tienen tiempo de oírlas. Este cierre de temporada condensa la serie en cuatro verdades —la fuerza y las reglas como cimiento, el desacoplamiento físico, la desconfianza del instrumento único y el cumplimiento como único pasaporte— y recuerda que cuidar la riqueza nunca fue huir, sino gestión antifrágil racional."
+        }
+      ]
+    },
+    {
+      "id": "cyclical-investing-iron-rule",
+      "title": "La regla de hierro de la inversión cíclica",
+      "subtitle": "El Despertar del Guardián · Reglas de Hierro del Ciclo",
+      "date": "2026-08-19",
+      "summary": "Howard Marks, fundador de Oaktree, escribió una frase muy citada en «El Ciclo»: «Puede que no sepamos exactamente hacia dónde va el futuro, pero...»",
+      "pin": false,
+      "category": "cycle-risk",
+      "body": [
+        {
+          "h": "",
+          "p": "«Puede que no sepamos exactamente hacia dónde va el futuro, pero debemos saber dónde estamos hoy», escribió Howard Marks en «El Ciclo». Este artículo aplica esa idea a tres ciclos —deuda, tipos y globalización— para situarnos en un nodo de cambio estructural, y propone una guía de acción: bajar el apalancamiento, reducir la exposición al riesgo y asentarse en activos constantes."
+        }
+      ]
+    },
+    {
+      "id": "fund-industry-harvest-trap",
+      "title": "Las reglas ocultas de cosecha de la industria",
+      "subtitle": "El Despertar del Guardián · La Cosecha de los Fondos",
+      "date": "2026-08-18",
+      "summary": "Alguien mantuvo fondos públicos, fondos privados famosos y productos bancarios durante años, y al mirar el extracto anual descubrió algo absurdo: la gestora manda buenas noticias cada año, pero su capital menguó.",
+      "pin": false,
+      "category": "cycle-risk",
+      "body": [
+        {
+          "h": "",
+          "p": "Alguien mantuvo fondos públicos, fondos privados famosos y productos bancarios durante años, y al mirar el extracto anual descubrió algo absurdo: la gestora manda buenas noticias cada año, pero su capital menguó. Este artículo revela el conflicto de intereses de fondo de la industria —se cobra por «escala», no por «rendimiento»— y por qué el preservador debe contar primero las comisiones y poner la defensa antes que el ataque."
+        }
+      ]
+    },
+    {
+      "id": "single-asset-death-trap",
+      "title": "La estética trágica de los mercados financieros",
+      "subtitle": "El Despertar del Guardián · Instrumento Único",
+      "date": "2026-08-17",
+      "summary": "La estética más cruel de los mercados financieros es subir a una persona a un pedestal y luego retirarle el pedestal ante sus ojos.",
+      "pin": false,
+      "category": "cycle-risk",
+      "body": [
+        {
+          "h": "",
+          "p": "La estética más cruel de los mercados financieros es subir a una persona a un pedestal y luego retirarle el pedestal ante sus ojos. Este artículo disecciona por qué la gente se obsesiona con un solo instrumento, los tres riesgos fatales del «todo a una carta» y por qué la asignación —en lugar de la selección— es la única forma de no morir por un único error."
+        }
+      ]
+    },
+    {
+      "id": "uk-gilt-safety-illusion",
+      "title": "La seguridad a través de los gilts británicos",
+      "subtitle": "El Despertar del Guardián · La Ilusión de Seguridad",
+      "date": "2026-08-12",
+      "summary": "Los gilts británicos se consideraron durante años el activo más seguro, pero una corrida de crédito suele empezar por la pérdida de confianza en cómo se fijan los tipos, no por la quiebra de un Estado. Este artículo usa ese episodio para mostrar los supuestos detrás de cualquier activo «seguro».",
+      "pin": false,
+      "category": "cycle-risk",
+      "body": [
+        {
+          "h": "",
+          "p": "Los gilts son, en la mente de muchos, el mismísimo símbolo de lo «seguro»; sin embargo, en 2022, Reino Unido dio una lección al mundo entero. Este artículo usa aquel desplome para mostrar que la seguridad no proviene de «qué tienes», sino de la cobertura entre jurisdicciones, y por qué Hong Kong permite construir una cartera de crédito «multisoberano» en lugar de atarlo todo a un solo país."
+        }
+      ]
+    },
+    {
+      "id": "credit-money-endgame-gold-dollar",
+      "title": "El final del dinero fiduciario",
+      "subtitle": "El Despertar del Guardián · El Fin del Dinero",
+      "date": "2026-08-11",
+      "summary": "Mientras la deuda soberana global corre hacia un pico histórico, ¿queda siquiera un elemento en esa lista de activos que sea moneda dura de verdad?",
+      "pin": false,
+      "category": "world-order",
+      "body": [
+        {
+          "h": "",
+          "p": "Mientras la deuda soberana global corre hacia un pico histórico, ¿queda siquiera un elemento en esa lista de activos que sea moneda dura de verdad? Este artículo repasa el ilusorio «juego sin meta» del dinero fiduciario y propone una formación del guardián tipo 4-4-2: activos en USD como núcleo, oro como defensa dura y una pequeña apuesta asimétrica para capturar el desbordamiento del sistema."
+        }
+      ]
+    },
+    {
+      "id": "ark-hk-resilience",
+      "title": "Ruptura y renacimiento",
+      "subtitle": "Visión del Arca · El Telescopio Macro",
+      "date": "2026-08-10",
+      "summary": "¿Hong Kong está en declive o vive un renacimiento profundo? La respuesta está en su ADN centenario — un refugio seguro de riqueza que expulsa burbujas y se actualiza con cada sacudida externa.",
+      "pin": false,
+      "category": "world-order",
+      "body": [
+        {
+          "h": "",
+          "p": "La historia de Hong Kong nunca ha crecido en aguas tranquilas: cada reestructuración industrial llegó con una gran sacudida externa, y cada salto comenzó en una tormenta. Hoy, las family offices crecen con fuerza y el RMB offshore se convierte en un motor de compensación global. Para los activos familiares, su estado de derecho y la libre circulación de capitales son el suelo más duro: sin control de cambios, con un sistema fiscal sencillo y pólizas naturalmente multidivisa. Quien solo ve el dolor a corto plazo pierde a menudo el dividendo histórico a largo plazo; quien ve la resiliencia de un siglo ya ha trazado su plan en plena tormenta."
+        }
+      ]
+    },
+    {
+      "id": "hk-linked-rate-stability",
+      "title": "El misterio del tipo de cambio vinculado",
+      "subtitle": "El Despertar del Guardián · El Tipo de Cambio Vinculado",
+      "date": "2026-08-10",
+      "summary": "El dólar de Hong Kong no es un pagaré, sino un recibo de entrega de activos en USD.",
+      "pin": false,
+      "category": "currencies",
+      "body": [
+        {
+          "h": "",
+          "p": "El dólar de Hong Kong no es un pagaré, sino un recibo de entrega de activos en USD; y ese recibo no ha fallado en cuarenta años. Este artículo explica cómo el sistema de tipo de cambio vinculado convierte el HKD en un token del USD con respaldo del 100 % y por qué ese mecanismo de ajuste automático es la última muralla de seguridad patrimonial para el continente."
+        }
+      ]
+    },
+    {
+      "id": "rmb-rate-hidden-erosion",
+      "title": "El tipo de cambio del RMB, explicado a fondo",
+      "subtitle": "El Despertar del Guardián · La Verdad del Tipo de Cambio",
+      "date": "2026-08-09",
+      "summary": "La erosión cambiaria rara vez aparece en el saldo de la cuenta: aparece en el poder de compra real. Este artículo separa la riqueza nominal de lo que efectivamente se puede adquirir y explica por qué mirar solo la cifra principal subestima un riesgo lento y prolongado.",
+      "pin": false,
+      "category": "currencies",
+      "body": [
+        {
+          "h": "",
+          "p": "Algunos sienten que, mientras el RMB siga ahí sin menguar, están a salvo; pero en el juego del tipo de cambio, la cifra no se movió y aun así el poder adquisitivo pudo haberse reducido a la mitad en silencio. Partiendo del «trilema imposible» de Mundell, este artículo explica por qué el tipo de cambio es el cuchillo de carnicero invisible de la riqueza y cómo Hong Kong permite cambiar el «ancla» hacia el USD."
+        }
+      ]
+    },
+    {
+      "id": "hongkong-antifragile-first-stop",
+      "title": "Practicar la antifragilidad",
+      "subtitle": "El Despertar del Guardián · Hong Kong, Primera Escala",
+      "date": "2026-08-08",
+      "summary": "¿Por qué llamar a Hong Kong la primera parada de la antifragilidad? Este artículo procede por confirmación negativa, descartando alternativas una a una, y sostiene que la ventaja restante no es la rentabilidad sino la elección asimétrica entre sistemas legales y monedas, con sus límites.",
+      "pin": false,
+      "category": "world-order",
+      "body": [
+        {
+          "h": "",
+          "p": "> El viento apaga la vela, pero aviva el fuego. La frase de Taleb cae con especial agudeza cuando se aplica a la riqueza.\n\nHong Kong es, precisamente, la primera escala de muchas familias chinas hacia la antifragilidad.\n\nTaleb escribió en «Antifrágil»: el viento apaga la vela, pero hace arder el fuego con más fuerza.\n\nLas estructuras de activos de la mayoría son como esa tenue vela. Aparentemente estables, son extremadamente dependientes de un entorno apacible. En cuanto el viento cambia —oscilaciones del tipo de cambio, ajustes de política, choques geopolíticos— esa vela puede apagarse en cualquier momento.\n\nEl verdadero preservador de riqueza debe aprender a convertir sus activos en fuego.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **1. La estrategia de barra: asegurar el suelo y salir a cazar**\n\nLa estrategia de barra es la herramienta central de la «antifragilidad».\n\nUn extremo extremadamente conservador, que sostiene nueve décimas del suelo; el otro extremo extremadamente agresivo, que apuesta una décima a oportunidades de altas probabilidades. El centro, esos productos intermedios con riesgo-rendimiento asimétrico, simplemente se abandona.\n\nSin embargo, en el continente, muchos apuestan el 100 % de su riqueza enteramente en inmuebles o activos en una sola moneda. Si Taleb lo viera, probablemente diría: esto no es gestión patrimonial, es correr desnudo.\n\nEl valor de Hong Kong reside precisamente en aportar ese pivote «extremadamente conservador» de la barra. Sacar una póliza en USD de Hong Kong, abrir una cuenta offshore —no para apostar a la rentabilidad. Mediante la heterogeneidad del entorno legal y la diversificación de divisas, construyes un suelo «imposible de matar» para la familia.\n\nMientras ese suelo se mantenga, por mucho que fluctúe el negocio doméstico, la familia conserva siempre la semilla para reavivar el fuego.\n\n<center>✦ ✦ ✦</center>"
+        },
+        {
+          "h": "2. Confirmación negativa: tras descartar, solo queda Hong Kong",
+          "p": "Taleb también dijo: el conocimiento obtenido por eliminación es mucho más fiable que el obtenido por afirmación.\n\nUsar la eliminación para ver la salida de los grandes patrimonios:\n\n- ¿Sin activos offshore? Equivale a estar largo en una sola dirección sobre el riesgo de una sola moneda; cuando los ciclos macro se alternen, eso es irresponsable.\n- ¿Ir a Europa/América? Un coste fiscal y unas barreras culturales altísimos a menudo te erosionan mediante las reglas antes de protegerte del riesgo.\n- ¿Ir al Sudeste Asiático? La solidez del sustrato legal es cuestionable; carece de un aval crediticio que resista los ciclos.\n\nTacha esas opciones y la respuesta restante es clara. Hong Kong es la única posición financiera elevada que ofrece a la vez la protección del derecho anglosajón (common law), activos denominados en USD, un coste de mantenimiento extremadamente bajo y la mayor proximidad a tu presencia física.\n\nNo porque Hong Kong sea perfecto, sino porque, bajo la lógica antifrágil, es la elección óptima.\n\n<center>✦ ✦ ✦</center>"
+        },
+        {
+          "h": "3. Usar la volatilidad: la ventaja asimétrica de lo offshore",
+          "p": "La verdadera antifragilidad consiste en beneficiarse de la volatilidad.\n\nCuando los activos de una persona están todos en una sola moneda, cada depreciación drena directamente su poder adquisitivo. Pero con activos en USD o fondos de asignación global preposicionados en Hong Kong, la situación se invierte.\n\nCuando la moneda local se debilita, el poder adquisitivo de sus activos offshore sube en términos relativos; cuando los activos de calidad del continente caen a mínimos de valoración por problemas de liquidez, su «pólvora seca» guardada en Hong Kong —ese efectivo— puede refluir con calma para comprar gangas.\n\nReservar en la seguridad, cazar en la volatilidad. Estas ocho palabras son el secreto de la prosperidad duradera de los grandes magnates.\n\n<center>✦ ✦ ✦</center>\n\n🔑 **4. Redundancia: no es desperdicio, sino la rueda de repuesto de la supervivencia**\n\nEn un sistema antifrágil, la redundancia es vital.\n\nLa naturaleza dio a los humanos dos riñones, no por capricho, sino por contingencia.\n\nMuchos amigos de alto patrimonio que abren cuentas, asignan activos y solicitan el estatus de Alto Talento en Hong Kong están, en esencia, creando redundancia en sus vidas:\n\n- Aunque el negocio prospere, conservar una cuenta de respaldo.\n- Aunque haya buena salud, mantener cobertura de enfermedades críticas con reclamación global.\n- Aunque no haya plan de emigrar, obtener una segunda identidad que permita cruzar en cualquier momento.\n\nEsta redundancia parece una molestia en tiempos normales. Pero en el instante en que aterriza un cisne negro, es la única arca.\n\n<center>✦ ✦ ✦</center>\n\nVeinte años en el sector me han hecho ver con claridad la crueldad del mercado financiero.\n\nLos frágiles son cosechados en la volatilidad; los antifrágiles renacen en ella.\n\nHong Kong, como primera escala de la familia china hacia la antifragilidad, no deriva su valor de ganar esos pocos puntos porcentuales extra. Mediante la triple reducción de dimensión de la institución, la ley y la moneda, convierte los activos de una frágil vela en un rugiente fuego que cabalga el viento.\n\n<center>—— El Arca Financiera · Puerto Seguro en Tiempos Turbulentos ——</center>\n\n*En la próxima, explicamos a fondo uno de los números más malinterpretados: el tipo de cambio del RMB. ¿Por qué los activos que creías estables pueden estar «encogiéndose» en silencio?*"
+        }
+      ]
+    },
+    {
+      "id": "civilization-bull-bear-cycle",
+      "title": "Los ciclos alcista-bajista de la civilización",
+      "subtitle": "El Despertar del Guardián · Ciclos Civilizatorios",
+      "date": "2026-08-05",
+      "summary": "La geografía ya no decide la dirección del destino, pero está decidiendo en silencio la frontera de la seguridad de la riqueza.",
+      "pin": false,
+      "category": "world-order",
+      "body": [
+        {
+          "h": "",
+          "p": "La geografía ya no decide la dirección del destino, pero está decidiendo en silencio la frontera de la seguridad de la riqueza. Apoyado en «El individuo soberano», este artículo explica cómo distinguir el «mercado alcista» del «mercado bajista» de la civilización y por qué Hong Kong es el punto de conmutación natural para que el inversor chino desacople cuerpo y riqueza de un único ciclo geográfico."
+        }
+      ]
+    },
+    {
+      "id": "es-ark-fx-depreciation",
+      "title": "La ola de devaluación en Latinoamérica",
+      "subtitle": "Visión del Arca",
+      "date": "2026-08-04",
+      "summary": "Las olas de devaluación en Latinoamérica vuelven a plantear una pregunta concreta: cuántos dólares reales hay en el patrimonio familiar. Este artículo separa el valor nominal del poder de compra y explica por qué distribuir monedas no equivale a apostar por el tipo de cambio.",
+      "pin": false,
+      "category": "world-order",
+      "body": [
+        {
+          "h": "",
+          "p": "> La devaluación no sale en titulares. Es como una gotera: para cuando te das cuenta de que el suelo está mojado, los muebles ya están arruinados.\n\n📉 **I. Actualidad: otra ronda del ciclo de devaluación**\n\nSi abres la tabla de tipos de cambio de los últimos doce meses, verás que la mayoría de las monedas locales de las grandes economías de Latinoamérica trazan una línea descendente frente al dólar. Unas caen con suavidad, otras de golpe.\n\nEl peso argentino sigue hundiéndose bajo múltiples presiones; el peso mexicano aguanta mejor, pero sus vaivenes cíclicos nunca desaparecen; las divisas de Colombia y Perú suben y bajan al ritmo de los precios de las materias primas.\n\nNo es noticia. Es el viejo guion de la economía latinoamericana, que se repite cada pocos años.\n\n🔍 **II. Análisis: el ciclo de las economías basadas en recursos**\n\nMuchos países de la región dependen en gran medida de la exportación de materias primas —petróleo, cobre, soja, litio—. Cuando la demanda global se enfría, caen los ingresos de exportación y la moneda local se resiente.\n\nHay algo más profundo: gran parte de la deuda externa está denominada en dólares, pero los ingresos se cobran en moneda local. Cuando la divisa se debilita, el costo de pagar la deuda sube solo, y se forma una espiral de \"devaluación → endeudamiento → nueva devaluación\".\n\nPor encima de todo eso planea el ciclo político. Una sola administración puede hacer que la lógica de ahorro de la anterior pierda validez de la noche a la mañana.\n\n🌊 **III. Lo que esto te quita: el poder adquisitivo se evapora en silencio**\n\n¿Qué significa para una familia común?\n\nTu sueldo, tus ahorros, tu casa: casi todo está valuado en moneda local. Si esa moneda pierde un diez y tantos por ciento frente al dólar en un año, el \"dinero seguro\" que guardabas en el banco ya perdió, en la práctica, la misma capacidad de compra.\n\nNo hiciste nada mal. Solo que tu riqueza descansa sobre un suelo que se mueve, lentamente.\n\n🧭 **IV. La salida offshore: anclar una parte de la riqueza al dólar**\n\nLa solución no es convertir todos tus ahorros en efectivo en dólares —ni es realista ni necesario.\n\nLo sensato es reservar, dentro de la asignación de activos, una porción verdaderamente anclada al dólar y pensada para mantenerse a largo plazo. Una póliza de ahorro en dólares de Hong Kong es una de esas herramientas: fija una parte del patrimonio familiar sobre el dólar y un marco legal maduro, y conserva su valor más allá de los ciclos.\n\nUna parte quieta (los activos de la vida local) y una parte en movimiento (los activos anclados al dólar): así se completa la defensa de un hogar.\n\n<center>✦ ✦ ✦</center>\n\n⚓ **V. Vuelta al arca**\n\nEn tiempos tan inciertos, conviene subir cuanto antes al arca financiera de tu familia.\n\n¿Cuántos «dólares reales» hay en tus activos? Agenda una diagnosis offshore 1 a 1 y hacemos juntos los números con claridad.\n\n*En el próximo artículo hablaremos de por qué el oro es también, para las familias latinoamericanas, ese suelo que no deberían ignorar.*"
+        }
+      ]
+    },
+    {
+      "id": "banality-evil-wealth-shrink",
+      "title": "La banalidad del mal y el encogimiento de la",
+      "subtitle": "El Despertar del Guardián · Trampas Cognitivas",
+      "date": "2026-08-04",
+      "summary": "El encogimiento de riqueza más aterrador no es un desplome: es la cocción lenta de la rana en agua tibia.",
+      "pin": false,
+      "category": "cycle-risk",
+      "body": [
+        {
+          "h": "",
+          "p": "El encogimiento de riqueza más aterrador no es un desplome: es la cocción lenta de la rana en agua tibia. Partiendo del concepto de Hannah Arendt sobre la «banalidad del mal», este artículo muestra cómo la mediocridad cognitiva, la burbuja de información y la deriva del anclaje monetario vacían silenciosamente el poder adquisitivo, y por qué asignar en Hong Kong es una rebelión personal contra esa banalidad."
+        }
+      ]
+    },
+    {
+      "id": "es-guardian-01",
+      "title": "El arca de la riqueza en tiempos de",
+      "subtitle": "El Despertar del Guardián · Prólogo",
+      "date": "2026-08-04",
+      "summary": "El arca de la riqueza en tiempos de incertidumbre es una estructura que no depende de un solo mercado, una sola moneda ni una sola institución. Esta primera entrega presenta los tres soportes: colchón de liquidez, jurisdicciones dispersas y un plan sucesorio que siga funcionando bajo presión.",
+      "pin": false,
+      "category": "world-order",
+      "body": [
+        {
+          "h": "",
+          "p": "> Cuando la marea baja, las reglas que enriquecieron a una generación se están rompiendo. No es catastrofismo: es un veterano de veinte años en las finanzas que quiere hablar con los suyos de lo que de verdad decide la seguridad del patrimonio.\n\nEl otoño pasado, un viejo amigo me invitó a tomar té. Tiene tres fábricas en la Ciudad de México y un patrimonio de más de cien millones.\n\nAquella tarde no paraba de moverse en su silla. —No me preocupa no ganar dinero —me dijo—, lo que me asustó fue darme cuenta de que todo lo de la familia —las fábricas, las acciones, los ahorros, hasta el camino educativo de los hijos— está atado al mismo barco. ¿Y si ese barco hace agua?\n\nHizo una pausa y añadió: —Y si en vez de hacer agua, el barco se voltea de una vez?\n\n🔑 **I. Esto no es alarmismo, es lucidez**\n\nMucha gente cree que este tipo de pensamiento es demasiado pesimista.\n\nLlevo veinte años en las finanzas y he visto a demasiada gente preocuparse solo por apilar más dinero, sin preguntarse nunca dónde descansa ese montón. Si la base no es firme, cuanto más alto apiles, más rápido caerá.\n\nLo que mi amigo planteó no era ansiedad, sino la pregunta real que la riqueza ha ignorado durante veinte años.\n\n🌏 **II. La marea está bajando**\n\nLa lógica con la que Latinoamérica construyó riqueza durante treinta años —divisas de recursos, sustitución de importaciones, revalorización inmobiliaria— sí enriqueció a toda una generación. Pero hoy, los ciclos monetarios, los relevos políticos y la reestructuración de las cadenas globales están haciendo que esas reglas viejas pierdan validez en silencio.\n\nEn los últimos años, varias de las familias de negocios más brillantes han ido cayendo una tras otra. No por falta de inteligencia, sino porque el suelo bajo sus pies —moneda, Estado de derecho, geopolítica— está viviendo un reordenamiento silencioso y profundo.\n\n⚖️ **III. Antes de la tormenta, algunos ya movieron el barco**\n\nDurante veinte años he despedido a cliente tras cliente.\n\nAlgunos escucharon y, antes de la tormenta, movieron una parte de sus activos a lugares seguros: dólares, offshore, estructuras intergeneracionales. Llegó la tormenta y salieron ilesos.\n\nOtros creyeron que exageraba y dejaron todos los huevos en la misma canasta. Llegó la tormenta y sus nombres aparecieron en las noticias —no en la sección de finanzas, sino en la de sucesos.\n\nPor eso voy a contar, de la forma más directa, cómo se ve el panorama afuera. Sin filtros, sin rebajas.\n\n🏛️ **IV. A quienes buscamos: compañeros de ruta**\n\nQuien entienda estas preguntas, mantenga una desconfianza sana hacia la \"estabilidad\" de hoy y, a solas en la madrugada, haya tenido el mismo pensamiento que mi amigo, ese es el \"compañero de ruta\" que busco.\n\nEsto no es una serie para enseñarte a ganar dinero. Es una serie para enseñarte que \"puedes decidir no ganar el dinero que no quieres\" y que \"hay que proteger el dinero que ya ganaste\".\n\nNo buscamos más dinero. Buscamos un puerto que no se hunda en la tormenta.\n\nBienvenido a «El Despertar del Guardián» (edición en español).\n\n<center>—— El Arca Financiera · Puerto Seguro en Tiempos Turbulentos ——</center>\n\n*En el próximo artículo desglosaremos la fría lógica de un pensador: por qué poner todos los huevos en la misma canasta es hoy más frágil que nunca.*"
+        }
+      ]
+    },
+    {
+      "id": "es-guardian-02",
+      "title": "Introducción a la mentalidad offshore",
+      "subtitle": "El Despertar del Guardián · Parte 2",
+      "date": "2026-08-04",
+      "summary": "Confundir offshore con «sacar el dinero» es el error más extendido. Esta introducción explica el desacople entre identidad y patrimonio: el objetivo no es mudar fondos, sino conservar capacidad de elección cuando las circunstancias cambian, y por qué basta con una estructura pequeña en otra jurisdicción.",
+      "pin": false,
+      "category": "world-order",
+      "body": [
+        {
+          "h": "",
+          "p": "> Atar \"de qué país soy\" con \"dónde está mi dinero\" es la configuración por defecto de la gente común. Las grandes familias soltaron ese nudo hace mucho.\n\n🔗 **I. Un lazo que pasa desapercibido**\n\nLa mayoría de las familias latinoamericanas tienen la identidad, los impuestos, los activos y la educación de los hijos atados a un mismo pasaporte y a una misma zona monetaria.\n\nEs lo natural. Pero ahí está el riesgo: si surge una crisis cambiaria local, un giro de política o una conmoción social, tu identidad, tus ingresos y tus ahorros reciben el golpe al mismo tiempo, porque descansan sobre el mismo suelo.\n\n🧩 **II. Qué es la \"desvinculación\"**\n\nLa desvinculación (decoupling) consiste en separar, con mesura, esas dimensiones:\n\n- **La identidad** no tiene por qué ser una sola: una segunda ciudadanía o una residencia de larga duración abre a la familia otro punto de apoyo.\n- **Los activos** no tienen por qué ser solo en moneda local: una parte en dólares, offshore y bajo distintas jurisdicciones.\n- **La siguiente generación** no tiene por qué seguir solo el camino local: educación, carrera y vida con opciones internacionales abiertas.\n\nNo se trata de huir. Se trata de que, ante cualquier tormenta aislada, la familia tenga otros puntos de apoyo que no se caigan.\n\n🌉 **III. Casos reales de familias latinoamericanas**\n\nUn empresario colombiano mantiene parte de sus utilidades en una póliza en dólares en Hong Kong; su hijo estudia con la green card estadounidense; la familia conserva un pie en Miami.\n\nSus palabras: —No dejo de querer a mi país. Lo que no puedo es apostar el destino de toda mi familia a un solo guion.\n\nEsa es la desvinculación: hace posible que \"querer a tu país\" y \"protegerse\" dejen de ser opciones excluyentes.\n\n⚓ **IV. De la mentalidad a las herramientas**\n\nLa mentalidad offshore no es palabrería. Aterriza en herramientas concretas:\n\n- Pólizas en dólares de Hong Kong (ancla en dólares, transmisión intergeneracional)\n- Oro físico (defensa de base)\n- Cuentas y estructuras offshore dentro de la legalidad\n\nLo que comparten todas ellas: una parte de tu riqueza deja de depender del riesgo único de lo local.\n\n<center>✦ ✦ ✦</center>\n\n⚓ **Vuelta al arca**\n\nLa desvinculación no es traición, es comprarle a la familia la lucidez de \"no poner todos los huevos en la misma canasta\". ¿Quieres ver cuántos de tus activos siguen atados al mismo suelo? Agenda una diagnosis 1 a 1 y lo dejamos en claro."
+        }
+      ]
+    },
+    {
+      "id": "es-guardian-03",
+      "title": "El Estado de derecho es el seguro definitivo de",
+      "subtitle": "El Despertar del Guardián · Parte 3",
+      "date": "2026-08-04",
+      "summary": "El Estado de derecho es el último seguro de cualquier asignación de activos: lo que define a quién pertenece un patrimonio no es el esfuerzo, sino una regla exigible que lo respalde. Este artículo desarrolla por qué la protección jurídica es la capa más baja de toda estructura familiar.",
+      "pin": false,
+      "category": "world-order",
+      "body": [
+        {
+          "h": "",
+          "p": "> El dinero se gana, pero las reglas que lo protegen no las decides tú. Ver en qué manos están las reglas importa más que leer la tabla de rendimientos.\n\n⚖️ **I. La base que se ignora**\n\nCuando hablamos de asignación, lo primero que preguntamos es \"¿cuánto rinde\". Pero lo que de verdad decide la seguridad del patrimonio suele estar más abajo: cuando hay un conflicto, ¿de qué lado se pone la ley? Cuando cambia la política, ¿mis activos siguen protegidos?\n\nEse es el Estado de derecho: invisible, pero la base sobre la que descansa cualquier activo.\n\n🌎 **II. Lo que las familias latinoamericanas llevan en la piel**\n\nEn no pocos países de Latinoamérica, el entorno de política y leyes oscila con el ciclo político mucho más que en regiones con un Estado de derecho maduro.\n\nUna empresa puede ver sus activos congelados por una norma nueva; unos ahorros pueden quedar atrapados por el control de cambios. No por haber hecho nada malo, sino porque las reglas mismas se mueven.\n\nPor eso muchas familias llevan una parte de sus activos a donde el Estado de derecho es más previsible: no por un rendimiento mayor, sino por no ser \"reescritas de sorpresa\".\n\n🏛️ **III. El lugar especial de Hong Kong**\n\nHong Kong mantiene el sistema de common law; el espíritu del contrato, la protección de la propiedad y el marco legal para la transmisión intergeneracional son maduros y estables.\n\nUna póliza en dólares mantenida en Hong Kong goza de esa protección legal y queda fuera de los litigios locales por divorcio, deudas o herencia. No es un rendimiento mayor, es un \"no ser reescrito\" más sólido.\n\n🧭 **IV. Subir de nivel en el pensamiento**\n\nLa verdadera seguridad patrimonial no consiste en amontonar el dinero donde más rinde, sino en esto:\n\n- Una parte anclada en un entorno de Estado de derecho previsible (póliza en dólares de Hong Kong)\n- Una parte con el oro como base (oro físico)\n- Una parte con liquidez local (lo que la vida cotidiana exige)\n\nSi la base es firme, lo que se construye encima puede crecer.\n\n<center>✦ ✦ ✦</center>\n\n🛡️ **Vuelta al arca**\n\nEl seguro definitivo de la asignación de activos es el propio Estado de derecho. ¿Sobre qué clase de suelo descansa tu riqueza? Agenda una diagnosis 1 a 1 y hagamos, juntos, una \"revisión de la base\" de los activos de tu familia."
+        }
+      ]
+    },
+    {
+      "id": "wealth-foundation-is-force",
+      "title": "El cimiento de la riqueza es la «fuerza»",
+      "subtitle": "El Despertar del Guardián · La Fuerza y el Estado de Derecho",
+      "date": "2026-08-03",
+      "summary": "Lo que define a quién pertenece la riqueza no es el esfuerzo, sino una regla exigible que la respalde. Este artículo parte de la propiedad y la autoridad jurídica para explicar por qué someter la fuerza al derecho es la capa más baja de cualquier estructura patrimonial familiar.",
+      "pin": false,
+      "category": "world-order",
+      "body": [
+        {
+          "h": "",
+          "p": "El cimiento de la riqueza nunca fue la diligencia ni la visión, sino una fuerza que muchos se resisten a mirar de frente: la fuerza. Este artículo explica por qué el Estado de derecho es el verdadero «seguro» de la asignación de activos y por qué Hong Kong, al situarse en la frontera de esa fuerza, se convierte en el puerto seguro natural para aislar la riqueza del capricho del poder."
+        }
+      ]
+    },
+    {
+      "id": "mass-extinction-survival-guide",
+      "title": "Guía de supervivencia para la era de la",
+      "subtitle": "El Despertar del Guardián · Ilustración Antifrágil",
+      "date": "2026-08-02",
+      "summary": "La lógica de «comprar pisos a ojos cerrados, expandirse frenéticamente» enriqueció a una generación en las últimas décadas.",
+      "pin": false,
+      "category": "cycle-risk",
+      "body": [
+        {
+          "h": "",
+          "p": "La lógica de «comprar pisos a ojos cerrados y expandirse a lo loco» enriqueció a una generación en las últimas décadas, pero cuando baja la marea, algunos barcos empiezan a hacer agua en silencio. Este artículo, inspirado en el «pavo» de Taleb, desmonta por qué el riesgo medio es el más peligroso y cómo la estrategia de barra divide los huevos hacia los dos extremos para que una familia de alto patrimonio sobreviva a los cisnes negros macroeconómicos."
+        }
+      ]
+    },
+    {
+      "id": "wealth-ark-uncertain-era",
+      "title": "El Arca de la Riqueza de una Era de",
+      "subtitle": "El Despertar del Guardián · Prólogo de la Serie",
+      "date": "2026-08-01",
+      "summary": "Cuando baja la marea, las reglas que enriquecieron a toda una generación se desmoronan.",
+      "pin": false,
+      "category": "world-order",
+      "body": [
+        {
+          "h": "",
+          "p": "> Cuando la marea retrocede, las reglas que enriquecieron a toda una generación se desmoronan. Esto no es alarmismo: es un veterano con veinte años en las finanzas que quiere conversar con sus compañeros de camino sobre aquello que de verdad decide la seguridad de la riqueza.\n\nEl otoño pasado, un viejo amigo me invitó a tomar té. Dirige tres fábricas en el delta del río Yangtsé y su patrimonio supera los cien millones.\n\nEsa tarde no podía quedarse quieto. «No me preocupa no ganar dinero», dijo. «De pronto me di cuenta de que todo lo de mi familia —las fábricas, la participación, los depósitos, incluso la trayectoria educativa de mi hijo— está atado al mismo barco. ¿Y si ese barco hace agua?»\n\nHizo una pausa y añadió: «¿Y qué pasa si el barco no solo hace agua… sino que simplemente se vuelca?»\n\n🔑 **1. Esto no es paranoia. Es claridad.**\n\nMucha gente pensaría que semejante idea es un pesimismo innecesario.\n\nPero llevo veinte años en las finanzas, y he visto a demasiadas personas pensar únicamente en cómo amontonar más dinero, jamás en lo siguiente: ¿dónde se asienta exactamente ese montón de dinero? Si los cimientos no son sólidos, cuanto más alto apiles, más rápido se derrumba.\n\nLo que preguntó aquel amigo no era ansiedad. Era una pregunta real que la riqueza había ignorado durante veinte años.\n\n<center>✦ ✦ ✦</center>\n\n🌏 **2. La marea está retrocediendo**\n\nCuando Xu Xin invirtió en JD y multiplicó por 160, un periodista le preguntó cómo lo hizo. Respondió con cuatro palabras: el dividendo de la cognición.\n\nPero el dividendo de la cognición tiene una cara oculta. La riqueza de la mayoría no se encoge porque hicieran algo mal, sino porque nunca se dieron cuenta de que las reglas ya habían cambiado. La lógica de los últimos treinta años —comprar pisos a ojos cerrados, expandirse con agresividad, subirse a la ola— sí enriqueció a una generación. Pero ahora la marea ha retrocedido.\n\nEn los últimos tres años, aquellas estrellas empresariales antaño más deslumbrantes han tropezado una tras otra. No por falta de inteligencia, sino porque el suelo bajo sus pies —las instituciones, la moneda, el Estado de derecho— estaba pasando por una silenciosa y masiva reorganización.\n\nMi trabajo diario es conectarme a fuentes primarias de los principales think tanks y medios extranjeros del mundo. Si solo miras las noticias locales, ves una imagen. Abre la ventana hacia fuera y verás una completamente distinta. La distancia entre esas dos imágenes es de lo que quiero hablarles hoy.\n\n<center>✦ ✦ ✦</center>\n\n⚖️ **3. Antes de que llegara la tormenta, algunos ya habían movido su barco**\n\nEn veinte años he visto partir a numerosas tandas de clientes.\n\nAlgunos siguieron el consejo y, antes de la tormenta, movieron parte de sus activos a terreno seguro. Llegó la tormenta; salieron ilesos.\n\nOtros pensaron que exageraba y mantuvieron todos los huevos en una sola cesta. Llegó la tormenta; sus nombres aparecieron en las noticias —no en la sección financiera, sino en la de sucesos.\n\nAsí que les mostraré esa imagen externa de la forma más directa. Sin suavizarla, sin descuentos.\n\nEsta serie se actualiza con cuatro entregas al mes. No hablaremos mucho de «secretos para hacerse rico», y no vendemos productos financieros. Lo que analizamos son las preguntas de fondo que de verdad moldean el destino de la riqueza:\n\n- ¿Dónde se asienta exactamente mi dinero?\n- En un momento crítico, ¿las leyes de ese lugar me protegerán o me traicionarán?\n- Cuando la moneda se devalúa y la política da un giro, ¿tiene mi riqueza una segunda, incluso una tercera capa de seguro?\n- ¿Tiene mi próxima generación una estructura patrimonial capaz de heredarse de verdad a través de las generaciones?\n\n<center>✦ ✦ ✦</center>\n\n🏛️ **4. Lo que buscamos son «compañeros de camino»**\n\nQuienes pueden oír estas preguntas, quienes mantienen una sana sospecha de la «estabilidad» de hoy, quienes en el silencio de una noche tardía han vislumbrado el mismo pensamiento que mi amigo —esos son los «compañeros de camino» que busco.\n\nNo es una serie que te enseñe a ganar dinero. Es una serie que te enseña que «puedes elegir no perseguir el dinero que no quieres ganar» — y «proteger el dinero que ya has ganado».\n\nNo buscamos más dinero. Buscamos un puerto que no se hunda en la tormenta.\n\nBienvenidos a «El Despertar del Guardián».\n\n<center>—— El Arca Financiera · Puerto Seguro en Tiempos Turbulentos ——</center>\n\n*En la próxima entrega desmontaremos la fría ley de un pensador: por qué, en esta era, poner todos los huevos en una sola cesta se vuelve tan frágil que no resiste un solo golpe. «Lo antifrágil» y la «estrategia de barra» de Taleb son precisamente la matriz anti-tormenta preparada para las familias de alto patrimonio.*"
+        }
+      ]
+    }
+  ],
+  "capital": [
+    {
+      "id": "emerging-compliant-liquidity",
+      "title": "Bajo un marco de cumplimiento",
+      "subtitle": "Mapa de Activos · Emergente · La frontera entre dinero rápido y lento",
+      "date": "2027-03-01",
+      "summary": "¿Qué significa la liquidez de Web3 y tiene cabida en el patrimonio familiar? Este artículo define el término, fija tres fronteras de cumplimiento, muestra cuándo esa liquidez es realmente utilizable y explica por qué las stablecoins se consideran el puente entre dos sistemas.",
+      "pin": false,
+      "category": "emerging-assets",
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. ¿Qué es exactamente la «liquidez» de Web3?",
+          "p": "Los activos tradicionales (inmuebles, pólizas, oro) arrastran fricción en su liquidez: vender una casa lleva meses, retirar de una póliza sigue un ciclo, convertir oro a efectivo arrastra un diferencial. La liquidez cripto es otra cosa — **24/7, global, liquidada en segundos, nunca cierra.** Es liquidez que las finanzas tradicionales no pueden ofrecer.\n\n> Web3 es dinero rápido; el seguro de Hong Kong es dinero lento. Del rápido debes saber cuándo apartarlo de la mesa; del lento debes saber cómo retenerlo."
+        },
+        {
+          "h": "2. Viéndolo con cumplimiento: tres fronteras",
+          "p": "No hablamos de «ir a por todas»; hablamos de conciencia lúcida dentro de un marco de cumplimiento:\n\n1. **Entra por canales conformes.** Participa mediante exchanges regulados y ETF institucionales; evita el over-the-counter de mercado gris y los protocolos sin regular. El cumplimiento no es una restricción — es protección.\n2. **Disciplina estricta de proporción.** Los activos alternativos (incluida la cripto) no deberían superar el 3–5 % del total. Esa proporción te mantiene «en el juego» sin romperte los huesos.\n3. **Asigna desde una perspectiva offshore.** Para familias con arreglos offshore, coloca la exposición cripto dentro de una estructura offshore conforme, formando una diversificación geográfica y de clase de activo junto al seguro de Hong Kong y el oro."
+        },
+        {
+          "h": "3. El uso real del valor de liquidez",
+          "p": "La alta liquidez no está para que «operes a diario» — te da **la libertad de salir en cualquier momento.** Quienes de verdad la usan la tratan como un «puerto para el capital oportunista»:\n\n- En un pánico de mercado, realizar rápido la cripto para captar fichas baratas en otros mercados\n- Tras las ganancias, moverlas con rapidez de los activos volátiles al seguro de Hong Kong, fijándolas en flujo de caja cierto\n- Cuando no participas, quedarte en efectivo a la espera, sin dejarte arrastrar por el FOMO\n\nLa liquidez es una herramienta, no un objetivo. Quienes se esclavizan a la liquidez y operan sin parar suelen rendir peor que quienes «compran y mantienen»."
+        },
+        {
+          "h": "4. Stablecoins: el puente que une dos mundos",
+          "p": "Este texto no puede esquivar a las **stablecoins (USDT/USDC)** — ancladas al dólar con oscilaciones mínimas, son el puente entre el mundo cripto y el fiduciario. Para las familias offshore, las stablecoins significan:\n\n- Un «carril rápido» para mover fondos transfronterizos (donde sea conforme)\n- Un amarre temporal para la exposición en dólares\n- Un tránsito colchón entre la cripto y el seguro de Hong Kong\n\nPero recuerda: una stablecoin sigue siendo parte del ecosistema cripto, no un depósito — arrastra riesgo de crédito del emisor y riesgo de cambio regulatorio. **Un puente es para cruzarlo, no para vivir en él.**"
+        },
+        {
+          "h": "5. Para cerrar",
+          "p": "El valor de liquidez de Web3 es real, pero es el valor de un «activo de vanguardia», no de la «base». Entiéndelo, úsalo en pequeñas proporciones y reconduce las ganancias al seguro de Hong Kong a tiempo — ese camino es la postura más prudente para que las familias comunes afronten el mundo nuevo bajo un marco de cumplimiento. El dinero rápido sale de la mesa; el dinero lento echa raíces."
+        }
+      ]
+    },
+    {
+      "id": "emerging-btc-digital-gold",
+      "title": "¿Por qué Bitcoin entró en las carteras?",
+      "subtitle": "Mapa de Activos · Emergente · Por qué compran las instituciones",
+      "date": "2027-02-22",
+      "summary": "Cuando las instituciones ponen Bitcoin en sus hojas de asignación, no compran un «sueño de hacerse rico» — compran «escasez que no depende de nadie».",
+      "pin": false,
+      "category": "emerging-assets",
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "1. De dónde salió la frase «oro digital»",
+          "p": "A menudo se llama a Bitcoin «oro digital». Esta analogía no es relleno de marketing — tiene una lógica financiera clara: **como el oro, su oferta es finita, no depende de ningún emisor, y en una era de sobreemisión fiduciaria se trata como un ancla de valor.** La única diferencia: el oro es físico, Bitcoin es digital.\n\n> Cuando las instituciones ponen Bitcoin en sus hojas de asignación, no compran un «sueño de hacerse rico» — compran «escasez que no depende de nadie»."
+        },
+        {
+          "h": "2. Tres lógicas detrás de la asignación institucional a Bitcoin",
+          "p": "**1. La escasez como cobertura de inflación.** La oferta total de Bitcoin es de 21 millones, con un halving cada cuatro años y una curva de emisión predecible. En una época de relajación ilimitada de los bancos centrales, esta escasez «escrita en matemáticas» atrae naturalmente a las instituciones.\n\n**2. Asignación de baja correlación.** La correlación de Bitcoin con acciones y bonos fluctúa por periodos, pero a largo plazo aporta la escasa «exposición alternativa» que falta en las carteras tradicionales — una asignación modesta puede mejorar el perfil riesgo-rentabilidad.\n\n**3. Cobertura del crédito soberano.** Tras el lanzamiento de los ETF de Bitcoin al contado de BlackRock y Fidelity, la «compra conforme de monedas» se volvió real. Las instituciones no apuestan a subidas de precio — apuestan a que «la moneda digital pasará a formar parte del sistema global de reservas»."
+        },
+        {
+          "h": "3. Por qué es «grado institucional» y no «grado minorista»",
+          "p": "El punto clave: las instituciones mantienen mediante **ETF y cuentas custodiadas**, resolviendo los tres dolores del minorista — custodia segura, reporting conforme, liquidez. Desde 2024, las entradas netas de los ETF de Bitcoin al contado de EE.UU. han batido récords repetidamente, marcando su paso de «activo marginal» a «activo asignable».\n\nPero nota: la «asignación» institucional suele ser solo un pequeño porcentaje de la cartera. La actitud institucional mayoritaria hacia Bitcoin es — **puedes asignar un poco, pero no puedes permitirte no estudiarlo.**"
+        },
+        {
+          "h": "4. Qué significa esto para las familias comunes",
+          "p": "Nuestra postura es clara: sí, Bitcoin es «oro digital», pero es **oro de alta volatilidad.** Para una familia común, su papel correcto es una pequeña porción de activos alternativos (no más del 3 % del total), no el pilar.\n\nMás importante es la lógica de repatriación: **el «dinero rápido» ganado con cripto debe apartarse a tiempo y verterse en el fondo más estable del seguro de Hong Kong para asegurar las ganancias.** Que la vanguardia sea vanguardia, y que la base sea base."
+        },
+        {
+          "h": "5. Para cerrar",
+          "p": "La entrada de Bitcoin en las asignaciones institucionales es un hito en la historia financiera. Nos recuerda: el mundo cambia, las fronteras de los activos se expanden. Pero cambie o no, la disciplina de asignación de las familias comunes no puede romperse — mira la tendencia con claridad, participa en pequeñas proporciones y entrega la certeza al seguro de Hong Kong. Esa es la postura lúcida para afrontar el mundo nuevo."
+        }
+      ]
+    },
+    {
+      "id": "emerging-major-cryptocurrencies",
+      "title": "Bitcoin, Ethereum y las monedas tachadas de",
+      "subtitle": "Mapa de Activos · Emergente · La verdad sobre las grandes monedas",
+      "date": "2027-02-15",
+      "summary": "Toda gran criptomoneda nació para resolver un problema real — no son estafas, son respuestas.",
+      "pin": false,
+      "category": "emerging-assets",
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "¿Qué problema intentaba resolver Bitcoin en realidad?",
+          "p": "El 31 de octubre de 2008, Satoshi Nakamoto adjuntó un libro blanco a un correo. Su título: «Bitcoin: un sistema de efectivo electrónico entre pares». Fíjate — el título no contiene ninguna palabra sobre «inversión», «revalorización» o «hacerse rico».\n\n¿Qué pasó ese año? La Fed y los bancos centrales de todo el mundo imprimieron dinero frenéticamente para rescatar los mercados; los ahorros de la gente común encogieron con la inflación, mientras los bancos que causaron la crisis recibían rescates públicos. **Lo que Satoshi quería era un sistema monetario que no necesitara banco central y que no se pudiera sobreemitir.**\n\nEl diseño central de Bitcoin es simple: una oferta total de **21 millones**, nunca aumentada; producción reducida a la mitad cada cuatro años, imitando la escasez del oro; cualquiera puede ejecutar un nodo y unirse a la contabilidad, sin permiso de nadie. Su núcleo filosófico es una frase: **confío en las matemáticas, no en las personas.**\n\nQuince años después. De 10.000 BTC por dos pizzas en 2010, Bitcoin llegó a ser moneda de curso legal en El Salvador y a entrar en las asignaciones de instituciones como BlackRock. Puedes decir que su volatilidad lo hace mala moneda, puedes decir que desperdicia electricidad — pero una cosa no se puede negar: **es el primer sistema monetario descentralizado que funciona con éxito en la historia de la humanidad.** Te guste o no, desde que se lanzó el 3 de enero de 2009, esa red no ha estado caída ni un solo día.\n\nLas razones de su estigma son directas: al principio sí se usó en la «Silk Road» de la dark web para comprar drogas; sus violentos vaivenes de precio crearon grandes burbujas y quiebras; el consumo eléctrico de la minería ha sido atacado repetidamente. Pero si aboliéramos el efectivo porque se usa en delitos, o cerráramos internet porque aloja estafas — no quedaría casi nada en este mundo.\n\n> Toda gran criptomoneda nació para resolver un problema real — no son estafas, son respuestas."
+        },
+        {
+          "h": "¿Por qué a Ethereum lo llaman el «ordenador mundial»?",
+          "p": "En 2013, un ruso-canadiense de 19 años llamado Vitalik Buterin detectó un problema: Bitcoin solo podía hacer una cosa — transferir valor. Pensó: ¿y si un blockchain no solo registrara «quién envió cuánto a quién», sino que también ejecutara programas?\n\nEse es el origen del **smart contract.** Una vez desplegado el código en el blockchain, mientras se disparen las condiciones predefinidas, se ejecuta automáticamente — nadie, ni siquiera quien lo escribió, puede interferir a mitad. Ejemplo: me pediste 100 yuans prestados, a devolver en un mes con 5 % de interés. El mundo tradicional necesita un contrato y un abogado. En Ethereum, se vuelve un trozo de código que descuenta de tu cartera automáticamente en la fecha de vencimiento.\n\nLa ambición de Ethereum no es ser «un Bitcoin mejor», sino un **ordenador global descentralizado.** En ese ordenador puedes construir bancos (protocolos de préstamo DeFi), organizar empresas (DAO), emitir arte (NFT). Los desarrolladores vienen de todo el mundo; nadie necesita pedir una cuenta ni aprobación — **mientras sepas escribir código, el escenario es tuyo.**\n\nEn 2022, Ethereum completó una gran actualización llamada «the Merge» — pasó del proof-of-work, ávido de energía, al proof-of-stake, reduciendo el consumo en un **99,9 %.** Esto respondió a la crítica ambiental y allanó el camino del futuro escalado.\n\nLo peor entendido de Ethereum: muchos lo tratan como «herramienta de pago» y luego se quejan de que las gas fees son altísimas. Es como quejarse de que un vuelo a la calle de al lado para comprar verduras es caro — nunca se construyó para eso. Ethereum es infraestructura; las aplicaciones que corren sobre él son las que dan la cara al usuario."
+        },
+        {
+          "h": "Monero — ¿por qué es la más maldecida?",
+          "p": "Antes de Monero, una pregunta: ¿estarías dispuesto a hacer públicos al mundo entero todos tus registros de gasto con tarjeta?\n\nTu sueldo, tu alquiler, a quién enviaste dinero, qué días gastaste más o menos — totalmente transparente, cualquiera podría consultarlo. Seguramente te negarías. Pero esa es la situación real de Bitcoin: **el libro mayor de Bitcoin es completamente público.** El importe, la dirección del emisor y la del receptor de cada transacción — todo queda escrito on-chain. Las direcciones no se asignan directamente a nombres reales, pero en el momento en que una transacción se vincula a tu identidad real, todo tu flujo de dinero queda expuesto.\n\nMonero existe para resolver exactamente eso. Usando tres tecnologías centrales — **firmas de anillo** que ocultan al emisor, **direcciones sigilosas** que ocultan al receptor, y **RingCT** que oculta el importe — vuelve invisibles los tres elementos clave de una transacción. Esa es la intención de diseño de Monero: **hacer que el dinero digital sea de verdad parecido al efectivo, con privacidad.**\n\nCuando le pasas 100 yuanes en efectivo a un amigo, ningún tercero se entera. Monero busca exactamente eso — privacidad de nivel efectivo en el mundo digital.\n\nPor supuesto, los delincuentes lo explotaron. Los hackers de ransomware exigían Monero; los mercados de la dark web migraron de Bitcoin a Monero. **Pero la tecnología de privacidad en sí no es mala.** El efectivo también se usa en delitos, la mensajería cifrada Signal la usan los narcotraficantes, la red Tor se usa para comercio ilegal — no por eso prohibimos el efectivo, la mensajería cifrada ni el enrutamiento onion.\n\nExchanges de varios países han deslistado Monero, citando cumplimiento antilavado. Es comprensible. Pero vale la pena reflexionar: en una era donde los datos se recogen sin fondo y cada compra queda registrada, **la privacidad ha pasado de lujo a necesidad.** Monero demostró una cosa — la criptografía puede proteger la privacidad financiera de la gente común. Y la mera existencia de esta tecnología es un freno a la expansión de la vigilancia."
+        },
+        {
+          "h": "Para cerrar",
+          "p": "El miedo viene de no entender. La imagen negativa de la cripto en casa proviene en gran parte del caos de las ICO de 2017. Pero si estamos dispuestos a dedicar un poco de tiempo a leer las propias palabras de Satoshi en el libro blanco de Bitcoin, a mirar las miles de aplicaciones que corren sobre Ethereum — descubrirás que no son estafas, son distintos solucionadores de problemas.\n\nEl mundo cripto tiene sustancia real, pero su papel es de «vanguardia», no de «base». Entrega la aventura a esa porción del 3 % de activos alternativos, entrega la estabilidad al seguro de Hong Kong — esa proporción es la postura más clara para que las familias comunes afronten el mundo nuevo."
+        }
+      ]
+    },
+    {
+      "id": "emerging-cbdc-vs-crypto",
+      "title": "El yuan digital y Bitcoin",
+      "subtitle": "Mapa de Activos · Emergente · Un sistema de coordenadas para los activos digitales",
+      "date": "2027-02-08",
+      "summary": "La diferencia entre el yuan digital y Bitcoin no es cuál es mejor — es si quieres eficiencia o libertad.",
+      "pin": false,
+      "category": "emerging-assets",
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "¿En qué se diferencian en realidad el yuan digital y Bitcoin?",
+          "p": "La primera pregunta de mucha gente al toparse con cripto es: el banco central chino ya está lanzando el yuan digital, entonces, ¿para qué sirve Bitcoin?\n\nEs una gran pregunta, porque aterriza justo en la línea divisoria central del mundo de los activos digitales.\n\nImagina un sistema de coordenadas bidimensional. **El eje horizontal es el «grado de descentralización»**: a la izquierda, controlado por completo por una autoridad central; a la derecha, sin control de una sola entidad. **El eje vertical es «basado en blockchain o no»**: arriba, sí; abajo, no.\n\nEl yuan digital se sienta en la **esquina superior izquierda**: muy centralizado, emitido y controlado por el banco central, técnicamente con algunos elementos de libro distribuido pero esencialmente centralizado. Detrás está el crédito del Estado — lo que confías es un texto legal y el balance del banco central.\n\nBitcoin se sienta en la **esquina inferior derecha**: plenamente descentralizado, sin emisor, red mantenida por decenas de miles de nodos en todo el mundo. Detrás están las matemáticas y la criptografía — lo que confías es el código y los mecanismos de incentivo.\n\nLos dos no compiten; son más bien **dos vías paralelas.** El objetivo del yuan digital es hacer el sistema fiduciario más eficiente — pagos más rápidos, regulación más precisa, transmisión de política monetaria más fluida. El objetivo de Bitcoin nunca fue «hacer el sistema existente más eficiente» — es **ofrecer una manera completamente distinta de almacenar y transferir valor** — independiente de cualquier nación, sin pedir permiso a nadie.\n\n> La diferencia entre el yuan digital y Bitcoin no es cuál es mejor — es si quieres eficiencia o libertad."
+        },
+        {
+          "h": "Si el yuan digital ya es bueno, ¿qué escenarios únicos tiene la cripto?",
+          "p": "Detrás de esta pregunta se esconde un supuesto oculto: que vivimos en un país con infraestructura financiera madura y moneda estable.\n\nPero 1.400 millones de adultos en el mundo **aún no tienen cuenta bancaria.** La mayoría vive en el África subsahariana, el sur de Asia y América Latina. Sin tarjetas de crédito, sin préstamos, ni siquiera una forma segura de ahorrar. Pero tienen teléfono.\n\n**Con solo un teléfono y red, cualquiera puede crear una cartera cripto en cinco minutos y recibir transferencias desde cualquier punto de la tierra.** Sin KYC, sin aprobación bancaria, sin depósito mínimo.\n\nOtro escenario: en 2022, la lira turca perdió más del 40 % en un año; al peso argentino le fue peor. ¿Qué hace la gente común de allí? Un número creciente convierte su sueldo a USDT — una stablecoin anclada 1:1 al dólar — y lo aparca en protocolos de finanzas descentralizadas por una rentabilidad anualizada. Eso suena a «gestión patrimonial», pero para ellos es una **estrategia de supervivencia para preservar el poder adquisitivo.**\n\nLuego está la remesa transfronteriza. El sistema SWIFT tradicional tarda entre 2 y 5 días hábiles en una transferencia transfronteriza, con comisiones de hasta el 10 % del importe. Con stablecoins o la red Lightning de Bitcoin, **llega en minutos, por menos del 1 % en comisiones.** En El Salvador, Bitcoin ya es moneda de curso legal — un vendedor ambulante puede cobrarte un café en Bitcoin. Esto no es ciencia ficción.\n\nUn escenario más, poco comentado: **pagos resistentes a la censura.** En 2010, tras el corte simultáneo de Visa, Mastercard y PayPal a WikiLeaks, siguió recibiendo donaciones por Bitcoin. Tras estallar la guerra en Ucrania en 2022, las donaciones cripto superaron los 200 millones de dólares, sorteando el sistema bancario tradicional y llegando al instante."
+        },
+        {
+          "h": "¿Qué tiene que ver todo esto con «especular con monedas»?",
+          "p": "Esta es la parte peor entendida.\n\nLa cripto tiene dos caras: **una capa tecnológica y una capa especulativa.** Los medios solo informan de la segunda — quién se hizo rico de la noche a la mañana, qué exchange huyó con el dinero, qué moneda se desplomó otro 90 %. Pero la capa tecnológica sigue creciendo en silencio: el protocolo de préstamos descentralizado Aave supera los 10.000 millones bloqueados; la herramienta de pago transfronterizo Strike opera en África; los NFT dejan por primera vez que los creadores ganen directamente de sus fans, sin que ninguna plataforma se lleve comisión.\n\n**Las burbujas son naturaleza humana, no culpa de la tecnología.** Cuando estalló la burbuja puntocom en 2000, el Nasdaq cayó un 78 % y quebraron incontables empresas. Pero cuando la burbuja se disipó, quedaron Amazon, Google y toda la infraestructura de la economía digital. La cripto está pasando por lo mismo."
+        },
+        {
+          "h": "Para cerrar",
+          "p": "Podemos no gustar de Bitcoin, y podemos quedarnos fuera de cualquier trading cripto. Pero si lo que te importa es **una opción financiera no controlada por una única institución** — una herramienta que deja a la gente común protegerse cuando se hunde su moneda —, entonces entenderla es más poderoso que ignorarla.\n\nPara la mayoría de las familias, los criptoactivos son «dinero rápido», no la «base». Dedica un 3 % de tu posición a mirar el futuro, aparca el 97 % en el seguro de Hong Kong para defender el presente — esa proporción es el punto de equilibrio entre la razón y la imaginación."
+        }
+      ]
+    },
+    {
+      "id": "emerging-blockchain-basics",
+      "title": "Blockchain, cripto y Web3",
+      "subtitle": "Mapa de Activos · Emergente · La lógica subyacente",
+      "date": "2027-02-01",
+      "summary": "El blockchain nunca nació para especular con monedas — es una respuesta nueva al antiguo problema de la «confianza».",
+      "pin": false,
+      "category": "emerging-assets",
+      "body": [
+        {
+          "h": "",
+          "p": ""
+        },
+        {
+          "h": "¿Por qué necesitamos un «intermediario de confianza»?",
+          "p": "En septiembre de 2008, Lehman Brothers se desplomó y el sistema financiero global empezó a fallar en cascada. Los bancos congelaron cuentas, los gobiernos corrieron a rescatar y los depósitos de la gente común casi se esfumaron. En ese mismo momento, una persona (o un grupo) que se hacía llamar Satoshi Nakamoto escribía un libro blanco titulado: «Bitcoin: un sistema de efectivo electrónico entre pares».\n\nAntes de Bitcoin, todo intercambio de valor dependía de un intermediario: bancos que garantizan transferencias, Alipay que custodia pagos, agentes inmobiliarios que verifican títulos. Esos intermediarios existen porque no confiamos los unos en los otros. Necesitas una autoridad que lleve los libros, que confirme que «este dinero de verdad se movió de su cuenta a la tuya».\n\n**La confianza tiene un coste.** Los bancos cobran comisiones, las remesas transfronterizas tardan días, y la moneda de algunos países puede perder la mitad de su valor de la noche a la mañana. Y más importante aún: el propio intermediario puede fallar — Lehman Brothers es el ejemplo.\n\nSatoshi hizo una pregunta: **¿y si no necesitáramos intermediario? ¿Y si dejáramos que todos llevaran los libros a la vez, de modo que para manipular tuvieras que engañar a todos simultáneamente?**\n\nEso es lo que el blockchain se propone hacer.\n\n> El blockchain nunca nació para especular con monedas — es una respuesta nueva al antiguo problema de la «confianza»."
+        },
+        {
+          "h": "¿Qué obliga al blockchain a ser «honesto»?",
+          "p": "Imagina esto: 50 alumnos en una clase, cada uno con un libro de cuentas idéntico. Cada transacción — Zhang San envía a Li Si 10 yuanes — queda anotada por los 50 a la vez. Si alguien quisiera cambiar en secreto su saldo de 10 a 100, tendría que alterar a la vez los libros de más de la mitad de la clase.\n\nEn una red global de decenas de miles de ordenadores, eso es casi imposible. **No es una restricción moral, sino matemática.** El coste de hacer trampa supera con creces la ganancia de llevar los libros honestamente.\n\nEn términos técnicos, esto se llama **libro mayor distribuido**: sin servidor central, todos los nodos iguales; un **mecanismo de consenso**: todos juntos deciden qué transacción es válida; **criptografía**: las matemáticas garantizan que las firmas son reales y que la historia no se puede alterar.\n\nJunta esos tres y obtienes el blockchain. En su núcleo es una **«máquina de confianza»** — deja que un grupo de desconocidos que no se conocen intercambien valor con seguridad, sin que ninguna autoridad avale."
+        },
+        {
+          "h": "¿Qué papel juega la criptomoneda en este sistema?",
+          "p": "Una red blockchain necesita **incentivos económicos** para sostenerse. ¿Quién lleva los libros? ¿Por qué molestarse? La respuesta de Bitcoin: quienes llevan los libros ganan **Bitcoin como recompensa.**\n\nEs como una autopista que necesita peajes para mantenerse, y Bitcoin es el «peaje» de esta autopista blockchain. Todo el que ayuda a mantener la red (mineros o validadores) cambia potencia de cálculo por criptoactivos. Sin ese incentivo, una cadena pública no puede auto-organizarse ni auto-funcionar.\n\nAsí que **la criptomoneda no es todo el blockchain** — pero es la sangre indispensable de una cadena pública. Mucha gente oye «moneda» y piensa en especulación y burbujas, pero se pierde lo esencial: la moneda existe para que una red descentralizada siga funcionando, no para que te hagas rico de la noche a la mañana."
+        },
+        {
+          "h": "¿Cómo se relaciona Web3 con ambos?",
+          "p": "Web1 fue la era de «solo lectura»: solo podías ver páginas, no interactuar. Web2 fue la era de «leer y escribir»: podías publicar en Weibo, subir vídeos, escribir comentarios, pero tus datos pertenecían a las plataformas. Cada foto que subías, cada palabra que escribías, generaba valor para Facebook y WeChat, y tu única recompensa era «uso gratuito».\n\n**Web3 es la era de «leer, escribir y poseer».** Tu identidad es una dirección de cartera, no un número de teléfono. Tus creaciones se vuelven activos digitales on-chain, no un registro en un servidor. Puedes llevar tu gráfico social y tus datos de una app a otra — las plataformas ya no pueden atraparte.\n\nEl cimiento de Web3 es el **blockchain** (infraestructura de confianza), su combustible la **criptomoneda** (incentivo económico) y su alma la **descentralización** (devolver el poder de las plataformas a los individuos).\n\nNo es una solución perfecta, y no necesariamente reemplazará de golpe el sistema financiero existente. Pero representa una dirección nueva: **cuando no confíes en nadie, al menos puedes confiar en las matemáticas.**"
+        },
+        {
+          "h": "Para cerrar",
+          "p": "Explicamos todo esto no para convencerte de comprar monedas. Entender la tecnología no significa ir a por todas. Pero entenderla te mantiene con la cabeza clara en este campo ruidoso — sabiendo qué es real y qué es burbuja. Y cuando te metas en el bolsillo ese «dinero rápido» de las cripto, recuerda darle un ancla — **el seguro de Hong Kong es el activo cierto que asegura tus ganancias.**"
+        }
+      ]
+    }
+  ],
+  "account": [
+    {
+      "id": "hk-crs-tax",
+      "title": "En la era CRS, ¿cuáles son exactamente las",
+      "subtitle": "Academia de Seguros de Hong Kong · La verdad sobre la ansiedad de cumplimiento",
+      "date": "2026-09-19",
+      "summary": "Bajo CRS, ¿se informa una póliza de Hong Kong y supone eso pagar impuestos atrasados? Este artículo explica qué información se intercambia, en qué condición se reporta la póliza, separa la obligación de informar de la deuda tributaria y da tres principios para contratar cumpliendo la norma.",
+      "pin": false,
+      "category": "tax-crs",
+      "body": [
+        {
+          "h": "",
+          "p": "El intercambio automático de información fiscal (CRS) despierta dudas legítimas entre quienes contratan seguros en Hong Kong. Lo central no es si declaras o no, sino entender qué se reporta, a quién y en qué casos. Este artículo aclara el marco para que tomes decisiones con tranquilidad y dentro de la ley."
+        }
+      ]
+    },
+    {
+      "id": "offshore-account-lifecycle",
+      "title": "Gestión de la línea de vida de las cuentas",
+      "subtitle": "El Despertar del Guardián · La Línea de Vida de la Cuenta",
+      "date": "2026-08-25",
+      "summary": "Tras abrir con gran esfuerzo una cuenta offshore, se cierra definitivamente por una sola transferencia no cumplidora.",
+      "pin": false,
+      "category": "account-care",
+      "body": [
+        {
+          "h": "",
+          "p": "Tras abrir con gran esfuerzo una cuenta offshore, se cierra definitivamente por una sola transferencia no cumplidora; una línea roja que muchos solo sienten cuando ya la han pisado. Este artículo enumera las cuatro líneas rojas de cierre que jamás hay que tocar y las tres reglas de mantenimiento —constancia de activos, transferencias entre cuentas propias y cadena de comportamiento coherente— para que la cuenta no te falle en el momento crítico."
+        }
+      ]
+    },
+    {
+      "id": "talent-visa-asset-strategy",
+      "title": "Estatus de Alto Talento / Migrante de Calidad y",
+      "subtitle": "El Despertar del Guardián · Identidad y Activos",
+      "date": "2026-08-23",
+      "summary": "Tras el lanzamiento de los programas «Pase de Alto Talento» y «Migrante de Calidad» de Hong Kong, cientos de miles de élites del continente solicitaron la residencia.",
+      "pin": false,
+      "category": "bank-account",
+      "body": [
+        {
+          "h": "",
+          "p": "Tras el lanzamiento de los programas «Pase de Alto Talento» y «Migrante de Calidad» de Hong Kong, cientos de miles de élites del continente solicitaron la residencia; pero algunos se afanan en renovaciones y días de estancia olvidando la pregunta: ¿para qué sirve realmente ese estatus? Este artículo recuerda que la identidad es solo un medio, mientras que la diversificación de jurisdicción de los activos y la redundancia de la familia son el fin."
+        }
+      ]
+    },
+    {
+      "id": "hongkong-bank-account-pass",
+      "title": "La lógica de abrir una cuenta bancaria en Hong",
+      "subtitle": "El Despertar del Guardián · Apertura de Cuenta Bancaria",
+      "date": "2026-08-21",
+      "summary": "Muchos amigos del continente entienden de forma simplista «abrir una cuenta en Hong Kong» como: una tarjeta más que puede pasar y tener divisas.",
+      "pin": false,
+      "category": "bank-account",
+      "body": [
+        {
+          "h": "",
+          "p": "Muchos amigos del continente entienden de forma simplista «abrir una cuenta en Hong Kong» como: una tarjeta más que puede pasar y tener divisas; esa lectura subestima enormemente su valor estratégico. Este artículo explica las tres funciones centrales —liquidación multidivisa, conexión a los mercados globales y nodo de salida de capital cumplidor— y por qué lo difícil no es abrir la cuenta, sino mantenerla."
+        }
+      ]
+    },
+    {
+      "id": "tax-planning-crs-era",
+      "title": "Planificación fiscal en la era de la",
+      "subtitle": "El Despertar del Guardián · La Era CRS",
+      "date": "2026-08-15",
+      "summary": "La planificación fiscal bajo CRS no consiste en esconder activos, sino en cambiar su naturaleza jurídica y la jurisdicción que los rige. Este artículo explica qué prácticas dejaron de funcionar con el intercambio de información y qué pueden aún hacer legítimamente pólizas y fideicomisos.",
+      "pin": false,
+      "category": "tax-crs",
+      "body": [
+        {
+          "h": "",
+          "p": "La vieja era offshore de esconder y ocultar dinero ha muerto; la asignación global cumplidora apenas comienza. Este artículo explica cómo el CRS hace inútil el truco de la invisibilidad y por qué la nueva lógica de Hong Kong no es «esconder», sino cambiar la naturaleza de los activos y reestructurar la jurisdicción fiscal dentro de la plena transparencia."
+        }
+      ]
+    }
+  ],
+  "property": [
     {
       "id": "hk-property-to-insurance",
       "title": "¿Por qué vender vivienda y contratar un seguro?",
@@ -1683,6 +1703,7 @@ export const GENERATED_ARTICLES_es: Record<string, Article[]> = {
       "date": "2026-08-01",
       "summary": "Que una casa pase de «activo que genera ingresos» a «pasivo atrapado» suele estar a una sola crisis de liquidez.",
       "pin": false,
+      "category": "property-vs-insurance",
       "body": [
         {
           "h": "",

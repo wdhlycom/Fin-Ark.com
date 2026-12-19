@@ -3,7 +3,8 @@ id: "gold-central-banks-china-russia"
 title: "What Central Banks Are Quietly Swapping: Why China and Russia Are Doubling Down on Gold"
 subtitle: "King of Metals · Gold · Central-Bank Buying"
 date: 2026-12-14
-section: gold
+section: allocation
+category: gold
 wechat_status: planned
 lang: en
 summary: "China and Russia are not buying gold to fight inflation — they are replacing US Treasuries as their counterparty. Understand why these two central banks are loading up, and you will see why ordinary households should hold a no-counterparty asset too."
@@ -50,3 +51,7 @@ Most people keep everything in deposits, funds, property, and policies — and a
 Gold's purpose is to fill that one empty slot: a hard asset that depends on no institution and no national credit. A small slice of the family balance sheet — say 5% to 10% — is enough.
 
 > Central banks are backstopping national credit. You are backstopping your family's floor. The logic is the same — you just have to do it yourself.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

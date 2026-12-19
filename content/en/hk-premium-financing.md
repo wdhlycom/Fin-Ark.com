@@ -4,6 +4,7 @@ title: "Premium Financing: The Three Who Should, and One Who Should Not"
 subtitle: "HK Insurance Academy · The Leverage Play for High-Net-Worth Clients"
 date: 2026-09-12
 section: insurance
+category: hong-kong
 summary: "Premium financing looks like cheap leverage until the rate moves or the bank calls the loan. Here is the calculation, and the one condition that turns it from an advantage into a trap."
 lang: en
 ---
@@ -54,3 +55,7 @@ Understanding this level, when you look at Hong Kong insurance's "multi-currency
 ## 6. In closing
 
 Premium financing represents the high-end tier of Hong Kong insurance — high threshold, highly specialized. We don't recommend ordinary families touch it, but we do recommend knowing it exists — because it proves one thing: the same money, placed in different financial systems, can grow wildly different possibilities.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

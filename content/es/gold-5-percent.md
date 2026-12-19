@@ -3,7 +3,8 @@ id: "gold-5-percent"
 title: "En 2026, con el sistema fiduciario aflojando"
 subtitle: "Mapa de Activos · Oro · Mantener la línea de fondo"
 date: 2026-11-28
-section: gold
+section: allocation
+category: gold
 summary: "Cuando todos los activos de papel apuestan a que «el futuro será mejor», el oro apuesta a que «si viene lo peor, yo sigo aquí»."
 lang: es
 ---

@@ -3,7 +3,8 @@ id: "fund-industry-harvest-trap"
 title: "قواعد الحصاد الخفية لصناعة الصناديق"
 subtitle: "يقظة الحارس · حصاد الصناديق"
 date: 2026-08-18
-section: guardian
+section: viewpoint
+category: cycle-risk
 summary: "احتفظ البعض بصناديق عامة وصناديق خاصة شهيرة ومنتجات مصرفية لسنوات، ثم اكتشف عند كشف الحساب شيئاً سخيفاً: الشركة تبعث بتقارير مفرحة كل عام، بينما رأس ماله هو يتقلص."
 lang: ar
 ---

@@ -3,7 +3,8 @@ id: "us-stock-23hour-trading"
 title: "Five Days a Week, 23 Hours a Day: US Stocks Turn On 'All-Day Pumping' — How Should You Place Your Wealth?"
 subtitle: "Ark Insights · US Markets Watch"
 date: 2026-12-20
-section: arkPilot
+section: capital
+category: us-stocks
 lang: en
 summary: "The push by Nasdaq and other US exchanges toward 'five days a week, 23 hours a day' trading is no mere technical upgrade — it is a battle for liquidity across global time zones. In an age of stock competition, market competition has become a brutal zero-sum game. Facing a 'capital-devouring giant' that keeps absorbing global funds, individual investors can only defend their purchasing power by breaking free of geographic and asset-class obsessions."
 ---
@@ -41,3 +42,7 @@ Facing such a transformation, how should ordinary investors or high-net-worth fa
 Embrace the era's dividend of expanding virtual wealth on the offense, and isolate extreme risk with certain cash flow on the defense — this may be the most robust way for ordinary people to break through in the age of the "capital-devouring giant."
 
 <center>—— FIN-ARK · A Safe Harbor in Turbulent Times ——</center>
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

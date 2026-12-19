@@ -2,7 +2,7 @@ import { renderToString } from 'react-dom/server';
 import App from './App';
 import { seoHeadTags } from './seo';
 import { I18N, SECTIONS, type Lang, type SectionId } from './i18n';
-import { SERIES_ORDER } from './data/guardianSeries';
+import { SECTION_CATEGORIES } from './sections';
 import { TOPIC_PAGES, topicToPath, topicCopy } from './data/topicPages';
 import {
   LANGS,
@@ -48,6 +48,7 @@ export function collectRoutes(): string[] {
     routes.push(withLang(lang, '/'));
     for (const sec of SECTIONS) {
       routes.push(withLang(lang, viewToPath(sec as SectionId)));
+      for (const c of SECTION_CATEGORIES[sec as SectionId]) routes.push(withLang(lang, `/${sec}/${c.slug}`));
       if (hasContent) {
         for (const a of articles[sec as SectionId] ?? []) {
           routes.push(withLang(lang, articleToPath(sec as SectionId, a.slug ?? a.id)));
@@ -106,13 +107,9 @@ export function collectSitemapEntries(): SitemapEntry[] {
     const articles = I18N[lang].articles;
     for (const s of staticViews) {
       // 板块页：该语言无实质内容（薄着陆页）不进 sitemap（与 noindex 一致）。
-      // guardian 特殊：聚合页只渲染命中 SERIES_ORDER 的文章（es/ar 为独立翻译 id，聚合页为空壳）。
       const isSection = (SECTIONS as string[]).includes(s.view);
       const secList = isSection ? articles[s.view as SectionId] ?? [] : [];
       if (isSection && secList.length === 0) continue;
-      if (s.view === 'guardian' && !secList.some((a) => SERIES_ORDER.some((e) => e.id === a.id))) {
-        continue;
-      }
       const path = viewToPath(s.view);
       entries.push({
         path: withLang(lang, path),
@@ -123,6 +120,10 @@ export function collectSitemapEntries(): SitemapEntry[] {
     }
 
     for (const sec of SECTIONS) {
+      for (const c of SECTION_CATEGORIES[sec]) {
+        if ((articles[sec] ?? []).some((a) => a.category === c.slug))
+          entries.push({ path: withLang(lang, `/${sec}/${c.slug}`), group: `category:${sec}/${c.slug}`, priority: '0.75', changefreq: 'weekly' });
+      }
       for (const a of articles[sec] ?? []) {
         entries.push({
           path: withLang(lang, articleToPath(sec, a.slug ?? a.id)),
@@ -187,11 +188,7 @@ export function collectLlmsSections(lang: Lang = DEFAULT_LANG as Lang): LlmsSect
   const out: LlmsSection[] = [];
   for (const sec of SECTIONS) {
     const list = d.articles[sec] ?? [];
-    // guardian 聚合页只渲染命中系列顺序的文章（与 sitemap / noindex 规则一致）
-    const count =
-      sec === 'guardian'
-        ? list.filter((a) => SERIES_ORDER.some((e) => e.id === a.id)).length
-        : list.length;
+        const count = list.length;
     if (count === 0) continue;
     out.push({ id: sec, label: d.nav[sec], path: withLang(lang, viewToPath(sec)), count });
   }
@@ -238,7 +235,7 @@ export function collectLlmsEntries(lang: Lang = DEFAULT_LANG as Lang): LlmsEntry
   for (const sec of SECTIONS) {
     const list = d.articles[sec] ?? [];
     const filtered =
-      sec === 'guardian' ? list.filter((a) => SERIES_ORDER.some((e) => e.id === a.id)) : list;
+      list;
     for (const a of filtered) {
       const summary = String(a.summary || a.subtitle || '')
         .replace(/\s+/g, ' ')

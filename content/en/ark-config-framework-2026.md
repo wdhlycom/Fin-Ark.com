@@ -3,7 +3,8 @@ id: "ark-config-framework-2026"
 title: 'Beyond the "Blind-Buy" Era'
 subtitle: "Ark Insights · The Macro Telescope"
 date: 2026-11-09
-section: arkPilot
+section: allocation
+category: principles
 summary: 'The deciding factor in allocation was never "calling the next trend" — it’s "having a foundation no matter where the trend goes."'
 lang: en
 ---
@@ -42,3 +43,7 @@ After 2026, wealth belongs to those with a framework and discipline, not those w
 
 > **In an age of uncertainty, you need to board your family's Financial Ark as soon as possible.**
 > [Book a 1-on-1 offshore asset diagnostic →](https://fin-ark.com/consult)
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

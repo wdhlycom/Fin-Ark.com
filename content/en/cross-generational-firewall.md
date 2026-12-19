@@ -3,7 +3,8 @@ id: "cross-generational-firewall"
 title: "The Cross-Generational Firewall"
 subtitle: "Guardian's Awakening · Cross-Generational Succession"
 date: 2026-08-27
-section: guardian
+section: allocation
+category: principles
 summary: "Handing everything to children at once is often the weakest form of succession. This piece unpacks two policy mechanisms that partly substitute for a trust - unlimited insured replacement and death-benefit payment options - and the family structures each suits."
 lang: en
 ---
@@ -77,3 +78,7 @@ The highest realm of wealth succession isn't pursuing maximum efficiency, immedi
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, a self-test sheet: the ten-metric asset checkup. Ten minutes to see clearly whether your wealth is healthy.*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

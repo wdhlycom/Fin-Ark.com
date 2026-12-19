@@ -3,7 +3,8 @@ id: "ark-offshore-3levels"
 title: "Los tres niveles de la asignación de activos"
 subtitle: "Visión del Arca · La Brújula Offshore"
 date: 2026-09-20
-section: arkPilot
+section: allocation
+category: principles
 summary: "La asignación offshore no va de quién tiene herramientas más sofisticadas — va de quién tiene una estructura que encaje mejor con su escala real de activos."
 lang: es
 ---

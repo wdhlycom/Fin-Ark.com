@@ -4,6 +4,7 @@ title: "Multi-Currency Savings Insurance: The Switch Nobody Explains"
 subtitle: "HK Insurance Academy · A Policy with a Built-In FX Moat"
 date: 2026-08-15
 section: insurance
+category: hong-kong
 summary: "Most buyers hear "switch currencies" and assume it is free and instant. The window, the rate and the effect on illustrated returns are what actually decide whether the switch helps."
 lang: en
 ---
@@ -48,3 +49,7 @@ Hand the complexity to time; keep the simplicity for yourself.
 ## 6. In closing
 
 Currency diversification is essentially installing a "shock absorber" in family assets. You may not use it immediately, but when the earthquake comes, having or not having that absorber changes the outcome entirely. The multi-currency account of a Hong Kong savings policy is that cheap, easy, always-available shock absorber.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

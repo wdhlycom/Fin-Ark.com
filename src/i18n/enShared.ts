@@ -3,12 +3,12 @@ import type { Dict } from './types';
 export const EN_SHARED: Omit<Dict, 'articles'> = {
   nav: {
     home: 'Home',
-    insurance: 'Insurance Academy',
-    trust: 'Trust & Family Office',
-    gold: 'Physical Gold',
-    emerging: 'Emerging Assets',
-    arkPilot: 'Ark Viewpoint',
-    guardian: 'The Awakening',
+    viewpoint: 'Ark View',
+    allocation: 'Allocation',
+    insurance: 'Global Insurance',
+    property: 'Overseas Property',
+    capital: 'Capital Markets',
+    account: 'Account Guide',
     assetmap: 'Asset Map',
     about: 'About Ark',
     topics: 'Topics',
@@ -49,7 +49,7 @@ export const EN_SHARED: Omit<Dict, 'articles'> = {
         accent: '#F59E0B',
       },
       {
-        id: 'trust',
+        id: 'allocation',
         title: 'Trust & Family Office',
         subtitle: 'Wealth Protection & Sovereign Trust',
         role: 'Professional Endorsement · Dimension Raiser',
@@ -60,7 +60,7 @@ export const EN_SHARED: Omit<Dict, 'articles'> = {
         accent: '#2DD4BF',
       },
       {
-        id: 'gold',
+        id: 'allocation',
         title: 'Physical Gold',
         subtitle: 'Physical Gold Allocation & Ultimate Safe-Haven',
         role: 'Macro Defense · Opening Play',
@@ -71,7 +71,7 @@ export const EN_SHARED: Omit<Dict, 'articles'> = {
         accent: '#D4AF37',
       },
       {
-        id: 'emerging',
+        id: 'capital',
         title: 'Emerging Assets',
         subtitle: 'Alternative Web3 Digital Gold vs Fiat Devaluation',
         role: 'Frontier Exploration · Accent Pillar',
@@ -82,7 +82,7 @@ export const EN_SHARED: Omit<Dict, 'articles'> = {
         accent: '#A78BFA',
       },
       {
-        id: 'arkPilot',
+        id: 'viewpoint',
         title: 'Ark Viewpoint',
         subtitle: 'Dynamic Blog · Trust Bond',
         role: 'Continuously Updated · Trust Bond',

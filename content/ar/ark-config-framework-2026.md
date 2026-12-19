@@ -3,7 +3,8 @@ id: "ark-config-framework-2026"
 title: "ما بعد عصر «الشراء بعينين مغمضتين»"
 subtitle: "رؤية السفينة · المنظار الكلي"
 date: 2026-11-09
-section: arkPilot
+section: allocation
+category: principles
 summary: "العامل الحاسم في التوزيع لم يكن يوماً «تخمين الاتجاه القادم»، بل «امتلاك أساس يصمد أينما اتجهت الرياح»."
 lang: ar
 ---

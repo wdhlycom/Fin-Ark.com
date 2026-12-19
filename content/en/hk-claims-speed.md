@@ -4,6 +4,7 @@ title: "Is Hong Kong Insurance Claims Fast?"
 subtitle: "HK Insurance Academy · Breaking the 'Overseas Claims Are Hard' Bias"
 date: 2026-09-05
 section: insurance
+category: hong-kong
 summary: "Claims speed depends on product type: savings policies rarely involve a claim at all, while critical illness and medical cover do. This piece separates the two, clarifies what the quoted timelines actually measure, and points to one clause that practitioners check first."
 lang: en
 ---
@@ -54,3 +55,7 @@ Our advice to clients is simple:
 ## 6. In closing
 
 "Overseas insurance claims are hard" is an amplified narrative. The real situation: complete materials, truthful declaration, proper channels — Hong Kong insurance's claims efficiency differs little from the mainland's, and thanks to the incontestability clause, long-term certainty is even stronger. Fear claims, not because you didn't buy right or declare right.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

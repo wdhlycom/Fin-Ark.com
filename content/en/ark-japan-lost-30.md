@@ -3,7 +3,8 @@ id: "ark-japan-lost-30"
 title: "What Can China Learn From Japan's Lost 30 Years?"
 subtitle: "Ark Insights · The Macro Telescope"
 date: 2026-09-10
-section: arkPilot
+section: viewpoint
+category: world-order
 summary: "The real risk isn't what assets you hold — it's that all your assets hang on one single rope."
 lang: en
 ---
@@ -41,3 +42,7 @@ Japan's story tells us: diversification isn't speculation — it's a survival in
 
 > **In an age of uncertainty, you need to board your family's Financial Ark as soon as possible.**
 > [Book a 1-on-1 offshore asset diagnostic →](https://fin-ark.com/consult)
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

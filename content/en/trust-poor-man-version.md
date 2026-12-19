@@ -3,7 +3,8 @@ id: "trust-poor-man-version"
 title: "Why Call an HK Policy a Poor Man's Trust?"
 subtitle: "Asset Map · Trust · A Policy's Trust-Like Powers"
 date: 2026-11-28
-section: trust
+section: allocation
+category: trust
 summary: "A Hong Kong policy is called the poor man's family trust because it delivers several succession functions at far lower cost. This piece checks three of them against a real trust, shows the gap, and explains why the cost comparison is the decisive part."
 lang: en
 ---
@@ -41,3 +42,7 @@ For the same "directed succession + cross-generational + isolation" effect, the 
 ## 5. In closing
 
 Don't chase a trust blindly just because the word sounds sophisticated. For most families, a well-designed Hong Kong policy already delivers the succession outcome you actually need. When your asset size and complexity truly reach the point that calls for a trust, it'll be waiting there for you.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

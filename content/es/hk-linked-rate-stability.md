@@ -3,7 +3,8 @@ id: "hk-linked-rate-stability"
 title: "El misterio del tipo de cambio vinculado"
 subtitle: "El Despertar del Guardián · El Tipo de Cambio Vinculado"
 date: 2026-08-10
-section: guardian
+section: viewpoint
+category: currencies
 summary: "El dólar de Hong Kong no es un pagaré, sino un recibo de entrega de activos en USD."
 lang: es
 ---

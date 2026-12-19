@@ -3,7 +3,8 @@ id: "hongkong-antifragile-first-stop"
 title: "Why Is Hong Kong the First Stop?"
 subtitle: "Guardian's Awakening · Hong Kong, First Stop"
 date: 2026-08-08
-section: guardian
+section: viewpoint
+category: world-order
 summary: "Why call Hong Kong the first stop for antifragility? This piece works by negative confirmation - ruling out alternatives one by one - and argues the remaining advantage is not yield but asymmetric choice across legal systems and currencies, with the limits of that claim."
 lang: en
 ---
@@ -88,3 +89,7 @@ Hong Kong, as the Chinese family's first stop toward antifragility, derives its 
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, thoroughly explain one of the most misunderstood numbers: the RMB exchange rate. Why might assets you thought were stable simply be "shrinking" quietly?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

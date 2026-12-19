@@ -3,7 +3,8 @@ id: "hk-tokenized-gold-what"
 title: "ما هو «الذهب المرمّز» في هونغ كونغ"
 subtitle: "خريطة الأصول · الذهب · بنية تسوية جديدة"
 date: 2026-11-10
-section: gold
+section: allocation
+category: gold
 summary: "ليس شراء ذهب ومغادرة — بل إضافة سجل قابل للتتبع على السلسلة لذهب محفوظ أصلًا في حفظ البنك."
 lang: ar
 ---

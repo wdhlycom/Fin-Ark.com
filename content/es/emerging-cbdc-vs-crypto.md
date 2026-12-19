@@ -3,7 +3,8 @@ id: "emerging-cbdc-vs-crypto"
 title: "El yuan digital y Bitcoin"
 subtitle: "Mapa de Activos · Emergente · Un sistema de coordenadas para los activos digitales"
 date: 2027-02-08
-section: emerging
+section: capital
+category: emerging-assets
 summary: "La diferencia entre el yuan digital y Bitcoin no es cuál es mejor — es si quieres eficiencia o libertad."
 lang: es
 ---

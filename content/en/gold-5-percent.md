@@ -3,7 +3,8 @@ id: "gold-5-percent"
 title: "In 2026, as the Fiat System Loosens"
 subtitle: "Asset Map · Gold · Hold the Bottom Line"
 date: 2026-11-28
-section: gold
+section: allocation
+category: gold
 summary: "When all paper assets bet on 'the future will be better,' gold bets on 'if worse comes, I'm still here.'"
 lang: en
 ---
@@ -47,3 +48,7 @@ One still, one moving — together they form a family's complete defense system.
 ## 5. In closing
 
 Keeping 5% physical gold isn't predicting doomsday, but acknowledging that "uncertainty is the norm." It's low-cost, high in psychological value, the plainest seatbelt in a family's assets. Buckle this seatbelt, then let Hong Kong insurance's compounding engine carry you forward.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

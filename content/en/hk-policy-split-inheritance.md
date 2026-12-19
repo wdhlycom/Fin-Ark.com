@@ -4,6 +4,7 @@ title: "Deconstructing Hong Kong Savings Insurance's"
 subtitle: "HK Insurance Academy · How One Policy Becomes a Family Trust"
 date: 2026-08-08
 section: insurance
+category: hong-kong
 summary: "The hard part of succession is often division, not money. This guide unpacks four mechanisms in Hong Kong savings policies - policy split, unlimited insured replacement, second policyholder and backup owner - where each fits, and how they differ from a real trust."
 lang: en
 ---
@@ -52,3 +53,7 @@ For the vast majority of middle-class and newly wealthy families, **Hong Kong in
 ## 6. In closing
 
 Inheritance is something best planned early, the more composed you'll be. You needn't decide now who gets how much, but you can now hold a policy "ready to divide, transfer, and isolate at any time." When it actually happens, the tool is in hand — far better than scrambling at the last minute.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

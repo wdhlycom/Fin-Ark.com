@@ -3,7 +3,8 @@ id: "talent-visa-asset-strategy"
 title: "صفة «المواهب الفائقة» و«المهاجرين المهرة»"
 subtitle: "يقظة الحارس · الهوية والأصول"
 date: 2026-08-23
-section: guardian
+section: account
+category: bank-account
 summary: "بعد إطلاق هونغ كونغ برنامجي «البطاقة الفائقة» و«المهاجرين المهرة»، تقدّم مئات آلاف النخب من البر الرئيسي بطلب صفة المقيم في هونغ كونغ."
 lang: ar
 ---

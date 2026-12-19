@@ -3,7 +3,8 @@ id: "civilization-bull-bear-cycle"
 title: "Los ciclos alcista-bajista de la civilización"
 subtitle: "El Despertar del Guardián · Ciclos Civilizatorios"
 date: 2026-08-05
-section: guardian
+section: viewpoint
+category: world-order
 summary: "La geografía ya no decide la dirección del destino, pero está decidiendo en silencio la frontera de la seguridad de la riqueza."
 lang: es
 ---

@@ -4,6 +4,7 @@ title: "Insuring in the US vs Hong Kong: How to Choose?"
 subtitle: "HK Insurance Academy · The Ledger of Two Offshore Routes"
 date: 2026-10-24
 section: insurance
+category: comparison
 summary: "Buying cover in the US versus Hong Kong differs on three costs: time, ongoing holding and exit. This piece compares in-person requirements, maintenance expenses and surrender flexibility, then gives a framework based on life stage and asset scale."
 lang: en
 ---
@@ -56,3 +57,7 @@ Enter through this door first; when your asset level and life stage level up, co
 ## 7. In closing
 
 US or Hong Kong — the answer isn't in "which is more prestigious," but in "which fits the current you." For the vast majority, Hong Kong insurance's low-friction nature makes it the most pragmatic first stop.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

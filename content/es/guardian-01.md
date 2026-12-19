@@ -3,7 +3,8 @@ id: es-guardian-01
 title: "El arca de la riqueza en tiempos de"
 subtitle: "El Despertar del Guardián · Prólogo"
 date: 2026-08-04
-section: guardian
+section: viewpoint
+category: world-order
 lang: es
 summary: "El arca de la riqueza en tiempos de incertidumbre es una estructura que no depende de un solo mercado, una sola moneda ni una sola institución. Esta primera entrega presenta los tres soportes: colchón de liquidez, jurisdicciones dispersas y un plan sucesorio que siga funcionando bajo presión."
 ---

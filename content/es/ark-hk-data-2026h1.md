@@ -3,7 +3,8 @@ id: "ark-hk-data-2026h1"
 title: "Leyendo los datos de seguros de Hong Kong del"
 subtitle: "Visión del Arca · La Brújula Offshore"
 date: 2026-08-21
-section: arkPilot
+section: insurance
+category: hong-kong
 summary: "Cuanto más emocional es el debate en torno a un campo, más necesitamos una mirada estructural para desmontarlo — no eslóganes para elegir bando."
 lang: es
 ---

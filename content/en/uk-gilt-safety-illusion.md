@@ -3,7 +3,8 @@ id: "uk-gilt-safety-illusion"
 title: "Asset Safety Through UK Gilts"
 subtitle: "Guardian's Awakening · The Safety Illusion"
 date: 2026-08-12
-section: guardian
+section: viewpoint
+category: cycle-risk
 summary: "UK gilts were long treated as the safest asset, but a run on credit usually starts with lost confidence in how rates are priced, not with a state going bankrupt. This piece uses that episode to show the assumptions behind any safe asset."
 lang: en
 ---
@@ -65,3 +66,7 @@ In this age without an anchor, so-called "safety" is fragile. As guardians of we
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next: we'll unveil a low-key play inside wealthy circles — Buy, Borrow, Die. How do they use policy financing to achieve near-zero-cost wealth succession?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

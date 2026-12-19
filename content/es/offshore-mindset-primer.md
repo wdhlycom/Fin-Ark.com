@@ -3,7 +3,8 @@ id: "offshore-mindset-primer"
 title: "Manual de mentalidad offshore"
 subtitle: "El Despertar del Guardián · Pensamiento Offshore"
 date: 2026-08-06
-section: guardian
+section: allocation
+category: principles
 summary: "La gente común persigue poseer más; los grandes magnates persiguen desacoplar todo: dos cogniciones de riqueza completamente distintas."
 lang: es
 ---

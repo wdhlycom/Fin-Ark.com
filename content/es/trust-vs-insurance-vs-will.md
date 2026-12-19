@@ -3,7 +3,8 @@ id: "trust-vs-insurance-vs-will"
 title: "Fideicomiso vs seguro vs testamento"
 subtitle: "Mapa de Activos · Fideicomiso · Elegir entre las tres"
 date: 2026-11-27
-section: trust
+section: allocation
+category: trust
 summary: "Un fideicomiso, un seguro y un testamento atienden partes distintas de la sucesión: control, flujo de caja y expresión de la voluntad. Este artículo compara coste de constitución, velocidad de ejecución y facilidad de modificación en una tabla, y propone una combinación antes que un ganador único."
 lang: es
 ---

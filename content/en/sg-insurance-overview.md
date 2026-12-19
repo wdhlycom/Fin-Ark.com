@@ -4,6 +4,7 @@ title: "Singapore Insurance: Why Is the Threshold"
 subtitle: "HK Insurance Academy · Singapore Market's True Positioning"
 date: 2026-10-31
 section: insurance
+category: singapore
 summary: "Singapore insurance thresholds have risen around residency, source of funds and minimum premiums. This piece explains why the market is favoured, the core features of its products, exactly where the bar moved, and how it divides the work with Hong Kong policies."
 lang: en
 ---
@@ -48,3 +49,7 @@ Some feel "Singapore is safer than Hong Kong." Actually both are mature rule-of-
 ## 6. In closing
 
 Singapore insurance is a quality second landing spot, not a scarce resource that must be grabbed at the first stop. First build the offshore-allocation foundation solidly in Hong Kong; add Singapore when you need SGD assets — a steadier pace, lower cost.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

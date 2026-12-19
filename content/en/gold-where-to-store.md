@@ -3,7 +3,8 @@ id: "gold-where-to-store"
 title: "Gold Storage in Hong Kong: The Two Options and the One Mistake"
 subtitle: "Asset Map · Gold · Geographic Diversification"
 date: 2026-11-27
-section: gold
+section: allocation
+category: gold
 summary: "Where you keep physical gold matters as much as how much you buy. This guide compares two mainstream offshore vault options with home storage, covers insurance and access limits, and asks the question most often missed: can you actually take delivery in a crisis."
 lang: en
 ---
@@ -48,3 +49,7 @@ Gold storage talks about "geographic dispersion"; Hong Kong insurance purchase t
 ## 6. In closing
 
 Buy the physical gold right, store it right — that's a true "ballast." Singapore vaults and Hong Kong safes each have advantages; the key is choosing based on your convenience and volume. But whichever you choose, remember — it and your Hong Kong insurance policy are a still-and-moving partnership, not competitors.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

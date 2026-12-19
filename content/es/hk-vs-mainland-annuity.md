@@ -4,6 +4,7 @@ title: "Seguro de Hong Kong vs anualidad del"
 subtitle: "Academia de Seguros de Hong Kong · La distancia que crea el tiempo"
 date: 2026-10-03
 section: insurance
+category: hong-kong
 summary: "A 30 años vista, el seguro de Hong Kong y la anualidad del continente divergen sobre todo por moneda, mecanismo de dividendos y parte garantizada, no por la primera línea de una ilustración. Este artículo compara las dos curvas de valor en efectivo y los supuestos que explican la diferencia."
 lang: es
 ---

@@ -3,7 +3,8 @@ id: "emerging-major-cryptocurrencies"
 title: "Bitcoin, Ethereum, and the Coins Dismissed as"
 subtitle: "Asset Map · Emerging · The Truth About Major Coins"
 date: 2027-02-15
-section: emerging
+section: capital
+category: emerging-assets
 summary: "Every major cryptocurrency was born to solve a real problem — they aren't scams, they're answers."
 lang: en
 ---
@@ -54,3 +55,7 @@ Exchanges in several countries have delisted Monero, citing anti-money-launderin
 Fear comes from not understanding. The domestic negative impression of crypto largely stems from the 2017 ICO chaos. But if we're willing to spend a little time reading Satoshi's own words in the Bitcoin white paper, looking at the thousands of applications running on Ethereum — you'll find they aren't scams, they're different problem-solvers.
 
 The crypto world has real substance, but its role is "vanguard," not "home base." Hand the adventure to the 3% alternative-asset slice, hand stability to Hong Kong insurance — that ratio is the clearest posture for ordinary families facing the new world.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -7,16 +7,9 @@ export const LANGS: { code: Lang; label: string; short: string }[] = [
   { code: 'ar', label: 'العربية', short: 'AR' },
 ];
 
-export type SectionId = 'insurance' | 'trust' | 'gold' | 'emerging' | 'arkPilot' | 'guardian';
+export type SectionId = 'viewpoint' | 'allocation' | 'insurance' | 'property' | 'capital' | 'account';
 
-export const SECTIONS: SectionId[] = [
-  'insurance',
-  'trust',
-  'gold',
-  'emerging',
-  'arkPilot',
-  'guardian',
-];
+export const SECTIONS: SectionId[] = ['viewpoint','allocation','insurance','property','capital','account'];
 
 export type Article = {
   id: string;
@@ -39,12 +32,12 @@ export type Article = {
 export type Dict = {
   nav: {
     home: string;
+    viewpoint: string;
+    allocation: string;
     insurance: string;
-    trust: string;
-    gold: string;
-    emerging: string;
-    arkPilot: string;
-    guardian: string;
+    property: string;
+    capital: string;
+    account: string;
     assetmap: string;
     about: string;
     topics: string;

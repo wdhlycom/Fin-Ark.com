@@ -3,7 +3,8 @@ id: "offshore-account-lifecycle"
 title: "Lifeline Management of Offshore Accounts"
 subtitle: "Guardian's Awakening · Account Lifeline"
 date: 2026-08-25
-section: guardian
+section: account
+category: account-care
 summary: "After great trouble opening an offshore account, it gets permanently closed over one non-compliant transfer."
 lang: en
 ---
@@ -66,3 +67,7 @@ Put away the luck mentality. Maintain the offshore account like a credit record.
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, a neglected dividend: FX dividends and cross-currency hedging. How to turn volatility into a friend?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -4,6 +4,7 @@ title: "From Application to Activation"
 subtitle: "HK Insurance Academy · Laying the Process Open for You"
 date: 2026-09-26
 section: insurance
+category: hong-kong
 summary: "How long does a Hong Kong savings policy take from application to activation? This guide gives a standard timeline, marks the steps that require the applicant in person, and lists the three points where files most often stall, with the documents to prepare in advance."
 lang: en
 ---
@@ -58,3 +59,7 @@ Compared to buying property or setting up a trust, Hong Kong insurance's "from i
 ## 6. In closing
 
 Buying insurance in Hong Kong isn't as mysterious as rumors say, nor as casual as some claim. It has a mature, regulated, consumer-protecting process. You only need to: think through your goals, find the right person, bring complete documents, leave enough time. The rest, let the professionals run.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

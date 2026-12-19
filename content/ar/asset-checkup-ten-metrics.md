@@ -3,7 +3,8 @@ id: "asset-checkup-ten-metrics"
 title: "فحص الأصول"
 subtitle: "يقظة الحارس · فحص الأصول"
 date: 2026-08-28
-section: guardian
+section: allocation
+category: principles
 summary: "عشرة مؤشرات تستطيع مراجعتها بنفسك: التركز، مزيج العملات، السيولة، الاقتراض، ترتيب المستفيدين وغيرها. الفكرة الأساسية أن الوقاية الحقيقية تتم حين تكون الأسواق هادئة، لا بعد وصول الضغط."
 lang: ar
 ---

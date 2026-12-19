@@ -3,7 +3,8 @@ id: "gold-is-insurance-not-investment"
 title: "El papel del oro en la asignación de activos"
 subtitle: "Mapa de Activos · Oro · Redefiniendo su lugar"
 date: 2026-11-28
-section: gold
+section: allocation
+category: gold
 summary: "No dirías «este seguro fue una pérdida» solo porque el seguro del coche nunca pagó."
 lang: es
 ---

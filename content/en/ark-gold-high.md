@@ -3,7 +3,8 @@ id: "ark-gold-high"
 title: "Gold Just Hit a Record High"
 subtitle: "Ark Insights · The Macro Telescope"
 date: 2026-09-30
-section: arkPilot
+section: allocation
+category: gold
 summary: "After a record high, the question is what role gold plays rather than whether to chase the price. This piece treats 5% as a reserve anchor rather than a forecast, explains why it needs a cash-flow-producing partner, and flags two common mistakes after new highs."
 lang: en
 ---
@@ -39,3 +40,7 @@ The short-term level of gold can't decide your long-term safety; whether you've 
 
 > **In an age of uncertainty, you need to board your family's Financial Ark as soon as possible.**
 > [Book a 1-on-1 offshore asset diagnostic →](https://fin-ark.com/consult)
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

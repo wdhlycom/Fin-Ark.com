@@ -3,7 +3,8 @@ id: "credit-money-endgame-gold-dollar"
 title: "نهاية النقود الورقية"
 subtitle: "يقظة الحارس · نهاية المال"
 date: 2026-08-11
-section: guardian
+section: viewpoint
+category: world-order
 summary: "بينما يندفع الدين السيادي العالمي نحو ذروة تاريخية، هل يوجد في قائمة الأصول بند واحد يُعد عملة صعبة حقيقية؟"
 lang: ar
 ---

@@ -3,7 +3,8 @@ id: "hk-vs-shuibei-gold"
 title: "Hong Kong Is Becoming a Gold Reserve Center"
 subtitle: "Asset Map · Gold · On-Chain or On-Exchange, Don't Mix Them Up"
 date: 2026-11-24
-section: gold
+section: allocation
+category: gold
 lang: en
 summary: "Hong Kong moves up to the financial infrastructure layer; Shuibei stays in the industrial and consumer layer. It's a division of labor, not competition."
 ---
@@ -68,3 +69,7 @@ The on-chain advantages — 7×24 trading, T+0 settlement, programmable composit
 If you just want gold exposure, buying the listed ETF (e.g. 3418 or 3170) is the more practical choice today. The on-chain channel suits investors already using HashKey or OSL who want to manage crypto and traditional assets on one platform.
 
 The real turning point is the moment **tokenized gold shares are approved for VATP secondary market trading** — only then will the on-chain channel show the practical value of round-the-clock, real-time settlement. Until then, don't mythologize "going on-chain."
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

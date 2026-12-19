@@ -3,7 +3,8 @@ id: "ark-dividend-rate"
 title: "How Are Dividend Fulfilment Ratios Calculated?"
 subtitle: "Ark Insights · The Offshore Compass"
 date: 2026-10-20
-section: arkPilot
+section: insurance
+category: hong-kong
 summary: "Hong Kong dividend fulfilment ratios compare dividends actually paid with those illustrated at sale. This guide sets out the calculation, three common misreadings, and how to use the ratio when comparing policies, following the Hong Kong Insurance Authority's public definitions."
 lang: en
 ---
@@ -43,3 +44,7 @@ Once you understand the fulfillment ratio, you won't be led astray by "demonstra
 
 > **In an age of uncertainty, you need to board your family's Financial Ark as soon as possible.**
 > [Book a 1-on-1 offshore asset diagnostic →](https://fin-ark.com/consult)
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

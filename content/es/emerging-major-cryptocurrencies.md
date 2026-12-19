@@ -3,7 +3,8 @@ id: "emerging-major-cryptocurrencies"
 title: "Bitcoin, Ethereum y las monedas tachadas de"
 subtitle: "Mapa de Activos · Emergente · La verdad sobre las grandes monedas"
 date: 2027-02-15
-section: emerging
+section: capital
+category: emerging-assets
 summary: "Toda gran criptomoneda nació para resolver un problema real — no son estafas, son respuestas."
 lang: es
 ---

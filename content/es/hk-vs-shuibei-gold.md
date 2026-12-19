@@ -3,7 +3,8 @@ id: "hk-vs-shuibei-gold"
 title: "Hong Kong se vuelve centro de reserva de oro"
 subtitle: "Mapa de Activos · Oro · Encadenado o en bolsa, no los confundas"
 date: 2026-11-24
-section: gold
+section: allocation
+category: gold
 summary: "Hong Kong sube a la capa de infraestructura financiera; Shuibei se queda en la capa industrial y de consumo. Es una división del trabajo, no una competencia."
 lang: es
 ---

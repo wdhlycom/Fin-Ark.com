@@ -3,7 +3,8 @@ id: "us-stock-financialization-1970s"
 title: "Stagflation, Deficits and Unrest: How America Reversed Its Fate with a 'Financialization Gamble' Fifty Years Ago"
 subtitle: "Ark Insights · US Markets Watch"
 date: 2026-12-17
-section: arkPilot
+section: capital
+category: us-stocks
 lang: en
 summary: "In the 1970s, America was mired in stagflation — a stalling real economy, soaring fiscal deficits and social tensions at the breaking point. Facing a crisis of legitimacy, Washington did not choose painful internal austerity. Instead it launched a top-level institutional redesign called 'capitalizing the crisis' — deregulating finance and opening the gates to foreign capital, turning domestic economic pain into a financial expansion shared by global capital."
 ---
@@ -39,3 +40,7 @@ Understand this turn of the 1970s, and you understand why the Fed and the Treasu
 And for us, it answers a more practical question: in this operating system, whose benefit — and at what cost — is a household's savings and retirement money really serving. Only by understanding the rules can we decide how to build our own exit.
 
 <center>—— FIN-ARK · A Safe Harbor in Turbulent Times ——</center>
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -3,7 +3,8 @@ id: "fund-industry-harvest-trap"
 title: "Why Don't Wealth Products Make Money?"
 subtitle: "Guardian's Awakening · Fund Harvesting"
 date: 2026-08-18
-section: guardian
+section: viewpoint
+category: cycle-risk
 summary: "Someone held public funds, famous private funds, and bank wealth products for years — then pulled out the year-end statement and found something absurd: the fund company sends good-news reports every year, yet their own principal shrank."
 lang: en
 ---
@@ -82,3 +83,7 @@ Once the accounts are clear, a lot of "professional" halos dim on their own.
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, back to the big cycle: what is the iron rule of cyclical investing? And exactly where in the cycle are we right now?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

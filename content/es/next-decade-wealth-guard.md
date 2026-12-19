@@ -3,7 +3,8 @@ id: "next-decade-wealth-guard"
 title: "La próxima década"
 subtitle: "El Despertar del Guardián · Custodia de una Década"
 date: 2026-08-30
-section: guardian
+section: viewpoint
+category: cycle-risk
 summary: "Al escribir estas treinta piezas no trato de asustar a nadie ni de vender ansiedad."
 lang: es
 ---

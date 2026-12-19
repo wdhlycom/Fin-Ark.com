@@ -3,12 +3,12 @@ import type { Dict } from './types';
 export const ZH_SHARED: Omit<Dict, 'articles'> = {
   nav: {
     home: '首页',
-    insurance: '港险学院',
-    trust: '信托家办',
-    gold: '实物黄金',
-    emerging: '新型资产',
-    arkPilot: '方舟视点',
-    guardian: '守护觉醒',
+    viewpoint: '方舟视点',
+    allocation: '资产配置',
+    insurance: '全球保险',
+    property: '海外房产',
+    capital: '资本市场',
+    account: '账户流程',
     assetmap: '资产地图',
     about: '关于方舟',
     topics: '专题系列',
@@ -49,7 +49,7 @@ export const ZH_SHARED: Omit<Dict, 'articles'> = {
         accent: '#F59E0B',
       },
       {
-        id: 'trust',
+        id: 'allocation',
         title: '信托家办',
         subtitle: '财富风险隔离与家族传承',
         role: '专业背书 · 拉高维度',
@@ -60,7 +60,7 @@ export const ZH_SHARED: Omit<Dict, 'articles'> = {
         accent: '#2DD4BF',
       },
       {
-        id: 'gold',
+        id: 'allocation',
         title: '实物黄金',
         subtitle: '绝对实物本位与最后避险资产',
         role: '宏观防御 · 破题之作',
@@ -71,7 +71,7 @@ export const ZH_SHARED: Omit<Dict, 'articles'> = {
         accent: '#D4AF37',
       },
       {
-        id: 'emerging',
+        id: 'capital',
         title: '新型资产',
         subtitle: '对抗法币贬值的数字黄金',
         role: '前沿探索 · 点缀板块',
@@ -82,7 +82,7 @@ export const ZH_SHARED: Omit<Dict, 'articles'> = {
         accent: '#A78BFA',
       },
       {
-        id: 'arkPilot',
+        id: 'viewpoint',
         title: '方舟视点',
         subtitle: '动态博客 · 持续更新',
         role: '持续更新',

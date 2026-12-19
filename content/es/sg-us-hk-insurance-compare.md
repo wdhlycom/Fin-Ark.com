@@ -4,6 +4,7 @@ title: "IUL de Singapur vs IUL de EE.UU."
 subtitle: "Academia de Seguros de Hong Kong · Una tabla para ver el posicionamiento de los tres mercados"
 date: 2026-11-07
 section: insurance
+category: comparison
 summary: "Entender las diferencias entre los tres mercados importa mucho más que creer ciegamente en la promoción de cualquiera de ellos."
 lang: es
 ---

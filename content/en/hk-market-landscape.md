@@ -4,6 +4,7 @@ title: "The Full Landscape of Hong Kong's Insurance"
 subtitle: "HK Insurance Academy · Market Structure and Purchase Rules"
 date: 2026-11-14
 section: insurance
+category: hong-kong
 summary: "Who can buy Hong Kong insurance, who do you buy from, and what should you buy? This guide gives one framework: why the market ranks first-tier globally, how licensed insurers and channels divide the work, which product types suit whom, and the rules mainland applicants follow."
 pin: true
 order: 1
@@ -68,3 +69,7 @@ Additionally, since 2013, the free service scope of Hong Kong's Insurance Compla
 **The true value of Hong Kong insurance isn't a wealth-product's yield rate, but that it represents a door into global asset allocation.** Through this door, your asset's denomination currency can become dollars, your beneficiaries can span three generations, your capital can seek growth across global markets — and all of it is written into one Hong Kong-law-protected policy.
 
 > 12 of the world's top 20 insurers operate in Hong Kong — this isn't a local market, it's a global capital hub.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

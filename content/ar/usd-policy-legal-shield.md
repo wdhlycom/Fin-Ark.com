@@ -3,7 +3,8 @@ id: "usd-policy-legal-shield"
 title: "الوثيقة بالدولار مشروحة بعمق"
 subtitle: "يقظة الحارس · الوثيقة بالدولار"
 date: 2026-08-22
-section: guardian
+section: insurance
+category: hong-kong
 summary: "بمجرد ذكر التأمين، تقفز أذهان معظم الناس إلى أربع كلمات: لا يُدفع إلا عند وقوع الحدث."
 lang: ar
 ---

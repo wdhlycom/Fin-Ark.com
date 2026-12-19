@@ -4,6 +4,7 @@ title: "IUL: Is It Right for You?"
 subtitle: "HK Insurance Academy · The High Bar of US Insurance"
 date: 2026-10-10
 section: insurance
+category: united-states
 summary: "Is an indexed universal life policy right for you? This piece explains the index link, caps and floors, why the entry threshold is high, how it differs from Hong Kong participating policies on leverage and guarantees, and why we still include it in comparisons."
 lang: en
 ---
@@ -55,3 +56,7 @@ Otherwise, Hong Kong savings insurance is usually the more pragmatic starting po
 ## 6. In closing
 
 The IUL is one of the gems of America's wealth-management system, but it belongs to "the people at the very top." Understanding it is to see more clearly which level you stand on — and for the vast majority, the door of Hong Kong insurance opens at exactly the right height.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -3,7 +3,8 @@ id: "trust-vcc-cost"
 title: "Singapore VCC Setup Cost: The Annual Bill Nobody Quotes"
 subtitle: "Asset Map · Trust · Counting the Real Cost"
 date: 2026-11-27
-section: trust
+section: allocation
+category: trust
 summary: "The setup invoice is the small number. The recurring annual bill is what decides whether a VCC makes sense at your asset level — and the comparison with a Hong Kong policy changes the answer."
 lang: en
 ---
@@ -50,3 +51,7 @@ For families whose asset level sits in the "few million to tens of millions" ran
 ## 5. In closing
 
 VCCs and family offices aren't bad — they serve the ultra-high-net-worth who genuinely clear the threshold. But for the vast majority of families, chasing "grand" structures too early only lets cost devour returns. Fill up the "low-cost main account" of Hong Kong insurance first; when your level truly rises, then consider upgrading the structure — that's the steady rhythm.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

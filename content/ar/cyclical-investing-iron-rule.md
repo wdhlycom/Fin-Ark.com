@@ -3,7 +3,8 @@ id: "cyclical-investing-iron-rule"
 title: "القاعدة الحديدية للاستثمار الدوري"
 subtitle: "يقظة الحارس · القواعد الحديدية للدورات"
 date: 2026-08-19
-section: guardian
+section: viewpoint
+category: cycle-risk
 summary: "كتب هوارد ماركس، مؤسس أوكتري، عبارة تُنقل كثيراً في «الدورة»: «قد لا نعرف إلى أين يتجه المستقبل بالضبط، لكن...»"
 lang: ar
 ---

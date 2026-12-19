@@ -3,7 +3,8 @@ id: "trust-vs-insurance-vs-will"
 title: "Insurance Trust vs Will: The Step Most Families Get Wrong"
 subtitle: "Asset Map · Trust · Choosing Among the Three"
 date: 2026-11-27
-section: trust
+section: allocation
+category: trust
 summary: "These three tools are not alternatives. Control, cash flow and intent each belong to a different one — pick the wrong order and the structure costs money without moving anything."
 lang: en
 ---
@@ -56,3 +57,7 @@ These three aren't in competition; they're a relay.
 ## 5. In closing
 
 Don't get swept along by "the trust solves everything" talk, and don't be misled by "a will is enough" either. Each tool has its home turf; using them in combination is the mature approach. For 80% of families, playing the "main card" of Hong Kong insurance well already resolves most succession anxiety.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -3,7 +3,8 @@ id: "hk-tokenized-gold-what"
 title: 'What Is Hong Kong’s "Tokenized Gold"?'
 subtitle: "Asset Map · Gold · New Settlement Infrastructure"
 date: 2026-11-10
-section: gold
+section: allocation
+category: gold
 lang: en
 summary: "It isn't buying gold and walking away — it's adding a traceable on-chain record to gold already held in bank custody."
 ---
@@ -54,3 +55,7 @@ This pilot is custodied by licensed banks under regulation, far more standardize
 ## 5. Closing
 
 Hong Kong's tokenized gold is, for now, a case of "the technology works, regulation is catching up, but individuals aren't there yet." Worth following, but don't rush to treat it as a channel you can participate in. The opportunity that actually belongs to you is getting this **clear** first.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

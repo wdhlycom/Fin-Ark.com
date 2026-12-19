@@ -3,7 +3,8 @@ id: "us-stock-wealth-migration"
 title: "Property Steps Down, US Stocks Crowned at $74 Trillion: Why \"Virtual Wealth\" Ruling the World Is a Historical Inevitability"
 subtitle: "Ark Insights · US Markets Watch"
 date: 2026-12-11
-section: arkPilot
+section: capital
+category: us-stocks
 lang: en
 summary: "American households now hold $74 trillion in listed stocks and mutual funds, overtaking $49 trillion in real estate as the primary store of wealth. Why is the rising share of virtual wealth not an economic disease, but an inevitability once human productivity breaks through physical limits? This article stretches across three hundred years of history to explain the underlying logic of wealth's migration from bricks to equities."
 ---
@@ -47,3 +48,7 @@ Seeing this layer clearly is the only way to truly understand how modern financi
 Only by seeing the direction of wealth's century-long migration can we decide which side to stand on.
 
 <center>—— FIN-ARK · A Safe Harbor in Turbulent Times ——</center>
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -7,28 +7,29 @@ import { type SectionId } from '../i18n';
 import { SECTION_HEADER } from '../sectionHeaderText';
 import { getTheme, themeVars } from '../sectionTheme';
 import { articleToPath, viewToPath } from '../nav';
-import { deriveCategory, CATEGORY_THEME, categoryLabel, CATEGORIZED_SECTIONS } from '../articleCategory';
+import { SECTION_CATEGORIES, categoryLabel as catLabel } from '../sections';
 import { SECTION_CITATIONS } from '../seo';
 import { TOPIC_PAGES, topicCopy, topicToPath, topicsForArticle } from '../data/topicPages';
 import { sectionIntro } from '../data/sectionIntros';
 import NavLink from './NavLink';
 import SectionHeader from './SectionHeader';
 import FunnelCTA from './FunnelCTA';
-import GuardianSeriesPage from './GuardianSeriesPage';
 import { AUTHOR, authorCopy } from '../author';
-import { SERIES_ORDER, formatSeriesNum, seriesCopy } from '../data/guardianSeries';
 
 export default function ArticlePage({
   section,
   articleId,
+  categorySlug,
   onConsult,
 }: {
   section: SectionId;
   articleId?: string;
+  categorySlug?: string;
   onConsult: () => void;
 }) {
   const { t, lang } = useLang();
-  const articles = t.articles[section];
+  const allArticles = t.articles[section] ?? [];
+  const articles = categorySlug ? allArticles.filter((a) => a.category === categorySlug) : allArticles;
   const theme = getTheme(section);
   const vars = themeVars(theme);
 
@@ -42,15 +43,10 @@ export default function ArticlePage({
       articles.find((a) => a.id === articleId)
     : undefined;
 
-  // 守护者觉醒系列：列表视图升级为系列聚合页（hub：导读 + 四辑聚类 + CollectionPage JSON-LD）
-  if (section === 'guardian' && !article) {
-    return <GuardianSeriesPage onConsult={onConsult} />;
-  }
 
   // Reader view（文章详情，支持深链 /a/<section>/<id>）
   if (article) {
     const c = authorCopy(lang);
-    const isSeriesMember = section === 'guardian' && SERIES_ORDER.some((e) => e.id === article.id);
     const citations = SECTION_CITATIONS[section] ?? [];
 
     return (
@@ -209,8 +205,6 @@ export default function ArticlePage({
             );
           })}
 
-          {/* 系列篇间导航（守护者觉醒 36 篇） */}
-          {isSeriesMember && <SeriesPrevNext section={section} currentId={article.id} />}
 
           <FunnelCTA t={t} onConsult={onConsult} />
         </div>
@@ -236,7 +230,7 @@ export default function ArticlePage({
           <SectionHeader
             section={section}
             badge={sh?.badge ?? t.nav[section]}
-            title={sh?.title ?? t.articlePage.listTitle}
+            title={categorySlug ? catLabel(section, categorySlug, lang) : (sh?.title ?? t.nav[section])}
             subtitle={sh?.subtitle}
           />
         </div>
@@ -248,6 +242,13 @@ export default function ArticlePage({
           </section>
         )}
 
+        <nav className="mt-8 flex flex-wrap gap-2" aria-label="categories">
+          <NavLink href={viewToPath(section)} className={`px-3 py-1.5 rounded-full text-sm border ${!categorySlug ? 'border-gold-500 text-gold-300' : 'border-slate-700 text-slate-400'}`}>{lang === 'zh' ? '全部' : 'All'}</NavLink>
+          {SECTION_CATEGORIES[section].map((c) => (
+            <NavLink key={c.slug} href={`/${section}/${c.slug}`} className={`px-3 py-1.5 rounded-full text-sm border ${categorySlug === c.slug ? 'border-gold-500 text-gold-300' : 'border-slate-700 text-slate-400'}`}>{lang === 'zh' ? c.zh : c.en}</NavLink>
+          ))}
+        </nav>
+        {articles.length === 0 && <p className="mt-10 text-slate-400">{lang === 'zh' ? '本栏目内容筹备中，敬请期待。' : 'Content for this category is coming soon.'}</p>}
         {/* 专题入口（topic hub）：把同一搜索意图的文章聚成专题，精准命中长尾词 */}
         {topicsForSection(section).map((tp) => {
           const tc = topicCopy(tp.id, lang);
@@ -276,8 +277,7 @@ export default function ArticlePage({
 
         <div className="mt-10 space-y-4">
           {articles.map((article) => {
-            const catKey = CATEGORIZED_SECTIONS.has(section) ? deriveCategory(article) : null;
-            const cat = catKey ? CATEGORY_THEME[catKey] : null;
+            const cat = article.category ? { borderSoft: 'rgba(245,197,24,0.35)', border: '#F5C518', pillBg: 'rgba(245,197,24,0.08)', pillText: '#FDE68A' } : null;
             return (
               <NavLink
                 key={article.id}
@@ -300,7 +300,7 @@ export default function ArticlePage({
                     style={{ background: cat.pillBg, color: cat.pillText, borderColor: cat.border }}
                   >
                     <span className="w-1.5 h-1.5 rounded-full" style={{ background: cat.border }} />
-                    {categoryLabel(catKey!, lang)}
+                    {catLabel(section, article.category, lang)}
                   </span>
                 )}
                 <div className="flex items-center gap-2 text-xs text-slate-500">
@@ -335,68 +335,3 @@ function topicsForSection(section: SectionId) {
 }
 
 
-/** 守护者觉醒系列篇间导航：按系列全集顺序（01→30 + 番外 01–06）渲染上一篇/下一篇。 */
-function SeriesPrevNext({ section, currentId }: { section: SectionId; currentId: string }) {
-  const { t, lang } = useLang();
-  const s = seriesCopy(lang);
-  const theme = getTheme(section);
-  const vars = themeVars(theme);
-  const articles = t.articles[section];
-
-  const idx = SERIES_ORDER.findIndex((e) => e.id === currentId);
-  if (idx < 0) return null;
-
-  const resolve = (entry?: (typeof SERIES_ORDER)[number]) => {
-    if (!entry) return null;
-    const a = articles.find((x) => x.id === entry.id);
-    return a ? { entry, a } : null;
-  };
-  const prev = resolve(SERIES_ORDER[idx - 1]);
-  const next = resolve(SERIES_ORDER[idx + 1]);
-  if (!prev && !next) return null;
-
-  const cardClass =
-    'theme-card group block p-4 hover:border-gold-500/40 transition-colors min-w-0';
-  const labelClass = 'flex items-center gap-1.5 text-xs text-slate-500';
-
-  return (
-    <nav className="mt-8 grid gap-3 sm:grid-cols-2" aria-label={s.name}>
-      {prev ? (
-        <NavLink
-          href={articleToPath(section, prev.a.slug || prev.a.id)}
-          style={vars}
-          className={cardClass}
-        >
-          <span className={labelClass}>
-            <ArrowLeft className="w-3.5 h-3.5" />
-            {s.prevLabel}
-            <span className="text-slate-600">·</span>
-            {formatSeriesNum(prev.entry, lang)}
-          </span>
-          <div className="mt-2 text-sm text-slate-200 leading-snug line-clamp-2">
-            {prev.a.title}
-          </div>
-        </NavLink>
-      ) : (
-        <span />
-      )}
-      {next && (
-        <NavLink
-          href={articleToPath(section, next.a.slug || next.a.id)}
-          style={vars}
-          className={`${cardClass} sm:text-right`}
-        >
-          <span className={`${labelClass} sm:justify-end`}>
-            {formatSeriesNum(next.entry, lang)}
-            <span className="text-slate-600">·</span>
-            {s.nextLabel}
-            <ArrowRight className="w-3.5 h-3.5" />
-          </span>
-          <div className="mt-2 text-sm text-slate-200 leading-snug line-clamp-2">
-            {next.a.title}
-          </div>
-        </NavLink>
-      )}
-    </nav>
-  );
-}

@@ -27,27 +27,17 @@ export default function Header({
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const NAV: NavItem[] = [
-    { id: 'arkPilot', label: zh ? '方舟视点' : 'Ark View', href: '/arkPilot', children: [
-      { label: zh ? '世界格局' : 'World Order', href: '/arkPilot' }, { label: zh ? '汇率货币' : 'Currencies', href: '/guardian' },
-      { label: zh ? '周期风险' : 'Cycle Risk', href: '/guardian' }, { label: zh ? '名人案例' : 'Case Studies', href: '/arkPilot' } ] },
-    { id: 'assetmap', label: zh ? '资产配置' : 'Allocation', href: '/assetmap', children: [
-      { label: zh ? '配置理念' : 'Principles', href: '/assetmap' }, { label: zh ? '黄金资产' : 'Gold', href: '/s/gold' },
-      { label: zh ? '信托传承' : 'Trusts', href: '/trust-succession' }, { label: zh ? '家族办公室' : 'Family Office', href: '/s/trust' } ] },
-    { id: 'insurance', label: zh ? '全球保险' : 'Global Insurance', href: '/insurance', children: [
-      { label: zh ? '香港保险' : 'Hong Kong', href: '/insurance' }, { label: zh ? '新加坡保险' : 'Singapore', href: '/a/insurance/sg-insurance-overview' },
-      { label: zh ? '美国保险' : 'United States', href: '/a/insurance/us-iul-inheritance' }, { label: zh ? '港新对比' : 'HK vs SG vs US', href: '/a/insurance/sg-us-hk-insurance-compare' } ] },
-    { id: 'topics', label: zh ? '海外房产' : 'Overseas Property', href: '/topics', children: [
-      { label: zh ? '香港房产' : 'Hong Kong Property', href: '/topics' }, { label: zh ? '新加坡房产' : 'Singapore Property', href: '/topics' },
-      { label: zh ? '房保对比' : 'Property vs Policy', href: '/a/insurance/hk-property-to-insurance' } ] },
-    { id: 'topics', label: zh ? '资本市场' : 'Capital Markets', href: '/us-stock', children: [
-      { label: zh ? '香港股市' : 'Hong Kong Stocks', href: '/arkPilot' }, { label: zh ? '美国股市' : 'US Stocks', href: '/us-stock' },
-      { label: zh ? '全球股权' : 'Global Equities', href: '/arkPilot' }, { label: zh ? '新型资产' : 'Emerging Assets', href: '/s/emerging' } ] },
-    { id: 'guardian', label: zh ? '账户流程' : 'Account Guide', href: '/a/guardian/hongkong-bank-account-pass', children: [
-      { label: zh ? '银行开户' : 'Bank Accounts', href: '/a/guardian/hongkong-bank-account-pass' },
-      { label: zh ? '账户维护' : 'Account Care', href: '/a/guardian/offshore-account-lifecycle' },
-      { label: zh ? '税务自查' : 'CRS Check', href: '/a/insurance/hk-crs-tax' } ] },
-  ];
+  const NAV: NavItem[] = ([
+    ['viewpoint','方舟视点','Ark View',[['world-order','世界格局','World Order'],['currencies','汇率货币','Currencies'],['cycle-risk','周期风险','Cycle Risk'],['outside-views','他山之石','Outside Views']]],
+    ['allocation','资产配置','Allocation',[['principles','配置理念','Principles'],['gold','黄金资产','Gold'],['trust','信托传承','Trusts'],['family-office','家族办公室','Family Office']]],
+    ['insurance','全球保险','Global Insurance',[['hong-kong','香港保险','Hong Kong'],['singapore','新加坡保险','Singapore'],['united-states','美国保险','United States'],['comparison','港新对比','Comparison']]],
+    ['property','海外房产','Overseas Property',[['hong-kong-property','香港房产','Hong Kong Property'],['singapore-property','新加坡房产','Singapore Property'],['property-vs-insurance','房保对比','Property vs Policy']]],
+    ['capital','资本市场','Capital Markets',[['hk-stocks','香港股市','Hong Kong Stocks'],['us-stocks','美国股市','US Stocks'],['global-equities','全球股权','Global Equities'],['emerging-assets','新型资产','Emerging Assets']]],
+    ['account','账户流程','Account Guide',[['bank-account','银行开户','Bank Accounts'],['account-care','账户维护','Account Care'],['tax-crs','税务自查','Tax & CRS']]],
+  ] as const).map(([id, z, e, kids]) => ({
+    id: id as View, label: zh ? z : e, href: `/${id}`,
+    children: kids.map(([slug, cz, ce]) => ({ label: zh ? cz : ce, href: `/${id}/${slug}` })),
+  }));
 
   return (
     <header

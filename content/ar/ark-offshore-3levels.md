@@ -3,7 +3,8 @@ id: "ark-offshore-3levels"
 title: "مستويات توزيع الأصول الخارجية الثلاثة"
 subtitle: "رؤية السفينة · بوصلة الأصول الخارجية"
 date: 2026-09-20
-section: arkPilot
+section: allocation
+category: principles
 summary: "التوزيع الخارجي لا يتعلق بمن يملك أدوات أكثر تعقيداً — بل بمن يتطابق هيكله بشكل أفضل مع حجم أصوله الحقيقي."
 lang: ar
 ---

@@ -3,7 +3,8 @@ id: "ark-hk-resilience"
 title: "Break and Rebirth: Hong Kong's Extreme"
 subtitle: "Ark Insights · The Macro Telescope"
 date: 2026-08-10
-section: arkPilot
+section: viewpoint
+category: world-order
 lang: en
 summary: "Is Hong Kong declining, or undergoing a profound rebirth? The answer lies in its century-old DNA — a wealth safe harbor that squeezes out bubbles and upgrades itself with every external shock."
 ---
@@ -44,3 +45,7 @@ Hong Kong policies are naturally multi-currency, flexibly converting between USD
 **Understand Hong Kong's underlying logic, and you can do your own asset planning through the storms.**
 
 The tide of the era rises and falls, and the towers of Central keep welcoming new glory. Those who see only the short-term pain often miss the long-term historical dividend; those who see a century of resilience have already laid their plans in the storm. In the end, time will stand on the side of those who believe in Hong Kong's future.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -3,7 +3,8 @@ id: "buy-borrow-die-policy-financing"
 title: "Comprar, pedir prestado, morir"
 subtitle: "El Despertar del Guardián · Financiación de Pólizas"
 date: 2026-08-13
-section: guardian
+section: insurance
+category: united-states
 summary: "El código de riqueza de los superricos es en realidad solo tres palabras: comprar, pedir prestado, morir."
 lang: es
 ---

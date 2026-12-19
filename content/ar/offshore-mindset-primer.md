@@ -3,7 +3,8 @@ id: "offshore-mindset-primer"
 title: "مدخل التفكير الخارجي"
 subtitle: "يقظة الحارس · التفكير الخارجي"
 date: 2026-08-06
-section: guardian
+section: allocation
+category: principles
 summary: "الناس العاديون يسعون إلى امتلاك المزيد؛ والأقطاب الكبار يسعون إلى تفكيك كل شيء — إدراكان مختلفان تماماً للثروة."
 lang: ar
 ---

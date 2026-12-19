@@ -3,7 +3,8 @@ id: "rmb-rate-hidden-erosion"
 title: "Are Your "Stable" Assets Actually Shrinking?"
 subtitle: "Guardian's Awakening · Exchange-Rate Truth"
 date: 2026-08-09
-section: guardian
+section: viewpoint
+category: currencies
 summary: "Currency erosion rarely shows up in the account balance; it shows up in real purchasing power. This piece separates nominal wealth from what it actually buys, and explains why watching only the headline number understates a slow, long-term risk."
 lang: en
 ---
@@ -83,3 +84,7 @@ Now the wall grows ever higher, external certainty ever scarcer; the window for 
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, discuss Hong Kong finance's "pillar of the sea": the linked exchange-rate system. Why are Hong Kong's USD assets the ultimate stabilizer for mainland wealth?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

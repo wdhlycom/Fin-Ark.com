@@ -3,7 +3,8 @@ id: "usd-policy-legal-shield"
 title: "The USD Policy: A Legal Shield"
 subtitle: "Guardian's Awakening · The USD Policy"
 date: 2026-08-22
-section: guardian
+section: insurance
+category: hong-kong
 summary: "Mention insurance, and most people's minds jump to four words: paid only if something happens."
 lang: en
 ---
@@ -100,3 +101,7 @@ Also, the non-guaranteed portion of the illustrated rate depends on the insurer'
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next: a topic many people get backwards — elite-talent status and assets. Remember, status is a means, not an end.*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -3,7 +3,8 @@ id: "hk-tokenized-gold-what"
 title: "Qué es el «oro tokenizado» de Hong Kong"
 subtitle: "Mapa de Activos · Oro · Nueva infraestructura de liquidación"
 date: 2026-11-10
-section: gold
+section: allocation
+category: gold
 summary: "No es comprar oro y marcharte — es añadir un registro on-chain trazable al oro ya custodiado por el banco."
 lang: es
 ---

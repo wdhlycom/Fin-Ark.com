@@ -3,7 +3,8 @@ id: "ark-trust-not-mystery"
 title: "Trusts Aren't Mysterious"
 subtitle: "Ark Insights · Ark Q&A"
 date: 2026-10-10
-section: arkPilot
+section: allocation
+category: trust
 summary: "A trust is a tool, not a status symbol. This guide uses one decision diagram to show when a trust is actually needed, why most households stop at the first question of asset size, and where the phrase poor man's family trust holds up and where it does not."
 lang: en
 ---
@@ -41,3 +42,7 @@ Trusts aren't mysterious, and HK insurance isn't low-end. Seeing your own positi
 
 > **In an age of uncertainty, you need to board your family's Financial Ark as soon as possible.**
 > [Book a 1-on-1 offshore asset diagnostic →](https://fin-ark.com/consult)
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

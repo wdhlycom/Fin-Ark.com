@@ -4,6 +4,7 @@ title: "Vida entera creciente del continente vs seguro"
 subtitle: "Academia de Seguros de Hong Kong · Misma cáscara, distinto núcleo"
 date: 2026-08-29
 section: insurance
+category: hong-kong
 summary: "La vida entera creciente del continente y el seguro de ahorro de Hong Kong se parecen en el nombre, pero no resuelven lo mismo. Este artículo separa valor garantizado y no garantizado, moneda y liquidez, y propone combinarlos por uso en lugar de elegir uno solo."
 lang: es
 ---

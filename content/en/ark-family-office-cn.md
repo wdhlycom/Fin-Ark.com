@@ -3,7 +3,8 @@ id: "ark-family-office-cn"
 title: "Family Offices in China: A Grand Ideal"
 subtitle: "Ark Insights · Ark Q&A"
 date: 2026-10-30
-section: arkPilot
+section: allocation
+category: family-office
 summary: "The family-office dream can be huge, but the first real step is usually very concrete."
 lang: en
 ---
@@ -37,3 +38,7 @@ Don't be intimidated by the average behind the words "family office," and don't 
 
 > **In an age of uncertainty, you need to board your family's Financial Ark as soon as possible.**
 > [Book a 1-on-1 offshore asset diagnostic →](https://fin-ark.com/consult)
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -4,6 +4,7 @@ title: "El panorama completo del mercado asegurador de"
 subtitle: "Academia de Seguros de Hong Kong · Estructura del mercado y reglas de compra"
 date: 2026-11-14
 section: insurance
+category: hong-kong
 summary: "¿Quién puede contratar un seguro en Hong Kong, con quién se contrata y qué conviene comprar? Esta guía ofrece un marco único: por qué el mercado está en la primera división mundial, cómo se reparten el trabajo aseguradoras y canales, qué producto encaja con cada perfil y qué reglas siguen los clientes del continente."
 pin: true
 order: 1

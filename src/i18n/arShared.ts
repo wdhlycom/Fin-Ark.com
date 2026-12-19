@@ -3,12 +3,12 @@ import type { Dict } from './types';
 export const AR_SHARED: Omit<Dict, 'articles'> = {
   nav: {
     home: 'الرئيسية',
-    insurance: 'أكاديمية التأمين',
-    trust: 'الصندوق الاستئماني ومكتب العائلة',
-    gold: 'الذهب المادي',
-    emerging: 'الأصول الناشئة',
-    arkPilot: 'وجهة الأرك',
-    guardian: 'اليقظة',
+    viewpoint: 'وجهة الأرك',
+    allocation: 'توزيع الأصول',
+    insurance: 'التأمين العالمي',
+    property: 'العقارات',
+    capital: 'الأسواق',
+    account: 'الحسابات',
     assetmap: 'خريطة الأصول',
     about: 'حول الأرك',
     topics: 'المواضيع',
@@ -49,7 +49,7 @@ export const AR_SHARED: Omit<Dict, 'articles'> = {
         accent: '#F59E0B',
       },
       {
-        id: 'trust',
+        id: 'allocation',
         title: 'الصندوق الاستئماني ومكتب العائلة',
         subtitle: 'حماية الثروة والصندوق السيادي',
         role: 'تأييد احترافي · رفع البعد',
@@ -60,7 +60,7 @@ export const AR_SHARED: Omit<Dict, 'articles'> = {
         accent: '#2DD4BF',
       },
       {
-        id: 'gold',
+        id: 'allocation',
         title: 'الذهب المادي',
         subtitle: 'تخصيص الذهب المادي والملاذ النهائي',
         role: 'دفاع كلي · الافتتاحية',
@@ -71,7 +71,7 @@ export const AR_SHARED: Omit<Dict, 'articles'> = {
         accent: '#D4AF37',
       },
       {
-        id: 'emerging',
+        id: 'capital',
         title: 'الأصول الناشئة',
         subtitle: 'الذهب الرقمي البديل مقابل تآكل العملات',
         role: 'استكشاف رائد · لمسة',
@@ -82,7 +82,7 @@ export const AR_SHARED: Omit<Dict, 'articles'> = {
         accent: '#A78BFA',
       },
       {
-        id: 'arkPilot',
+        id: 'viewpoint',
         title: 'وجهة الأرك',
         subtitle: 'مدونة ديناميكية · رابط الثقة',
         role: 'تحديث مستمر · رابط الثقة',

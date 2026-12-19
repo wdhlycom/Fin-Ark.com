@@ -7,7 +7,7 @@
 ## حقول الـ frontmatter
 ```yaml
 ---
-section: insurance        # إلزامي: insurance | trust | gold | emerging | arkPilot | guardian
+section: insurance
 id: hk-market-landscape   # اختياري: مفتاح داخلي ثابت؛ افتراضياً اسم الملف. تشارك الترجمات نفس id لاقتران hreflang
 slug: hong-kong-market    # اختياري: slug الرابط لهذه اللغة؛ افتراضياً id. كل لغة لها slug دلالي مختلف
 translationKey: hk-market # اختياري: مفتاح الاقتران بين اللغات؛ افتراضياً id
@@ -17,7 +17,7 @@ date: 2026-01-15          # اختياري: للترتيب
 summary: ...              # اختياري
 pin: true                 # اختياري: تثبيت بالأعلى
 order: 1                  # اختياري: ترتيب التثبيت
-category: mainland        # اختياري: mainland | offshore | macro | qa
+category: hong-kong
 ---
 ```
 النص يستخدم `## عنوان القسم`؛ تحته Markdown أصلي (فقرات/قوائم/خط عريض/روابط/اقتباسات محفوظة).

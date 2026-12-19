@@ -3,7 +3,8 @@ id: "hk-property-to-insurance"
 title: "لماذا تشتري أسر الثروات تأمين الادخار؟"
 subtitle: "أكاديمية التأمين في هونغ كونغ · التتابع الاستثماري بعد انحسار موجة العقار"
 date: 2026-08-01
-section: insurance
+section: property
+category: property-vs-insurance
 summary: "تحوّل المنزل من «أصل مدرٍّ للدخل» إلى «التزام محاصر» لا يفصله عنك غالباً سوى أزمة سيولة واحدة."
 lang: ar
 ---

@@ -3,7 +3,8 @@ id: "asset-checkup-ten-metrics"
 title: "Asset Checkup"
 subtitle: "Guardian's Awakening · Asset Checkup"
 date: 2026-08-28
-section: guardian
+section: allocation
+category: principles
 summary: "Ten metrics you can check yourself: concentration, currency mix, liquidity, leverage, beneficiary arrangements and more. The point is that real risk avoidance has to happen while markets are still calm, not after the stress arrives."
 lang: en
 ---
@@ -74,3 +75,7 @@ Along this road we've watched tycoons rise and fall, and taken apart the coldest
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, we'll talk about "fellow travelers": how to build your own professional persona and stand firm amid the noise.*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -4,6 +4,7 @@ title: "Hong Kong vs Mainland Life Insurance: The Difference That Decides Everyt
 subtitle: "HK Insurance Academy · Same Shell, Different Core"
 date: 2026-08-29
 section: insurance
+category: hong-kong
 summary: "Mainland increasing whole-life and Hong Kong savings insurance sound similar but solve different problems. This piece separates guaranteed versus non-guaranteed value, currency and liquidity, then offers a use-based combination instead of a forced either-or choice."
 lang: en
 ---
@@ -50,3 +51,7 @@ Hand "the floor" to mainland products, "growth + global + inheritance" to Hong K
 ## 6. In closing
 
 Increasing whole-life and Hong Kong savings insurance: one guards certainty, one chases growth and global reach. Understanding each one's boundaries keeps you from blindly "all-in" or "all-abandon" based on hearsay. Clear-headed allocation starts with seeing the differences.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

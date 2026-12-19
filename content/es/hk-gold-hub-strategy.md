@@ -3,7 +3,8 @@ id: "hk-gold-hub-strategy"
 title: "¿Por qué Hong Kong quiere ser centro del oro?"
 subtitle: "Mapa de Activos · Oro · El papel de Hong Kong en la desdolarización"
 date: 2026-11-03
-section: gold
+section: allocation
+category: gold
 summary: "Que Hong Kong haya metido el oro en su primer plan quinquenal no va de joyería, sino de llenar un hueco en los activos refugio en RMB offshore en plena desdolarización global."
 lang: es
 ---

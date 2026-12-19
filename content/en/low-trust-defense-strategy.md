@@ -3,7 +3,8 @@ id: "low-trust-defense-strategy"
 title: "What Is a Low-Trust Defense Strategy?"
 subtitle: "Guardian's Awakening · Low-Trust Defense"
 date: 2026-08-07
-section: guardian
+section: allocation
+category: principles
 summary: "The smarter the rich, the more they build an asset network that depends on no one and no single system."
 lang: en
 ---
@@ -78,3 +79,7 @@ Learning not to trust is the last step toward wealth freedom.
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, put "antifragility" onto a concrete geographic coordinate: why is Hong Kong the first stop for many mainland families against uncertainty?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

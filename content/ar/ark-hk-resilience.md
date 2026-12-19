@@ -3,7 +3,8 @@ id: "ark-hk-resilience"
 title: "انكسار وانبعاث"
 subtitle: "رؤية السفينة · المنظار الكلي"
 date: 2026-08-10
-section: arkPilot
+section: viewpoint
+category: world-order
 summary: "هل تتراجع هونغ كونغ، أم تمرّ بانبعاث عميق؟ الجواب يكمن في حمضها النووي الممتد قرناً — ميناء ثروة آمن يعصر الفقاعات ويطوّر نفسه مع كل صدمة خارجية."
 lang: ar
 ---

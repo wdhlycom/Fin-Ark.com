@@ -3,7 +3,8 @@ id: "antifragile-portfolio-blueprint"
 title: "المحفظة المضادة للهشاشة"
 subtitle: "يقظة الحارس · مخطط التوزيع"
 date: 2026-08-24
-section: guardian
+section: allocation
+category: principles
 summary: "تناولت المقالات السابقة مخاطرة الأصل الواحد، وفخاخ الصناديق، وموقعنا من الدورة، ودرع الصناديق والوثائق، ودور الحسابات والإقامة. هنا نحوّل النظرية إلى رقم ملموس."
 lang: ar
 ---

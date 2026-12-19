@@ -3,7 +3,8 @@ id: "emerging-cbdc-vs-crypto"
 title: "The Digital Yuan and Bitcoin"
 subtitle: "Asset Map · Emerging · A Coordinate System for Digital Assets"
 date: 2027-02-08
-section: emerging
+section: capital
+category: emerging-assets
 summary: "The difference between the digital yuan and Bitcoin isn't which is better — it's whether you want efficiency or freedom."
 lang: en
 ---
@@ -52,3 +53,7 @@ Crypto has two faces: **a technology layer and a speculation layer.** The media 
 We can dislike Bitcoin, and we can stay out of any crypto trading. But if what you care about is **a financial option not controlled by a single institution** — a tool that lets ordinary people protect themselves when a currency collapses — then understanding it is more powerful than ignoring it.
 
 For most families, crypto assets are "quick money," not the "home base." Spend 3% of your position watching the future, park 97% in Hong Kong insurance to defend the present — that ratio is the balance point between reason and imagination.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

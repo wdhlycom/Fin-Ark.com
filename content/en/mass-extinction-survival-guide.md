@@ -3,7 +3,8 @@ id: "mass-extinction-survival-guide"
 title: "Survival Guide for the Mass-Extinction Era"
 subtitle: "Guardian's Awakening · Antifragile Enlightenment"
 date: 2026-08-02
-section: guardian
+section: viewpoint
+category: cycle-risk
 summary: "The logic of 'buy property blind, expand frantically' enriched a generation over the past decades."
 lang: en
 ---
@@ -86,3 +87,7 @@ When the storm truly comes, the fragile vanish; the antifragile, under the shelt
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, we'll discuss a counterintuitive truth: the bedrock of wealth was never diligence, nor vision, but a force many refuse to look at directly — force. Why is the rule-of-law environment the true "insurance" of asset allocation?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

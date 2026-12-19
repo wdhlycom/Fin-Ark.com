@@ -3,7 +3,8 @@ id: es-guardian-02
 title: "Introducción a la mentalidad offshore"
 subtitle: "El Despertar del Guardián · Parte 2"
 date: 2026-08-04
-section: guardian
+section: viewpoint
+category: world-order
 lang: es
 summary: "Confundir offshore con «sacar el dinero» es el error más extendido. Esta introducción explica el desacople entre identidad y patrimonio: el objetivo no es mudar fondos, sino conservar capacidad de elección cuando las circunstancias cambian, y por qué basta con una estructura pequeña en otra jurisdicción."
 ---

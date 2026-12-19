@@ -33,23 +33,23 @@ export const SECTION_THEME: Record<string, SectionTheme> = {
     subBg: 'linear-gradient(135deg, rgba(56,189,248,0.10) 0%, rgba(10,19,43,0.55) 60%)',
     subBorder: 'rgba(56,189,248,0.45)',
   },
-  guardian: {
+  viewpoint: {
     accent: '#FBBF24',
     accentSoft: 'rgba(251,191,36,0.30)',
     accentGlow: 'rgba(251,191,36,0.35)',
     pageBg: 'radial-gradient(ellipse at top, #2A2110 0%, #0A132B 45%, #05080F 100%)',
     titleClass: 'text-amber-300',
-    frameClass: 'frame-guardian',
+    frameClass: 'frame-assetmap',
     subBg: 'linear-gradient(135deg, rgba(251,191,36,0.10) 0%, rgba(10,19,43,0.55) 60%)',
     subBorder: 'rgba(251,191,36,0.45)',
   },
-  arkPilot: {
+  capital: {
     accent: '#818CF8',
     accentSoft: 'rgba(129,140,248,0.30)',
     accentGlow: 'rgba(129,140,248,0.35)',
     pageBg: 'radial-gradient(ellipse at top, #1E1B4B 0%, #0A132B 45%, #05080F 100%)',
     titleClass: 'text-indigo-300',
-    frameClass: 'frame-arkpilot',
+    frameClass: 'frame-assetmap',
     subBg: 'linear-gradient(135deg, rgba(129,140,248,0.10) 0%, rgba(10,19,43,0.55) 60%)',
     subBorder: 'rgba(129,140,248,0.45)',
   },
@@ -96,7 +96,7 @@ export const SECTION_THEME: Record<string, SectionTheme> = {
 };
 
 export const getTheme = (section: SectionId | string): SectionTheme =>
-  SECTION_THEME[section] ?? SECTION_THEME.assetmap;
+  SECTION_THEME[section] ?? SECTION_THEME[{allocation:'assetmap',property:'gold',account:'trust'}[section as string] ?? 'assetmap'];
 
 export const themeVars = (theme: SectionTheme): CSSProperties => ({
   ['--accent' as string]: theme.accent,

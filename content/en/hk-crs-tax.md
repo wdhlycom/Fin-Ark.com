@@ -3,7 +3,8 @@ id: "hk-crs-tax"
 title: "What Are CRS Reporting Duties for HK Policies?"
 subtitle: "HK Insurance Academy · The Truth About Compliance Anxiety"
 date: 2026-09-19
-section: insurance
+section: account
+category: tax-crs
 summary: "Under CRS, is a Hong Kong policy reported, and does reporting mean back taxes? This piece explains what information is exchanged, in what capacity a policy is reported, separates reporting from tax liability, and gives three principles for compliant applications."
 lang: en
 ---
@@ -52,3 +53,7 @@ Many clients worry CRS will "expose" their assets. But look at it another way �
 ## 6. In closing
 
 CRS isn't Hong Kong insurance's "Achilles' heel" — it's the push that moves it from "gray zone" to "sunlit zone." Understand the reporting obligations, walk the compliant path, and your offshore assets finally feel solid. Fear CRS, not because you didn't buy right or declare right.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

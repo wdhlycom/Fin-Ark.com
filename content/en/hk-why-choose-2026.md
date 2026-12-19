@@ -4,6 +4,7 @@ title: "Hong Kong Savings Insurance in 2026: What's Actually Changed"
 subtitle: "HK Insurance Academy · Certainty Assets in an Uncertain Age"
 date: 2026-11-21
 section: insurance
+category: hong-kong
 summary: "Mainland families looking at Hong Kong savings insurance in 2026 should weigh three things: policy currency, dividend fulfilment ratios and cross-border liquidity. This guide uses public regulatory definitions to separate it from mainland insurance and states the holding-period assumption."
 pin: true
 order: 2
@@ -54,3 +55,7 @@ Hong Kong savings insurance precisely fills that gap. It's not for short-term be
 **No one can predict tomorrow's market. But history repeatedly proves one thing: asset-allocation strategies that live long, endure, and avoid fussing ultimately win.** Hong Kong savings insurance represents not the highest return, but the most reliable "certainty" — in an uncertain world, certainty itself is a scarce asset.
 
 > Hong Kong's insurance industry holds total assets of USD 4.5 trillion, more developed than even Hong Kong's banking — this isn't a coincidence.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

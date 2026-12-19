@@ -3,7 +3,8 @@ id: "hongkong-bank-account-pass"
 title: "منطق فتح حساب مصرفي في هونغ كونغ"
 subtitle: "يقظة الحارس · فتح الحساب المصرفي"
 date: 2026-08-21
-section: guardian
+section: account
+category: bank-account
 summary: "يفهم كثير من أصدقاء البر الرئيسي «فتح حساب في هونغ كونغ» بسذاجة على أنه: بطاقة إضافية للدفع وحمل العملات الأجنبية."
 lang: ar
 ---

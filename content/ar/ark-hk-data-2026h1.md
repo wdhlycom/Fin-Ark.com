@@ -3,7 +3,8 @@ id: "ark-hk-data-2026h1"
 title: "قراءة بيانات التأمين في هونغ كونغ للنصف الأول"
 subtitle: "رؤية السفينة · بوصلة الأصول الخارجية"
 date: 2026-08-21
-section: arkPilot
+section: insurance
+category: hong-kong
 summary: "كلما كان الجدل حول مجالٍ ما أكثر عاطفية، احتجنا إلى عين بنيوية لتفكيكه — لا إلى شعارات لننحاز إلى طرف."
 lang: ar
 ---

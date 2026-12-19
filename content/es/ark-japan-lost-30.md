@@ -3,7 +3,8 @@ id: "ark-japan-lost-30"
 title: "La lección de los 30 años perdidos de Japón"
 subtitle: "Visión del Arca · El Telescopio Macro"
 date: 2026-09-10
-section: arkPilot
+section: viewpoint
+category: world-order
 summary: "El verdadero riesgo no es qué activos tienes — es que todos tus activos cuelguen de una sola cuerda."
 lang: es
 ---

@@ -8,16 +8,19 @@ import SectionHeader from './SectionHeader';
 import { SECTION_HEADER } from '../sectionHeaderText';
 
 type CategoryMeta = {
-  id: Extract<SectionId, 'trust' | 'gold' | 'emerging'>;
+  id: 'trust' | 'gold' | 'emerging';
+  section: SectionId;
+  cat: string;
+  labelZh: string;
   icon: LucideIcon;
   /** 矩阵标题色——与子板块独立块配色同源（来自 theme.accent） */
   accent: string;
 };
 
 const CATEGORIES: CategoryMeta[] = [
-  { id: 'trust', icon: Landmark, accent: getTheme('trust').accent },
-  { id: 'gold', icon: Coins, accent: getTheme('gold').accent },
-  { id: 'emerging', icon: Binary, accent: getTheme('emerging').accent },
+  { id: 'trust', section: 'allocation', cat: 'trust', labelZh: '信托传承', icon: Landmark, accent: getTheme('trust').accent },
+  { id: 'gold', section: 'allocation', cat: 'gold', labelZh: '黄金资产', icon: Coins, accent: getTheme('gold').accent },
+  { id: 'emerging', section: 'capital', cat: 'emerging-assets', labelZh: '新型资产', icon: Binary, accent: getTheme('emerging').accent },
 ];
 
 // 矩阵维度渲染顺序（与 i18n 中 dimensions.labels/values 的键一一对应）
@@ -65,7 +68,7 @@ export default function AssetMapPage({
             {CATEGORIES.map((c) => {
               const Icon = c.icon;
               const cTheme = getTheme(c.id);
-              const card = t.cards.items.find((x) => x.id === c.id);
+              const card = t.cards.items.find((x) => x.id === c.section);
               return (
                 <div
                   key={c.id}
@@ -89,7 +92,7 @@ export default function AssetMapPage({
                       className="font-serif-display text-lg font-semibold"
                       style={{ color: c.accent, textShadow: `0 0 18px ${c.accent}55` }}
                     >
-                      {t.nav[c.id]}
+                      {lang === 'zh' ? c.labelZh : c.id}
                     </span>
                   </div>
                   <div className="mt-1.5 text-xs text-slate-400">{card?.subtitle}</div>
@@ -124,8 +127,8 @@ export default function AssetMapPage({
         <div className="mt-14 space-y-8">
           {CATEGORIES.map((c) => {
             const cTheme = getTheme(c.id);
-            const card = t.cards.items.find((x) => x.id === c.id);
-            const articles = t.articles[c.id];
+            const card = t.cards.items.find((x) => x.id === c.section);
+            const articles = (t.articles[c.section] ?? []).filter((a) => a.category === c.cat);
             // 置顶优先，其次按日期倒序，取最相关/最新的 2 篇作为高管摘要
             const ranked = [...articles].sort((a, b) => {
               if (!!a.pin !== !!b.pin) return a.pin ? -1 : 1;
@@ -156,7 +159,7 @@ export default function AssetMapPage({
                 />
 
                 <NavLink
-                  href={viewToPath(c.id)}
+                  href={`/${c.section}/${c.cat}`}
                   className="flex items-center gap-3 group"
                 >
                   <div
@@ -174,7 +177,7 @@ export default function AssetMapPage({
                       className="font-serif-display text-2xl font-semibold tracking-wide"
                       style={{ color: c.accent, textShadow: `0 0 18px ${c.accent}55` }}
                     >
-                      {t.nav[c.id]}
+                      {lang === 'zh' ? c.labelZh : c.id}
                     </div>
                     <div className="text-sm text-slate-400 mt-0.5">{card?.subtitle}</div>
                   </div>
@@ -190,7 +193,7 @@ export default function AssetMapPage({
                   {displayed.map((article) => (
                     <NavLink
                       key={article.id}
-                      href={articleToPath(c.id, article.slug || article.id)}
+                      href={articleToPath(c.section, article.slug || article.id)}
                       style={themeVars(cTheme)}
                       className={`theme-card group block w-full text-left p-5 ${cTheme.frameClass}`}
                     >
@@ -223,7 +226,7 @@ export default function AssetMapPage({
 
                 <div className="mt-5 flex justify-end">
                   <NavLink
-                    href={viewToPath(c.id)}
+                    href={`/${c.section}/${c.cat}`}
                     className="group inline-flex items-center gap-2 text-sm font-semibold hover:brightness-125 transition"
                     style={{ color: c.accent }}
                   >

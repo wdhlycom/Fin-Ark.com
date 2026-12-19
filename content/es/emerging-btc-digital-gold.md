@@ -3,7 +3,8 @@ id: "emerging-btc-digital-gold"
 title: "¿Por qué Bitcoin entró en las carteras?"
 subtitle: "Mapa de Activos · Emergente · Por qué compran las instituciones"
 date: 2027-02-22
-section: emerging
+section: capital
+category: emerging-assets
 summary: "Cuando las instituciones ponen Bitcoin en sus hojas de asignación, no compran un «sueño de hacerse rico» — compran «escasez que no depende de nadie»."
 lang: es
 ---

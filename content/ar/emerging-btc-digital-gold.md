@@ -3,7 +3,8 @@ id: "emerging-btc-digital-gold"
 title: "لماذا دخلت بيتكوين المحافظ المؤسسية؟"
 subtitle: "خريطة الأصول · الناشئ · لماذا تشتري المؤسسات"
 date: 2027-02-22
-section: emerging
+section: capital
+category: emerging-assets
 summary: "عندما يبدأ المؤسسيون في وضع بيتكوين على جداول التوزيع لديهم، فهم لا يشترون «حلم الثراء السريع» — بل «ندرة لا تعتمد على أحد»."
 lang: ar
 ---

@@ -19,7 +19,7 @@ export type TopicPage = {
   /** 站点内唯一 id（= URL 路径段，如 'gold-storage'） */
   id: string;
   /** 归属板块（用于取主题色 / 卡片样式） */
-  section: 'gold' | 'trust' | 'insurance' | 'emerging' | 'arkPilot';
+  section: 'allocation' | 'insurance' | 'capital';
   /** 聚合的文章 id 列表（跨语言用同一 id 配对，与全站约定一致） */
   articleIds: string[];
 };
@@ -43,7 +43,7 @@ export type TopicCopy = {
 export const TOPIC_PAGES: TopicPage[] = [
   {
     id: 'gold-storage',
-    section: 'gold',
+    section: 'allocation',
     articleIds: [
       'gold-central-banks-china-russia',
       'gold-1971-gold-standard-end',
@@ -63,7 +63,7 @@ export const TOPIC_PAGES: TopicPage[] = [
   },
   {
     id: 'trust-succession',
-    section: 'trust',
+    section: 'allocation',
     articleIds: [
       'trust-vs-insurance-vs-will',
       'trust-threshold',
@@ -106,7 +106,7 @@ export const TOPIC_PAGES: TopicPage[] = [
   },
   {
     id: 'us-stock',
-    section: 'arkPilot',
+    section: 'capital',
     articleIds: [
       'us-stock-wealth-migration',
       'us-stock-rigid-bubble',

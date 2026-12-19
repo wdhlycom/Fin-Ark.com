@@ -3,7 +3,8 @@ id: "credit-money-endgame-gold-dollar"
 title: "The Endgame of Fiat Money"
 subtitle: "Guardian's Awakening · The End of Money"
 date: 2026-08-11
-section: guardian
+section: viewpoint
+category: world-order
 summary: "As global sovereign debt rushes toward a historic peak, is there even one item in that asset list that is true hard currency?"
 lang: en
 ---
@@ -87,3 +88,7 @@ Guarding wealth is, in sunny days, to build the bridge to different credit highl
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, with a case that shocked the world, we break the "safest" illusion: even UK gilts can blow up — who should our asset safety trust?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

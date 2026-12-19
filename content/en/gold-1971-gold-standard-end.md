@@ -3,7 +3,8 @@ id: "gold-1971-gold-standard-end"
 title: "That Night in 1971: Why We Can't Go Back to the Gold Standard — and Bitcoin Can't Either"
 subtitle: "King of Metals · Gold · Gold Standard"
 date: 2026-12-17
-section: gold
+section: allocation
+category: gold
 wechat_status: planned
 lang: en
 summary: "In 1971 Nixon closed the gold window, and the world switched from the gold standard to the dollar standard. Today some people long for gold and want to return to the gold standard — but a fixed-supply token can never again serve as money, and Bitcoin cannot either. Understanding that night explains why holding a little gold is insurance for your deposits."
@@ -44,3 +45,7 @@ Not returning to the gold standard doesn't make gold useless. Its role has chang
 Money's credit dilutes over time — just look at how much purchasing power today's deposits have lost since 1971. That dilution never stops. Gold can't protect growth, but it can protect the floor: it is one of the few hard assets that depends on no government's credit.
 
 So the conclusion is not "buy gold to get rich." It is this — **holding a little gold is buying insurance for the purchasing power of your deposits.** Like that night in 1971, the person holding gold had one more layer of protection than the person holding only dollars.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

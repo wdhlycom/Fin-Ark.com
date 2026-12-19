@@ -3,7 +3,8 @@ id: "family-office-core-logic"
 title: "The Underlying Logic of Family Offices"
 subtitle: "Guardian's Awakening · Family Office"
 date: 2026-08-14
-section: guardian
+section: allocation
+category: family-office
 summary: "A family office is not a team of managers hired to beat the market. Its real job is pulling investment, tax, legal and succession decisions onto one table. This piece explains the coordination cost it removes and the lighter ways to achieve the same below its threshold."
 lang: en
 ---
@@ -60,3 +61,7 @@ Twenty years in finance, I've seen enough of the sudden rise and fall of the new
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, we tackle a reality no one can avoid: the CRS and the era of tax transparency. Under the sunlight, what is the new logic of Hong Kong asset allocation?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

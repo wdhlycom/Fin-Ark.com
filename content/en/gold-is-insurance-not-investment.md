@@ -3,7 +3,8 @@ id: "gold-is-insurance-not-investment"
 title: "Is Gold an Investment or Insurance?"
 subtitle: "Asset Map · Gold · Redefining Its Place"
 date: 2026-11-28
-section: gold
+section: allocation
+category: gold
 summary: "You wouldn't say 'this insurance was a loss' just because your car insurance never paid out."
 lang: en
 ---
@@ -49,3 +50,7 @@ Talking about gold was never to make you buy more gold, but to clarify the divis
 ## 6. In closing
 
 Next time someone asks "should I buy gold now," rephrase it: "Is my family's 'insurance layer' complete?" If the 5% physical gold isn't yet in place, then it's what you should buy — not to make money, but for peace of mind.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

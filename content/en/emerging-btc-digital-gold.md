@@ -3,7 +3,8 @@ id: "emerging-btc-digital-gold"
 title: "Why Are Institutions Buying Bitcoin?"
 subtitle: "Asset Map · Emerging · Why Institutions Are Buying"
 date: 2027-02-22
-section: emerging
+section: capital
+category: emerging-assets
 summary: "When institutions start putting Bitcoin on their allocation sheets, they're not buying a 'get-rich-quick dream' — they're buying 'scarcity that depends on no one.'"
 lang: en
 ---
@@ -38,3 +39,7 @@ More important is the repatriation logic: **"quick money" earned from crypto sho
 ## 5. In closing
 
 Bitcoin's entry into institutional allocations is a landmark event in financial history. It reminds us: the world is changing, the boundaries of assets are expanding. But change or not, ordinary families' allocation discipline can't break — see the trend clearly, participate in small proportions, and hand certainty over to Hong Kong insurance. That is the clear-headed posture for facing the new world.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

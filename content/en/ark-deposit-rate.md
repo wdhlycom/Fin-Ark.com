@@ -3,7 +3,8 @@ id: "deposit-rate-cut"
 title: "Where Do Deposit Rates Finally Bottom Out?"
 subtitle: "Ark Insights · Onshore Signal Tower"
 date: 2026-08-11
-section: arkPilot
+section: viewpoint
+category: currencies
 summary: "When short-term risk-free yield goes to zero, real safety comes from long-cycle allocation discipline — not from chasing a fleeting high interest rate."
 lang: en
 ---
@@ -41,3 +42,7 @@ We can't guess where rates finally land, but one thing is already clear: you can
 
 > **In an age of uncertainty, you need to board your family's Financial Ark as soon as possible.**
 > [Book a 1-on-1 offshore asset diagnostic →](https://fin-ark.com/consult)
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

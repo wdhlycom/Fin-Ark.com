@@ -24,14 +24,7 @@ import { GENERATED_ARTICLES_ar } from './i18n/generatedArticles.gen.ar';
 //  1. 同 id 去重（保留 base 中已有的手动版本，避免重复出现）。
 //  2. 排序：全部板块默认为 asc（早→晚，日期较早在前）；置顶文章(pin)始终最前，
 //     不受排序方向影响。仅当某板块存在 pin 或显式配置了排序方向时才重排。
-const SECTION_SORT_DIR: Record<string, 'asc' | 'desc'> = {
-  insurance: 'asc',
-  trust: 'asc',
-  gold: 'asc',
-  emerging: 'asc',
-  guardian: 'asc',
-  arkPilot: 'asc',
-};
+const SECTION_SORT_DIR: Record<string, 'asc' | 'desc'> = { viewpoint:'desc', allocation:'desc', insurance:'desc', property:'desc', capital:'desc', account:'desc' };
 
 function sortSection(key: string, arr: Article[]): Article[] {
   const dir = SECTION_SORT_DIR[key] ?? 'desc';

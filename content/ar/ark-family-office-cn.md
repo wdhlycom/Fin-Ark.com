@@ -3,7 +3,8 @@ id: "ark-family-office-cn"
 title: "واقع مكاتب العائلة في الصين"
 subtitle: "رؤية السفينة · أسئلة وأجوبة"
 date: 2026-10-30
-section: arkPilot
+section: allocation
+category: family-office
 summary: "قد يكون حلم المكتب العائلي كبيراً، لكن الخطوة الحقيقية الأولى عادة ما تكون ملموسة جداً."
 lang: ar
 ---

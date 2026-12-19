@@ -3,7 +3,8 @@ id: "antifragile-portfolio-blueprint"
 title: "La cartera antifrágil"
 subtitle: "El Despertar del Guardián · Plano de Asignación"
 date: 2026-08-24
-section: guardian
+section: allocation
+category: principles
 summary: "Las entregas anteriores cubrieron el riesgo del activo único, la trampa de los fondos, dónde estamos en el ciclo, la armadura de fideicomisos y pólizas, y el papel de cuentas y residencia. Esta concreta la teoría en números."
 lang: es
 ---

@@ -3,7 +3,8 @@ id: "antifragile-portfolio-blueprint"
 title: "The Antifragile Portfolio"
 subtitle: "Guardian's Awakening · Allocation Blueprint"
 date: 2026-08-24
-section: guardian
+section: allocation
+category: principles
 summary: "Earlier pieces covered single-asset risk, fund traps, where we stand in the cycle, the armor of trusts and policies, and the role of accounts and residency. This one puts the theory into a concrete number."
 lang: en
 ---
@@ -105,3 +106,7 @@ Someone near retirement should weight the defensive end more heavily. Someone in
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, we'll look at the "lifeline" of offshore accounts: how to manage them so they don't fail you at the critical moment.*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

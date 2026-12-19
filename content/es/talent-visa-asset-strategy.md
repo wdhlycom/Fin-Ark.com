@@ -3,7 +3,8 @@ id: "talent-visa-asset-strategy"
 title: "Estatus de Alto Talento / Migrante de Calidad y"
 subtitle: "El Despertar del Guardián · Identidad y Activos"
 date: 2026-08-23
-section: guardian
+section: account
+category: bank-account
 summary: "Tras el lanzamiento de los programas «Pase de Alto Talento» y «Migrante de Calidad» de Hong Kong, cientos de miles de élites del continente solicitaron la residencia."
 lang: es
 ---

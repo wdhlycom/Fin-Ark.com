@@ -3,7 +3,8 @@ id: "gold-where-to-store-risk"
 title: "It Doesn't Matter Where You Store Gold — Except the One Risk You Should Avoid Most"
 subtitle: "King of Metals · Gold · Storage"
 date: 2026-12-20
-section: gold
+section: allocation
+category: gold
 wechat_status: planned
 lang: en
 summary: "Where you store gold matters less than whether your gold is still yours in an extreme scenario. Roosevelt once banned private gold ownership with a single executive order. If you buy gold to hedge extreme risk, you cannot think only about theft and disaster while ignoring the biggest risk of all — government confiscation."
@@ -50,3 +51,7 @@ You buy gold to give your family a floor that "no one can take away." So think t
 3. Accept a hard truth: **there is no absolutely safe place, only the relative safety of spreading risk across different baskets.**
 
 > You buy gold to hedge extreme risk. So when you store it, don't turn a blind eye to the extreme risk itself.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

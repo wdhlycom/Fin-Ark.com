@@ -3,7 +3,8 @@ id: "offshore-mindset-primer"
 title: "Offshore Thinking Primer"
 subtitle: "Guardian's Awakening · Offshore Thinking"
 date: 2026-08-06
-section: guardian
+section: allocation
+category: principles
 summary: "Ordinary people pursue owning more; top tycoons pursue unbundling everything — two completely different wealth cognitions."
 lang: en
 ---
@@ -77,3 +78,7 @@ If you too want to pierce the information fog and see the real wealth flows outs
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, dissect a seemingly cold-blooded yet actually clear-headed strategy: "low-trust defense." Why do the smarter people build a wealth structure that "depends on no one"?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

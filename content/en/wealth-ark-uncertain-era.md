@@ -3,7 +3,8 @@ id: "wealth-ark-uncertain-era"
 title: "The Wealth Ark of an Age of Uncertainty"
 subtitle: "Guardian's Awakening · Series Prologue"
 date: 2026-08-01
-section: guardian
+section: viewpoint
+category: world-order
 summary: "A wealth ark in an uncertain decade is a structure that does not depend on one market, one currency or one institution. This piece sets out its three supports: a liquidity buffer, dispersed legal jurisdictions, and succession arrangements that still execute under stress."
 lang: en
 ---
@@ -71,3 +72,7 @@ Welcome to "The Guardian's Awakening."
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, we'll take apart a thinker's cold law: why, in this era, putting all your eggs in one basket becomes so fragile it can't take a hit. Taleb's "antifragile" and "barbell strategy" are precisely the anti-storm matrix prepared for high-net-worth families.*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

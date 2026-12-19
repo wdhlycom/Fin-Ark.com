@@ -3,7 +3,8 @@ id: "low-trust-defense-strategy"
 title: "Descifrar la «defensa de baja confianza»"
 subtitle: "El Despertar del Guardián · Defensa de Baja Confianza"
 date: 2026-08-07
-section: guardian
+section: allocation
+category: principles
 summary: "Cuanto más inteligente es el rico, más construye una red de activos que no depende de nadie ni de un solo sistema."
 lang: es
 ---

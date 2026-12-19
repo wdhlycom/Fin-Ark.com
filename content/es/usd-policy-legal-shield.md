@@ -3,7 +3,8 @@ id: "usd-policy-legal-shield"
 title: "La póliza en USD, desmontada"
 subtitle: "El Despertar del Guardián · La Póliza en USD"
 date: 2026-08-22
-section: guardian
+section: insurance
+category: hong-kong
 summary: "Menciona «seguro» y la mente de la mayoría salta a cuatro palabras: solo se paga si algo ocurre."
 lang: es
 ---

@@ -3,7 +3,8 @@ id: "ark-hk-data-2026h1"
 title: "Why Do Onshore Clients Keep Buying HK Insurance?"
 subtitle: "Ark Insights · The Offshore Compass"
 date: 2026-08-21
-section: arkPilot
+section: insurance
+category: hong-kong
 summary: "The more emotional the debate around a field, the more we need a structural eye to take it apart — not slogans to pick a side."
 lang: en
 ---
@@ -41,3 +42,7 @@ Data doesn't lie, but it never makes the decision for you either. Understanding 
 
 > **In an age of uncertainty, you need to board your family's Financial Ark as soon as possible.**
 > [Book a 1-on-1 offshore asset diagnostic →](https://fin-ark.com/consult)
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

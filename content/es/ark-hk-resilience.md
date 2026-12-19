@@ -3,7 +3,8 @@ id: "ark-hk-resilience"
 title: "Ruptura y renacimiento"
 subtitle: "Visión del Arca · El Telescopio Macro"
 date: 2026-08-10
-section: arkPilot
+section: viewpoint
+category: world-order
 summary: "¿Hong Kong está en declive o vive un renacimiento profundo? La respuesta está en su ADN centenario — un refugio seguro de riqueza que expulsa burbujas y se actualiza con cada sacudida externa."
 lang: es
 ---

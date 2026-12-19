@@ -3,7 +3,8 @@ id: "emerging-compliant-liquidity"
 title: "Under a Compliance Framework"
 subtitle: "Asset Map · Emerging · The Boundary Between Fast and Slow Money"
 date: 2027-03-01
-section: emerging
+section: capital
+category: emerging-assets
 summary: "What does Web3 liquidity mean, and does it belong in a family balance sheet? This piece defines the term, sets out three compliance boundaries, shows when the liquidity is genuinely usable, and explains why stablecoins are treated as the bridge between two systems."
 lang: en
 ---
@@ -46,3 +47,7 @@ But remember: a stablecoin is still part of the crypto ecosystem, not a deposit 
 ## 5. In closing
 
 Web3's liquidity value is real, but it's the value of a "vanguard asset," not of the "home base." Understand it, use it in small proportions, and steer profits back to Hong Kong insurance in time — that path is the most prudent posture for ordinary families to face the new world under a compliance framework. Fast money off the table, slow money takes root.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -3,7 +3,8 @@ id: "hk-tokenized-gold-market"
 title: "¿Puede el minorista comprar oro tokenizado?"
 subtitle: "Mapa de Activos · Oro · No confundas un piloto de liquidación con una plataforma de trading"
 date: 2026-11-17
-section: gold
+section: allocation
+category: gold
 summary: "Ahora mismo esto es un piloto mayorista interbancario de liquidación, no un mercado secundario donde el minorista pueda operar libremente."
 lang: es
 ---

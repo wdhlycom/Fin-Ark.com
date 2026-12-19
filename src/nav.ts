@@ -8,7 +8,8 @@ export type View = 'home' | SectionId | 'assetmap' | 'about' | 'cases' | 'topic'
  * 港险学院 / 守护觉醒 / 方舟试点 作为站点一级栏目，使用简洁 URL；
  * 其余板块（trust/gold/emerging）仍沿用 /<lang>/s/<section> 结构。
  */
-export const CLEAN_SECTIONS = new Set<SectionId>(['insurance', 'guardian', 'arkPilot']);
+export const CLEAN_SECTIONS = new Set<SectionId>(['viewpoint','allocation','insurance','property','capital','account']);
+import { isCategory } from './sections';
 
 /** 支持的语言（顺序即优先级参考） */
 export const LANGS = ['zh', 'en', 'es', 'ar'] as const;
@@ -61,8 +62,7 @@ export const viewToPath = (v: View): string => {
   if (v === 'about') return '/about';
   if (v === 'cases') return '/cases';
   if (v === 'topics') return '/topics';
-  if (CLEAN_SECTIONS.has(v as SectionId)) return `/${v}`;
-  return `/s/${v}`;
+  return `/${v}`;
 };
 
 /** 文章详情 → 裸路径（深链 + 可被搜索引擎抓取）。slug 默认为文章 id。 */
@@ -75,6 +75,7 @@ export type ParsedPath = {
   view: View;
   /** 文章 URL slug（= 自定义 slug 或 id），用于匹配对应语言文档；topic 页复用承载主题 id */
   articleSlug?: string;
+  categorySlug?: string;
 };
 
 /**
@@ -89,8 +90,9 @@ export const parsePath = (raw: string): ParsedPath => {
   if (h === '/about') return { lang, view: 'about' };
   if (h === '/cases') return { lang, view: 'cases' };
   if (h === '/topics') return { lang, view: 'topics' };
-  const section = h.match(/^\/s\/([\w-]+)$/);
-  if (section) return { lang, view: section[1] as SectionId };
+  const cat = h.match(/^\/([\w-]+)\/([\w-]+)$/);
+  if (cat && CLEAN_SECTIONS.has(cat[1] as SectionId) && isCategory(cat[1], cat[2]))
+    return { lang, view: cat[1] as SectionId, categorySlug: cat[2] };
   // 主题聚合页：/gold-storage 等（优先级高于板块简洁 URL，避免被误判为未知视图）
   const topic = h.match(/^\/([\w-]+)$/);
   if (topic && TOPIC_PAGES.some((t) => t.id === topic[1]))

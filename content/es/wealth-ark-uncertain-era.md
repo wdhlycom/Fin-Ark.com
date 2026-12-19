@@ -3,7 +3,8 @@ id: "wealth-ark-uncertain-era"
 title: "El Arca de la Riqueza de una Era de"
 subtitle: "El Despertar del Guardián · Prólogo de la Serie"
 date: 2026-08-01
-section: guardian
+section: viewpoint
+category: world-order
 summary: "Cuando baja la marea, las reglas que enriquecieron a toda una generación se desmoronan."
 lang: es
 ---

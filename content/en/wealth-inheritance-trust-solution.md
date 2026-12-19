@@ -3,7 +3,8 @@ id: "wealth-inheritance-trust-solution"
 title: "The Trap of Wealth Succession"
 subtitle: "Guardian's Awakening · Trust-Based Inheritance"
 date: 2026-08-20
-section: guardian
+section: allocation
+category: principles
 summary: "The common trap in succession is assuming that writing down your wishes completes the arrangement. This piece separates three trust functions - control, distribution conditions and beneficiary protection - and which parts a policy can replace and which need a formal structure."
 lang: en
 ---
@@ -69,3 +70,7 @@ On the matter of succession, one day earlier in structure means one fewer pitfal
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, a "global investment entry ticket": the logic of opening a Hong Kong bank account. How do you enter the door, and avoid the pits?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -3,7 +3,8 @@ id: "gold-paper-crisis-risk"
 title: "Paper Gold Trades Like Physical Gold — Until a Crisis Shows It's Just Paper"
 subtitle: "King of Metals · Gold · Paper Gold"
 date: 2026-12-23
-section: gold
+section: allocation
+category: gold
 wechat_status: planned
 lang: en
 summary: "Paper gold (ETFs, account gold, gold futures) trades at the same price as physical gold in normal times, fooling you into thinking they are the same thing. But paper gold is essentially an IOU from the issuer, and in a crisis it may not be honored. The gold that protects your family must be physical; paper gold is only good for speculation."
@@ -49,3 +50,7 @@ This is not a call to never touch paper gold — it's a call to separate the use
 One line to remember: **the gold that protects your family must be physical; paper gold is only good for speculation.** Treating speculation as a hedge is the most common mistake in gold allocation.
 
 > You can't see the difference in normal times, but in a crisis the IOU may not be honored. If you want a hedge, make sure part of your gold is really gold — not paper.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

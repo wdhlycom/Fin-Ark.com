@@ -3,7 +3,8 @@ id: es-guardian-03
 title: "El Estado de derecho es el seguro definitivo de"
 subtitle: "El Despertar del Guardián · Parte 3"
 date: 2026-08-04
-section: guardian
+section: viewpoint
+category: world-order
 lang: es
 summary: "El Estado de derecho es el último seguro de cualquier asignación de activos: lo que define a quién pertenece un patrimonio no es el esfuerzo, sino una regla exigible que lo respalde. Este artículo desarrolla por qué la protección jurídica es la capa más baja de toda estructura familiar."
 ---

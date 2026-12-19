@@ -3,7 +3,8 @@ id: "hk-property-to-insurance"
 title: "Why Do Wealthy Families Buy HK Insurance?"
 subtitle: "HK Insurance Academy · The Asset Relay After the Property Tide Recedes"
 date: 2026-08-01
-section: insurance
+section: property
+category: property-vs-insurance
 summary: "A house turning from 'income-generating asset' to 'trapped liability' is often just one liquidity crisis away."
 lang: en
 ---
@@ -53,3 +54,7 @@ If he'd chosen to buy another property, none of these three goals could be met �
 The property tide receding isn't doomsday; it only reminds us no asset sits at the table forever. When an asset loses liquidity, the smart don't dig in — they move the chips to the next table.
 
 Hong Kong savings insurance may not be the endpoint, but it's almost always the most handy starting point.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

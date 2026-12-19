@@ -16,19 +16,14 @@ export type SectionHeaderSpec = {
 export const SECTION_HEADER: Record<string, SectionHeaderSpec> = {
   insurance: {
     badge: '离岸流动性 · 跨代传承',
-    title: '港险学院',
+    title: '全球保险',
     subtitle: '以低门槛、高确定的离岸保单垫，为家庭资产搭建全球多币种防线与流动性底座。',
   },
-  guardian: {
-    badge: '觉醒信号 · 生命之歌',
-    title: '守护觉醒',
-    subtitle: '系统性拆解大变局下的财富底层逻辑，构建不依赖单一体系的低信任式防御结构。',
-  },
-  arkPilot: {
-    badge: '动态博客 · 持续更新',
-    title: '方舟视点',
-    subtitle: '用结构化视角穿透市场噪音，记录宏观趋势、离岸罗盘与私人架构的实战洞察。',
-  },
+  viewpoint: { badge: '格局 · 周期 · 货币', title: '方舟视点', subtitle: '先看清世界格局、汇率与周期，再决定资产放在哪里。' },
+  allocation: { badge: '理念 · 黄金 · 传承', title: '资产配置', subtitle: '配置理念、黄金资产、信托传承与家族办公室，搭结构而不是追热点。' },
+  property: { badge: '香港 · 新加坡', title: '海外房产', subtitle: '海外房产的持有成本、税费与退出路径，以及与保单的分工。' },
+  capital: { badge: '港股 · 美股 · 全球股权', title: '资本市场', subtitle: '香港、美国与全球股权市场，及新型资产的风险边界。' },
+  account: { badge: '开户 · 维护 · 税务', title: '账户流程', subtitle: '银行开户、账户维护与 CRS 税务自查，按流程一步步来。' },
   assetmap: {
     badge: '全景矩阵 · 架构映射',
     title: '资产地图',

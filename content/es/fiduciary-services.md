@@ -3,7 +3,8 @@ id: "fiduciary-services"
 title: "Servicios fiduciarios: quién debe anteponer sus intereses"
 subtitle: "Mapa de Activos · Fideicomiso · El Deber Fiduciario en la Práctica"
 date: 2026-11-27
-section: trust
+section: allocation
+category: trust
 summary: "Un fiduciario está obligado por ley a anteponer tus intereses a los suyos; la mayoría de los asesores no lo está. La etiqueta se usa con ligereza: lo que decide el resultado es si el deber consta por escrito."
 lang: es
 ---

@@ -10,7 +10,7 @@ import {
 } from './nav';
 import { I18N, SECTIONS, type Article, type Lang, type SectionId } from './i18n';
 import { AUTHOR, authorPersonNode } from './author';
-import { SERIES_ORDER, seriesCopy } from './data/guardianSeries';
+import { categoryLabel } from './sections';
 import { TOPIC_PAGES, getTopicPage, topicCopy, topicToPath, topicsForArticle } from './data/topicPages';
 import { pageDescription } from './data/pageDescriptions';
 
@@ -24,12 +24,12 @@ const isSectionView = (v: View): v is SectionId => (SECTIONS as string[]).includ
  * 只列公开、稳定、非商业的监管/官方来源，不写具体公司名（与作者卡合规口径一致）。
  */
 export const SECTION_CITATIONS: Partial<Record<SectionId, { name: string; url: string }[]>> = {
+  viewpoint: [{ name: '香港金融管理局', url: 'https://www.hkma.gov.hk/' }],
+  allocation: [{ name: '香港金融管理局', url: 'https://www.hkma.gov.hk/' }],
   insurance: [{ name: '香港保险业监管局', url: 'https://www.ia.org.hk/' }],
-  trust: [{ name: '香港金融管理局', url: 'https://www.hkma.gov.hk/' }],
-  gold: [{ name: '香港金融管理局', url: 'https://www.hkma.gov.hk/' }],
-  emerging: [{ name: '香港证监会', url: 'https://www.sfc.hk/' }],
-  arkPilot: [{ name: '香港金融管理局', url: 'https://www.hkma.gov.hk/' }],
-  guardian: [{ name: '香港保险业监管局', url: 'https://www.ia.org.hk/' }],
+  property: [{ name: '香港差饷物业估价署', url: 'https://www.rvd.gov.hk/' }],
+  capital: [{ name: '香港证监会', url: 'https://www.sfc.hk/' }],
+  account: [{ name: '香港金融管理局', url: 'https://www.hkma.gov.hk/' }],
 };
 
 export type SeoLink = { rel: string; hreflang?: string; href: string };
@@ -65,13 +65,9 @@ export function seoLinkDescriptors(url: string, origin: string): SeoLink[] {
       if (!exists) continue;
     }
     // 板块页：目标语言该板块无实质内容（薄着陆页）不参与 hreflang 集群。
-    // guardian 特殊：聚合页只渲染命中 SERIES_ORDER 的文章，es/ar 的独立翻译 id 不算内容。
     if (!articleSlug && isSectionView(view)) {
       const list = I18N[l].articles[view] ?? [];
-      const empty =
-        view === 'guardian'
-          ? !list.some((a) => SERIES_ORDER.some((e) => e.id === a.id))
-          : list.length === 0;
+      const empty = list.length === 0;
       if (empty) continue;
     }
     links.push({ rel: 'alternate', hreflang: l, href: origin + setLangPrefix(l, url) });
@@ -176,7 +172,7 @@ function breadcrumbNode(
  * 因此每个语言、每个页面都得到独立且与内容一致的 title 与 description。
  */
 function computeSeoMeta(url: string, origin: string): SeoMeta {
-  const { lang, view, articleSlug } = parsePath(url);
+  const { lang, view, articleSlug, categorySlug } = parsePath(url);
   const safeLang: Lang = lang ?? DEFAULT_LANG;
   const d = I18N[safeLang];
   const brand = d.brand.name;
@@ -259,8 +255,6 @@ function computeSeoMeta(url: string, origin: string): SeoMeta {
       const description = clip(
         art.summary || [art.subtitle, art.body?.[0]?.p].filter(Boolean).join(' — ')
       );
-      const isSeriesMember = view === 'guardian' && SERIES_ORDER.some((e) => e.id === art.id);
-      const series = isSeriesMember ? seriesCopy(safeLang) : null;
       return {
         title: `${art.title} | ${brand}`,
         description,
@@ -288,16 +282,7 @@ function computeSeoMeta(url: string, origin: string): SeoMeta {
               name: s.name,
               url: s.url,
             })),
-            ...(series
-              ? {
-                  isPartOf: {
-                    '@type': 'CollectionPage',
-                    name: series.name,
-                    '@id': `${origin}${viewToPath(view)}`,
-                  },
-                }
-              : (() => {
-                  // 文章 → 专题 CollectionPage 的反向归属，补上专题权重回传的缺口
+            ...(() => {
                   const parts: Record<string, unknown>[] = [];
                   for (const tp of topicsForArticle(art.id)) {
                     parts.push({
@@ -307,7 +292,7 @@ function computeSeoMeta(url: string, origin: string): SeoMeta {
                     });
                   }
                   return parts.length === 1 ? { isPartOf: parts[0] } : parts.length > 1 ? { isPartOf: parts } : {};
-                })()),
+                })(),
           },
           breadcrumbNode(origin, safeLang, [
             { name: d.nav.home, path: '/' },
@@ -321,73 +306,12 @@ function computeSeoMeta(url: string, origin: string): SeoMeta {
 
   // ── 板块页（港险学院 / 信托家办 / 黄金储备 / 新型资产 / 方舟视点 / 守护觉醒）──
   if (isSectionView(view)) {
-    // 守护者觉醒：列表视图已是系列聚合页（hub），使用系列元信息 + CollectionPage JSON-LD
-    if (view === 'guardian') {
-      const s = seriesCopy(safeLang);
-      // 仅统计真正属于系列的文章（id 命中 SERIES_ORDER）；es/ar 为独立翻译 id，聚合页实际渲染 0 卡
-      const seriesArticles = (d.articles.guardian ?? []).filter((a) =>
-        SERIES_ORDER.some((e) => e.id === a.id)
-      );
-      // 该语言无任何系列文章（es/ar）：薄着陆页 → noindex，不与 en 版抢同一关键词
-      if (seriesArticles.length === 0) {
-        return {
-          title: `${s.name} · ${s.subtitle} | ${brand}`,
-          description: clip(s.intro),
-          ogType: 'website',
-          image,
-          noindex: true,
-          jsonLd: [
-            breadcrumbNode(origin, safeLang, [
-              { name: d.nav.home, path: '/' },
-              { name: d.nav.guardian, path: viewToPath(view) },
-            ]),
-          ],
-        };
-      }
-      const hasPart = SERIES_ORDER.flatMap((e) => {
-        const a = seriesArticles.find((x) => x.id === e.id);
-        if (!a) return [];
-        return [
-          {
-            '@type': 'Article',
-            url: origin + articleToPath(view, a.slug ?? a.id),
-            name: a.title,
-            datePublished: a.date,
-            author: { '@type': 'Person', name: AUTHOR.nameZh, alternateName: AUTHOR.nameEn },
-          },
-        ];
-      });
-      return {
-        title: `${s.name} · ${s.subtitle} | ${brand}`,
-        description: clip(s.intro),
-        ogType: 'website',
-        image,
-        jsonLd: [
-          {
-            '@context': 'https://schema.org',
-            '@type': 'CollectionPage',
-            name: s.name,
-            alternateName: safeLang === 'zh' ? 'The Awakening of the Guardian' : s.name,
-            description: s.intro,
-            url: canonical,
-            inLanguage: safeLang,
-            author: authorPersonNode(origin, safeLang),
-            publisher,
-            hasPart,
-          },
-          breadcrumbNode(origin, safeLang, [
-            { name: d.nav.home, path: '/' },
-            { name: d.nav.guardian, path: viewToPath(view) },
-          ]),
-        ],
-      };
-    }
     const card = d.cards.items.find((c) => c.id === view);
     const label = d.nav[view];
     const name = card?.title ?? label;
-    const heading = card?.subtitle ? `${name}｜${card.subtitle}` : name;
+    const heading = categorySlug ? `${categoryLabel(view, categorySlug, safeLang)}｜${label}` : (card?.subtitle ? `${name}｜${card.subtitle}` : name);
     // 该板块的文章列表（供 CollectionPage + ItemList，让搜索引擎识别「这是文章集合」）
-    const sectionArticles = d.articles[view] ?? [];
+    const sectionArticles = (d.articles[view] ?? []).filter((a) => !categorySlug || a.category === categorySlug);
     const hasPart = sectionArticles.map((a) => ({
       '@type': 'Article',
       url: origin + articleToPath(view, a.slug ?? a.id),

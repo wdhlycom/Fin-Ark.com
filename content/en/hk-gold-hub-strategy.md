@@ -3,7 +3,8 @@ id: "hk-gold-hub-strategy"
 title: "Why Is Hong Kong Building a Gold Hub?"
 subtitle: "Asset Map · Gold · Hong Kong's Role in De-Dollarization"
 date: 2026-11-03
-section: gold
+section: allocation
+category: gold
 lang: en
 summary: "Hong Kong putting gold into its first five-year plan isn't about jewelry — it's about filling a gap in offshore RMB safe-haven assets amid global de-dollarization."
 ---
@@ -66,3 +67,7 @@ For most people, Hong Kong's thousands of tonnes of gold and its central clearin
 - It adds another layer of certainty to Hong Kong's standing as an asset storage location
 
 What actually reaches the personal level is what the next few articles cover: what tokenized gold is, whether retail investors can participate today, and how it differs from physical gold and gold ETFs. Get the big picture first, then the details — that way nobody can mislead you with the "Hong Kong gold hub" hype.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -3,7 +3,8 @@ id: "wealth-inheritance-trust-solution"
 title: "La trampa de la sucesión patrimonial"
 subtitle: "El Despertar del Guardián · Herencia mediante Fideicomiso"
 date: 2026-08-20
-section: guardian
+section: allocation
+category: principles
 summary: "La trampa habitual de la sucesión es creer que escribir la voluntad ya cierra el asunto. Este artículo separa tres funciones del fideicomiso —control, condiciones de entrega y protección del beneficiario— y distingue qué partes puede cubrir una póliza y cuáles exigen una estructura formal."
 lang: es
 ---

@@ -3,7 +3,8 @@ id: "emerging-blockchain-basics"
 title: "Blockchain, cripto y Web3"
 subtitle: "Mapa de Activos · Emergente · La lógica subyacente"
 date: 2027-02-01
-section: emerging
+section: capital
+category: emerging-assets
 summary: "El blockchain nunca nació para especular con monedas — es una respuesta nueva al antiguo problema de la «confianza»."
 lang: es
 ---

@@ -3,7 +3,8 @@ id: "banality-evil-wealth-shrink"
 title: "The Banality of Evil and Wealth Shrinkage"
 subtitle: "Guardian's Awakening · Cognitive Traps"
 date: 2026-08-04
-section: guardian
+section: viewpoint
+category: cycle-risk
 summary: "The most terrifying wealth shrinkage isn't a crash — it's the slow boil of a frog in warm water."
 lang: en
 ---
@@ -77,3 +78,7 @@ In an age of double fragmentation — information and wealth — guarding wealth
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, we pull the camera back: in the bull-bear cycles of civilization, geography no longer decides destiny, yet still decides wealth safety. Behind this, what kind of map is it?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

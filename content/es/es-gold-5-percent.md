@@ -3,7 +3,8 @@ id: es-gold-5-percent
 title: "¿Por qué reservar un 5 % en oro físico?"
 subtitle: "Mapa de Activos · Oro"
 date: 2026-08-04
-section: gold
+section: allocation
+category: gold
 lang: es
 summary: "¿Por qué una familia latinoamericana debería reservar también un 5 % en oro físico? Este artículo parte de la experiencia regional de devaluación para explicar el oro como ancla que no depende de un emisor, por qué el porcentaje es una reserva y no una apuesta, y cómo combinarlo con activos que generan flujo."
 ---

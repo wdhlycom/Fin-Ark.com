@@ -3,7 +3,8 @@ id: "trust-china-family-office"
 title: "Why Do China's Family Offices Go Offshore?"
 subtitle: "Asset Map · Trust · The Limits of a Local Family Office"
 date: 2026-11-28
-section: trust
+section: allocation
+category: family-office
 summary: "Why do Chinese family offices keep ending up offshore? This piece starts from the real demand behind the boom, sets out where local family offices are constrained on fee model and tool supply, and what smaller households can do before reaching that scale."
 lang: en
 ---
@@ -42,3 +43,7 @@ You're not Liu Qiangdong, and you don't need a "family office." But the logic ab
 ## 5. In closing
 
 The rise of China's family offices reflects one generation's anxiety about succession. But the antidote to anxiety isn't chasing the most complex structure; it's taking the steadiest step first. For the vast majority of families, Hong Kong insurance is that step — unglamorous, but sufficient, early, and stable.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

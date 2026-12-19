@@ -3,7 +3,8 @@ id: "us-stock-rigid-bubble"
 title: "Why Won't US Stocks Fall? The Four-Way Interest Loop Behind the \"Rigid Bubble\""
 subtitle: "Ark Insights · US Markets Watch"
 date: 2026-12-14
-section: arkPilot
+section: capital
+category: us-stocks
 lang: en
 summary: "Is the US market a bull or a bear? Under the 'rigid bubble' framework, the old labels no longer apply. When the pensions of nearly 60% of American households, the White House's electoral odds, and Wall Street's trillions in fees are all staked on the same K-line, the system forms a self-reinforcing loop of interest. This article dissects the four forces propping up US stocks, and pinpoints where the real flaw lies."
 ---
@@ -41,3 +42,7 @@ The real boundary is not how high valuations are, but **external shocks**: only 
 See this clearly, and you will no longer mistake every pullback for a crash — nor blindly pile on leverage in the uptrend. The long US bull is a structure to be taken seriously, not dismissed on emotion.
 
 <center>—— FIN-ARK · A Safe Harbor in Turbulent Times ——</center>
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

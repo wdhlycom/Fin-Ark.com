@@ -3,7 +3,8 @@ id: "hk-tokenized-gold-market"
 title: "Can Retail Investors Buy Tokenized Gold?"
 subtitle: "Asset Map · Gold · Don't Confuse a Settlement Pilot with a Trading Platform"
 date: 2026-11-17
-section: gold
+section: allocation
+category: gold
 lang: en
 summary: "Right now this is an interbank wholesale settlement pilot, not a secondary market retail investors can freely trade."
 ---
@@ -52,3 +53,7 @@ Before conditions mature, this looks more like "an interbank settlement upgrade.
 - Whether clear market-maker arrangements and public secondary quotes emerge
 
 Until those three things appear, don't treat it as a "gold token trading platform."
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

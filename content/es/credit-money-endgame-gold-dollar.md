@@ -3,7 +3,8 @@ id: "credit-money-endgame-gold-dollar"
 title: "El final del dinero fiduciario"
 subtitle: "El Despertar del Guardián · El Fin del Dinero"
 date: 2026-08-11
-section: guardian
+section: viewpoint
+category: world-order
 summary: "Mientras la deuda soberana global corre hacia un pico histórico, ¿queda siquiera un elemento en esa lista de activos que sea moneda dura de verdad?"
 lang: es
 ---

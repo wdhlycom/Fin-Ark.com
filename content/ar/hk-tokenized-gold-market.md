@@ -3,7 +3,8 @@ id: "hk-tokenized-gold-market"
 title: "هل يستطيع الأفراد شراء الذهب المرمّز؟"
 subtitle: "خريطة الأصول · الذهب · لا تخلط بين تجربة تسوية ومنصة تداول"
 date: 2026-11-17
-section: gold
+section: allocation
+category: gold
 summary: "حاليًا هذه تجربة تسوية جملة بين البنوك، لا سوقًا ثانويًا يتداول فيه مستثمر التجزئة بحرية."
 lang: ar
 ---

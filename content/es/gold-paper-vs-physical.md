@@ -3,7 +3,8 @@ id: "gold-paper-vs-physical"
 title: "Oro papel vs lingote físico"
 subtitle: "Mapa de Activos · Oro · ¿Tienes oro o tienes papel?"
 date: 2026-11-28
-section: gold
+section: allocation
+category: gold
 summary: "El verdadero refugio es algo que puedes tocar literalmente cuando golpea la crisis."
 lang: es
 ---

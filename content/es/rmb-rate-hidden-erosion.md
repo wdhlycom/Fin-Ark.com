@@ -3,7 +3,8 @@ id: "rmb-rate-hidden-erosion"
 title: "El tipo de cambio del RMB, explicado a fondo"
 subtitle: "El Despertar del Guardián · La Verdad del Tipo de Cambio"
 date: 2026-08-09
-section: guardian
+section: viewpoint
+category: currencies
 summary: "La erosión cambiaria rara vez aparece en el saldo de la cuenta: aparece en el poder de compra real. Este artículo separa la riqueza nominal de lo que efectivamente se puede adquirir y explica por qué mirar solo la cifra principal subestima un riesgo lento y prolongado."
 lang: es
 ---

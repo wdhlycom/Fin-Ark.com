@@ -3,7 +3,8 @@ id: "next-decade-wealth-guard"
 title: "The Next Decade: How We Guard Wealth"
 subtitle: "Guardian's Awakening · Decade-Long Guardianship"
 date: 2026-08-30
-section: guardian
+section: viewpoint
+category: cycle-risk
 summary: "Writing these thirty pieces, I'm not trying to scare anyone, nor to sell anxiety."
 lang: en
 ---
@@ -78,3 +79,7 @@ May we all, in the storms of the era, guard everything we love with composure.
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Beyond the main line, there are six true stories. The side-story series opens — next, we start from the collapse of the world's largest crypto empire, to see how a Chinese richest man, under America's gun muzzle, played an extreme antifragile wealth-defense war.*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

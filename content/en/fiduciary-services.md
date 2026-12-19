@@ -3,7 +3,8 @@ id: "fiduciary-services"
 title: "Fiduciary Services: Who Actually Owes You a Duty"
 subtitle: "Asset Map · Trust · Fiduciary Duty in Practice"
 date: 2026-11-27
-section: trust
+section: allocation
+category: trust
 summary: "A fiduciary is legally required to put your interest above their own — most advisers are not. The label is used loosely in wealth management; what changes the outcome is whether the duty is written into the contract."
 lang: en
 ---
@@ -63,3 +64,7 @@ Not by itself. Check the governing law and the dispute mechanism. A label withou
 
 **Why do fiduciary services cost more?**
 Because the standard carries real liability. If the duty is worth having, the fee is the price of someone being legally answerable to you.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

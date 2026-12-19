@@ -3,7 +3,8 @@ id: "gold-paper-vs-physical"
 title: "Paper Gold vs Physical Bullion"
 subtitle: "Asset Map · Gold · Do You Hold Gold or Paper?"
 date: 2026-11-28
-section: gold
+section: allocation
+category: gold
 summary: "Paper gold and allocated bars carry different risks: one is a claim on an issuer, the other is physical possession. This piece sets out counterparty risk, storage and realisation costs, and why the practical answer is not either-or but holding each for a different purpose."
 lang: en
 ---
@@ -49,3 +50,7 @@ Whether paper or physical, gold is always an "interest-free asset." It holds the
 ## 6. In closing
 
 Telling "gold" from "paper" is lesson one of gold allocation. For true safe-haven, keep part of your gold in physical form. For asset growth, hand the growth task to Hong Kong insurance. Each to its role, neither replacing the other.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

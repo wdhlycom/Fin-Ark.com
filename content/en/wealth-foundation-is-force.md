@@ -3,7 +3,8 @@ id: "wealth-foundation-is-force"
 title: "The Foundation of Wealth Is 'Force'"
 subtitle: "Guardian's Awakening · Force and the Rule of Law"
 date: 2026-08-03
-section: guardian
+section: viewpoint
+category: world-order
 summary: "What defines who wealth belongs to is not effort but an enforceable rule that stands behind it. This piece starts from ownership and legal authority to explain why constraining force through law is the lowest layer of any family asset structure."
 lang: en
 ---
@@ -79,3 +80,7 @@ This, is the deepest awakening of this generation of wealth guardians.
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, we'll talk about a more hidden wealth killer: not greed, not stupidity, but the "banality of evil." Why are those who only follow the loudest voice quietly losing this generation's wealth?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

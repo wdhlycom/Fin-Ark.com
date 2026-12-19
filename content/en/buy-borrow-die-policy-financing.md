@@ -3,7 +3,8 @@ id: "buy-borrow-die-policy-financing"
 title: "Buy, Borrow, Die"
 subtitle: "Guardian's Awakening · Policy Financing"
 date: 2026-08-13
-section: guardian
+section: insurance
+category: united-states
 summary: "Buy, Borrow, Die describes paying part of a premium, borrowing the rest against the policy, and settling the loan from the death benefit. This piece walks through the 20-30% down-payment structure, its assumptions, costs, and who should avoid it."
 lang: en
 ---
@@ -59,3 +60,7 @@ As fiat money heads to its endgame and uncertainty maxes out, some still fight i
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, we step into the "hub" of top families: the family office. What's its underlying logic, and how much can ordinary people borrow?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

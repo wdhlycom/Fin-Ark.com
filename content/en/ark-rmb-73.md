@@ -3,7 +3,8 @@ id: "offshore-fx-volatility"
 title: "The RMB Is Back at 7.3"
 subtitle: "Ark Insights · Onshore Signal Tower"
 date: 2026-08-01
-section: arkPilot
+section: viewpoint
+category: currencies
 summary: "Over the next two decades, will my family still have a foundation not held hostage by a single currency?"
 lang: en
 ---
@@ -41,3 +42,7 @@ We can't control the rate's comings and goings; but whether the family's assets 
 
 > **In an age of uncertainty, you need to board your family's Financial Ark as soon as possible.**
 > [Book a 1-on-1 offshore asset diagnostic →](https://fin-ark.com/consult)
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

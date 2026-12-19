@@ -3,7 +3,8 @@ id: "cyclical-investing-iron-rule"
 title: "The Iron Rule of Cyclical Investing"
 subtitle: "Guardian's Awakening · Cyclical Iron Rules"
 date: 2026-08-19
-section: guardian
+section: viewpoint
+category: cycle-risk
 summary: 'Howard Marks, founder of Oaktree, wrote a much-quoted line in "The Cycle": "We may not know exactly where the future is headed, but..."'
 lang: en
 ---
@@ -69,3 +70,7 @@ The cycle shows no mercy, but structure can block some wind for us.
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, let's talk about what every family must eventually face: the traps of wealth succession. Why is a Hong Kong trust a widely validated solution?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

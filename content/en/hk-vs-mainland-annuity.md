@@ -4,6 +4,7 @@ title: "HK Annuity vs Mainland Annuity: Where the Gap Opens"
 subtitle: "HK Insurance Academy · The Distance Time Creates"
 date: 2026-10-03
 section: insurance
+category: hong-kong
 summary: "The first line of the illustration looks similar. Thirty years later the divergence comes from currency and dividend mechanics - here is the year it starts and what has to hold."
 lang: en
 ---
@@ -47,3 +48,7 @@ Use the mainland product to hold the floor, Hong Kong insurance to raise the cei
 ## 6. In closing
 
 The you of 30 years from now will thank the you who chose right today. Hong Kong insurance and the mainland annuity aren't enemies; they solve different pension layers. See where the endpoint differs, and you can place every input of today in the right place.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

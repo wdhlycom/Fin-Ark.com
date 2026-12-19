@@ -3,7 +3,8 @@ id: "property-tax-trend"
 title: "Property-Tax Rumors Are Stirring Again"
 subtitle: "Ark Insights · Onshore Signal Tower"
 date: 2026-08-31
-section: arkPilot
+section: property
+category: hong-kong-property
 summary: "A shift in asset form isn't fundamentally swapping one container for another — it's admitting that no single asset can forever bear all your risks."
 lang: en
 ---
@@ -35,3 +36,7 @@ Bricks won't disappear, but they shouldn't be the only shape of your family.
 
 > **In an age of uncertainty, you need to board your family's Financial Ark as soon as possible.**
 > [Book a 1-on-1 offshore asset diagnostic →](https://fin-ark.com/consult)
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

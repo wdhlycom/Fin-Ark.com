@@ -3,7 +3,8 @@ id: "emerging-blockchain-basics"
 title: "Blockchain, Crypto, Web3"
 subtitle: "Asset Map · Emerging · The Underlying Logic"
 date: 2027-02-01
-section: emerging
+section: capital
+category: emerging-assets
 summary: "Blockchain was never meant for speculating on coins — it's a whole new answer to the ancient problem of 'trust'."
 lang: en
 ---
@@ -54,3 +55,7 @@ It isn't a perfect solution, and it won't necessarily replace the existing finan
 ## In closing
 
 We lay all this out not to talk you into buying coins. Understanding the tech doesn't mean going all-in. But understanding it keeps you clear-headed in this noisy field — knowing what's real and what's a bubble. And when you pocket that "quick money" from crypto, remember to give it an anchor — **Hong Kong insurance is the certain asset that locks in your gains.**
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

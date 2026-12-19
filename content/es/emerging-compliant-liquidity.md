@@ -3,7 +3,8 @@ id: "emerging-compliant-liquidity"
 title: "Bajo un marco de cumplimiento"
 subtitle: "Mapa de Activos · Emergente · La frontera entre dinero rápido y lento"
 date: 2027-03-01
-section: emerging
+section: capital
+category: emerging-assets
 summary: "¿Qué significa la liquidez de Web3 y tiene cabida en el patrimonio familiar? Este artículo define el término, fija tres fronteras de cumplimiento, muestra cuándo esa liquidez es realmente utilizable y explica por qué las stablecoins se consideran el puente entre dos sistemas."
 lang: es
 ---

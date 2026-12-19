@@ -3,7 +3,8 @@ id: "emerging-blockchain-basics"
 title: "البلوكشين والعملات الرقمية والويب ٣"
 subtitle: "خريطة الأصول · الناشئ · المنطق الأساسي"
 date: 2027-02-01
-section: emerging
+section: capital
+category: emerging-assets
 summary: "لم يكن الهدف من البلوكشين أبدًا المضاربة على العملات — بل هو إجابة جديدة كليًا عن مشكلة «الثقة» القديمة."
 lang: ar
 ---

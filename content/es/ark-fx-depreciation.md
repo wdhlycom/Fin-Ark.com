@@ -3,7 +3,8 @@ id: es-ark-fx-depreciation
 title: "La ola de devaluación en Latinoamérica"
 subtitle: "Visión del Arca"
 date: 2026-08-04
-section: arkPilot
+section: viewpoint
+category: world-order
 lang: es
 summary: "Las olas de devaluación en Latinoamérica vuelven a plantear una pregunta concreta: cuántos dólares reales hay en el patrimonio familiar. Este artículo separa el valor nominal del poder de compra y explica por qué distribuir monedas no equivale a apostar por el tipo de cambio."
 ---

@@ -3,7 +3,8 @@ id: "single-asset-death-trap"
 title: "The Single-Instrument Death Trap"
 subtitle: "Guardian's Awakening · Single Instrument"
 date: 2026-08-17
-section: guardian
+section: viewpoint
+category: cycle-risk
 summary: "The cruelest aesthetics in financial markets is to lift a person onto a pedestal, then pull the pedestal away before their eyes."
 lang: en
 ---
@@ -76,3 +77,7 @@ Build the structure right, and when the wind and waves come, it's only a slight 
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, lift a corner of the fund industry's fig leaf: the hidden rules of harvesting. Why do many wealth products often not make money?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -4,6 +4,7 @@ title: "Hong Kong Savings Insurance IRR: The 6% That Is Not Guaranteed"
 subtitle: "HK Insurance Academy · The Magic and Limits of Compounding"
 date: 2026-08-22
 section: insurance
+category: hong-kong
 summary: "The 6%-7% on the proposal is an illustrated long-horizon IRR, not an annual guarantee. Where the number comes from, why mainland products cannot match it, and why early surrender breaks the whole model."
 lang: en
 ---
@@ -57,3 +58,7 @@ Don't just look at the demonstrated numbers in the proposal; look at the fulfill
 ## 6. In closing
 
 A 6%–7% long-term IRR isn't a promise of overnight riches, but a contract to "let money slowly grow." It suits those willing to trade time for certainty. If you're such a person, Hong Kong insurance deserves serious consideration.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

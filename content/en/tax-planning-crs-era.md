@@ -3,7 +3,8 @@ id: "tax-planning-crs-era"
 title: "The New Logic of Hong Kong Asset Allocation"
 subtitle: "Guardian's Awakening · The CRS Era"
 date: 2026-08-15
-section: guardian
+section: account
+category: tax-crs
 summary: "Tax planning under CRS is not about hiding assets but changing their legal attributes and the jurisdiction that governs them. This piece explains which old approaches stopped working once information exchange began, and what policies and trusts can still legitimately do."
 lang: en
 ---
@@ -48,3 +49,7 @@ The sky-net is vast; its meshes let many through, but it spares those who unders
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, a "sure-win" certain arbitrage: how does someone, leveraging the interest spread between two places, execute an almost risk-free move?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -3,7 +3,8 @@ id: "emerging-cbdc-vs-crypto"
 title: "اليوان الرقمي وبيتكوين"
 subtitle: "خريطة الأصول · الناشئ · نظام إحداثيات للأصول الرقمية"
 date: 2027-02-08
-section: emerging
+section: capital
+category: emerging-assets
 summary: "الفرق بين اليوان الرقمي وبيتكوين ليس أيّهما أفضل — بل هل تريد الكفاءة أم الحرية."
 lang: ar
 ---

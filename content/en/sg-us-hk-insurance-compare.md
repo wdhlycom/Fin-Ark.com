@@ -4,6 +4,7 @@ title: "Singapore IUL vs US IUL vs Hong Kong Dividend"
 subtitle: "HK Insurance Academy · One Chart to See the Three Markets' Positioning"
 date: 2026-11-07
 section: insurance
+category: comparison
 summary: "Understanding the differences among the three markets matters far more than blindly believing any one market's promotion."
 lang: en
 ---
@@ -53,3 +54,7 @@ We discuss the US, discuss Singapore, not to urge you to buy all, but to let you
 ## 5. In closing
 
 The world of offshore insurance is far more complex than "Hong Kong vs US." Understanding the three markets' positioning, you neither undervalue yourself (feeling you must go to the US to be advanced) nor blindly follow trends (going wherever is hot). Hong Kong as main force, others as supplement, is the steadiest pace for most families.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

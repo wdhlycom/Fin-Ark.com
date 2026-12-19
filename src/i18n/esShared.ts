@@ -3,12 +3,12 @@ import type { Dict } from './types';
 export const ES_SHARED: Omit<Dict, 'articles'> = {
   nav: {
     home: 'Inicio',
-    insurance: 'Academia de Seguros',
-    trust: 'Fideicomiso y Family Office',
-    gold: 'Oro Físico',
-    emerging: 'Activos Emergentes',
-    arkPilot: 'Perspectiva Ark',
-    guardian: 'El Despertar',
+    viewpoint: 'Perspectiva Ark',
+    allocation: 'Asignación',
+    insurance: 'Seguros Globales',
+    property: 'Inmuebles',
+    capital: 'Mercados',
+    account: 'Cuentas',
     assetmap: 'Mapa de Activos',
     about: 'Acerca del Arca',
     topics: 'Temas',
@@ -49,7 +49,7 @@ export const ES_SHARED: Omit<Dict, 'articles'> = {
         accent: '#F59E0B',
       },
       {
-        id: 'trust',
+        id: 'allocation',
         title: 'Fideicomiso y Family Office',
         subtitle: 'Protección Patrimonial y Fideicomiso Soberano',
         role: 'Respaldo Profesional · Elevar Dimensión',
@@ -60,7 +60,7 @@ export const ES_SHARED: Omit<Dict, 'articles'> = {
         accent: '#2DD4BF',
       },
       {
-        id: 'gold',
+        id: 'allocation',
         title: 'Oro Físico',
         subtitle: 'Oro Físico y Refugio Definitivo',
         role: 'Defensa Macro · Apertura',
@@ -71,7 +71,7 @@ export const ES_SHARED: Omit<Dict, 'articles'> = {
         accent: '#D4AF37',
       },
       {
-        id: 'emerging',
+        id: 'capital',
         title: 'Activos Emergentes',
         subtitle: 'Oro Digital Web3 vs Devaluación Fiat',
         role: 'Exploración Vanguardia · Acento',
@@ -82,7 +82,7 @@ export const ES_SHARED: Omit<Dict, 'articles'> = {
         accent: '#A78BFA',
       },
       {
-        id: 'arkPilot',
+        id: 'viewpoint',
         title: 'Perspectiva Ark',
         subtitle: 'Blog Dinámico · Vínculo de Confianza',
         role: 'Actualización Continua · Vínculo de Confianza',

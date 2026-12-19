@@ -3,7 +3,8 @@ id: "ark-config-framework-2026"
 title: "Más allá de la era del «compra a ciegas»"
 subtitle: "Visión del Arca · El Telescopio Macro"
 date: 2026-11-09
-section: arkPilot
+section: allocation
+category: principles
 summary: "El factor decisivo de la asignación nunca fue «acertar la próxima tendencia», sino «tener una base que aguante vaya donde vaya la tendencia»."
 lang: es
 ---

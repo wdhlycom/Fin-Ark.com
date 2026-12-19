@@ -3,7 +3,8 @@ id: "ark-family-office-cn"
 title: "El estado de las family offices en China"
 subtitle: "Visión del Arca · Preguntas y Respuestas"
 date: 2026-10-30
-section: arkPilot
+section: allocation
+category: family-office
 summary: "El sueño de la family office puede ser enorme, pero el primer paso real suele ser muy concreto."
 lang: es
 ---

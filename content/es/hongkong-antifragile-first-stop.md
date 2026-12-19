@@ -3,7 +3,8 @@ id: "hongkong-antifragile-first-stop"
 title: "Practicar la antifragilidad"
 subtitle: "El Despertar del Guardián · Hong Kong, Primera Escala"
 date: 2026-08-08
-section: guardian
+section: viewpoint
+category: world-order
 summary: "¿Por qué llamar a Hong Kong la primera parada de la antifragilidad? Este artículo procede por confirmación negativa, descartando alternativas una a una, y sostiene que la ventaja restante no es la rentabilidad sino la elección asimétrica entre sistemas legales y monedas, con sus límites."
 lang: es
 ---

@@ -64,6 +64,7 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
   const [lang, setLangState] = useState<Lang>(initialParsed.lang ?? detectLang());
   const [view, setView] = useState<View>(initialParsed.view);
   const [articleSlug, setArticleSlug] = useState<string | undefined>(initialParsed.articleSlug);
+  const [categorySlug, setCategorySlug] = useState<string | undefined>(initialParsed.categorySlug);
 
   // 首访：若 URL 未带语言前缀（旧链接 / 根），用检测到的语言补全（replaceState 不污染历史）
   useEffect(() => {
@@ -94,6 +95,7 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
       setLangState(p.lang ?? lang);
       setView(p.view);
       setArticleSlug(p.articleSlug);
+      setCategorySlug(p.categorySlug);
       window.scrollTo({ top: 0 });
     };
     window.addEventListener('popstate', onPop);
@@ -143,6 +145,7 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
         const p = parsePath(target);
         setView(p.view);
         setArticleSlug(p.articleSlug);
+        setCategorySlug(p.categorySlug);
         window.scrollTo({ top: 0 });
       }
     },
@@ -211,13 +214,13 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
           </main>
         ) : (
           <main key={view} className="animate-page-in">
-            <ArticlePage section={view} articleId={articleSlug} onConsult={goConsult} />
+            <ArticlePage section={view} articleId={articleSlug} categorySlug={categorySlug} onConsult={goConsult} />
           </main>
         )}
 
         <Footer onNavigate={navigate} />
         <button onClick={goConsult} className="fixed bottom-24 right-6 z-40 rounded-full bg-navy-900/95 border border-gold-500/60 text-gold-300 text-sm font-semibold px-5 py-3 shadow-2xl hover:bg-navy-800 transition-all">
-          {lang === 'zh' ? '回复「体检」· 随时咨询' : 'Policy Check · Consult'}
+          {lang === 'zh' ? '回复「体检」· 免费拆保单三数' : 'Free Policy Check'}
         </button>
         <Chatbot />
       </div>

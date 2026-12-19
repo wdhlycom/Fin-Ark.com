@@ -4,6 +4,7 @@ title: "US Insurance Premium Financing"
 subtitle: "HK Insurance Academy · A Mirror to US Leverage"
 date: 2026-10-17
 section: insurance
+category: united-states
 summary: "US premium financing is more common than in Hong Kong: you fund part of the premium and a bank lends the rest. This piece runs the numbers on self-funding versus borrowing, shows what breaks when the rate gap closes, and what it reveals about Hong Kong policies."
 lang: en
 ---
@@ -47,3 +48,7 @@ Understanding America's leveraged play makes you appreciate Hong Kong insurance'
 ## 5. In closing
 
 US premium financing is a brilliant chapter in the wealth-management textbook, but it's written for the people at the very top. For the vast majority of families, the "no-leverage, low-friction, installment-friendly" offshore entry that Hong Kong insurance offers is the more sustainable choice. See clearly the complexity of others, and you can rest easy in your own simplicity.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -3,7 +3,8 @@ id: "gold-tokenized-decision"
 title: "Can You Touch Tokenized Gold? Answer These Three Questions First"
 subtitle: "King of Metals · Gold · Tokenized Gold"
 date: 2026-12-26
-section: gold
+section: allocation
+category: gold
 wechat_status: planned
 lang: en
 summary: "Tokenized gold sounds new and safe, but it is really paper gold's paper gold — one more layer of on-chain counterparty. Before touching it, ask three questions: who backs it, where is the gold, and who owns it on-chain. If you can't answer them, beginners should stay away."
@@ -50,3 +51,7 @@ If you have clear, credible answers to all three (a legitimate issuer, fully col
 Beginners should stay away. Tokenized gold is still early, in a regulatory vacuum, full of mixed quality — and if something goes wrong you have no one to claim against. If you genuinely want gold, start with physical bullion. If you must speculate, at least find the answers to those three questions first.
 
 > A project that can't tell you who backs it, where the gold is, and who owns it — don't spend your money validating it for them.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

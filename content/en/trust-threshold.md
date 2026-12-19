@@ -3,7 +3,8 @@ id: "trust-threshold"
 title: "When Do You Actually Need a Family Trust?"
 subtitle: "Asset Map · Trust · An Honest Framework for the Call"
 date: 2026-11-28
-section: trust
+section: allocation
+category: trust
 summary: "At what asset level does a family trust become worth it? This piece sets out the real threshold made up of setup fees, annual administration and governance cost, offers a rough decision framework, and identifies the problems insurance cannot solve."
 lang: en
 ---
@@ -47,3 +48,7 @@ Let's be clear about the boundary: a Hong Kong policy's three-piece succession s
 ## 5. In closing
 
 Truly mature wealth planning isn't about chasing the most expensive tool, but using the most fitting one. A trust is great, but it's built for "complexity." If your succession needs are still "not complex," a Hong Kong policy may be enough. When your asset level and complexity rise, the trust will appear naturally, at the moment it's supposed to.
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

@@ -3,7 +3,8 @@ id: "talent-visa-asset-strategy"
 title: "Top Talent Status: Identity Is Just a Means"
 subtitle: "Guardian's Awakening · Identity Assets"
 date: 2026-08-23
-section: guardian
+section: account
+category: bank-account
 summary: "After Hong Kong launched the 'High Talent Pass' and 'Quality Migrant' schemes, hundreds of thousands of mainland elites applied for Hong Kong resident status."
 lang: en
 ---
@@ -84,3 +85,7 @@ True antifragility is always when both body and assets can move, not just book-l
 <center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
 
 *Next, release a "real-world allocation sheet": the antifragile investment portfolio. Beyond theory, what does landing actually look like?*
+
+---
+
+**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.
