@@ -1580,13 +1580,133 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
   ],
   "insurance": [
     {
+      "id": "hk-insurance-basics",
+      "title": "Hong Kong Insurance Basics: Understand the Market Before the Products",
+      "subtitle": "HK Insurance Academy · Lesson One",
+      "date": "2026-12-19",
+      "summary": "Why do mainland families buy Hong Kong insurance? Market position, types of insurers, main product categories, how participating dividends work, where the flexibility lies, promotions, the application process, and the risk boundaries to know. Read this first, then the flagship savings series.",
+      "pin": true,
+      "order": 1,
+      "category": "hong-kong",
+      "body": [
+        {
+          "h": "",
+          "p": "![Victoria Harbour and the Fin-Ark ark, illustration](/articles/hk-insurance-basics-hero.webp)"
+        },
+        {
+          "h": "1. Where does Hong Kong insurance stand?",
+          "p": "Hong Kong is the world's third-largest international financial centre, alongside New York and London. In insurance specifically, it is even more prominent: according to Hong Kong's Financial Services and the Treasury Bureau, insurance density was about US$13,415 and penetration about 23.2% in 2025, both ranking first globally. In other words, premium per person and premiums as a share of the economy are the highest in the world.\n\nThe market is large as well. Gross premiums reached about HK$827 billion in 2025, and long-term business (life and savings) held about HK$5.4 trillion in total assets. For a city of just over seven million people, this is a mature, highly international market, not an experiment.\n\n> The appeal starts with the market itself: mature regulation, many insurers, and capital that can be invested globally."
+        },
+        {
+          "h": "2. Which insurers operate in Hong Kong?",
+          "p": "Hong Kong has roughly 160 authorised insurers, more than fifty of them in long-term business. Those mainland clients meet most often fall into three groups:\n\n- **Hong Kong-grown insurers**: AIA, Chow Tai Fook Life, FWD and others with deep roots in Hong Kong and Asia;\n- **Hong Kong arms of global groups**: AXA, Prudential, Manulife, Sun Life, YF Life and others backed by large international groups;\n- **Hong Kong arms of mainland groups**: China Life (Overseas), China Taiping, CPIC Hong Kong, BOC Life and others.\n\nNo group is automatically better. Judge an insurer on financial strength and solvency, its dividend fulfilment history, and whether the product features fit your family.\n\n![Family protection illustration, source: China Life (Overseas) official site](/articles/chinalife-regal-heritage.jpg)"
+        },
+        {
+          "h": "3. What are the main product types?",
+          "p": "- **Participating savings insurance**: the type mainland clients buy most. Long-term money in exchange for guaranteed cash value plus non-guaranteed dividends, multi-currency holding, flexible withdrawals and cross-generational transfer. This is Fin-Ark's core business, covered in the next article;\n- **Critical illness insurance**: a lump sum on diagnosis of specified illnesses. Definitions, multiple claims and sum-assured growth differ from mainland products, so read the terms;\n- **Medical insurance**: reimburses medical costs. High-end plans offer wide hospital access and high limits, but renewal terms, reimbursement ratios and exclusions matter;\n- **Whole life insurance**: death cover and legacy, with large policies often paired with trusts or premium financing, at higher cost and complexity;\n- **Universal life and investment-linked plans**: account value linked to credited rates or investment performance. More flexible, more volatile.\n\nA sensible family sequence: basic protection first (critical illness, medical), then participating savings as the long-term base, and large life policies with trust structures only at larger asset levels."
+        },
+        {
+          "h": "4. Why do mainland families buy?",
+          "p": "According to the Insurance Authority, mainland visitors' new premiums were about HK$62.8 billion in 2024, roughly 28.6% of individual new business. Four reasons stand out:\n\n- **Currency diversification**: policies in US dollars, Hong Kong dollars and more, ready for overseas education or spending;\n- **Global investment**: as a free port, insurers invest worldwide rather than in a single economy;\n- **Flexibility**: currency switching, policy splitting, changing the insured and named withdrawal recipients are common in flagship products;\n- **Long-term dividend potential**: a modest guaranteed part with non-guaranteed dividends providing upside, provided dividends are actually paid.\n\nThese are diversification and optionality, not guaranteed profit. Treat Hong Kong insurance as one building block, not the whole portfolio."
+        },
+        {
+          "h": "5. How should you read dividend returns?",
+          "p": "Policy value has two parts:\n\n- **Guaranteed cash value**: written into the contract, highly certain, usually growing slowly;\n- **Non-guaranteed dividends**: from investment and operating results. They can exceed or fall short of illustrations, and in extreme cases be zero.\n\nSince 1 July 2025, the Insurance Authority caps illustrated internal rates of return in participating policy sales at 6% for Hong Kong dollar policies and 6.5% for non-Hong Kong dollar policies. The cap limits illustrations, not actual returns. Older \"7% compound\" marketing should no longer be taken as a promise.\n\nJudge credibility by the **dividend fulfilment ratio**: actual dividends paid versus those illustrated, over many years and policy durations, together with the insurer's investment style."
+        },
+        {
+          "h": "6. Where exactly is the flexibility?",
+          "p": "![One policy connecting education, retirement and legacy, illustration](/articles/hk-savings-flexibility.webp)\n\n- **Multiple currencies**: flagship products typically offer 6 to 10 policy currencies, switchable after a specified period;\n- **Flexible withdrawals**: regular withdrawals, named recipients, level or increasing amounts, turning one policy into education or retirement cash flow. Withdrawals reduce policy value and death cover;\n- **Legacy tools**: policy splitting, changing the insured, second insured, contingent owners, policy custodians and instalment death benefits;\n- **Premium flexibility**: single premium, 2, 3, 5 or 10-year terms, sometimes premium holidays.\n\nEvery feature has start years and conditions. Confirm your policy version includes what you plan to use."
+        },
+        {
+          "h": "7. How do promotions work?",
+          "p": "First-year discounts, premium rebates and guaranteed prepayment rates are common and change by insurer and season. They can reduce real cost, but do the net maths across total premiums, charges and surrender values. Never treat a limited-time promotion as the product's return."
+        },
+        {
+          "h": "8. How do mainland residents apply?",
+          "p": "Mainland visitors must sign in person in Hong Kong. Be wary of any claim otherwise. In outline:\n\n- Define needs and budget, choose the insurer and series, and understand the guaranteed versus non-guaranteed split;\n- Travel to Hong Kong with travel permit and ID, apply through a licensed agent or broker, and pay the first premium;\n- Open a Hong Kong bank account for future premiums, withdrawals and claims;\n- Use the cooling-off period if you change your mind;\n- Keep premium payments and cross-border funds compliant, and confirm your own tax-residence obligations."
+        },
+        {
+          "h": "9. Risk boundaries to know",
+          "p": "- **Early surrender losses are large**: cash values are low in early years. Money needed within three to five years does not belong here;\n- **Dividends are not guaranteed**: illustrations are not outcomes, and compounding needs long holding periods;\n- **Currency risk**: US or Hong Kong dollar policies are exposed when converted back to renminbi;\n- **Law and tax**: policies sit under Hong Kong law and regulation, with CRS information exchange and your own filing duties. An offshore policy is not information isolation;\n- **Asset separation is conditional**: policies can clarify asset boundaries, but creditor claims and marital property depend on timing, source of funds and applicable law."
+        },
+        {
+          "h": "10. What to read next",
+          "p": "With the market picture clear, product names and illustration numbers lose their power to mislead. Next: [Hong Kong Flagship Savings Overview: Nine Series and Their Strengths](/en/a/insurance/hk-savings-overview).\n\nFin-Ark serves middle-class families with overseas planning awareness and families with assets in the tens of millions who want to reduce single-market risk. Savings insurance is our core business: build the conservative base first, then consider property and capital markets.\n\n---\n\n**Free policy check**: reply \"体检\" (check-up) for a free breakdown of the three numbers: guaranteed break-even year, projected break-even year, and the guaranteed versus non-guaranteed split. Mainland policies welcome. See clearly, then decide."
+        }
+      ]
+    },
+    {
+      "id": "hk-savings-overview",
+      "title": "Hong Kong Flagship Savings Overview: Nine Series and Their Strengths",
+      "subtitle": "HK Insurance Academy · Flagship Products",
+      "date": "2026-12-19",
+      "summary": "Following Hong Kong Insurance Basics, the flagship participating savings series of nine insurers and who each suits: AIA, Manulife, Prudential, AXA, Sun Life, FWD, YF Life, Chow Tai Fook Life and China Life (Overseas). No return rankings, no detail-chasing, just the overall picture.",
+      "pin": true,
+      "order": 2,
+      "category": "hong-kong",
+      "body": [
+        {
+          "h": "",
+          "p": "![Hong Kong flagship savings and multiple currencies, illustration](/articles/hk-savings-overview-hero.webp)"
+        },
+        {
+          "h": "First, the common ground matters more than the differences",
+          "p": "The previous article, [Hong Kong Insurance Basics](/en/a/insurance/hk-insurance-basics), covered the market. This one turns to insurers and products.\n\nFin-Ark mainly arranges Hong Kong participating savings insurance, the core product line for mainland families. The flagship series share a clear design: whole-of-life participating savings, guaranteed cash value plus non-guaranteed dividends, multiple currencies, flexible withdrawals and legacy tools. Differences lie in brand style, withdrawal design, legacy arrangements and the guaranteed versus non-guaranteed structure.\n\nSo there is no return ranking here and no chasing of a single year's illustration. Products iterate yearly while series characteristics carry over, so understanding each series beats memorising a version number. Illustrated returns include non-guaranteed elements and are not directly comparable across premium terms and currencies.\n\n![Nine flagship savings series at a glance, compiled by Fin-Ark](/articles/hk-savings-nine-series.webp)"
+        },
+        {
+          "h": "AIA: Global Flexi / Wealth Ultimate series",
+          "p": "AIA leads the Hong Kong market by share and brand recognition. Its savings line grew through the Wealth Ultimate multi-currency series, and the newer Global Flexi continues the multi-currency, flexible-withdrawal approach: up to 9 switchable currencies, scheduled withdrawals to a named recipient, dividend lock-in, policy splitting and health-related options.\n\nSuits families who value brand strength, currency flexibility and long-term legacy. AIA updates its line often; confirm the current version at application, the series logic stays the same.\n\n![AIA savings illustration, source: AIA Hong Kong official site](/articles/aia-global-flexi.webp)"
+        },
+        {
+          "h": "Manulife: Genesis",
+          "p": "Manulife is a Canadian financial group operating in Hong Kong for over a century. Genesis is known for clear withdrawal design: regular income, or locking in terminal dividends to withdraw as needed, with advance lock-in on specified critical or mental illnesses. Seven currencies, premium terms from single premium to 15 years, and change of insured for legacy.\n\nSuits families wanting both cash-flow withdrawals and legacy, with flexible premium pacing."
+        },
+        {
+          "h": "Prudential: Entrust Multi-Currency Plan",
+          "p": "Prudential is a long-established British insurance group. Entrust combines multiple currencies with a self-directed income option: 6 currencies, level or increasing monthly or annual income paid directly to named family members, plus policy splitting, custodians and death benefits staged by life events.\n\nSuits families who want family cash flow and legacy conditions set up to run automatically."
+        },
+        {
+          "h": "AXA: WealthAhead series",
+          "p": "AXA is a global French insurance group. The WealthAhead series (now WealthAhead II, in two tiers) is known for its wealth-manager service: scheduled withdrawals customised for up to 3 recipients, up to 9 currencies, policy value lock-in, dual-currency accounts and trust-style legacy arrangements.\n\nSuits families arranging separate cash flows for several members with fine-grained allocation."
+        },
+        {
+          "h": "Sun Life: SunGift Global series",
+          "p": "Sun Life is a Canadian insurance group. The SunGift Global series (now generation II) leans steady: guaranteed cash value accumulating over the long term alongside non-guaranteed dividends, 10 switchable currencies, policy splitting, partial value lock-in and an emphasis on responsible investment.\n\nSuits steadier families who value the guaranteed part and long-term legacy over aggressive illustrations."
+        },
+        {
+          "h": "FWD: MaxFocus series",
+          "p": "FWD is a younger Asian insurance brand, formerly ING's Hong Kong business, later acquired by Pacific Century Group. The MaxFocus series (now generation 2) emphasises withdrawal cash-flow design and a wide choice of premium terms and currencies. Its brand history is shorter than AIA, Manulife or Prudential, so the observable dividend record is shorter too. Know that before choosing.\n\nSuits families comfortable with a younger brand who value withdrawal design and premium flexibility."
+        },
+        {
+          "h": "YF Life: Beyond Infinity",
+          "p": "YF Life originates from MassMutual and is now held by Yunfeng Financial and other shareholders. Beyond Infinity is the tool-rich option: up to 10 currencies, dividend lock and unlock, premium holidays, conversion of cash value into a lifetime annuity, second owner and second insured arrangements, preset policy-split instructions and many death-benefit payment options.\n\n![YF Life Beyond Infinity illustration, source: YF Life official site](/articles/yflife-beyond-infinity.webp)\n\nSuits families who want savings, retirement annuity and legacy tools in one policy."
+        },
+        {
+          "h": "Chow Tai Fook Life: MyWealth Savings series",
+          "p": "Chow Tai Fook Life is a Hong Kong local brand. The MyWealth Savings series (now generation 2, premier tier) keeps the same character across generations: 8 currencies, wealth reallocation and growth options, policy splitting, unlimited change of insured and premium holidays, with considerable room for active adjustment by the owner.\n\nSuits families willing to manage actively who value legacy flexibility."
+        },
+        {
+          "h": "China Life (Overseas): Regal Heritage",
+          "p": "China Life (Overseas) is the Hong Kong arm of a mainland insurance group, and Regal Heritage is a broker-channel product. Its marks are mainland-group backing, a renminbi policy option, reversionary plus terminal dividends, policy splitting, custodians, varied death-benefit payment methods and simplified underwriting.\n\n![China Life (Overseas) Regal Heritage illustration, source: China Life (Overseas) official site](/articles/chinalife-regal-heritage.jpg)\n\nSuits families preferring a mainland-group background, a renminbi policy, or long-term legacy."
+        },
+        {
+          "h": "How to choose: needs first, insurer second",
+          "p": "- **Currency first**: where children will study and where the family will live decides the policy currency, not exchange-rate guesses;\n- **Premium pacing second**: single premium, 2, 5 or more years, matched to family cash flow rather than promotions;\n- **Withdrawals and legacy third**: regular cash flow, how many recipients, splitting and custodian needs;\n- **Guaranteed structure last**: guaranteed break-even year, projected break-even year, guaranteed versus non-guaranteed split. See the three numbers before signing.\n\nIterated older versions are not worthless. If you already hold an older Wealth Ultimate, MaxFocus or MyWealth policy, do not surrender and rebuy just because a new illustration looks better. Get a policy check first."
+        },
+        {
+          "h": "Against mainland savings insurance",
+          "p": "Mainland savings insurance wins on certainty and convenience: renminbi pricing, local service and a more solid guaranteed component under its pricing-rate regime. Hong Kong savings insurance wins on currency choice, global investment and functional flexibility, at the cost of signing in Hong Kong, currency risk, early surrender losses and a high non-guaranteed share.\n\nWith a renminbi base already in place and overseas plans ahead, Hong Kong insurance is diversification. If all spending stays onshore and dividend fluctuation is unacceptable, there is no need to force it.\n\n---\n\n**Free policy check**: reply \"体检\" (check-up) for a free breakdown of the three numbers: guaranteed break-even year, projected break-even year, and the guaranteed versus non-guaranteed split. Mainland policies welcome. See the numbers, then choose the insurer."
+        }
+      ]
+    },
+    {
       "id": "hk-why-choose-2026",
       "title": "Hong Kong Savings Insurance in 2026: What's Actually Changed",
       "subtitle": "HK Insurance Academy · Certainty Assets in an Uncertain Age",
       "date": "2026-11-21",
       "summary": "Mainland families looking at Hong Kong savings insurance in 2026 should weigh three things: policy currency, dividend fulfilment ratios and cross-border liquidity. This guide uses public regulatory definitions to separate it from mainland insurance and states the holding-period assumption.",
       "pin": true,
-      "order": 2,
+      "order": 4,
       "category": "hong-kong",
       "body": [
         {
@@ -1618,7 +1738,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "date": "2026-11-14",
       "summary": "Who can buy Hong Kong insurance, who do you buy from, and what should you buy? This guide gives one framework: why the market ranks first-tier globally, how licensed insurers and channels divide the work, which product types suit whom, and the rules mainland applicants follow.",
       "pin": true,
-      "order": 1,
+      "order": 3,
       "category": "hong-kong",
       "body": [
         {

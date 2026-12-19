@@ -7,7 +7,7 @@ section: insurance
 category: hong-kong
 summary: "Mainland families looking at Hong Kong savings insurance in 2026 should weigh three things: policy currency, dividend fulfilment ratios and cross-border liquidity. This guide uses public regulatory definitions to separate it from mainland insurance and states the holding-period assumption."
 pin: true
-order: 2
+order: 4
 lang: en
 ---
 
