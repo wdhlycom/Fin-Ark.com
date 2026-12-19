@@ -7,7 +7,7 @@ section: insurance
 category: hong-kong
 summary: "香港保险市场谁能买、找谁买、买什么？本文用一个框架讲清市场格局：为什么香港能进全球第一梯队、持牌机构与销售渠道的分工、主要产品类型各自适合谁，以及内地客户投保要遵守的规则与保障。"
 pin: true
-order: 3
+order: 4
 ---
 
 

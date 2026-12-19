@@ -7,7 +7,7 @@ section: insurance
 category: hong-kong
 summary: "2026 年内地家庭配置香港储蓄险，主要看三件事：保单货币、分红实现率与跨境流动性。本文按监管公开口径拆开它与内地保险的底层差异、五项常见优势中最容易被忽略的一项，以及长期持有的前提。"
 pin: true
-order: 4
+order: 5
 ---
 
 

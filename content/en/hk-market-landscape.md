@@ -7,7 +7,7 @@ section: insurance
 category: hong-kong
 summary: "Who can buy Hong Kong insurance, who do you buy from, and what should you buy? This guide gives one framework: why the market ranks first-tier globally, how licensed insurers and channels divide the work, which product types suit whom, and the rules mainland applicants follow."
 pin: true
-order: 3
+order: 4
 lang: en
 ---
 

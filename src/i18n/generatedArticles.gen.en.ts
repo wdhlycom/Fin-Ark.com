@@ -1829,6 +1829,70 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
   ],
   "insurance": [
     {
+      "id": "hk-policy-advantages",
+      "title": "Where Hong Kong Policies Have the Edge: Ten Theoretical Perspectives Against Mainland Insurance",
+      "subtitle": "HK Insurance Academy · A Theoretical Analysis",
+      "date": "2026-12-20",
+      "summary": "No advertising language: a structural analysis of ten advantages Hong Kong policies hold over mainland insurance, from currency optionality and global diversification to dividend mechanics, flexibility, legacy tools, competition, disclosure, legal system and service distance. Each advantage comes with its conditions and boundaries.",
+      "pin": true,
+      "order": 3,
+      "category": "hong-kong",
+      "body": [
+        {
+          "h": "",
+          "p": "![Currency diversification and global allocation, illustration](/articles/hk-advantages-theory.webp)"
+        },
+        {
+          "h": "First: the advantages are structural, not guaranteed",
+          "p": "Discussions of Hong Kong policy advantages easily slide into advertising: high returns, many features, risk isolation. This article takes a structural view instead, examining where ten advantages over mainland insurance come from, what conditions they need, and where they stop.\n\nThe conclusion first: the edge is rarely a few extra percentage points on one product. It is **optionality across currency, investment scope, product design and institutional environment**. Optionality has value, but only long holding periods and correct use convert it into outcomes."
+        },
+        {
+          "h": "1. Currency optionality",
+          "p": "Mainland policies are renminbi-denominated, which is fine when income, assets and spending all sit in renminbi. Once education, property or retirement spending involves foreign currency, a single currency forces conversion at whatever rate prevails on the day.\n\nHong Kong policies can be held in US dollars, Hong Kong dollars and more, with flagship products allowing currency switching after a specified period. In theory this turns a one-off exchange-rate bet into a right that can be exercised in stages, as needed. The boundary is equally clear: switching happens at the prevailing rate, and holding foreign currency carries its own fluctuation. It manages risk; it does not remove it."
+        },
+        {
+          "h": "2. Investment diversification",
+          "p": "Long-term insurer returns ultimately come from investment portfolios. Mainland insurance funds invest mainly in domestic bonds, deposits and equities, binding returns to one economy's rates and cycle. Falling pricing-rate caps in a falling-rate cycle are that binding made visible.\n\nHong Kong insurers invest globally across regions, sectors and currencies. Diversification does not guarantee higher returns, but it lowers the chance that one market's trouble damages the whole. For families concentrated in mainland property and renminbi assets, the value is low correlation, not just the return figure."
+        },
+        {
+          "h": "3. The dividend mechanism",
+          "p": "Hong Kong participating savings splits policy value into guaranteed cash value and non-guaranteed dividends. The guaranteed part provides a floor; the non-guaranteed part shares investment and operating results. Against the mainland structure constrained by pricing-rate caps, Hong Kong's non-guaranteed share is higher and long-term illustration headroom wider.\n\nThis is risk-sharing: the client accepts fluctuation in exchange for upside participation. Dividends can fall short of illustrations or be zero, so credibility rests on fulfilment-ratio history, not the last line of an illustration. The Insurance Authority's illustration caps since July 2025 exist to keep sales expression of this mechanism verifiable."
+        },
+        {
+          "h": "4. Functional flexibility",
+          "p": "Scheduled withdrawals, named recipients, dividend lock and unlock, premium holidays: flagship Hong Kong savings policies let one policy play different roles across life stages, as savings during accumulation, cash flow during education years, supplementary retirement income later, and a handover tool at the end.\n\nMainland equivalents offer simpler withdrawal and adjustment features. Flexibility costs complexity: every feature has start years and conditions, and withdrawals reduce policy value. Used wrongly, it erodes long-term compounding."
+        },
+        {
+          "h": "5. Legacy tools",
+          "p": "Policy splitting, changing the insured, second insured, contingent owners, custodians, and death benefits paid in instalments or on life events let wealth transfer be pre-conditioned rather than distributed in one lump after death. For multiple children, minor beneficiaries or blended families, contractual pre-setting is more executable than testamentary arrangements alone.\n\nThe boundary: legacy tools are not trusts and do not automatically settle tax or family disputes. Asset-separation effects depend on timing, source of funds and applicable law."
+        },
+        {
+          "h": "6. Protection design",
+          "p": "In protection products, Hong Kong critical illness definitions, multiple-claim structures and sum-assured growth differ from mainland designs, high-end medical cover is typically wider, and large whole-life leverage is more developed. These differences come from competition and reinsurance, not universal superiority: early-stage claims consuming the sum assured, smoker loadings and strict underwriting are equally real. Compare protection at equal cover, equal responsibilities and equal underwriting."
+        },
+        {
+          "h": "7. Market competition",
+          "p": "Roughly 160 authorised insurers compete in Hong Kong, including most global groups. Competition means fast product iteration, borrowed features and meaningful promotions. Mainland competition is also intense, but product form is more tightly constrained by pricing rates and regulation, leaving less room for differentiation.\n\nThe other side of competition is more aggressive marketing and more attractive illustration numbers, demanding stronger discernment. Hence our insistence on breaking down the three policy numbers before choosing an insurer."
+        },
+        {
+          "h": "8. Disclosure",
+          "p": "Hong Kong's Insurance Authority requires dividend fulfilment disclosure, sets unified illustration caps, and provides clear rules on cooling-off periods, licensed selling and complaints. Institutions cannot guarantee returns, but they make \"promised versus delivered\" a checkable fact.\n\nMainland regulation is also strict, with more emphasis on the guaranteed component. The orientations differ: disclosure plus market choice on one side, pricing constraints plus certainty on the other. Understanding the orientation beats arguing about which is stricter."
+        },
+        {
+          "h": "9. Legal system",
+          "p": "Hong Kong follows common law, with mature precedent and practice on contract interpretation, beneficiary nomination and assignment of policy rights. For cross-border families, a long-term contract enforceable in a mature jurisdiction carries value in itself.\n\nEqually clear: offshore policies involve CRS information exchange and the policyholder's own tax filing duties, and disputes are resolved in Hong Kong. Certainty is not convenience, and neither is information isolation."
+        },
+        {
+          "h": "10. Service distance",
+          "p": "Hong Kong is close to the mainland in distance, language and culture. Signing, account opening and ongoing service cost far less time than Singapore or the United States. For a family's first cross-border allocation, service distance decides whether the structure actually gets implemented and maintained. An unmaintainable structure is dead weight, however elegant."
+        },
+        {
+          "h": "Conclusion: the conditions under which the advantages hold",
+          "p": "Ten advantages reduce to one sentence: **Hong Kong policies offer optionality and diversification; mainland policies offer certainty and convenience.** The former suits families with overseas spending ahead, assets concentrated in one market and the patience to hold long term. The latter suits families whose spending stays onshore and who value the guaranteed component. The relationship is allocation, not substitution.\n\nFurther reading: [Hong Kong Insurance Basics](/en/a/insurance/hk-insurance-basics) and [Hong Kong Flagship Savings Overview](/en/a/insurance/hk-savings-overview).\n\n---\n\n**Free policy check**: reply \"体检\" (check-up) for a free breakdown of the three numbers: guaranteed break-even year, projected break-even year, and the guaranteed versus non-guaranteed split. Mainland policies welcome. See the structure first, then talk advantages."
+        }
+      ]
+    },
+    {
       "id": "insurance-pillar",
       "title": "The Global Insurance Map: How Hong Kong, Singapore and the US Divide the Work",
       "subtitle": "Global Insurance · Section Overview",
@@ -1869,6 +1933,46 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
         {
           "h": "7. Risk boundaries common to all three",
           "p": "- **Non-guaranteed means non-guaranteed**: dividends and index crediting can both fall short of illustrations; read the guaranteed portion first;\n- **Liquidity cost**: early surrender of savings-type insurance is expensive; what it buys is long-term certainty, not money on demand;\n- **Currency and tax**: offshore policies involve currency conversion, CRS information exchange and your own tax filing duties — they are not information isolation;\n- **Compliant signing**: Hong Kong, Singapore and the US each have in-person and sales-compliance requirements; be wary of any claim that you can buy without going.\n\nFin-Ark serves middle-class families with overseas planning awareness and families with assets in the tens of millions who want to reduce single-market risk. Savings insurance is our core business, and Hong Kong and Singapore are the two stations we can deliver today: build the conservative base first, then consider property and capital markets.\n\n---\n\n**Free policy check**: reply \"体检\" (check-up) for a free breakdown of the three numbers — guaranteed break-even year, projected break-even year, and the guaranteed versus non-guaranteed split. Mainland policies welcome. See clearly, then decide."
+        }
+      ]
+    },
+    {
+      "id": "sg-insurance-basics",
+      "title": "Singapore Insurance Basics: Stricter Regulation, Higher Thresholds, and How It Differs from Hong Kong",
+      "subtitle": "HK Insurance Academy · Singapore Market Primer",
+      "date": "2026-12-20",
+      "summary": "Singapore insurance basics: the MAS regulatory system, product structure, why high-net-worth clients look at universal life, why illustration rules are more conservative than Hong Kong's, and the main differences between the two markets. On insurance alone Hong Kong usually has the edge; within international allocation Singapore has relative value.",
+      "pin": true,
+      "order": 6,
+      "category": "singapore",
+      "body": [
+        {
+          "h": "",
+          "p": "![Marina Bay and the Fin-Ark ark, illustration](/articles/sg-insurance-basics-hero.webp)"
+        },
+        {
+          "h": "The conclusion first",
+          "p": "Singapore and Hong Kong are both mature international insurance markets with different characters: **Singapore regulates more strictly, emphasising order and consumer protection; Hong Kong is more market-driven, with fiercer product competition and faster feature iteration.**\n\nOn the insurance product alone, Hong Kong usually has the advantage: a rich participating savings line-up, multi-currency and legacy tools, wider illustration headroom and friendlier entry thresholds. Clients chasing return and flexibility mostly look at Hong Kong first.\n\nWithin international asset allocation, Singapore has relative advantages: it is an independent sovereign state, less directly affected by China factors, politically and legally stable, with its own currency. For larger families that have completed a Hong Kong allocation and want another jurisdiction and currency, Singapore is a sensible second landing point."
+        },
+        {
+          "h": "The market in outline",
+          "p": "Singapore insurance is supervised by the Monetary Authority of Singapore (MAS), which is both central bank and integrated financial regulator, licensing and supervising insurers and advisers under the Insurance Act and the Financial Advisers Act. The Life Insurance Association sets industry standards such as illustration rates and critical illness definitions, the Policy Owners' Protection Scheme covers guaranteed benefits up to caps, and disputes can go to the Financial Industry Disputes Resolution Centre.\n\nRules are detailed, enforcement is strict and sales processes are standardised. Disclosure is more uniform; product design and marketing have less freedom. That is what \"stricter regulation\" concretely means. It does not mean Hong Kong is weakly regulated; the philosophies differ, Singapore leaning to paternalistic protection, Hong Kong to market discipline plus disclosure."
+        },
+        {
+          "h": "Products, and why universal life comes up so often",
+          "p": "Singapore's local retail market centres on participating savings, investment-linked and protection products. For cross-border high-net-worth clients, the representative products are **US dollar universal life (UL) and indexed universal life (IUL)**: large death cover and legacy at the core, account values credited by declared rates or index performance, high premium thresholds, often paired with premium financing and trusts.\n\nThat differs from Hong Kong's flagship. Hong Kong's mainstream for mainland families is participating savings starting from tens of thousands of US dollars, built around education funding, retirement cash flow and multiple currencies. Singapore universal life is closer to a large-ticket legacy instrument. Comparing the two on \"return\" alone compares different product classes."
+        },
+        {
+          "h": "Illustration rules: Singapore is visibly more conservative",
+          "p": "Both markets cap participating policy illustrations, on different bases:\n\n- **Singapore**: illustrated investment returns for Singapore dollar participating policies are capped at 4.25% in the upper scenario and 3.00% in the lower (since July 2021), an assumption about the participating fund's investment return;\n- **Hong Kong**: illustrated customer internal rates of return are capped at 6% for Hong Kong dollar policies and 6.5% for other currencies (since July 2025), a cap on the return shown to the customer.\n\nThe figures measure different things and cannot be subtracted from each other. The direction is clear, though: Singapore's framework is more conservative and illustrations look restrained; Hong Kong allows more headroom and illustrations look better, with a higher non-guaranteed share. Caps limit sales presentation; they neither cap nor guarantee actual returns.\n\n![Hong Kong versus Singapore insurance at a glance, compiled by Fin-Ark](/articles/hk-vs-sg-insurance-card.webp)"
+        },
+        {
+          "h": "The main differences",
+          "p": "- **Regulatory style**: MAS strong supervision and standardised process versus Hong Kong's regulator plus market competition, with faster innovation and larger promotions;\n- **Flagship products**: participating savings for Hong Kong cross-border clients; universal life for Singapore high-net-worth clients, with participating and investment-linked products in local retail;\n- **Currencies**: multi-currency switching is standard in Hong Kong; Singapore centres on Singapore and US dollars with fewer choices;\n- **Thresholds and checks**: Singapore minimum premiums and source-of-funds scrutiny are usually higher, and non-resident underwriting more cautious; Hong Kong has a mature in-person signing process for mainland visitors;\n- **Illustrations**: wider headroom and higher non-guaranteed share in Hong Kong; conservative basis and a stronger certainty narrative in Singapore;\n- **Jurisdiction**: Hong Kong is closely connected to the mainland and easy to reach; Singapore is an independent sovereign jurisdiction, less directly affected by China factors, giving purer diversification."
+        },
+        {
+          "h": "How to choose: Hong Kong first, Singapore second",
+          "p": "For most mainland families: complete the first step in Hong Kong for currency diversification and a savings base, with wide choice, friendly thresholds and short service distance. Consider Singapore when assets step up a level, or when Singapore dollar assets, a Southeast Asia footprint or a second jurisdiction are explicitly needed.\n\nFamilies already holding Singapore bank accounts, family offices or residence arrangements may reverse the order. The question is not which market is more prestigious, but which building block your assets are missing.\n\nFurther reading: [Singapore Insurance: Why Thresholds Are Rising](/en/a/insurance/sg-insurance-overview) and [Hong Kong Insurance Basics](/en/a/insurance/hk-insurance-basics).\n\n---\n\n**Free policy check**: reply \"体检\" (check-up) for a free breakdown of the three numbers: guaranteed break-even year, projected break-even year, and the guaranteed versus non-guaranteed split. Mainland policies welcome. See clearly, then choose the market."
         }
       ]
     },
@@ -1999,7 +2103,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "date": "2026-11-21",
       "summary": "Mainland families looking at Hong Kong savings insurance in 2026 should weigh three things: policy currency, dividend fulfilment ratios and cross-border liquidity. This guide uses public regulatory definitions to separate it from mainland insurance and states the holding-period assumption.",
       "pin": true,
-      "order": 4,
+      "order": 5,
       "category": "hong-kong",
       "body": [
         {
@@ -2031,7 +2135,7 @@ export const GENERATED_ARTICLES_en: Record<string, Article[]> = {
       "date": "2026-11-14",
       "summary": "Who can buy Hong Kong insurance, who do you buy from, and what should you buy? This guide gives one framework: why the market ranks first-tier globally, how licensed insurers and channels divide the work, which product types suit whom, and the rules mainland applicants follow.",
       "pin": true,
-      "order": 3,
+      "order": 4,
       "category": "hong-kong",
       "body": [
         {
