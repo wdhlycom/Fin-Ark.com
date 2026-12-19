@@ -43,7 +43,10 @@ export default function Consultation() {
           _replyto: email,
           email,
           phone,
-          concerns: concerns.join('、'),
+          concerns: concerns
+            .map((id) => t.consult.concernOptions.find((opt) => opt.id === id)?.label ?? id)
+            .join('、'),
+          source: 'fin-ark.com/free-policy-check',
         }),
       });
       if (!res.ok) throw new Error('Formspree submit failed');
