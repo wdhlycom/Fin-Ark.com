@@ -1,97 +1,66 @@
 ---
 id: "hk-linked-rate-stability"
-title: "The Mystery of the Linked Exchange Rate"
-subtitle: "Guardian's Awakening · The Linked Exchange Rate"
-date: 2026-08-10
+title: "Why Is the Hong Kong Dollar Stable? The Linked Exchange Rate, Explained"
+subtitle: "Ark Viewpoint · Currencies & Exchange Rates"
+date: 2026-12-20
 section: viewpoint
 category: currencies
-summary: "The linked exchange rate is not a fixed number but an automatic adjustment mechanism. This piece explains how fund flows pull the rate back into its band, why that makes Hong Kong a regional stabiliser, and what the term regulatory arbitrage actually refers to."
+summary: "The Hong Kong dollar has stayed within 7.75–7.85 per US dollar for decades — not by slogan, but by a currency-board system: the monetary base is backed by US dollar assets, and fund flows adjust automatically through interest rates. But a stable currency is not a stable policy: the system stabilises the exchange-rate band, not dividends or surrender values."
 lang: en
 ---
 
-![The Mystery of the Linked Exchange Rate](/articles/cat-currencies.webp)
+![Why Is the Hong Kong Dollar Stable? The Linked Exchange Rate, Explained](/articles/cat-currencies.webp)
 
-> The Hong Kong dollar isn't an IOU, but a delivery receipt for USD assets. That receipt has never failed in forty years.
+> A stable Hong Kong dollar does not mean a stable policy. The linked rate stabilises the exchange-rate band — not asset prices, and not dividends.
 
-Someone asked me what the ultimate stabilizer for mainland wealth really is.
+People ask me: if a mainland family wants a relatively stable currency anchor for its long-term assets, what does Hong Kong actually offer?
 
-My answer is always the same: understand Hong Kong's linked exchange-rate system.
+My answer usually starts with one thing: understand Hong Kong's linked exchange-rate system.
 
-Twenty years as a finance veteran, and I've found most people's understanding of Hong Kong assets still stuck on yields and policy dividends. That's far too surface. The true value of Hong Kong assets isn't in how much they earn you, but in the cold, hard monetary-credit architecture behind them that's been running for over forty years.
+Most people's view of Hong Kong assets stops at yields and policy dividends. That is too shallow. The real value lies in the monetary arrangement that has run for over forty years — and in its costs and limits.
 
-<center>✦ ✦ ✦</center>
+## 1. The anchor: what stands behind the HKD?
 
-🏛️ **1. The anchor: in your hand, an IOU or a receipt?**
+Start with a basic concept: every fiat currency is, at bottom, an IOU on its issuer's credit.
 
-First, a foundational concept: all fiat currencies are essentially an IOU.
+The renminbi floats under management; its price adjusts with macro policy and market supply and demand. The US dollar is the world's main reserve currency, with the deepest liquidity and acceptance — but it is still exposed to US inflation and monetary policy.
 
-The RMB is backed by the state's credit, its tax-collection capacity, and economic growth. It's a managed floating system; its price can be adjusted per macro needs.
+So what is the Hong Kong dollar?
 
-The USD is backed by global hegemony, military power, and oil-settlement rights. It's the universally acknowledged anchor of global wealth.
+Since 17 October 1983, Hong Kong has run a linked exchange-rate system — a form of currency board. The note-issuing banks (HSBC, Bank of China (Hong Kong), and Standard Chartered) must deliver US dollars to the Hong Kong Monetary Authority at HK$7.80 per US$1 in exchange for Certificates of Indebtedness before issuing banknotes. The monetary base as a whole is backed by US dollar assets held by the Exchange Fund. Since 2005, the convertibility zone has been 7.75–7.85: at the strong-side limit of 7.75 the HKMA buys US dollars and sells HKD; at the weak-side limit of 7.85 it buys HKD and sells US dollars.
 
-So what is the HKD?
+One distinction matters: holding an HKD or USD policy, deposit, or fund is not the same as holding the Exchange Fund's reserves. You hold a product issued by an insurer, bank, or fund, and you bear that institution's credit and the product's own risks. The linked rate offers relative predictability at the currency level — not capital protection at the product level.
 
-Since 1983, Hong Kong has run a linked exchange-rate system, essentially turning the HKD into a USD token. The note-issuing banks — Bank of China, HSBC, Standard Chartered — for every 7.8 HKD they issue, must deposit one USD with the Hong Kong Monetary Authority as collateral, in exchange for a Certificate of Indebtedness.
+## 2. Automatic adjustment: rules, not discretion
 
-This means: behind every circulating HKD, there's 100% physical USD sitting in the vault as backing.
+What if someone shorts the HKD heavily — does the system break?
 
-Holding HKD assets — Hong Kong policies, deposits, funds — what you hold is no longer that flexibly-adjustable IOU, but a delivery receipt for USD assets. This peg lifts the asset, at the foundational level, from a soft currency into hard currency.
+That is exactly what the automatic adjustment mechanism is designed for. When funds flow out and the HKD touches the weak-side undertaking at 7.85, the HKMA buys HKD, the banking system's aggregate balance shrinks, and HKD interest rates tend to rise. Higher rates raise the cost of shorting and carry trades and attract funds back, pulling the rate into the band. When inflows push it to the strong side at 7.75, the aggregate balance expands and rates fall — cooling things automatically.
 
-<center>✦ ✦ ✦</center>
+The mechanism does not depend on anyone's judgement call; it is a rule written in advance. Over four decades it has held through the 1987 crash, the 1997 Asian financial crisis, the 2008 global financial crisis, and repeated touches of the weak-side limit during the Federal Reserve's rapid tightening from 2022.
 
-## 2. Automatic adjustment: winning without fighting
+The cost must be stated too: automatic adjustment means Hong Kong largely gives up an independent monetary policy, and its interest rates broadly follow the United States. When the Fed hikes, local borrowers, mortgages, and corporate funding costs rise in step, even if the local economy does not need tightening. That is the price of a stable exchange rate — not a free lunch. The track record is informative, but the regime itself could be adjusted by policy; forty years of history is not a guarantee of the future.
 
-Some worry: what if someone maliciously shorts the HKD? Will the linked system break?
+![World map with currency routes](/pillars/viewpoint-2.webp)
 
-This touches the most genius, most cold-blooded design of the system — the automatic adjustment mechanism.
+## 3. For mainland families, where is Hong Kong's value?
 
-Master Nao, discussing "finance's foundation is force," mentioned that a stable financial system must possess a certain inescapability. Hong Kong's linked system is exactly that: when someone sells HKD, the monetary base contracts, and bank rates automatically spike. That spike instantly raises the cost of shorting and sucks the capital back.
+Translated into household terms, the value is mainly three things:
 
-This system doesn't rely on anyone's whim. It's an automatically-running mathematical loop. Over the past forty years, it has withstood:
+- **Currency diversification**: most mainland families hold wealth concentrated in a single currency and rule system. The HKD's link to the USD offers a second currency and jurisdiction. But when the dollar weakens or US inflation runs high, purchasing power erodes all the same — nothing is "locked in".
+- **Lower conversion friction**: the HKD–USD band is narrow, the language and distance are close, and handling accounts and policies costs less in communication. Conversion still carries spreads, and switching a policy's currency has conditions and fees — it is not frictionless.
+- **Predictable rules**: the band, the automatic adjustment, and the reserve backing are public rules, so the currency variable in long-term planning is relatively easy to model. Easy to model is not the same as risk-free.
 
-- The 1987 global stock crash;
-- The 1997 Asian financial crisis, where Soros broke on Hong Kong;
-- The 2008 global financial tsunami;
-- And recent geopolitical swings.
+The most common misunderstanding is hearing "the HKD is pegged to the USD" as "anything bought in Hong Kong is stable". Hong Kong equities fall, policy dividends include non-guaranteed elements that vary with fulfilment ratios, and early surrender can mean a loss. A stable currency, a stable product, and a stable institution are three different things.
 
-It has never failed. This record of standing unshaken amid towering waves is exactly the certainty high-net-worth crowds need most. In an age of proliferating variables, certainty is the highest premium.
+## 4. The decision: needs first, then the three numbers
 
-<center>✦ ✦ ✦</center>
+Whether to hold USD or HKD assets should follow your family's future spending currency. If you have certain future foreign-currency spending — children's education abroad, relocation, overseas property, retirement — matching part of your assets to that currency in advance is hedging. Holding heavy foreign-currency assets with no such needs simply adds volatility you never needed. For the renminbi side of the picture, see [Are Your "Stable" Assets Actually Shrinking?](/en/a/viewpoint/rmb-rate-hidden-erosion); if it is a Hong Kong policy you are considering, start with [Hong Kong Insurance Basics](/en/a/insurance/hk-insurance-basics).
 
-## 3. Regulatory arbitrage: why Hong Kong is the stabilizer?
+Finally, keep the order right: don't ask "is the HKD stable?" first. Ask "how much of this policy is guaranteed, in which year does the guaranteed value break even, and what would I lose if I surrendered midway?" The currency is the backdrop; the three numbers are what you actually sign.
 
-As a mainland wealth preserver, accept a reality: living expenses may be domestic, but the sense of wealth security must come from abroad.
-
-Why are Hong Kong's USD assets a stabilizer?
-
-- Purchasing-power hedge: mainland wealth is being squeezed by both inflation and depreciation. The linked system anchors assets to the USD, the world's strongest purchasing power. When the USD strengthens, Hong Kong assets silently lock in global purchasing power for the holder.
-- Asset heterogeneity: most people's wealth depends 100% on a single credit system. The linked system splits the asset logic in two. This cross-system allocation leaves a globally usable cash flow when extreme volatility hits.
-- Friction-free switching: the HKD is deeply pegged to the USD; pairing USD policies, USD bonds, even USD-denominated offshore trusts carries zero exchange-rate friction. Using the most familiar language and closest geography, you enjoy the top global financial-security standard.
-
-<center>✦ ✦ ✦</center>
-
-💡 **4. The antifragile pivot: a pressure-balance valve**
-
-I said in the preface that I can see firsthand foreign-media information. I've observed a brutal trend: global credit debasement is accelerating.
-
-Against this backdrop, finding a rigid pivot becomes crucial.
-
-Hong Kong's linked exchange-rate system is that pivot. Like a pressure-balance valve: when the external world convulses violently, its deep binding to the world's strongest currency carves out a relatively still harbor for wealth.
-
-<center>✦ ✦ ✦</center>
-
-I often tell clients fixated on a few percentage points of return: don't debate which cabin on the Titanic is better decorated; first care whether the lifeboat is parked in the safest spot.
-
-The linked system is the lifeboat Hong Kong has prepared for the preservers. Its 100%-reserve requirement and automatic adjustment mechanism are the last moat of asset security.
-
-If you haven't yet realized the urgency of anchoring part of your wealth to USD assets, you're betting the sweat of the past twenty years on a completely uncontrollable future. Wealth preservation begins with seeing the underlying credit logic.
-
-In Hong Kong, you don't buy insurance, nor a fund. You buy institutional protection.
-
-<center>—— The Financial Ark · Safe Harbor in Turbulent Times ——</center>
-
-*Next, pull the view to the currency itself: what is the endgame of fiat money? Why, in an age of uncertainty, are gold and USD assets the final backdrop?*
+<center>—— Fin-Ark · A Safe Harbour in Turbulent Times ——</center>
 
 ---
 
-**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.
+Free policy check: reply "体检" for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.
