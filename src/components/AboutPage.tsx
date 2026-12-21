@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, ChevronDown, Compass } from 'lucide-react';
 import { useLang } from '../LangContext';
 import NavLink from './NavLink';
 import { AUTHOR, authorCopy } from '../author';
+import Positioning from './Positioning';
 
 export default function AboutPage({
   onConsult,
@@ -62,6 +63,8 @@ export default function AboutPage({
             </div>
           </div>
         </div>
+
+        <div className="-mx-6 lg:-mx-10"><Positioning onConsult={onConsult} /></div>
 
         {/* 区块 B 服务流程 */}
         <h2 className="mt-16 font-serif-display text-2xl md:text-3xl text-gold-200">{t.about.processTitle}</h2>

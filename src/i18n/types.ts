@@ -144,6 +144,11 @@ export type Dict = {
     }[];
   };
   threshold: { line1: string; line2: string; line3: string };
+  positioning?: {
+    eyebrow: string; title: string; subtitle: string;
+    cards: { title: string; body: string; points: string[] }[];
+    firstStep: string; cta: string;
+  };
   consult: {
     eyebrow: string;
     title: string;

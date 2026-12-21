@@ -171,6 +171,19 @@ export const EN_SHARED: Omit<Dict, 'articles'> = {
       },
     ],
   },
+
+  positioning: {
+    eyebrow: 'How Fin-Ark Is Positioned',
+    title: 'Who we serve, what we do, and who does it',
+    subtitle: 'Cross-border asset-allocation advice for mainland families, focused on Hong Kong and Singapore. Build the safe base first, then talk about growth; the first step is not buying a product, but seeing your existing policy clearly.',
+    cards: [
+      { title: 'Clients: who we serve', body: 'Two kinds of families: middle-class families with overseas-planning awareness—children’s education, retirement cash flow, currency diversification—and families with assets in the tens of millions who need to diversify single-market risk. The larger the assets, the more safety matters.', points: ['Middle-class families planning overseas', 'Tens-of-millions families diversifying risk', 'Shared rule: safety before return'] },
+      { title: 'Business: what we do', body: 'Our core business is savings-type insurance. Hong Kong and Singapore insurance, property and bank-account opening can be done with accompaniment; capital markets (HK and US stocks) are secondary, the growth layer after the base. US insurance is covered for education and comparison only.', points: ['Core: HK & SG savings insurance', 'Deliverable: HK/SG property, accounts', 'Secondary: capital markets; US insurance explained'] },
+      { title: 'Principal: who does it', body: 'The principal, Holive, is based in Shenzhen, close to Hong Kong, with years of frontline insurance experience. He can accompany clients to Hong Kong for account opening and policy purchase, and help with later policy reviews and account care. No return promises, no rule evasion.', points: ['Based in Shenzhen, can accompany to HK', 'Insurance background; analyse before allocating', 'Free policy check is step one'] },
+    ],
+    firstStep: 'Step one: a free policy check—a free analysis of guaranteed values, break-even year and surrender loss. Mainland policies welcome, five per week. See clearly first, then decide.',
+    cta: 'Free Policy Check',
+  },
   threshold: {
     line1: 'See clearly before you decide.',
     line2: 'Free policy checks are limited to 5 per week—for middle-class families with overseas-planning awareness, and for families with assets in the tens of millions diversifying single-market risk.',

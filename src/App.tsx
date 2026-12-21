@@ -2,6 +2,7 @@ import { useState, useCallback, useEffect } from 'react';
 import { LangProvider } from './LangContext';
 import Header from './components/Header';
 import Hero from './components/Hero';
+import Positioning from './components/Positioning';
 import CoreCards from './components/CoreCards';
 import CalculatorSection from './components/CalculatorSection';
 import CaseStudies from './components/CaseStudies';
@@ -179,6 +180,7 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
         {view === 'home' ? (
           <main key={view} className="animate-page-in">
             <Hero onExplore={goExplore} onConsult={goConsult} />
+            <Positioning onConsult={goConsult} />
             <CoreCards onOpenSection={navigate} />
             <div className="section-divider" />
             <CalculatorSection />
