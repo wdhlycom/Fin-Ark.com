@@ -172,18 +172,6 @@ export type Dict = {
     submitError: string;
     submitting: string;
   };
-  chatbot: {
-    label: string;
-    title: string;
-    subtitle: string;
-    placeholder: string;
-    send: string;
-    greeting: string;
-    suggestion1: string;
-    suggestion2: string;
-    suggestion3: string;
-    reply: string;
-  };
   footer: { disclaimer: string; rights: string; addr: string; links: string };
   about: {
     introTitle: string;

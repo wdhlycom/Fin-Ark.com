@@ -99,4 +99,4 @@ With a renminbi base already in place and overseas plans ahead, Hong Kong insura
 
 ---
 
-**Free policy check**: reply "体检" (check-up) for a free breakdown of the three numbers: guaranteed break-even year, projected break-even year, and the guaranteed versus non-guaranteed split. Mainland policies welcome. See the numbers, then choose the insurer.
+**Free policy check**: reply "体检" (check-up) for a free analysis of the guaranteed values, break-even year and surrender loss: guaranteed break-even year, projected break-even year, and the guaranteed versus non-guaranteed split. Mainland policies welcome. See clearly, then choose the insurer.

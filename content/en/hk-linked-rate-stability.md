@@ -63,4 +63,4 @@ Finally, keep the order right: don't ask "is the HKD stable?" first. Ask "how mu
 
 ---
 
-Free policy check: reply "体检" for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.
+Free policy check: reply "体检" for a free analysis of the guaranteed values, break-even year and surrender loss — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

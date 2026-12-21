@@ -82,4 +82,4 @@ Further reading: [Hong Kong Insurance Basics](/en/a/insurance/hk-insurance-basic
 
 ---
 
-**Free policy check**: reply "体检" (check-up) for a free breakdown of the three numbers: guaranteed break-even year, projected break-even year, and the guaranteed versus non-guaranteed split. Mainland policies welcome. See the structure first, then talk advantages.
+**Free policy check**: reply "体检" (check-up) for a free analysis of the guaranteed values, break-even year and surrender loss: guaranteed break-even year, projected break-even year, and the guaranteed versus non-guaranteed split. Mainland policies welcome. See the structure first, then talk advantages.

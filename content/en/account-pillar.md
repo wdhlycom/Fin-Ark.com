@@ -64,4 +64,4 @@ With the foundation in place, every later step is just a choice; without it, eve
 
 ---
 
-**Free policy check**: reply "体检" (check-up) for a free breakdown of the three numbers: guaranteed break-even year, projected break-even year, and the guaranteed versus non-guaranteed split. Mainland policies welcome. See clearly, then decide.
+**Free policy check**: reply "体检" (check-up) for a free analysis of the guaranteed values, break-even year and surrender loss: guaranteed break-even year, projected break-even year, and the guaranteed versus non-guaranteed split. Mainland policies welcome. See clearly, then decide.

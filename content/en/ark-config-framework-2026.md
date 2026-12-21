@@ -43,8 +43,8 @@ No one can predict next year accurately. The real use of a framework is to give 
 After 2026, wealth belongs to those with a framework and discipline, not those with luck.
 
 > **In an age of uncertainty, you need to board your family's Financial Ark as soon as possible.**
-> [Book a 1-on-1 offshore asset diagnostic →](https://fin-ark.com/consult)
+> [Free policy check: guaranteed values, break-even year, surrender loss →](https://www.fin-ark.com/en/)
 
 ---
 
-**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.
+**Free policy check**: Reply "体检" (check) for a free analysis of the guaranteed values, break-even year and surrender loss — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

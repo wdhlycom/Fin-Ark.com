@@ -6,8 +6,7 @@ import CoreCards from './components/CoreCards';
 import CalculatorSection from './components/CalculatorSection';
 import CaseStudies from './components/CaseStudies';
 import Threshold from './components/Threshold';
-import Consultation from './components/Consultation';
-import Chatbot from './components/Chatbot';
+import Consultation, { ConsultModalHost, openConsult } from './components/Consultation';
 import Footer from './components/Footer';
 import ArticlePage from './components/ArticlePage';
 import TopicPage from './components/TopicPage';
@@ -162,11 +161,8 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
   }, [lang]);
 
   const goConsult = useCallback(() => {
-    if (window.location.pathname !== withLang(lang, '/')) goToHome();
-    setTimeout(() => {
-      document.getElementById('consult')?.scrollIntoView({ behavior: 'smooth' });
-    }, 80);
-  }, [lang, goToHome]);
+    openConsult();
+  }, []);
 
   const goExplore = useCallback(() => {
     if (window.location.pathname !== withLang(lang, '/')) goToHome();
@@ -219,10 +215,10 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
         )}
 
         <Footer onNavigate={navigate} />
-        <button onClick={goConsult} className="fixed bottom-24 right-6 z-40 rounded-full bg-navy-900/95 border border-gold-500/60 text-gold-300 text-sm font-semibold px-5 py-3 shadow-2xl hover:bg-navy-800 transition-all">
-          {lang === 'zh' ? '回复「体检」· 免费拆保单三数' : 'Free Policy Check'}
+        <button onClick={goConsult} className="fixed bottom-6 right-6 z-40 rounded-full bg-navy-900/95 border border-gold-500/60 text-gold-300 text-sm font-semibold px-5 py-3 shadow-2xl hover:bg-navy-800 transition-all">
+          {lang === 'zh' ? '回复「体检」· 免费分析保单' : 'Free Policy Check'}
         </button>
-        <Chatbot />
+        <ConsultModalHost />
       </div>
     </LangProvider>
   );

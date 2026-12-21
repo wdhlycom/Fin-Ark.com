@@ -50,4 +50,4 @@ The tide of the era rises and falls, and the towers of Central keep welcoming ne
 
 ---
 
-**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.
+**Free policy check**: Reply "体检" (check) for a free analysis of the guaranteed values, break-even year and surrender loss — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.

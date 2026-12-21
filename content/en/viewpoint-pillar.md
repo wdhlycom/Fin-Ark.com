@@ -65,4 +65,4 @@ Fin-Ark serves middle-class families with overseas-planning awareness, and famil
 
 ---
 
-**Free policy check**: Reply "体检" (policy check) for a free breakdown of your policy's three key numbers — the guaranteed break-even year, the projected break-even year, and the guaranteed vs. non-guaranteed split. Mainland policies welcome too. See clearly first, then decide.
+**Free policy check**: Reply "体检" (policy check) for a free analysis of the guaranteed values, break-even year and surrender loss — the guaranteed break-even year, the projected break-even year, and the guaranteed vs. non-guaranteed split. Mainland policies welcome too. See clearly first, then decide.

@@ -11,7 +11,7 @@ import type { Lang, SectionId } from '../i18n';
 export const SECTION_INTROS: Record<Lang, Partial<Record<SectionId, string>>> = {
   zh: {
     insurance:
-      '储蓄型保险是金融方舟的主业。本板块按香港、新加坡、美国三地展开：香港是主战场，新加坡适合传承与身份规划，美国以对比教育为主。先看支柱文《全球保险地图》，再看香港基础概述与主流产品，最后用免费保单体检拆清三数。',
+      '储蓄型保险是金融方舟的主业。本板块按香港、新加坡、美国三地展开：香港是主战场，新加坡适合传承与身份规划，美国以对比教育为主。先看支柱文《全球保险地图》，再看香港基础概述与主流产品，最后用免费保单体检分析保单。',
     allocation:
       '资产配置的顺序比产品重要：先搭保守底仓，再谈进攻。保险与信托是基础配置，黄金是兜底，房产与资本市场是价格合适时才加的进攻层。本板块先讲配置理念，再进入黄金、信托与家族办公室——理念立不住，后面的工具都用错。',
     property:
@@ -25,7 +25,7 @@ export const SECTION_INTROS: Record<Lang, Partial<Record<SectionId, string>>> = 
   },
   en: {
     insurance:
-      'Savings insurance is Fin-Ark’s core business. Hong Kong is the main arena, Singapore suits succession and residency planning, the US is covered mainly for comparison. Start with the global insurance map, then Hong Kong basics and flagship products, and use the free policy check to see the three numbers clearly.',
+      'Savings insurance is Fin-Ark’s core business. Hong Kong is the main arena, Singapore suits succession and residency planning, the US is covered mainly for comparison. Start with the global insurance map, then Hong Kong basics and flagship products, and use the free policy check to analyse guaranteed values, break-even year and surrender loss.',
     allocation:
       'Order matters more than products: build the conservative base first, then talk about offence. Insurance and trusts form the foundation, gold is the backstop, property and capital markets are added only at the right price. Principles first, then gold, trusts and family offices.',
     property:

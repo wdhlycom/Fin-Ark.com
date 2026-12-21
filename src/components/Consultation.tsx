@@ -2,7 +2,31 @@ import { useState, type FormEvent, useEffect } from 'react';
 import { useLang } from '../LangContext';
 import { CheckCircle2, X, Mail, User, Phone, ShieldCheck, Award, Globe2, CalendarClock, Sparkles } from 'lucide-react';
 
+export const OPEN_CONSULT_EVENT = 'fin-ark:open-consult';
+export function openConsult() {
+  window.dispatchEvent(new Event(OPEN_CONSULT_EVENT));
+}
+
 export default function Consultation() {
+  const { t } = useLang();
+  return (
+    <section id="consult" className="relative py-14 lg:py-20 bg-slate-50 border-t border-slate-800/60">
+      <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
+        <div className="max-w-3xl">
+          <div className="text-xs tracking-[0.3em] text-gold-600 uppercase">{t.consult.eyebrow}</div>
+          <h2 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-navy-900 leading-tight">{t.consult.title}</h2>
+          <p className="mt-4 text-slate-600 text-lg leading-relaxed">{t.consult.subtitle}</p>
+          <button onClick={openConsult} className="mt-8 inline-flex items-center gap-2 px-7 py-4 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 font-semibold hover:shadow-gold-glow transition-all">
+            <CalendarClock className="w-4 h-4" />
+            {t.consult.submit}
+          </button>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function ConsultModalHost() {
   const { t } = useLang();
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -12,6 +36,12 @@ export default function Consultation() {
   const [success, setSuccess] = useState(false);
   const [open, setOpen] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+
+  useEffect(() => {
+    const handler = () => setOpen(true);
+    window.addEventListener(OPEN_CONSULT_EVENT, handler);
+    return () => window.removeEventListener(OPEN_CONSULT_EVENT, handler);
+  }, []);
 
   const toggle = (id: string) =>
     setConcerns((c) => (c.includes(id) ? c.filter((x) => x !== id) : [...c, id]));
@@ -73,26 +103,7 @@ export default function Consultation() {
   }, [open, success]);
 
   return (
-    <section id="consult" className="relative py-14 lg:py-20 bg-slate-50 border-t border-slate-800/60">
-      <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
-        <div className="max-w-3xl">
-          <div className="text-xs tracking-[0.3em] text-gold-600 uppercase">
-            {t.consult.eyebrow}
-          </div>
-          <h2 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-navy-900 leading-tight">
-            {t.consult.title}
-          </h2>
-          <p className="mt-4 text-slate-600 text-lg leading-relaxed">{t.consult.subtitle}</p>
-
-          <button
-            onClick={() => setOpen(true)}
-            className="mt-8 inline-flex items-center gap-2 px-7 py-4 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 font-semibold hover:shadow-gold-glow transition-all"
-          >
-            <CalendarClock className="w-4 h-4" />
-            {t.consult.submit}
-          </button>
-        </div>
-      </div>
+    <>
 
       {open && (
         <div
@@ -269,6 +280,6 @@ export default function Consultation() {
           </div>
         </div>
       )}
-    </section>
+    </>
   );
 }

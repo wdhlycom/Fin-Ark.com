@@ -56,4 +56,4 @@ Gold's purpose is to fill that one empty slot: a hard asset that depends on no i
 
 ---
 
-**Free policy check**: Reply "体检" (check) for a free breakdown of your policy's three numbers — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.
+**Free policy check**: Reply "体检" (check) for a free analysis of the guaranteed values, break-even year and surrender loss — guaranteed value, break-even year, and surrender loss. Mainland policies welcome. See clearly before you decide.
