@@ -32,6 +32,9 @@ export function ConsultModalHost() {
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
   const [concerns, setConcerns] = useState<string[]>([]);
+  const [policyStatus, setPolicyStatus] = useState('');
+  const [premiumYears, setPremiumYears] = useState('');
+  const [biggestConcern, setBiggestConcern] = useState('');
   const [error, setError] = useState('');
   const [success, setSuccess] = useState(false);
   const [open, setOpen] = useState(false);
@@ -63,6 +66,10 @@ export function ConsultModalHost() {
       setError(t.consult.selectOne);
       return;
     }
+    if (!policyStatus || !biggestConcern) {
+      setError(t.consult.screeningRequired);
+      return;
+    }
     setSubmitting(true);
     try {
       const res = await fetch('https://formspree.io/f/xaqrabyn', {
@@ -76,6 +83,9 @@ export function ConsultModalHost() {
           concerns: concerns
             .map((id) => t.consult.concernOptions.find((opt) => opt.id === id)?.label ?? id)
             .join('、'),
+          policy_status: t.consult.q1Options.find((o) => o.id === policyStatus)?.label ?? policyStatus,
+          annual_premium_years: premiumYears,
+          biggest_concern: t.consult.q3Options.find((o) => o.id === biggestConcern)?.label ?? biggestConcern,
           source: 'fin-ark.com/free-policy-check',
         }),
       });
@@ -86,6 +96,9 @@ export function ConsultModalHost() {
       setEmail('');
       setPhone('');
       setConcerns([]);
+      setPolicyStatus('');
+      setPremiumYears('');
+      setBiggestConcern('');
     } catch {
       setError(t.consult.submitError);
     } finally {
@@ -210,6 +223,40 @@ export function ConsultModalHost() {
                           </button>
                         );
                       })}
+                    </div>
+                  </div>
+
+
+                  <div>
+                    <label className="block text-sm font-medium text-navy-200">{t.consult.q1Label}</label>
+                    <div className="mt-3 grid grid-cols-2 gap-2.5">
+                      {t.consult.q1Options.map((opt) => (
+                        <button type="button" key={opt.id} onClick={() => setPolicyStatus(opt.id)}
+                          className={`p-3.5 rounded-lg border text-sm font-medium text-left transition-all ${policyStatus === opt.id ? 'border-gold-500 bg-gold-500/15 text-white' : 'border-slate-700 bg-navy-950/60 text-slate-300 hover:border-slate-500'}`}>
+                          {opt.label}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div>
+                    <label className="block text-sm font-medium text-navy-200">{t.consult.q2Label}</label>
+                    <div className="mt-2 flex items-center rounded-lg border border-slate-700 bg-navy-950/60 focus-within:border-gold-500 transition-colors">
+                      <input value={premiumYears} onChange={(e) => setPremiumYears(e.target.value)}
+                        placeholder={t.consult.q2Placeholder}
+                        className="w-full bg-transparent px-4 py-3 text-white outline-none" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label className="block text-sm font-medium text-navy-200">{t.consult.q3Label}</label>
+                    <div className="mt-3 grid grid-cols-2 gap-2.5">
+                      {t.consult.q3Options.map((opt) => (
+                        <button type="button" key={opt.id} onClick={() => setBiggestConcern(opt.id)}
+                          className={`p-3.5 rounded-lg border text-sm font-medium text-left transition-all ${biggestConcern === opt.id ? 'border-gold-500 bg-gold-500/15 text-white' : 'border-slate-700 bg-navy-950/60 text-slate-300 hover:border-slate-500'}`}>
+                          {opt.label}
+                        </button>
+                      ))}
                     </div>
                   </div>
 

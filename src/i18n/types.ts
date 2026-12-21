@@ -157,6 +157,13 @@ export type Dict = {
     contactRequired: string;
     concerns: string;
     concernOptions: { id: string; label: string; desc: string }[];
+    q1Label: string;
+    q1Options: { id: string; label: string }[];
+    q2Label: string;
+    q2Placeholder: string;
+    q3Label: string;
+    q3Options: { id: string; label: string }[];
+    screeningRequired: string;
     submit: string;
     founderTitle: string;
     founderName: string;
