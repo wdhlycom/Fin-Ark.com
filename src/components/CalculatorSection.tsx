@@ -44,7 +44,7 @@ export default function CalculatorSection() {
   const gap30 = y30.ark - y30.trad;
 
   return (
-    <section id="calculator" className="relative py-16 lg:py-24 bg-navy-900">
+    <section id="calculator" className="relative py-16 lg:py-24 bg-[linear-gradient(180deg,#0D2142_0%,#14305C_22%,#14305C_78%,#0D2142_100%)]">
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="max-w-3xl">

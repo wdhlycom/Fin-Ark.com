@@ -57,7 +57,7 @@ export default function Hero({
               { label: t.hero.stat3Label, value: t.hero.stat3Value },
             ].map((s, i) => (
               <div key={i} className="border-l border-gold-500/30 pl-4">
-                <div className="font-serif-display text-xl md:text-2xl text-gold-300 leading-snug">
+                <div className="font-serif-display text-xl md:text-2xl text-gold-300 leading-snug whitespace-pre-line">
                   {s.value}
                 </div>
                 <div className="mt-1 text-sm text-sky-200/90 tracking-wide">{s.label}</div>
@@ -71,7 +71,7 @@ export default function Hero({
         </div>
       </div>
 
-      <div className="absolute bottom-0 inset-x-0 h-px hairline" />
+      <div className="absolute bottom-0 inset-x-0 h-28 bg-gradient-to-b from-transparent to-[#0D2142] pointer-events-none" />
     </section>
   );
 }

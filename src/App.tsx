@@ -181,9 +181,7 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
             <Hero onExplore={goExplore} onConsult={goConsult} />
             <CoreCards onOpenSection={navigate} />
             <Positioning onConsult={goConsult} />
-            <div className="section-divider" />
             <CaseStudies />
-            <div className="section-divider" />
             <CalculatorSection />
             <Consultation />
           </main>

@@ -6,8 +6,9 @@ import NavLink from './NavLink';
 export default function Footer({ onNavigate }: { onNavigate: (id: SectionId | 'home') => void }) {
   const { t } = useLang();
   return (
-    <footer className="relative bg-navy-950 border-t border-slate-800/60 pt-16 pb-10 overflow-hidden">
+    <footer className="relative bg-navy-950 pt-28 pb-10 overflow-hidden">
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
+      <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-slate-50 via-slate-50/35 to-transparent pointer-events-none" />
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="grid md:grid-cols-12 gap-10">
           <div className="md:col-span-5">

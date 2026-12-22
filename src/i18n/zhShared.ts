@@ -27,9 +27,9 @@ export const ZH_SHARED: Omit<Dict, 'articles'> = {
     stat1Label: '资产本位',
     stat1Value: '离岸多币种',
     stat2Label: '服务模式',
-    stat2Value: '免费咨询、贴身服务',
+    stat2Value: '免费咨询\n贴身服务',
     stat3Label: '服务范围',
-    stat3Value: '港新为主，延伸美国',
+    stat3Value: '港新为主\n延伸美国',
     chartTitle: '从内地到港新 · 配置路径示意',
     chartCaption: '示意性结构图：先看清保单底仓，再逐步走向海外配置',
   },
@@ -51,7 +51,7 @@ export const ZH_SHARED: Omit<Dict, 'articles'> = {
       },
       {
         id: 'allocation',
-        title: '港新信托传承',
+        title: '信托传承',
         subtitle: '先用好保单的类信托功能',
         role: '主业延伸 · 港新可做',
         summary:
@@ -128,7 +128,7 @@ export const ZH_SHARED: Omit<Dict, 'articles'> = {
   },
   cases: {
     eyebrow: '典型场景 · 示意案例',
-    title: '中产以上、千万级家庭的配置场景',
+    title: '中产富裕家庭配置场景',
     subtitle: '以下为示意场景，不是真实客户记录；金额与结果均为说明结构之用，不构成收益承诺。',
     featuredId: 'case-01',
     viewSolution: '查看完整架构解法',
@@ -285,7 +285,7 @@ export const ZH_SHARED: Omit<Dict, 'articles'> = {
     disclaimer:
       '本网站内容仅供信息参考，不构成投资、税务或法律建议。保单分析只做说明与风险提醒，不承诺收益，也不替客户做决定。业务范围以香港、新加坡为主，美国保险与房产可作延伸，其他地区后续陆续扩展；更远地区内容为教育参考。',
     rights: 'Fin-Ark · 金融方舟. 保留所有权利.',
-    addr: '深圳 · 香港 · 新加坡',
+    addr: '深圳 · 香港 · 新加坡 · 美国',
     links: '导航',
   },
   articlePage: {

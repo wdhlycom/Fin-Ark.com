@@ -10,8 +10,9 @@ export function openConsult() {
 export default function Consultation() {
   const { t } = useLang();
   return (
-    <section id="consult" className="relative py-14 lg:py-20 bg-slate-50 border-t border-slate-800/60">
-      <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
+    <section id="consult" className="relative pt-28 lg:pt-36 pb-14 lg:pb-20 bg-slate-50 overflow-hidden">
+      <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-[#0D2142] via-[#0D2142]/45 to-transparent pointer-events-none" />
+      <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="max-w-3xl">
           <div className="text-sm tracking-[0.3em] text-gold-600 uppercase">{t.consult.eyebrow}</div>
           <h2 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-navy-900 leading-tight">{t.consult.title}</h2>

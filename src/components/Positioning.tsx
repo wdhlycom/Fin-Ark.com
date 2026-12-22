@@ -9,7 +9,7 @@ export default function Positioning({ onConsult: _onConsult }: { onConsult: () =
   const p = t.positioning;
   if (!p) return null;
   return (
-    <section className="relative py-20">
+    <section className="relative py-20 bg-[linear-gradient(180deg,#0D2142_0%,#132C52_50%,#0D2142_100%)]">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <div className="text-sm tracking-[0.3em] uppercase text-gold-400">{p.eyebrow}</div>
         <h2 className="mt-3 font-serif-display text-3xl md:text-4xl dawn-gradient-text">{p.title}</h2>
