@@ -3,22 +3,25 @@ import { useLang } from '../LangContext';
 import { CheckCircle2, X, Mail, User, Phone, ShieldCheck, Award, Globe2, CalendarClock, Sparkles } from 'lucide-react';
 
 export const OPEN_CONSULT_EVENT = 'fin-ark:open-consult';
-export function openConsult() {
-  window.dispatchEvent(new Event(OPEN_CONSULT_EVENT));
+export function openConsult(source?: string) {
+  window.dispatchEvent(new CustomEvent(OPEN_CONSULT_EVENT, { detail: { source } }));
 }
 
 export default function Consultation() {
   const { t } = useLang();
   return (
-    <section id="consult" className="relative pt-28 lg:pt-36 pb-14 lg:pb-20 bg-slate-50 overflow-hidden">
-      <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-[#0D2142] via-[#0D2142]/45 to-transparent pointer-events-none" />
+    <section id="consult" className="relative pt-32 lg:pt-40 pb-24 lg:pb-32 bg-[#E8E2D9] overflow-hidden">
+      {/* 长渐变融合：上方酒红蓝 → 暖灰白，下方暖灰白 → 页脚酒红，避免白条硬切 */}
+      <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-b from-[#33202E] via-[#6E2F33]/45 to-transparent pointer-events-none" />
+      <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-b from-transparent via-[#8E3B34]/25 to-[#33202E] pointer-events-none" />
+      <div className="absolute -top-24 right-0 w-[520px] h-[320px] rounded-full bg-ember-400/15 blur-[110px] pointer-events-none" />
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="max-w-3xl">
-          <div className="text-sm tracking-[0.3em] text-gold-600 uppercase">{t.consult.eyebrow}</div>
+          <div className="text-sm tracking-[0.3em] text-ember-600 uppercase">{t.consult.eyebrow}</div>
           <h2 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-navy-900 leading-tight">{t.consult.title}</h2>
           <p className="mt-4 font-serif-display text-xl text-navy-900">{t.threshold.line1}</p>
           <p className="mt-3 text-slate-600 text-[17px] leading-[1.85]">{t.consult.subtitle}</p>
-          <button onClick={openConsult} className="mt-8 inline-flex items-center gap-2 px-7 py-4 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 font-semibold hover:shadow-gold-glow transition-all">
+          <button onClick={() => openConsult()} className="mt-8 inline-flex items-center gap-2 px-7 py-4 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 font-semibold hover:shadow-gold-glow transition-all">
             <CalendarClock className="w-4 h-4" />
             {t.consult.submit}
           </button>
@@ -40,10 +43,15 @@ export function ConsultModalHost() {
   const [error, setError] = useState('');
   const [success, setSuccess] = useState(false);
   const [open, setOpen] = useState(false);
+  const [source, setSource] = useState('fin-ark.com/free-policy-check');
   const [submitting, setSubmitting] = useState(false);
 
   useEffect(() => {
-    const handler = () => setOpen(true);
+    const handler = (e: Event) => {
+      const detail = (e as CustomEvent<{ source?: string }>).detail;
+      setSource(detail?.source || 'fin-ark.com/free-policy-check');
+      setOpen(true);
+    };
     window.addEventListener(OPEN_CONSULT_EVENT, handler);
     return () => window.removeEventListener(OPEN_CONSULT_EVENT, handler);
   }, []);
@@ -88,7 +96,8 @@ export function ConsultModalHost() {
           policy_status: t.consult.q1Options.find((o) => o.id === policyStatus)?.label ?? policyStatus,
           annual_premium_years: premiumYears,
           biggest_concern: t.consult.q3Options.find((o) => o.id === biggestConcern)?.label ?? biggestConcern,
-          source: 'fin-ark.com/free-policy-check',
+          source,
+          lead_source: source,
         }),
       });
       if (!res.ok) throw new Error('Formspree submit failed');
@@ -126,7 +135,7 @@ export function ConsultModalHost() {
           onClick={() => setOpen(false)}
         >
           <div
-            className="relative max-w-4xl w-full my-8 p-8 rounded-2xl bg-gradient-to-br from-navy-900 to-navy-950 border border-gold-500/40 shadow-2xl"
+            className="relative max-w-4xl w-full my-8 p-8 rounded-2xl bg-gradient-to-br from-navy-900 via-[#2A2440] to-ember-900 border border-ember-400/40 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <button

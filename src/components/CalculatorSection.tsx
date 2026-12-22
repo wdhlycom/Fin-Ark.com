@@ -44,11 +44,11 @@ export default function CalculatorSection() {
   const gap30 = y30.ark - y30.trad;
 
   return (
-    <section id="calculator" className="relative py-16 lg:py-24 bg-[linear-gradient(180deg,#0D2142_0%,#14305C_22%,#14305C_78%,#0D2142_100%)]">
+    <section id="calculator" className="relative py-16 lg:py-24 bg-[linear-gradient(180deg,#0D2142_0%,#2A2440_25%,#4A2630_55%,#33202E_100%)]">
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="max-w-3xl">
-          <div className="text-sm tracking-[0.3em] text-gold-500 uppercase">{t.calc.eyebrow}</div>
+          <div className="text-sm tracking-[0.3em] text-ember-300 uppercase">{t.calc.eyebrow}</div>
           <h2 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-white leading-tight">
             {t.calc.title}
           </h2>

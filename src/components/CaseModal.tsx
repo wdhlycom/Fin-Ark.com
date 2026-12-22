@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import { X, UserCircle, AlertTriangle, GitBranch, BarChart3 } from 'lucide-react';
 import { useLang } from '../LangContext';
 import CaseViz from './CaseViz';
+import { openConsult } from './Consultation';
 
 /**
  * 案例弹窗：通过 Portal 挂到 document.body，避免被首页 main 的入场动画
@@ -71,6 +72,28 @@ export default function CaseModal({ idx, onClose }: { idx: number; onClose: () =
             {lang === 'zh' ? '配置示意' : 'Illustration'}
           </div>
           <CaseViz index={idx} lang={lang} />
+        </div>
+
+        <div className="mt-8 rounded-2xl border border-ember-400/35 bg-gradient-to-r from-ember-700/25 via-navy-900/40 to-gold-500/10 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center gap-4">
+          <div className="flex-1">
+            <div className="font-serif-display text-xl text-white">
+              {lang === 'zh' ? '您的情况接近这一类？' : 'Does this look like your situation?'}
+            </div>
+            <p className="mt-1.5 text-base text-slate-300 leading-relaxed">
+              {lang === 'zh'
+                ? '先免费分析您手里的保单——保证部分、回本年份、退保损失，看清再决定。'
+                : 'Start with a free analysis of your existing policy before deciding anything.'}
+            </p>
+          </div>
+          <button
+            onClick={() => {
+              onClose();
+              openConsult(`【来源：案例${String(idx + 1).padStart(2, '0')} ${c.title}】`);
+            }}
+            className="shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-gradient-to-r from-ember-500 to-gold-600 text-white font-semibold hover:shadow-gold-glow transition-all"
+          >
+            {lang === 'zh' ? '免费分析我的保单' : 'Analyse my policy free'}
+          </button>
         </div>
       </div>
     </div>,

@@ -14,7 +14,7 @@ html {
 
 body {
   font-family: 'Plus Jakarta Sans', 'Noto Sans SC', 'Noto Naskh Arabic', sans-serif;
-  background: linear-gradient(180deg, #163A6B 0%, #10294E 38%, #1B2748 68%, #33202E 100%);
+  background: linear-gradient(180deg, #163A6B 0%, #1B2A52 34%, #3D2438 68%, #4A2630 100%);
   background-color: #0D2142;
   color: #E2E8F0;
   -webkit-font-smoothing: antialiased;
@@ -86,7 +86,8 @@ html[lang="ar"] h6 {
 .bg-radial-navy {
   /* 红黄蓝黎明：蓝底 + 金色晨曦 + 地平线暗红日出，隐喻光明前途 */
   background:
-    radial-gradient(ellipse 70% 42% at 82% 108%, rgba(164,74,63,0.42) 0%, rgba(142,59,52,0.18) 42%, transparent 68%),
+    radial-gradient(ellipse 95% 62% at 72% 112%, rgba(164,74,63,0.62) 0%, rgba(142,59,52,0.34) 45%, transparent 75%),
+    radial-gradient(ellipse 55% 40% at 8% 96%, rgba(110,47,51,0.45) 0%, transparent 70%),
     radial-gradient(ellipse 60% 45% at 85% -5%, rgba(251,191,36,0.20) 0%, transparent 60%),
     radial-gradient(ellipse at top, #2A5C9E 0%, #163A6B 48%, #14264A 78%, #2E2138 100%);
 }
@@ -219,12 +220,12 @@ input[type="range"]::-webkit-slider-thumb {
   transition: border-color .35s ease, box-shadow .35s ease, transform .35s ease, background-color .35s ease;
 }
 .core-card:hover {
-  border-color: var(--accent, #D97706);
+  border-color: rgba(196,116,95,0.85);
   box-shadow: 0 18px 48px -16px var(--accent-glow, rgba(217, 119, 6, 0.4));
   transform: translateY(-3px);
 }
 .core-card--feature {
-  background: linear-gradient(135deg, var(--accent-soft, rgba(217, 119, 6, 0.22)), rgba(11,15,23,0.55) 80%);
+  background: linear-gradient(135deg, var(--accent-soft, rgba(217, 119, 6, 0.22)), rgba(110,47,51,0.38) 55%, rgba(51,32,46,0.6) 100%);
 }
 
 /* === 板块视觉差异化（Item 2）===
