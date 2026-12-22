@@ -15,13 +15,13 @@ export default function HeroChart({ title, caption }: { title: string; caption: 
       <div className="flex items-center justify-between mb-4">
         <div>
           <div className="text-sm tracking-[0.2em] text-gold-400 uppercase">{title}</div>
-          <div className="mt-1 text-sm text-slate-500">{caption}</div>
+          <div className="mt-1 text-sm text-slate-400">{caption}</div>
         </div>
         <div className="flex items-center gap-3 text-sm">
           <span className="flex items-center gap-1.5 text-gold-400">
             <span className="w-3 h-px bg-gold-500" /> Ark
           </span>
-          <span className="flex items-center gap-1.5 text-slate-400">
+          <span className="flex items-center gap-1.5 text-slate-300">
             <span className="w-3 h-px bg-slate-500 border-dashed" /> Fiat
           </span>
         </div>
@@ -41,10 +41,10 @@ export default function HeroChart({ title, caption }: { title: string; caption: 
 
         {/* grid */}
         {[40, 100, 160, 220].map((y) => (
-          <line key={y} x1="30" y1={y} x2="380" y2={y} stroke="#1C2541" strokeWidth="1" />
+          <line key={y} x1="30" y1={y} x2="380" y2={y} stroke="#2C5A96" strokeWidth="1" />
         ))}
         {[30, 120, 210, 300, 380].map((x) => (
-          <line key={x} x1={x} y1="30" x2={x} y2="250" stroke="#1C2541" strokeWidth="1" />
+          <line key={x} x1={x} y1="30" x2={x} y2="250" stroke="#2C5A96" strokeWidth="1" />
         ))}
 
         {/* fiat devaluation curve (declining) */}

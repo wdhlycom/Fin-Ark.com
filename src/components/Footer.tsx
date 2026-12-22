@@ -23,12 +23,12 @@ export default function Footer({ onNavigate }: { onNavigate: (id: SectionId | 'h
                 <div className="text-lg font-semibold tracking-[0.2em] text-white">
                   {t.brand.name}
                 </div>
-                <div className="text-sm tracking-[0.3em] text-slate-500">
+                <div className="text-sm tracking-[0.3em] text-slate-400">
                   {t.brand.tagline}
                 </div>
               </div>
             </NavLink>
-            <p className="mt-5 text-base text-slate-400 leading-relaxed max-w-md">
+            <p className="mt-5 text-base text-slate-300 leading-relaxed max-w-md">
               {t.footer.disclaimer}
             </p>
             <div className="mt-5 text-sm tracking-[0.15em] text-gold-400/80 uppercase">
@@ -37,7 +37,7 @@ export default function Footer({ onNavigate }: { onNavigate: (id: SectionId | 'h
           </div>
 
           <div className="md:col-span-4 md:col-start-8">
-            <div className="text-sm tracking-[0.2em] text-slate-500 uppercase">
+            <div className="text-sm tracking-[0.2em] text-slate-400 uppercase">
               {t.footer.links}
             </div>
             <div className="mt-4 grid grid-cols-2 gap-2">
@@ -62,7 +62,7 @@ export default function Footer({ onNavigate }: { onNavigate: (id: SectionId | 'h
 
         <div className="mt-12 pt-6 border-t border-slate-800/60 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-sm">
           <span className="text-slate-600">© {new Date().getFullYear()} fin-ark.com</span>
-          <span className="text-slate-500">{t.footer.rights}</span>
+          <span className="text-slate-400">{t.footer.rights}</span>
         </div>
       </div>
     </footer>

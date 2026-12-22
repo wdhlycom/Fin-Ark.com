@@ -130,7 +130,7 @@ export function ConsultModalHost() {
           >
             <button
               onClick={() => setOpen(false)}
-              className="absolute top-5 right-5 flex items-center justify-center w-9 h-9 rounded-full bg-navy-800 border border-slate-700/60 text-slate-400 hover:text-white hover:border-gold-500/60 transition-colors"
+              className="absolute top-5 right-5 flex items-center justify-center w-9 h-9 rounded-full bg-navy-800 border border-slate-700/60 text-slate-300 hover:text-white hover:border-gold-500/60 transition-colors"
               aria-label={t.cases.modalClose}
             >
               <X className="w-4 h-4" />
@@ -148,7 +148,7 @@ export function ConsultModalHost() {
                       {t.consult.name}
                     </label>
                     <div className="mt-2 flex items-center rounded-lg border border-slate-700 bg-navy-950/60 focus-within:border-gold-500 transition-colors">
-                      <User className="w-4 h-4 ml-4 text-slate-400" />
+                      <User className="w-4 h-4 ml-4 text-slate-300" />
                       <input
                         value={name}
                         onChange={(e) => setName(e.target.value)}
@@ -163,7 +163,7 @@ export function ConsultModalHost() {
                       {t.consult.email}
                     </label>
                     <div className="mt-2 flex items-center rounded-lg border border-slate-700 bg-navy-950/60 focus-within:border-gold-500 transition-colors">
-                      <Mail className="w-4 h-4 ml-4 text-slate-400" />
+                      <Mail className="w-4 h-4 ml-4 text-slate-300" />
                       <input
                         type="email"
                         value={email}
@@ -179,7 +179,7 @@ export function ConsultModalHost() {
                       {t.consult.phone}
                     </label>
                     <div className="mt-2 flex items-center rounded-lg border border-slate-700 bg-navy-950/60 focus-within:border-gold-500 transition-colors">
-                      <Phone className="w-4 h-4 ml-4 text-slate-400" />
+                      <Phone className="w-4 h-4 ml-4 text-slate-300" />
                       <input
                         type="tel"
                         value={phone}
@@ -219,7 +219,7 @@ export function ConsultModalHost() {
                               <span className="block text-base font-medium text-white">
                                 {opt.label}
                               </span>
-                              <span className="block text-sm text-slate-400">{opt.desc}</span>
+                              <span className="block text-sm text-slate-300">{opt.desc}</span>
                             </span>
                           </button>
                         );
@@ -310,7 +310,7 @@ export function ConsultModalHost() {
           <div className="relative max-w-md w-full p-8 rounded-2xl bg-navy-900 border border-gold-500/40 shadow-2xl text-center">
             <button
               onClick={() => setSuccess(false)}
-              className="absolute top-4 right-4 text-slate-400 hover:text-white"
+              className="absolute top-4 right-4 text-slate-300 hover:text-white"
             >
               <X className="w-5 h-5" />
             </button>

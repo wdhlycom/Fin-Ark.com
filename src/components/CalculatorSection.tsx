@@ -52,7 +52,7 @@ export default function CalculatorSection() {
           <h2 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-white leading-tight">
             {t.calc.title}
           </h2>
-          <p className="mt-4 text-slate-400 text-[17px] leading-[1.85]">{t.calc.subtitle}</p>
+          <p className="mt-4 text-slate-300 text-[17px] leading-[1.85]">{t.calc.subtitle}</p>
 
           <div className="mt-5 flex items-start gap-2.5 px-4 py-3 rounded-lg border border-gold-500/30 bg-gold-500/5">
             <Lightbulb className="w-4 h-4 text-gold-400 shrink-0 mt-0.5" />
@@ -80,7 +80,7 @@ export default function CalculatorSection() {
                   onChange={(e) => setPremium(Math.max(0, Number(e.target.value) || 0))}
                   className="w-full bg-transparent px-4 py-3 text-white outline-none"
                 />
-                <span className="px-4 text-sm text-slate-500 whitespace-nowrap">
+                <span className="px-4 text-sm text-slate-400 whitespace-nowrap">
                   {t.calc.premiumSuffix}
                 </span>
               </div>
@@ -159,7 +159,7 @@ export default function CalculatorSection() {
               />
             </div>
 
-            <p className="mt-5 text-sm text-slate-500 leading-relaxed">{t.calc.note}</p>
+            <p className="mt-5 text-sm text-slate-400 leading-relaxed">{t.calc.note}</p>
           </div>
         </div>
       </div>
@@ -192,12 +192,12 @@ function MilestoneCard({
       </div>
       <div className="mt-4 flex items-center justify-between text-base">
         <div>
-          <div className="text-slate-500 text-sm">{arkLabel}</div>
+          <div className="text-slate-400 text-sm">{arkLabel}</div>
           <div className="text-white font-medium">{fmt(ark)}</div>
         </div>
         <TrendingUp className="w-4 h-4 text-gold-500" />
         <div className="text-right">
-          <div className="text-slate-500 text-sm">{tradLabel}</div>
+          <div className="text-slate-400 text-sm">{tradLabel}</div>
           <div className="text-slate-300 font-medium">{fmt(trad)}</div>
         </div>
       </div>

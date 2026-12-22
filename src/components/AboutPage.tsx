@@ -21,7 +21,7 @@ export default function AboutPage({
       <div className="relative max-w-[900px] mx-auto px-6 lg:px-10">
         <NavLink
           href="/"
-          className="inline-flex items-center gap-2 text-base text-slate-400 hover:text-gold-300 transition-colors"
+          className="inline-flex items-center gap-2 text-base text-slate-300 hover:text-gold-300 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           {t.articlePage.backLabel}
@@ -56,7 +56,7 @@ export default function AboutPage({
                   {author.jobTitle}
                 </span>
               </div>
-              <div className="mt-0.5 text-base text-slate-500">{author.org}</div>
+              <div className="mt-0.5 text-base text-slate-400">{author.org}</div>
               <p className="mt-3 text-[17px] text-slate-300 leading-[1.9]">
                 {author.bio}
               </p>
@@ -80,7 +80,7 @@ export default function AboutPage({
                 </span>
                 <div className="text-lg font-semibold text-white">{s.t}</div>
               </div>
-              <p className="mt-3 text-base text-slate-400 leading-[1.85]">{s.d}</p>
+              <p className="mt-3 text-base text-slate-300 leading-[1.85]">{s.d}</p>
             </div>
           ))}
         </div>
@@ -111,7 +111,7 @@ export default function AboutPage({
                     open ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
                   }`}
                 >
-                  <p className="px-6 pb-5 text-base text-slate-400 leading-[1.9]">{f.a}</p>
+                  <p className="px-6 pb-5 text-base text-slate-300 leading-[1.9]">{f.a}</p>
                 </div>
               </div>
             );

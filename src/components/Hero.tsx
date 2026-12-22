@@ -26,10 +26,10 @@ export default function Hero({
 
           <h1 className="mt-6 mb-5 font-serif-display text-3xl md:text-4xl lg:text-5xl leading-[1.4] text-white text-balance">
             {t.hero.title}{' '}
-            <span className="gold-gradient-text italic">{t.hero.titleAccent}</span>
+            <span className="dawn-gradient-text">{t.hero.titleAccent}</span>
           </h1>
 
-          <p className="mt-6 max-w-2xl text-base md:text-[17px] text-slate-300 leading-[1.85]">
+          <p className="mt-6 max-w-2xl text-base md:text-[17px] text-slate-200 leading-[1.85]">
             {t.hero.subtitle}
           </p>
 
@@ -57,10 +57,10 @@ export default function Hero({
               { label: t.hero.stat3Label, value: t.hero.stat3Value },
             ].map((s, i) => (
               <div key={i} className="border-l border-gold-500/30 pl-4">
-                <div className="font-serif-display text-2xl md:text-3xl text-white">
+                <div className="font-serif-display text-xl md:text-2xl text-gold-300 leading-snug">
                   {s.value}
                 </div>
-                <div className="mt-1 text-sm text-slate-400 tracking-wide">{s.label}</div>
+                <div className="mt-1 text-sm text-sky-200/90 tracking-wide">{s.label}</div>
               </div>
             ))}
           </div>

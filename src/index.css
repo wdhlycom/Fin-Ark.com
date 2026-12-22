@@ -14,7 +14,8 @@ html {
 
 body {
   font-family: 'Plus Jakarta Sans', 'Noto Sans SC', 'Noto Naskh Arabic', sans-serif;
-  background-color: #0B0F17;
+  background: linear-gradient(180deg, #163A6B 0%, #10294E 42%, #0D2142 100%);
+  background-color: #0D2142;
   color: #E2E8F0;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -73,7 +74,7 @@ html[lang="ar"] h6 {
 }
 
 /* 全站统一的中性建筑感网格——基础线约 14% 不透明度，叠加各处的 opacity-20/40
-   遮罩后呈现约 3% 的极淡网格，铺在 #0B0F17 深蓝底上，消除大块平面的单调感。 */
+   遮罩后呈现约 3% 的极淡网格，铺在黎明蓝底上，消除大块平面的单调感。 */
 .bg-grid {
   background-image:
     linear-gradient(rgba(226,232,240,0.14) 1px, transparent 1px),
@@ -83,7 +84,16 @@ html[lang="ar"] h6 {
 }
 
 .bg-radial-navy {
-  background: radial-gradient(ellipse at top, #1C2541 0%, #0A132B 45%, #05080F 100%);
+  /* 黎明蓝：顶部天光 + 右上金色晨曦，隐喻光明前途 */
+  background:
+    radial-gradient(ellipse 60% 45% at 85% -5%, rgba(251,191,36,0.20) 0%, transparent 60%),
+    radial-gradient(ellipse at top, #2A5C9E 0%, #163A6B 48%, #0D2142 100%);
+}
+.dawn-gradient-text {
+  background: linear-gradient(100deg, #FFFFFF 0%, #BAE6FD 38%, #7DD3FC 62%, #FCD34D 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 input[type="range"] {
@@ -93,7 +103,7 @@ input[type="range"] {
 }
 input[type="range"]::-webkit-slider-runnable-track {
   height: 4px;
-  background: #2A3556;
+  background: #2C5A96;
   border-radius: 999px;
 }
 input[type="range"]::-webkit-slider-thumb {
@@ -110,12 +120,12 @@ input[type="range"]::-webkit-slider-thumb {
 
 /* Custom scrollbar */
 ::-webkit-scrollbar { width: 10px; height: 10px; }
-::-webkit-scrollbar-track { background: #0A132B; }
-::-webkit-scrollbar-thumb { background: #2A3556; border-radius: 6px; }
+::-webkit-scrollbar-track { background: #14305C; }
+::-webkit-scrollbar-thumb { background: #2C5A96; border-radius: 6px; }
 ::-webkit-scrollbar-thumb:hover { background: #D97706; }
 
 /* === Markdown article body (.md-body, rendered by react-markdown) === */
-.md-body { color: #CBD5E1; font-size: 17px; line-height: 1.9; }
+.md-body { color: #E2E8F0; font-size: 17px; line-height: 1.9; }
 .md-body > :first-child { margin-top: 0; }
 .md-body > :last-child { margin-bottom: 0; }
 .md-body p { margin: 0 0 1.4rem; }
@@ -146,7 +156,7 @@ input[type="range"]::-webkit-slider-thumb {
   font-size: 0.88em;
 }
 .md-body pre {
-  background: #0A132B;
+  background: #14305C;
   border: 1px solid rgba(217,119,6,0.2);
   border-radius: 8px;
   padding: 1rem;

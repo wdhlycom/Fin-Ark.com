@@ -16,8 +16,8 @@ export type SectionHeaderSpec = {
 export const SECTION_HEADER: Record<string, SectionHeaderSpec> = {
   insurance: {
     badge: '离岸流动性 · 跨代传承',
-    title: '全球保险',
-    subtitle: '以低门槛、高确定的离岸保单垫，为家庭资产搭建全球多币种防线与流动性底座。',
+    title: '海外保险',
+    subtitle: '以低门槛、高确定的离岸保单垫，为家庭资产搭建多币种防线与流动性底座。',
   },
   viewpoint: { badge: '格局 · 周期 · 货币', title: '方舟视点', subtitle: '先看清世界格局、汇率与周期，再决定资产放在哪里。' },
   allocation: { badge: '理念 · 黄金 · 传承', title: '资产配置', subtitle: '配置理念、黄金资产、信托传承与家族办公室，搭结构而不是追热点。' },

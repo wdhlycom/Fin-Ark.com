@@ -43,7 +43,7 @@ export default function AssetMapPage({
         <NavLink
           href="/"
           style={themeVars(theme)}
-          className="inline-flex items-center gap-2 text-base text-slate-400 hover:text-[color:var(--accent)] transition-colors"
+          className="inline-flex items-center gap-2 text-base text-slate-300 hover:text-[color:var(--accent)] transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           {t.articlePage.backLabel}
@@ -95,7 +95,7 @@ export default function AssetMapPage({
                       {lang === 'zh' ? c.labelZh : c.id}
                     </span>
                   </div>
-                  <div className="mt-1.5 text-sm text-slate-400">{card?.subtitle}</div>
+                  <div className="mt-1.5 text-sm text-slate-300">{card?.subtitle}</div>
 
                   <div className="mt-5">
                     {DIM_ORDER.map((key, i) => (
@@ -104,7 +104,7 @@ export default function AssetMapPage({
                         className="flex items-start justify-between gap-3 py-3"
                         style={i !== 0 ? { borderTop: '1px solid rgba(255,255,255,0.08)' } : undefined}
                       >
-                        <span className="text-sm text-slate-400 shrink-0 w-[84px]">
+                        <span className="text-sm text-slate-300 shrink-0 w-[84px]">
                           {t.assetmap.dimensions.labels[key]}
                         </span>
                         <span className="text-base text-white/90 text-right font-medium leading-snug">
@@ -118,7 +118,7 @@ export default function AssetMapPage({
             })}
           </div>
 
-          <p className="mt-4 text-sm text-slate-500 leading-relaxed">
+          <p className="mt-4 text-sm text-slate-400 leading-relaxed">
             {t.assetmap.disclaimer}
           </p>
         </div>
@@ -179,7 +179,7 @@ export default function AssetMapPage({
                     >
                       {lang === 'zh' ? c.labelZh : c.id}
                     </div>
-                    <div className="text-base text-slate-400 mt-0.5">{card?.subtitle}</div>
+                    <div className="text-base text-slate-300 mt-0.5">{card?.subtitle}</div>
                   </div>
                   <div
                     className="hidden md:block text-sm tracking-[0.25em] uppercase px-3 py-1 rounded-full border"

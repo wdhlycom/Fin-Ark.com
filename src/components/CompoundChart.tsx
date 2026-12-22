@@ -58,7 +58,7 @@ export default function CompoundChart({
           <span className="flex items-center gap-1.5 text-gold-400">
             <span className="w-4 h-0.5 bg-gold-500" /> {arkLabel}
           </span>
-          <span className="flex items-center gap-1.5 text-slate-400">
+          <span className="flex items-center gap-1.5 text-slate-300">
             <span className="w-4 h-0.5 bg-slate-500" style={{ borderTop: '2px dashed' }} />{' '}
             {tradLabel}
           </span>
@@ -76,7 +76,7 @@ export default function CompoundChart({
         {/* y grid + labels */}
         {yTicks.map((t, i) => (
           <g key={i}>
-            <line x1={PAD.l} y1={t.y} x2={W - PAD.r} y2={t.y} stroke="#1C2541" strokeWidth="1" />
+            <line x1={PAD.l} y1={t.y} x2={W - PAD.r} y2={t.y} stroke="#2C5A96" strokeWidth="1" />
             <text x={PAD.l - 10} y={t.y + 4} fontSize="10" fill="#64748B" textAnchor="end">
               {fmt(t.v)}
             </text>
@@ -111,8 +111,8 @@ export default function CompoundChart({
           return (
             <g key={y}>
               <line x1={x} y1={PAD.t} x2={x} y2={H - PAD.b} stroke="#D97706" strokeOpacity="0.15" strokeDasharray="3,3" />
-              <circle cx={x} cy={ya} r="4" fill="#FCD34D" stroke="#0A132B" strokeWidth="2" />
-              <circle cx={x} cy={yt} r="3" fill="#94A3B8" stroke="#0A132B" strokeWidth="2" />
+              <circle cx={x} cy={ya} r="4" fill="#FCD34D" stroke="#14305C" strokeWidth="2" />
+              <circle cx={x} cy={yt} r="3" fill="#94A3B8" stroke="#14305C" strokeWidth="2" />
             </g>
           );
         })}

@@ -30,7 +30,7 @@ export default function Header({
   const NAV: NavItem[] = ([
     ['viewpoint','方舟视点','Ark View',[['world-order','世界格局','World Order'],['currencies','汇率货币','Currencies'],['__topics__','系列专题','Series'],['outside-views','他山之石','Outside Views']]],
     ['allocation','资产配置','Allocation',[['principles','配置理念','Principles'],['gold','黄金资产','Gold'],['trust','信托传承','Trusts'],['family-office','家族办公室','Family Office']]],
-    ['insurance','全球保险','Global Insurance',[['hong-kong','香港保险','Hong Kong'],['singapore','新加坡保险','Singapore'],['united-states','美国保险','United States']]],
+    ['insurance','海外保险','Global Insurance',[['hong-kong','香港保险','Hong Kong'],['singapore','新加坡保险','Singapore'],['united-states','美国保险','United States']]],
     ['property','海外房产','Overseas Property',[['hong-kong-property','香港房产','Hong Kong Property'],['singapore-property','新加坡房产','Singapore Property'],['us-property','美国房产','US Property']]],
     ['capital','资本市场','Capital Markets',[['hk-stocks','香港股市','Hong Kong Stocks'],['us-stocks','美国股市','US Stocks'],['global-equities','全球股权','Global Equities'],['emerging-assets','新型资产','Emerging Assets']]],
     ['account','账户流程','Account Guide',[['bank-account','银行开户','Bank Accounts'],['account-care','账户维护','Account Care'],['tax-crs','税务自查','Tax & CRS']]],
@@ -58,7 +58,7 @@ export default function Header({
               <span className="text-lg font-semibold tracking-[0.2em] text-white">
                 {t.brand.name}
               </span>
-              <span className="text-sm tracking-[0.3em] text-slate-400 mt-0.5">
+              <span className="text-sm tracking-[0.3em] text-slate-300 mt-0.5">
                 {t.brand.tagline}
               </span>
             </div>
@@ -116,7 +116,7 @@ export default function Header({
                         key={c.label}
                         href={c.href}
                         onClick={() => setMobileOpen(false)}
-                        className="px-2.5 py-1.5 text-sm text-slate-400 hover:text-gold-300 hover:bg-navy-800/50 rounded-md transition-colors"
+                        className="px-2.5 py-1.5 text-sm text-slate-300 hover:text-gold-300 hover:bg-navy-800/50 rounded-md transition-colors"
                       >
                         {c.label}
                       </NavLink>

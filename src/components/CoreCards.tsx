@@ -33,7 +33,7 @@ export default function CoreCards({
           <h2 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-white leading-tight">
             {t.cards.sectionTitle}
           </h2>
-          <p className="mt-4 text-slate-400 text-[17px] leading-[1.85]">
+          <p className="mt-4 text-slate-300 text-[17px] leading-[1.85]">
             {t.cards.sectionSubtitle}
           </p>
         </div>
@@ -84,7 +84,7 @@ export default function CoreCards({
                 <div className="mt-1 text-base font-medium" style={{ color: 'var(--accent)' }}>
                   {item.subtitle}
                 </div>
-                <p className="mt-4 text-base text-slate-400 leading-relaxed">{item.summary}</p>
+                <p className="mt-4 text-base text-slate-300 leading-relaxed">{item.summary}</p>
 
                 <div className="mt-6 flex items-center gap-2 text-base transition-colors" style={{ color: 'var(--accent)' }}>
                   {item.cta}

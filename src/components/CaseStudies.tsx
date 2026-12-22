@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { useLang } from '../LangContext';
 import { Briefcase, ArrowRight, X, UserCircle, AlertTriangle, GitBranch, BarChart3 } from 'lucide-react';
 import NavLink from './NavLink';
+import CaseViz from './CaseViz';
 
 export default function CaseStudies() {
   const { t, lang } = useLang();
@@ -37,32 +38,37 @@ export default function CaseStudies() {
               {t.cases.title}
             </NavLink>
           </h2>
-          <p className="mt-4 text-slate-400 text-[17px] leading-[1.85]">{t.cases.subtitle}</p>
+          <p className="mt-4 text-slate-300 text-[17px] leading-[1.85]">{t.cases.subtitle}</p>
         </div>
 
-        <article className="mt-10 relative grid md:grid-cols-2 gap-6 p-7 lg:p-9 rounded-2xl border border-slate-800/70 bg-gradient-to-br from-navy-900/50 to-navy-950/50 hover:border-gold-500/30 transition-colors overflow-hidden backdrop-blur-md">
+        <button
+          type="button"
+          onClick={() => setModalIdx(featuredIdx)}
+          aria-label={c.title}
+          className="mt-10 relative grid w-full text-left cursor-pointer lg:grid-cols-3 gap-6 p-7 lg:p-9 rounded-2xl border border-sky-300/25 bg-gradient-to-br from-navy-800/70 to-navy-900/60 hover:border-gold-400/60 hover:shadow-card-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-400 transition-all overflow-hidden backdrop-blur-md"
+        >
           <div className="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-gold-400 via-gold-500 to-gold-600" />
           <div className="flex flex-col">
             <span className="text-sm tracking-[0.2em] text-gold-400 uppercase">{c.tag}</span>
             <h3 className="mt-3 font-serif-display text-2xl text-white leading-snug">
               {c.title}
             </h3>
-            <div className="mt-4 flex items-start gap-2 text-base text-slate-400">
+            <div className="mt-4 flex items-start gap-2 text-base text-slate-300">
               <Briefcase className="w-4 h-4 mt-0.5 text-gold-500/70 shrink-0" />
               <span>{c.profile}</span>
             </div>
           </div>
-          <div className="flex flex-col justify-center">
-            <p className="text-base text-slate-300 leading-relaxed">{c.outcome}</p>
-            <button
-              onClick={() => setModalIdx(featuredIdx)}
-              className="mt-5 inline-flex items-center gap-2 text-base text-gold-400 hover:text-gold-300 transition-colors group/btn self-start"
-            >
-              {t.cases.viewSolution}
-              <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
-            </button>
+          <div className="flex items-center">
+            <CaseViz index={featuredIdx} lang={lang} />
           </div>
-        </article>
+          <div className="flex flex-col justify-center">
+            <p className="text-base text-slate-200 leading-relaxed">{c.outcome}</p>
+            <span className="mt-5 inline-flex items-center gap-2 text-base font-semibold text-gold-300 group/btn self-start">
+              {t.cases.viewSolution}
+              <ArrowRight className="w-4 h-4" />
+            </span>
+          </div>
+        </button>
 
         <div className="mt-8">
           <NavLink
@@ -103,7 +109,7 @@ function CaseModal({ idx, onClose }: { idx: number; onClose: () => void }) {
       >
         <button
           onClick={onClose}
-          className="absolute top-5 right-5 flex items-center justify-center w-9 h-9 rounded-full bg-navy-800 border border-slate-700/60 text-slate-400 hover:text-white hover:border-gold-500/60 transition-colors"
+          className="absolute top-5 right-5 flex items-center justify-center w-9 h-9 rounded-full bg-navy-800 border border-slate-700/60 text-slate-300 hover:text-white hover:border-gold-500/60 transition-colors"
           aria-label={t.cases.modalClose}
         >
           <X className="w-4 h-4" />
@@ -140,7 +146,7 @@ function ModalSection({
 }) {
   return (
     <div>
-      <div className={`flex items-center gap-2 text-sm uppercase tracking-[0.15em] ${accent ? 'text-gold-400' : 'text-slate-500'}`}>
+      <div className={`flex items-center gap-2 text-sm uppercase tracking-[0.15em] ${accent ? 'text-gold-400' : 'text-slate-400'}`}>
         {icon}
         {label}
       </div>

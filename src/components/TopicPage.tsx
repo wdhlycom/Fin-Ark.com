@@ -51,7 +51,7 @@ export default function TopicPage({
     <div className="relative min-h-screen pt-28 pb-24" style={{ background: theme.pageBg }}>
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
       <div className="relative max-w-[1000px] mx-auto px-6 lg:px-10">
-        <nav aria-label="breadcrumb" className="flex flex-wrap items-center gap-2 text-base text-slate-400">
+        <nav aria-label="breadcrumb" className="flex flex-wrap items-center gap-2 text-base text-slate-300">
           <NavLink
             href="/"
             style={vars}
@@ -92,7 +92,7 @@ export default function TopicPage({
             {copy.intro}
           </p>
 
-          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-base text-slate-400">
+          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-base text-slate-300">
             <span className="inline-flex items-center gap-2">
               <FileText className="w-4 h-4" style={{ color: theme.accent }} />
               {articles.length} {t.articlePage.listTitle}
@@ -150,11 +150,11 @@ export default function TopicPage({
               className={`theme-card group block p-8 ${theme.frameClass}`}
             >
               <div className="flex items-center justify-between gap-3">
-                <span className="inline-flex items-center gap-1.5 text-sm text-slate-500">
+                <span className="inline-flex items-center gap-1.5 text-sm text-slate-400">
                   <Layers className="w-3.5 h-3.5" />
                   {t.nav[section]}
                 </span>
-                <span className="inline-flex items-center gap-1.5 text-sm text-slate-500">
+                <span className="inline-flex items-center gap-1.5 text-sm text-slate-400">
                   <Calendar className="w-3.5 h-3.5" />
                   {a.date}
                 </span>
@@ -164,7 +164,7 @@ export default function TopicPage({
               </h2>
               {a.subtitle && <div className="mt-1.5 text-sm card-sub opacity-80">{a.subtitle}</div>}
               {a.summary && (
-                <p className="mt-3 text-base text-slate-400 leading-[1.85] line-clamp-3">{a.summary}</p>
+                <p className="mt-3 text-base text-slate-300 leading-[1.85] line-clamp-3">{a.summary}</p>
               )}
               <div className="mt-4 flex items-center gap-1.5 text-base card-cta">
                 {t.articlePage.readMore}

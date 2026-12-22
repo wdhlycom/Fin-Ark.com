@@ -16,12 +16,12 @@ export default function TopicsIndexPage({ onConsult }: { onConsult: () => void }
   const { t, lang } = useLang();
 
   return (
-    <div className="relative min-h-screen pt-28 pb-24 bg-[#0B0F17]">
+    <div className="relative min-h-screen pt-28 pb-24 bg-[#0D2142]">
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
       <div className="relative max-w-[1100px] mx-auto px-6 lg:px-10">
         <NavLink
           href="/"
-          className="inline-flex items-center gap-2 text-base text-slate-400 hover:text-gold-300 transition-colors"
+          className="inline-flex items-center gap-2 text-base text-slate-300 hover:text-gold-300 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           {t.articlePage.backLabel}
@@ -61,8 +61,8 @@ export default function TopicsIndexPage({ onConsult }: { onConsult: () => void }
                   <h3 className="mt-3 font-serif-display text-2xl text-white leading-snug group-hover:text-gold-200 transition-colors">
                     {copy.title}
                   </h3>
-                  <p className="mt-3 text-base text-slate-400 leading-[1.85] line-clamp-3">{copy.intro}</p>
-                  <div className="mt-5 flex items-center justify-between text-base text-slate-500">
+                  <p className="mt-3 text-base text-slate-300 leading-[1.85] line-clamp-3">{copy.intro}</p>
+                  <div className="mt-5 flex items-center justify-between text-base text-slate-400">
                     <span>{t.nav[tp.section]} · {tp.articleIds.length} {t.articlePage.listTitle}</span>
                     <span className="inline-flex items-center gap-1 text-base card-cta">
                       {t.articlePage.readMore}

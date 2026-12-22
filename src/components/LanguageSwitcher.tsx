@@ -45,7 +45,7 @@ export default function LanguageSwitcher() {
               }`}
             >
               <span className="font-medium">{l.label}</span>
-              <span className="text-sm text-slate-500">{l.short}</span>
+              <span className="text-sm text-slate-400">{l.short}</span>
             </button>
           ))}
         </div>

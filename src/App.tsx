@@ -173,7 +173,7 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
 
   return (
     <LangProvider lang={lang} setLang={setLang}>
-      <div className="min-h-screen bg-[#0B0F17] text-slate-200">
+      <div className="min-h-screen bg-[#0D2142] text-slate-200">
         <Header onNavigate={navigate} onConsult={goConsult} />
 
         {view === 'home' ? (
