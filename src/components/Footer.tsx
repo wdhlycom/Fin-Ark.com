@@ -6,9 +6,8 @@ import NavLink from './NavLink';
 export default function Footer({ onNavigate }: { onNavigate: (id: SectionId | 'home') => void }) {
   const { t } = useLang();
   return (
-    <footer className="relative bg-[linear-gradient(180deg,#0D2142_0%,#241F3E_45%,#33202E_100%)] pt-28 pb-10 overflow-hidden">
-      <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
-      <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-[#E8E2D9] via-[#E8E2D9]/30 to-transparent pointer-events-none" />
+    <footer className="relative bg-[linear-gradient(180deg,#5C5568_0%,#3E3A52_26%,#241F3E_58%,#33202E_100%)] pt-28 pb-10 overflow-hidden">
+      <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none [mask-image:linear-gradient(180deg,transparent_0%,black_38%)]" />
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="grid md:grid-cols-12 gap-10">
           <div className="md:col-span-5">
@@ -61,8 +60,8 @@ export default function Footer({ onNavigate }: { onNavigate: (id: SectionId | 'h
           </div>
         </div>
 
-        <div className="mt-12 pt-6 border-t border-slate-800/60 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-sm">
-          <span className="text-slate-600">© {new Date().getFullYear()} fin-ark.com</span>
+        <div className="mt-14 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-sm">
+          <span className="text-slate-500">© {new Date().getFullYear()} fin-ark.com</span>
           <span className="text-slate-400">{t.footer.rights}</span>
         </div>
       </div>

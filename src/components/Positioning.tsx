@@ -2,6 +2,7 @@ import { Briefcase, UserRound, Users } from 'lucide-react';
 import { useLang } from '../LangContext';
 
 const ICONS = [Users, Briefcase, UserRound];
+const VARIANTS = ['', 'pos-card--gold', 'pos-card--sky'];
 
 export default function Positioning({ onConsult: _onConsult }: { onConsult: () => void }) {
   void _onConsult;
@@ -18,9 +19,9 @@ export default function Positioning({ onConsult: _onConsult }: { onConsult: () =
           {p.cards.map((c, i) => {
             const Icon = ICONS[i] ?? Users;
             return (
-              <article key={c.title} className="p-6 rounded-2xl border border-ember-400/25 bg-navy-800/50 backdrop-blur-md">
+              <article key={c.title} className={`pos-card ${VARIANTS[i] ?? ''} p-6`}>
                 <div className="flex items-center gap-3">
-                  <span className="flex items-center justify-center w-10 h-10 rounded-full bg-ember-500/20 text-ember-300">
+                  <span className="pos-icon">
                     <Icon className="w-5 h-5" strokeWidth={1.6} />
                   </span>
                   <h3 className="text-lg font-semibold text-white">{c.title}</h3>
@@ -29,7 +30,7 @@ export default function Positioning({ onConsult: _onConsult }: { onConsult: () =
                 <ul className="mt-4 space-y-2">
                   {c.points.map((pt) => (
                     <li key={pt} className="flex gap-2 text-base text-slate-300">
-                      <span className="text-ember-400">·</span>{pt}
+                      <span className="pos-dot">·</span>{pt}
                     </li>
                   ))}
                 </ul>
