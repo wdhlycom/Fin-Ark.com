@@ -43,7 +43,7 @@ export default function Hero({
             </button>
             <button
               onClick={onExplore}
-              className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-lg border border-slate-600/60 text-slate-200 hover:border-gold-500/50 hover:text-gold-300 transition-all"
+              className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-lg border border-slate-600/60 text-slate-200 hover:border-ember-400/70 hover:text-ember-200 transition-all"
             >
               {t.hero.ctaSecondary}
               <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -56,11 +56,11 @@ export default function Hero({
               { label: t.hero.stat2Label, value: t.hero.stat2Value },
               { label: t.hero.stat3Label, value: t.hero.stat3Value },
             ].map((s, i) => (
-              <div key={i} className="border-l border-gold-500/30 pl-4">
-                <div className="font-serif-display text-xl md:text-2xl text-gold-300 leading-snug whitespace-pre-line">
+              <div key={i} className="border-l border-ember-400/40 pl-4">
+                <div className="text-sm text-sky-200/90 tracking-[0.2em]">{s.label}</div>
+                <div className="mt-1.5 font-serif-display text-xl md:text-2xl text-gold-300 leading-snug whitespace-pre-line">
                   {s.value}
                 </div>
-                <div className="mt-1 text-sm text-sky-200/90 tracking-wide">{s.label}</div>
               </div>
             ))}
           </div>

@@ -24,7 +24,7 @@ export default function CoreCards({
   return (
     <section id="pillars" className="relative pt-8 lg:pt-12 pb-16 lg:pb-24 bg-navy-950 overflow-hidden">
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
-      <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[520px] h-[360px] rounded-full bg-gold-500/[0.06] blur-[120px] pointer-events-none" />
+      <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[520px] h-[360px] rounded-full bg-ember-500/[0.10] blur-[120px] pointer-events-none" />
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="max-w-3xl">
           <div className="text-sm tracking-[0.3em] text-gold-500 uppercase">

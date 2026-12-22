@@ -41,7 +41,7 @@ export default function CaseModal({ idx, onClose }: { idx: number; onClose: () =
       aria-label={c.title}
     >
       <div
-        className="relative w-full max-w-2xl max-h-[calc(100dvh-2rem)] overflow-y-auto p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-navy-900 to-navy-950 border border-gold-500/40 shadow-2xl"
+        className="relative w-full max-w-2xl max-h-[calc(100dvh-2rem)] overflow-y-auto p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-navy-900 via-[#2A2440] to-ember-900 border border-ember-400/40 shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -53,14 +53,10 @@ export default function CaseModal({ idx, onClose }: { idx: number; onClose: () =
         </button>
 
         <div className="pr-10">
-          <span className="text-sm tracking-[0.2em] text-gold-400 uppercase">{c.tag}</span>
+          <span className="text-sm tracking-[0.2em] text-ember-300 uppercase">{c.tag}</span>
           <h3 className="mt-3 font-serif-display text-2xl md:text-3xl text-white leading-snug">
             {c.title}
           </h3>
-        </div>
-
-        <div className="mt-6">
-          <CaseViz index={idx} lang={lang} />
         </div>
 
         <div className="mt-8 space-y-6">
@@ -68,6 +64,13 @@ export default function CaseModal({ idx, onClose }: { idx: number; onClose: () =
           <ModalSection icon={<AlertTriangle className="w-4 h-4" />} label={labels.risk} value={c.modalRisk} />
           <ModalSection icon={<GitBranch className="w-4 h-4" />} label={labels.architecture} value={c.modalArchitecture} />
           <ModalSection icon={<BarChart3 className="w-4 h-4" />} label={labels.outcome} value={c.modalOutcome} accent />
+        </div>
+
+        <div className="mt-10 pt-6 border-t border-ember-400/25">
+          <div className="mb-3 text-sm tracking-[0.2em] text-ember-300 uppercase">
+            {lang === 'zh' ? '配置示意' : 'Illustration'}
+          </div>
+          <CaseViz index={idx} lang={lang} />
         </div>
       </div>
     </div>,
