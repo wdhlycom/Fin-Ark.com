@@ -296,10 +296,10 @@ input[type="range"]::-webkit-slider-thumb {
 }
 
 
-/* === 首屏三类分流：流光边框 + 辉光 + 扫光（红/金/蓝） === */
+/* === 首屏三类分流：微波流光边框 + 辉光 + 扫光（红/金/蓝，慢速微动） === */
 .triage-card {
   --triage: #C4745F;
-  --triage-soft: rgba(196,116,95,0.55);
+  --triage-soft: rgba(196,116,95,0.36);
   --triage-bg: rgba(110,47,51,0.28);
   position: relative;
   overflow: hidden;
@@ -307,16 +307,16 @@ input[type="range"]::-webkit-slider-thumb {
   border-radius: 0.9rem;
   background:
     linear-gradient(var(--triage-bg), var(--triage-bg)) padding-box,
-    linear-gradient(120deg, var(--triage) 0%, rgba(255,255,255,0.85) 25%, var(--triage) 50%, rgba(255,255,255,0.35) 75%, var(--triage) 100%) border-box;
+    linear-gradient(120deg, var(--triage) 0%, rgba(255,255,255,0.38) 25%, var(--triage) 50%, rgba(255,255,255,0.16) 75%, var(--triage) 100%) border-box;
   background-size: 100% 100%, 300% 100%;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  box-shadow: 0 0 18px -4px var(--triage-soft), inset 0 0 22px -12px var(--triage-soft);
-  animation: triage-border-flow 4.5s linear infinite;
+  box-shadow: 0 0 14px -6px var(--triage-soft), inset 0 0 18px -14px var(--triage-soft);
+  animation: triage-border-flow 14s linear infinite;
   transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s ease;
 }
-.triage-card--gold { --triage: #E8B84B; --triage-soft: rgba(232,184,75,0.55); --triage-bg: rgba(120,84,10,0.26); animation-delay: -1.5s; }
-.triage-card--sky { --triage: #6FC3E7; --triage-soft: rgba(111,195,231,0.55); --triage-bg: rgba(18,72,110,0.30); animation-delay: -3s; }
+.triage-card--gold { --triage: #E8B84B; --triage-soft: rgba(232,184,75,0.36); --triage-bg: rgba(120,84,10,0.26); animation-delay: -4.7s; }
+.triage-card--sky { --triage: #6FC3E7; --triage-soft: rgba(111,195,231,0.36); --triage-bg: rgba(18,72,110,0.30); animation-delay: -9.3s; }
 @keyframes triage-border-flow {
   0% { background-position: 0 0, 0% 0; }
   100% { background-position: 0 0, 300% 0; }
@@ -325,7 +325,7 @@ input[type="range"]::-webkit-slider-thumb {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,0.28) 50%, transparent 65%);
+  background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,0.18) 50%, transparent 65%);
   transform: translateX(-130%) skewX(-12deg);
   transition: transform .8s ease;
   pointer-events: none;
@@ -344,7 +344,7 @@ input[type="range"]::-webkit-slider-thumb {
   border-radius: 9999px;
   color: #fff;
   background: radial-gradient(circle at 32% 28%, rgba(255,255,255,0.5), transparent 55%), var(--triage);
-  box-shadow: 0 0 16px -2px var(--triage-soft), inset 0 1px 2px rgba(255,255,255,0.6);
+  box-shadow: 0 0 10px -4px var(--triage-soft), inset 0 1px 2px rgba(255,255,255,0.45);
 }
 .triage-arrow { transition: transform .35s cubic-bezier(.22,1,.36,1); }
 .triage-card:hover .triage-arrow { transform: translateX(5px); }
@@ -355,44 +355,44 @@ input[type="range"]::-webkit-slider-thumb {
   .triage-arrow { transition: none; }
 }
 
-/* === 定位三卡：淡版流光边框（红/金/蓝，比分流卡更收敛） === */
+/* === 定位三卡：淡版微波流光边框（红/金/蓝，比分流卡更慢更收敛） === */
 .pos-card {
   --pos: #C4745F;
-  --pos-soft: rgba(196,116,95,0.30);
+  --pos-soft: rgba(196,116,95,0.20);
   --pos-bg: rgba(30,68,120,0.42);
   position: relative;
   border: 1px solid transparent;
   border-radius: 1rem;
   background:
     linear-gradient(var(--pos-bg), var(--pos-bg)) padding-box,
-    linear-gradient(0deg, var(--pos) 0%, rgba(255,255,255,0.45) 25%, var(--pos) 50%, rgba(255,255,255,0.18) 75%, var(--pos) 100%) border-box;
+    linear-gradient(0deg, var(--pos) 0%, rgba(255,255,255,0.22) 25%, var(--pos) 50%, rgba(255,255,255,0.08) 75%, var(--pos) 100%) border-box;
   background-size: 100% 100%, 100% 300%;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  box-shadow: 0 0 14px -6px var(--pos-soft), inset 0 0 18px -14px var(--pos-soft);
-  /* 卡1（红）：流光自下往上，6s */
-  animation: pos-flow-up 6s linear infinite;
+  box-shadow: 0 0 10px -7px var(--pos-soft), inset 0 0 14px -15px var(--pos-soft);
+  /* 卡1（红）：微波自下往上，16s */
+  animation: pos-flow-up 16s linear infinite;
   transition: transform .4s cubic-bezier(.22,1,.36,1), box-shadow .4s ease;
 }
-/* 卡2（金）：斜向流动（左下→右上），7.5s */
+/* 卡2（金）：斜向微波（左下→右上），19s */
 .pos-card--gold {
-  --pos: #E8B84B; --pos-soft: rgba(232,184,75,0.30);
+  --pos: #E8B84B; --pos-soft: rgba(232,184,75,0.20);
   background:
     linear-gradient(var(--pos-bg), var(--pos-bg)) padding-box,
-    linear-gradient(45deg, var(--pos) 0%, rgba(255,255,255,0.45) 25%, var(--pos) 50%, rgba(255,255,255,0.18) 75%, var(--pos) 100%) border-box;
+    linear-gradient(45deg, var(--pos) 0%, rgba(255,255,255,0.22) 25%, var(--pos) 50%, rgba(255,255,255,0.08) 75%, var(--pos) 100%) border-box;
   background-size: 100% 100%, 300% 300%;
-  animation: pos-flow-diag 7.5s linear infinite;
-  animation-delay: -2.3s;
+  animation: pos-flow-diag 19s linear infinite;
+  animation-delay: -6s;
 }
-/* 卡3（蓝）：流光自上往下，9s */
+/* 卡3（蓝）：微波自上往下，22s */
 .pos-card--sky {
-  --pos: #6FC3E7; --pos-soft: rgba(111,195,231,0.30);
+  --pos: #6FC3E7; --pos-soft: rgba(111,195,231,0.20);
   background:
     linear-gradient(var(--pos-bg), var(--pos-bg)) padding-box,
-    linear-gradient(180deg, var(--pos) 0%, rgba(255,255,255,0.45) 25%, var(--pos) 50%, rgba(255,255,255,0.18) 75%, var(--pos) 100%) border-box;
+    linear-gradient(180deg, var(--pos) 0%, rgba(255,255,255,0.22) 25%, var(--pos) 50%, rgba(255,255,255,0.08) 75%, var(--pos) 100%) border-box;
   background-size: 100% 100%, 100% 300%;
-  animation: pos-flow-down 9s linear infinite;
-  animation-delay: -4.6s;
+  animation: pos-flow-down 22s linear infinite;
+  animation-delay: -12s;
 }
 @keyframes pos-flow-up {
   0% { background-position: 0 0, 0 0%; }
@@ -408,7 +408,7 @@ input[type="range"]::-webkit-slider-thumb {
 }
 .pos-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 30px -14px var(--pos-soft), 0 0 22px -6px var(--pos-soft), inset 0 0 20px -12px var(--pos-soft);
+  box-shadow: 0 12px 30px -16px var(--pos-soft), 0 0 16px -8px var(--pos-soft), inset 0 0 16px -13px var(--pos-soft);
 }
 .pos-icon {
   display: inline-flex;
@@ -419,10 +419,36 @@ input[type="range"]::-webkit-slider-thumb {
   border-radius: 9999px;
   color: var(--pos);
   background: radial-gradient(circle at 32% 28%, rgba(255,255,255,0.22), transparent 55%), rgba(13,33,66,0.55);
-  box-shadow: 0 0 12px -4px var(--pos-soft), inset 0 0 0 1px var(--pos-soft);
+  box-shadow: 0 0 8px -5px var(--pos-soft), inset 0 0 0 1px var(--pos-soft);
 }
 .pos-dot { color: var(--pos); }
 @media (prefers-reduced-motion: reduce) {
   .pos-card { animation: none; }
   .pos-card:hover { transform: none; }
 }
+
+/* === 保单体检表单卡：奶油金底 + 深蓝字（与金黄咨询区呼应） === */
+.consult-form-card {
+  background: linear-gradient(145deg, #FFF8E7 0%, #FDF3D8 55%, #F7E7BC 100%) !important;
+  border-color: rgba(146,64,14,0.35) !important;
+  color: #0D2142;
+}
+.consult-form-card .text-white { color: #0D2142 !important; }
+.consult-form-card .text-slate-300 { color: #475569 !important; }
+.consult-form-card .text-slate-200 { color: #334155 !important; }
+.consult-form-card .text-navy-200 { color: #14305C !important; }
+.consult-form-card .text-gold-400 { color: #92400E !important; }
+.consult-form-card .text-gold-500 { color: #B45309 !important; }
+.consult-form-card input { color: #0D2142 !important; }
+.consult-form-card input::placeholder { color: #8A7A55 !important; }
+.consult-form-card .bg-navy-950\/60 { background-color: rgba(255,255,255,0.55) !important; }
+.consult-form-card .bg-navy-800\/60 { background-color: rgba(217,168,60,0.16) !important; }
+.consult-form-card .bg-navy-800 { background-color: rgba(255,248,231,0.9) !important; }
+.consult-form-card .border-slate-700, .consult-form-card .border-slate-700\/60 { border-color: rgba(146,64,14,0.35) !important; }
+.consult-form-card .border-slate-500 { border-color: rgba(146,64,14,0.55) !important; }
+.consult-form-card .bg-gold-500\/15 { background-color: rgba(217,168,60,0.22) !important; }
+.consult-form-card button[type="submit"] {
+  background: linear-gradient(90deg, #14305C, #0D2142) !important;
+  color: #FCD34D !important;
+}
+.consult-form-card .text-red-400 { color: #B91C1C !important; }

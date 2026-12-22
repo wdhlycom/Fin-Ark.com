@@ -10,16 +10,16 @@ export function openConsult(source?: string) {
 export default function Consultation() {
   const { t } = useLang();
   return (
-    <section id="consult" className="relative pt-36 lg:pt-44 pb-36 lg:pb-44 overflow-hidden bg-[linear-gradient(180deg,#54677F_0%,#7E8CA0_9%,#A9B0B2_18%,#CBC8BE_28%,#DDD8CE_40%,#DDD8CE_60%,#C2C4BE_74%,#7E8CA0_87%,#4A5A72_100%)]">
-      {/* 全程连续渐变：承接推演器底部蓝灰 → 暖灰 → 页脚蓝灰，底部不用红色、无白条、无分隔线 */}
-      <div className="absolute top-1/4 right-0 w-[520px] h-[320px] rounded-full bg-ember-400/10 blur-[110px] pointer-events-none" />
+    <section id="consult" className="relative pt-36 lg:pt-44 pb-36 lg:pb-44 overflow-hidden bg-[linear-gradient(180deg,#54677F_0%,#6E7F7E_8%,#93906A_16%,#C7A24E_24%,#E3B341_34%,#F0CD7E_46%,#E3B341_58%,#C7A24E_68%,#93906A_78%,#6E7F7E_88%,#4A5A72_100%)]">
+      {/* 金黄过渡蓝：承接推演器底部蓝灰 → 青灰 → 橄榄金 → 金黄中心 → 对称收回页脚蓝灰，无白条、无分隔线 */}
+      <div className="absolute top-1/3 right-0 w-[560px] h-[340px] rounded-full bg-[#FFF3C4]/35 blur-[110px] pointer-events-none" />
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="max-w-3xl">
-          <div className="text-sm tracking-[0.3em] text-ember-600 uppercase">{t.consult.eyebrow}</div>
-          <h2 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-navy-900 leading-tight">{t.consult.title}</h2>
-          <p className="mt-4 font-serif-display text-xl text-navy-900">{t.threshold.line1}</p>
-          <p className="mt-3 text-slate-600 text-[17px] leading-[1.85]">{t.consult.subtitle}</p>
-          <button onClick={() => openConsult()} className="mt-8 inline-flex items-center gap-2 px-7 py-4 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 font-semibold hover:shadow-gold-glow transition-all">
+          <div className="text-sm font-semibold tracking-[0.3em] text-navy-950 uppercase">{t.consult.eyebrow}</div>
+          <h2 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-navy-950 leading-tight">{t.consult.title}</h2>
+          <p className="mt-4 font-serif-display text-xl text-navy-950">{t.threshold.line1}</p>
+          <p className="mt-3 text-[#2F2410] text-[17px] leading-[1.85]">{t.consult.subtitle}</p>
+          <button onClick={() => openConsult()} className="mt-8 inline-flex items-center gap-2 px-7 py-4 rounded-lg bg-gradient-to-r from-navy-900 to-navy-950 text-gold-300 font-semibold shadow-[0_14px_34px_-12px_rgba(13,33,66,0.65)] hover:shadow-gold-glow transition-all">
             <CalendarClock className="w-4 h-4" />
             {t.consult.submit}
           </button>
@@ -133,7 +133,7 @@ export function ConsultModalHost() {
           onClick={() => setOpen(false)}
         >
           <div
-            className="relative max-w-4xl w-full my-8 p-8 rounded-2xl bg-gradient-to-br from-navy-900 to-navy-950 border border-gold-500/40 shadow-2xl"
+            className="consult-form-card relative max-w-4xl w-full my-8 p-8 rounded-2xl border shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <button
