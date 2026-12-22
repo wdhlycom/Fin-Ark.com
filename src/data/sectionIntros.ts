@@ -11,11 +11,11 @@ import type { Lang, SectionId } from '../i18n';
 export const SECTION_INTROS: Record<Lang, Partial<Record<SectionId, string>>> = {
   zh: {
     insurance:
-      '储蓄型保险是金融方舟的主业。本板块按香港、新加坡、美国三地展开：香港是主战场，新加坡适合传承与身份规划，美国以对比教育为主。先看支柱文《全球保险地图》，再看香港基础概述与主流产品，最后用免费保单体检分析保单。',
+      '保险是金融方舟的业务重点，主业是香港、新加坡储蓄型保险：香港是内地资金出海的第一站，新加坡是长期目的地，美国保险可作延伸。除港、新、美外，其他地区目前不提供当地保险交易服务，相关内容只作认知教育。先看支柱文《全球保险地图》，再看香港、新加坡基础概述与主流产品，最后用免费保单体检分析保单。',
     allocation:
-      '资产配置的顺序比产品重要：先搭保守底仓，再谈进攻。保险与信托是基础配置，黄金是兜底，房产与资本市场是价格合适时才加的进攻层。本板块先讲配置理念，再进入黄金、信托与家族办公室——理念立不住，后面的工具都用错。',
+      '资产配置的顺序比产品重要：先搭保守底仓，再谈进攻。港新保险与信托是基础配置，黄金是兜底认知，房产与资本市场是价格合适时才加的进攻层。本板块服务中产以上、千万级家庭，先讲配置理念，再进入黄金与信托传承——理念立不住，后面的工具都用错。',
     property:
-      '海外房产在配置里是长期抗通胀的实物资产，不是短线投机。香港、新加坡、美国各有地域与制度特点，但持有成本、税费与流动性代价必须先算清。本板块讲清房产在底仓之上的位置，价格合适时入手，不承诺升值。',
+      '房产是金融方舟的业务重点之一，但顺序在保险底仓之后。业务范围只收在香港、新加坡、美国三地：港新房产可落地陪同，美国房产可作延伸；其他地区目前不提供当地房产交易服务，全球概况类内容只帮读者建立整体认知。持有成本、税费与流动性代价先算清，价格合适时入手，不承诺升值。',
     capital:
       '资本市场是方舟的进攻层：港股、美股、全球股权与新型资产分工不同，波动也不同。进攻层的前提是底仓已稳、仓位有纪律。本板块讲清每一层适合谁、风险在哪，以及它和保险底仓怎么配合。',
     viewpoint:
@@ -25,11 +25,11 @@ export const SECTION_INTROS: Record<Lang, Partial<Record<SectionId, string>>> = 
   },
   en: {
     insurance:
-      'Savings insurance is Fin-Ark’s core business. Hong Kong is the main arena, Singapore suits succession and residency planning, the US is covered mainly for comparison. Start with the global insurance map, then Hong Kong basics and flagship products, and use the free policy check to analyse guaranteed values, break-even year and surrender loss.',
+      'Insurance is Fin-Ark’s business focus, and the core is Hong Kong and Singapore savings insurance: Hong Kong is the first stop for mainland capital going overseas, Singapore the long-term destination, and US insurance an extension. Beyond Hong Kong, Singapore and the US, we do not currently offer local insurance transactions—content on other regions is education only. Start with the global insurance map, then HK/SG basics and flagship products, and use the free policy check to analyse guaranteed values, break-even year and surrender loss.',
     allocation:
-      'Order matters more than products: build the conservative base first, then talk about offence. Insurance and trusts form the foundation, gold is the backstop, property and capital markets are added only at the right price. Principles first, then gold, trusts and family offices.',
+      'Order matters more than products: build the conservative base first, then talk about offence. HK/SG insurance and trusts form the foundation, gold is backstop education, property and capital markets are added only at the right price. Written for middle-class-and-above, tens-of-millions families: principles first, then gold and trust succession.',
     property:
-      'Overseas property is a long-term, inflation-resistant real asset in an allocation, not a short-term trade. Hong Kong and Singapore have distinctive geographic and institutional advantages, but holding costs, taxes and illiquidity must be counted first. Bought at the right price; appreciation is never promised.',
+      'Property is one of Fin-Ark’s business focuses, but it comes after the insurance base. Scope stays within Hong Kong, Singapore and the US: HK/SG property can be done with accompaniment, US property is an extension, and we do not currently offer local property transactions elsewhere—global overviews are for overall understanding only. Count holding costs, taxes and illiquidity first; buy at the right price; appreciation is never promised.',
     capital:
       'Capital markets are the offensive layer: Hong Kong stocks, US stocks, global equities and emerging assets each play a different role with different volatility. Offence only works once the base is stable and position sizing is disciplined.',
     viewpoint:

@@ -36,7 +36,7 @@ export default function AboutPage({
             {a.introTitle}
           </h1>
         </div>
-        <p className="mt-6 text-slate-300 text-[17px] leading-[1.9] max-w-3xl">
+        <p className="mt-6 text-slate-300 text-[17px] leading-[1.9] max-w-3xl whitespace-pre-line">
           {a.introBody}
         </p>
 

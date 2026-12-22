@@ -18,7 +18,7 @@ The wrong question about offshore insurance is "which market is best?" The bette
 
 - **Hong Kong**: relatively friendly thresholds, rich product features, close to the mainland. It is the starting point for most families' cross-border allocation, and Fin-Ark's home ground;
 - **Singapore**: a strong rule-of-law and regulatory reputation, Singapore-dollar denominated. It suits families who already have a global layout and want to diversify into another jurisdiction and currency — a second landing spot, not a first-step obligation;
-- **The United States**: a mature product system, but underwriting, tax and maintenance thresholds are high. It mainly serves high-net-worth families with US assets, children studying in the US, or immigration plans. We cover US insurance mainly for comparison and education; what we can deliver today is Hong Kong and Singapore.
+- **The United States**: a mature product system, but underwriting, tax and maintenance thresholds are high. It mainly serves high-net-worth families with US assets, children studying in the US, or immigration plans. US insurance is an extension for families with a real US connection; Fin-Ark’s core business and main arena remain Hong Kong and Singapore.
 
 None of the three means guaranteed profit. Insurance sits in a portfolio as the conservative base: look at the guaranteed portion, the holding period and the surrender cost first, then discuss what the non-guaranteed portion might add.
 
@@ -76,7 +76,7 @@ For most families the practical sequence is: build the base with a Hong Kong pol
 - **Currency and tax**: offshore policies involve currency conversion, CRS information exchange and your own tax filing duties — they are not information isolation;
 - **Compliant signing**: Hong Kong, Singapore and the US each have in-person and sales-compliance requirements; be wary of any claim that you can buy without going.
 
-Fin-Ark serves middle-class families with overseas planning awareness and families with assets in the tens of millions who want to reduce single-market risk. Savings insurance is our core business, and Hong Kong and Singapore are the two stations we can deliver today: build the conservative base first, then consider property and capital markets.
+Fin-Ark serves middle-class families with overseas planning awareness and families with assets in the tens of millions who want to reduce single-market risk. Savings insurance is our core business, with Hong Kong and Singapore as the main arena and US insurance as an extension; beyond Hong Kong, Singapore and the US, we do not currently offer local insurance transactions. Build the conservative base first, then consider property and capital markets.
 
 ---
 
