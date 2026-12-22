@@ -14,7 +14,7 @@ html {
 
 body {
   font-family: 'Plus Jakarta Sans', 'Noto Sans SC', 'Noto Naskh Arabic', sans-serif;
-  background: linear-gradient(180deg, #163A6B 0%, #10294E 38%, #1B2748 68%, #33202E 100%);
+  background: linear-gradient(180deg, #163A6B 0%, #10294E 38%, #1B3A63 68%, #1E4478 100%);
   background-color: #0D2142;
   color: #E2E8F0;
   -webkit-font-smoothing: antialiased;
@@ -365,16 +365,47 @@ input[type="range"]::-webkit-slider-thumb {
   border-radius: 1rem;
   background:
     linear-gradient(var(--pos-bg), var(--pos-bg)) padding-box,
-    linear-gradient(120deg, var(--pos) 0%, rgba(255,255,255,0.45) 25%, var(--pos) 50%, rgba(255,255,255,0.18) 75%, var(--pos) 100%) border-box;
-  background-size: 100% 100%, 300% 100%;
+    linear-gradient(0deg, var(--pos) 0%, rgba(255,255,255,0.45) 25%, var(--pos) 50%, rgba(255,255,255,0.18) 75%, var(--pos) 100%) border-box;
+  background-size: 100% 100%, 100% 300%;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   box-shadow: 0 0 14px -6px var(--pos-soft), inset 0 0 18px -14px var(--pos-soft);
-  animation: triage-border-flow 7s linear infinite;
+  /* 卡1（红）：流光自下往上，6s */
+  animation: pos-flow-up 6s linear infinite;
   transition: transform .4s cubic-bezier(.22,1,.36,1), box-shadow .4s ease;
 }
-.pos-card--gold { --pos: #E8B84B; --pos-soft: rgba(232,184,75,0.30); animation-delay: -2.3s; }
-.pos-card--sky { --pos: #6FC3E7; --pos-soft: rgba(111,195,231,0.30); animation-delay: -4.6s; }
+/* 卡2（金）：斜向流动（左下→右上），7.5s */
+.pos-card--gold {
+  --pos: #E8B84B; --pos-soft: rgba(232,184,75,0.30);
+  background:
+    linear-gradient(var(--pos-bg), var(--pos-bg)) padding-box,
+    linear-gradient(45deg, var(--pos) 0%, rgba(255,255,255,0.45) 25%, var(--pos) 50%, rgba(255,255,255,0.18) 75%, var(--pos) 100%) border-box;
+  background-size: 100% 100%, 300% 300%;
+  animation: pos-flow-diag 7.5s linear infinite;
+  animation-delay: -2.3s;
+}
+/* 卡3（蓝）：流光自上往下，9s */
+.pos-card--sky {
+  --pos: #6FC3E7; --pos-soft: rgba(111,195,231,0.30);
+  background:
+    linear-gradient(var(--pos-bg), var(--pos-bg)) padding-box,
+    linear-gradient(180deg, var(--pos) 0%, rgba(255,255,255,0.45) 25%, var(--pos) 50%, rgba(255,255,255,0.18) 75%, var(--pos) 100%) border-box;
+  background-size: 100% 100%, 100% 300%;
+  animation: pos-flow-down 9s linear infinite;
+  animation-delay: -4.6s;
+}
+@keyframes pos-flow-up {
+  0% { background-position: 0 0, 0 0%; }
+  100% { background-position: 0 0, 0 -300%; }
+}
+@keyframes pos-flow-diag {
+  0% { background-position: 0 0, 0% 300%; }
+  100% { background-position: 0 0, 300% 0%; }
+}
+@keyframes pos-flow-down {
+  0% { background-position: 0 0, 0 0%; }
+  100% { background-position: 0 0, 0 300%; }
+}
 .pos-card:hover {
   transform: translateY(-3px);
   box-shadow: 0 12px 30px -14px var(--pos-soft), 0 0 22px -6px var(--pos-soft), inset 0 0 20px -12px var(--pos-soft);

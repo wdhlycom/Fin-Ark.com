@@ -10,8 +10,8 @@ export function openConsult(source?: string) {
 export default function Consultation() {
   const { t } = useLang();
   return (
-    <section id="consult" className="relative pt-36 lg:pt-44 pb-36 lg:pb-44 overflow-hidden bg-[linear-gradient(180deg,#54677F_0%,#7E8CA0_9%,#A9B0B2_18%,#CBC8BE_28%,#DDD8CE_40%,#DDD8CE_60%,#C4BBAE_74%,#94868A_87%,#5C5568_100%)]">
-      {/* 全程连续黎明渐变：承接推演器底部蓝灰 → 暖灰 → 页脚灰紫，无白条、无分隔线 */}
+    <section id="consult" className="relative pt-36 lg:pt-44 pb-36 lg:pb-44 overflow-hidden bg-[linear-gradient(180deg,#54677F_0%,#7E8CA0_9%,#A9B0B2_18%,#CBC8BE_28%,#DDD8CE_40%,#DDD8CE_60%,#C2C4BE_74%,#7E8CA0_87%,#4A5A72_100%)]">
+      {/* 全程连续渐变：承接推演器底部蓝灰 → 暖灰 → 页脚蓝灰，底部不用红色、无白条、无分隔线 */}
       <div className="absolute top-1/4 right-0 w-[520px] h-[320px] rounded-full bg-ember-400/10 blur-[110px] pointer-events-none" />
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="max-w-3xl">
