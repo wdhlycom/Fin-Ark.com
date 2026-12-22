@@ -14,10 +14,10 @@ export default function HeroChart({ title, caption }: { title: string; caption: 
     <div className="relative rounded-2xl border border-slate-700/50 bg-navy-900/40 backdrop-blur-sm p-6 shadow-2xl">
       <div className="flex items-center justify-between mb-4">
         <div>
-          <div className="text-xs tracking-[0.2em] text-gold-400 uppercase">{title}</div>
-          <div className="mt-1 text-[11px] text-slate-500">{caption}</div>
+          <div className="text-sm tracking-[0.2em] text-gold-400 uppercase">{title}</div>
+          <div className="mt-1 text-sm text-slate-500">{caption}</div>
         </div>
-        <div className="flex items-center gap-3 text-[10px]">
+        <div className="flex items-center gap-3 text-sm">
           <span className="flex items-center gap-1.5 text-gold-400">
             <span className="w-3 h-px bg-gold-500" /> Ark
           </span>

@@ -14,7 +14,7 @@ export default function FunnelCTA({
       <h3 className="font-serif-display text-xl md:text-2xl text-gold-200">
         {t.articlePage.funnelTitle}
       </h3>
-      <p className="mt-3 text-slate-300 text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
+      <p className="mt-3 text-slate-300 text-base md:text-base leading-relaxed max-w-2xl mx-auto">
         {t.articlePage.funnelBody}
       </p>
       <button

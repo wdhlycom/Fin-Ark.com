@@ -85,6 +85,7 @@ export type Dict = {
     chartCaption: string;
   };
   cards: {
+    sectionEyebrow?: string;
     sectionTitle: string;
     sectionSubtitle: string;
     items: {

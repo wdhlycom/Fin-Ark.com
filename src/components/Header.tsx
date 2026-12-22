@@ -58,7 +58,7 @@ export default function Header({
               <span className="text-lg font-semibold tracking-[0.2em] text-white">
                 {t.brand.name}
               </span>
-              <span className="text-[10px] tracking-[0.3em] text-slate-400 mt-0.5">
+              <span className="text-sm tracking-[0.3em] text-slate-400 mt-0.5">
                 {t.brand.tagline}
               </span>
             </div>
@@ -67,13 +67,13 @@ export default function Header({
           <nav className="hidden lg:flex items-center gap-1">
             {NAV.map((item) => (
               <div key={item.label} className="relative group">
-                <NavLink href={item.href} className="px-3.5 py-2 text-sm text-slate-300 hover:text-gold-300 transition-colors relative inline-flex items-center gap-1">
+                <NavLink href={item.href} className="px-2.5 xl:px-3.5 py-2 text-base text-slate-300 whitespace-nowrap hover:text-gold-300 transition-colors relative inline-flex items-center gap-1">
                   {item.label}<ChevronDown className="w-3.5 h-3.5 opacity-60" />
                 </NavLink>
                 <div className="absolute left-0 top-full pt-2 hidden group-hover:block">
                   <div className="min-w-[150px] rounded-xl border border-slate-800 bg-navy-950/95 backdrop-blur-xl p-2 shadow-2xl">
                     {item.children.map((c) => (
-                      <NavLink key={c.label} href={c.href} className="block px-3 py-2 text-sm text-slate-300 hover:text-gold-300 hover:bg-navy-800/60 rounded-lg">{c.label}</NavLink>
+                      <NavLink key={c.label} href={c.href} className="block px-3 py-2 text-base text-slate-300 hover:text-gold-300 hover:bg-navy-800/60 rounded-lg">{c.label}</NavLink>
                     ))}
                   </div>
                 </div>
@@ -85,7 +85,7 @@ export default function Header({
             <LanguageSwitcher />
             <button
               onClick={onConsult}
-              className="hidden md:inline-flex items-center px-5 py-2.5 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 text-sm font-semibold hover:shadow-gold-glow transition-all"
+              className="hidden md:inline-flex items-center px-5 py-2.5 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 text-base font-semibold hover:shadow-gold-glow transition-all"
             >
               {t.nav.consult}
             </button>
@@ -106,7 +106,7 @@ export default function Header({
                   <NavLink
                     href={item.href}
                     onClick={() => setMobileOpen(false)}
-                    className="block px-4 py-3 text-left text-sm font-medium text-slate-100 hover:text-gold-300 hover:bg-navy-800/50 rounded-lg transition-colors"
+                    className="block px-4 py-3 text-left text-base font-medium text-slate-100 hover:text-gold-300 hover:bg-navy-800/50 rounded-lg transition-colors"
                   >
                     {item.label}
                   </NavLink>
@@ -116,7 +116,7 @@ export default function Header({
                         key={c.label}
                         href={c.href}
                         onClick={() => setMobileOpen(false)}
-                        className="px-2.5 py-1.5 text-xs text-slate-400 hover:text-gold-300 hover:bg-navy-800/50 rounded-md transition-colors"
+                        className="px-2.5 py-1.5 text-sm text-slate-400 hover:text-gold-300 hover:bg-navy-800/50 rounded-md transition-colors"
                       >
                         {c.label}
                       </NavLink>
@@ -129,7 +129,7 @@ export default function Header({
                   onConsult();
                   setMobileOpen(false);
                 }}
-                className="mt-2 px-4 py-3 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 text-sm font-semibold"
+                className="mt-2 px-4 py-3 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 text-base font-semibold"
               >
                 {t.nav.consult}
               </button>

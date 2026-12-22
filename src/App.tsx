@@ -6,7 +6,6 @@ import Positioning from './components/Positioning';
 import CoreCards from './components/CoreCards';
 import CalculatorSection from './components/CalculatorSection';
 import CaseStudies from './components/CaseStudies';
-import Threshold from './components/Threshold';
 import Consultation, { ConsultModalHost, openConsult } from './components/Consultation';
 import Footer from './components/Footer';
 import ArticlePage from './components/ArticlePage';
@@ -180,14 +179,12 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
         {view === 'home' ? (
           <main key={view} className="animate-page-in">
             <Hero onExplore={goExplore} onConsult={goConsult} />
-            <Positioning onConsult={goConsult} />
             <CoreCards onOpenSection={navigate} />
-            <div className="section-divider" />
-            <CalculatorSection />
+            <Positioning onConsult={goConsult} />
             <div className="section-divider" />
             <CaseStudies />
             <div className="section-divider" />
-            <Threshold />
+            <CalculatorSection />
             <Consultation />
           </main>
         ) : view === 'assetmap' ? (
@@ -217,7 +214,7 @@ function App({ serverUrl }: { serverUrl?: string } = {}) {
         )}
 
         <Footer onNavigate={navigate} />
-        <button onClick={goConsult} className="fixed bottom-6 right-6 z-40 rounded-full bg-navy-900/95 border border-gold-500/60 text-gold-300 text-sm font-semibold px-5 py-3 shadow-2xl hover:bg-navy-800 transition-all">
+        <button onClick={goConsult} className="fixed bottom-6 right-6 z-40 rounded-full bg-navy-900/95 border border-gold-500/60 text-gold-300 text-base font-semibold px-5 py-3 shadow-2xl hover:bg-navy-800 transition-all">
           {lang === 'zh' ? '回复「体检」· 免费分析保单' : 'Free Policy Check'}
         </button>
         <ConsultModalHost />

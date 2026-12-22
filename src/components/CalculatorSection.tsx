@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { TrendingUp, TrendingDown, Calculator, Lightbulb, MousePointerClick } from 'lucide-react';
+import { TrendingUp, TrendingDown, Lightbulb, MousePointerClick } from 'lucide-react';
 import { useLang } from '../LangContext';
 import CompoundChart from './CompoundChart';
 
@@ -48,29 +48,25 @@ export default function CalculatorSection() {
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="max-w-3xl">
-          <div className="text-xs tracking-[0.3em] text-gold-500 uppercase">{t.calc.eyebrow}</div>
+          <div className="text-sm tracking-[0.3em] text-gold-500 uppercase">{t.calc.eyebrow}</div>
           <h2 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-white leading-tight">
             {t.calc.title}
           </h2>
-          <p className="mt-4 text-slate-400 text-lg leading-relaxed">{t.calc.subtitle}</p>
+          <p className="mt-4 text-slate-400 text-[17px] leading-[1.85]">{t.calc.subtitle}</p>
 
           <div className="mt-5 flex items-start gap-2.5 px-4 py-3 rounded-lg border border-gold-500/30 bg-gold-500/5">
             <Lightbulb className="w-4 h-4 text-gold-400 shrink-0 mt-0.5" />
-            <p className="text-sm text-gold-200/90 leading-relaxed">{t.calc.interactiveHint}</p>
+            <p className="text-base text-gold-200/90 leading-relaxed">{t.calc.interactiveHint}</p>
           </div>
         </div>
 
         <div className="mt-14 grid lg:grid-cols-5 gap-8">
           <div className="lg:col-span-2 p-7 rounded-2xl border border-slate-800/70 bg-navy-950/50 backdrop-blur-md">
-            <div className="flex items-center gap-2 text-gold-400 text-sm font-medium mb-6">
-              <Calculator className="w-4 h-4" />
-              {t.calc.eyebrow}
-            </div>
 
             <label className="block">
-              <span className="text-sm text-slate-300 flex items-center gap-1.5">
+              <span className="text-base text-slate-300 flex items-center gap-1.5">
                 {t.calc.premiumLabel}
-                <span className="inline-flex items-center gap-0.5 text-[10px] text-gold-400/70">
+                <span className="inline-flex items-center gap-0.5 text-sm text-gold-400/70">
                   <MousePointerClick className="w-3 h-3" />
                   {t.calc.editableHint}
                 </span>
@@ -84,7 +80,7 @@ export default function CalculatorSection() {
                   onChange={(e) => setPremium(Math.max(0, Number(e.target.value) || 0))}
                   className="w-full bg-transparent px-4 py-3 text-white outline-none"
                 />
-                <span className="px-4 text-xs text-slate-500 whitespace-nowrap">
+                <span className="px-4 text-sm text-slate-500 whitespace-nowrap">
                   {t.calc.premiumSuffix}
                 </span>
               </div>
@@ -100,13 +96,13 @@ export default function CalculatorSection() {
             </label>
 
             <label className="block mt-7">
-              <span className="text-sm text-slate-300">{t.calc.termLabel}</span>
+              <span className="text-base text-slate-300">{t.calc.termLabel}</span>
               <div className="mt-2 grid grid-cols-3 gap-2">
                 {t.calc.termOptions.map((opt) => (
                   <button
                     key={opt.value}
                     onClick={() => setTerm(opt.value)}
-                    className={`px-3 py-2.5 rounded-lg text-sm transition-all ${
+                    className={`px-3 py-2.5 rounded-lg text-base transition-all ${
                       term === opt.value
                         ? 'bg-gold-500/15 border border-gold-500/60 text-gold-300'
                         : 'bg-navy-900/60 border border-slate-700/60 text-slate-300 hover:border-gold-500'
@@ -119,13 +115,13 @@ export default function CalculatorSection() {
             </label>
 
             <div className="mt-7">
-              <span className="text-sm text-slate-300">{t.calc.rateLabel}</span>
+              <span className="text-base text-slate-300">{t.calc.rateLabel}</span>
               <div className="mt-2 space-y-2">
                 {t.calc.rateOptions.map((opt) => (
                   <button
                     key={opt.value}
                     onClick={() => setRate(opt.value)}
-                    className={`w-full flex items-center justify-between px-4 py-3 rounded-lg text-sm transition-all ${
+                    className={`w-full flex items-center justify-between px-4 py-3 rounded-lg text-base transition-all ${
                       rate === opt.value
                         ? 'bg-gold-500/15 border border-gold-500/60 text-gold-300'
                         : 'bg-navy-900/60 border border-slate-700/60 text-slate-300 hover:border-gold-500'
@@ -163,7 +159,7 @@ export default function CalculatorSection() {
               />
             </div>
 
-            <p className="mt-5 text-xs text-slate-500 leading-relaxed">{t.calc.note}</p>
+            <p className="mt-5 text-sm text-slate-500 leading-relaxed">{t.calc.note}</p>
           </div>
         </div>
       </div>
@@ -190,22 +186,22 @@ function MilestoneCard({
 }) {
   return (
     <div className="p-5 rounded-xl border border-slate-800/70 bg-gradient-to-br from-navy-900/80 to-navy-950/80">
-      <div className="text-xs tracking-[0.15em] text-gold-400 uppercase">{label}</div>
+      <div className="text-sm tracking-[0.15em] text-gold-400 uppercase">{label}</div>
       <div className="mt-3 font-serif-display text-3xl md:text-4xl gold-gradient-text">
         {fmt(gap)}
       </div>
-      <div className="mt-4 flex items-center justify-between text-sm">
+      <div className="mt-4 flex items-center justify-between text-base">
         <div>
-          <div className="text-slate-500 text-xs">{arkLabel}</div>
+          <div className="text-slate-500 text-sm">{arkLabel}</div>
           <div className="text-white font-medium">{fmt(ark)}</div>
         </div>
         <TrendingUp className="w-4 h-4 text-gold-500" />
         <div className="text-right">
-          <div className="text-slate-500 text-xs">{tradLabel}</div>
+          <div className="text-slate-500 text-sm">{tradLabel}</div>
           <div className="text-slate-300 font-medium">{fmt(trad)}</div>
         </div>
       </div>
-      <div className="mt-3 flex items-center gap-2 text-xs text-gold-400">
+      <div className="mt-3 flex items-center gap-2 text-sm text-gold-400">
         <TrendingDown className="w-3 h-3 rotate-180" />
         <span>
           {gapLabel}: {fmt(gap)}

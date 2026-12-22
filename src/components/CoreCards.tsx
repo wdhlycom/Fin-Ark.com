@@ -1,4 +1,4 @@
-import { ArrowRight, Shield, Landmark, Coins, Binary, Newspaper, type LucideIcon } from 'lucide-react';
+import { ArrowRight, Shield, Landmark, Coins, Binary, Newspaper, Building2, Wallet, type LucideIcon } from 'lucide-react';
 import { useLang } from '../LangContext';
 import { type SectionId } from '../i18n';
 import { viewToPath } from '../nav';
@@ -10,6 +10,8 @@ const ICONS: Record<string, LucideIcon> = {
   Coins,
   Binary,
   Newspaper,
+  Building2,
+  Wallet,
 };
 
 export default function CoreCards({
@@ -17,7 +19,7 @@ export default function CoreCards({
 }: {
   onOpenSection: (id: SectionId) => void;
 }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
 
   return (
     <section id="pillars" className="relative pt-8 lg:pt-12 pb-16 lg:pb-24 bg-navy-950 overflow-hidden">
@@ -25,13 +27,13 @@ export default function CoreCards({
       <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[520px] h-[360px] rounded-full bg-gold-500/[0.06] blur-[120px] pointer-events-none" />
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="max-w-3xl">
-          <div className="text-xs tracking-[0.3em] text-gold-500 uppercase">
-            {t.cards.items.length.toString().padStart(2, '0')} · {t.cards.sectionTitle}
+          <div className="text-sm tracking-[0.3em] text-gold-500 uppercase">
+            {t.cards.sectionEyebrow ?? (lang === 'zh' ? '业务地图' : 'Business Map')}
           </div>
           <h2 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-white leading-tight">
             {t.cards.sectionTitle}
           </h2>
-          <p className="mt-4 text-slate-400 text-lg leading-relaxed">
+          <p className="mt-4 text-slate-400 text-[17px] leading-[1.85]">
             {t.cards.sectionSubtitle}
           </p>
         </div>
@@ -69,7 +71,7 @@ export default function CoreCards({
                     <Icon className="w-6 h-6" strokeWidth={1.5} />
                   </div>
                   <span
-                    className="px-2.5 py-1 rounded-full text-[10px] tracking-[0.15em] uppercase border"
+                    className="px-2.5 py-1 rounded-full text-sm tracking-[0.15em] uppercase border"
                     style={{ color: 'var(--accent)', borderColor: 'var(--accent-soft)', background: 'var(--accent-soft)' }}
                   >
                     {item.role}
@@ -79,12 +81,12 @@ export default function CoreCards({
                 <h3 className={`mt-6 text-white ${isFeature ? 'text-2xl md:text-3xl' : 'text-xl'} font-semibold`}>
                   {item.title}
                 </h3>
-                <div className="mt-1 text-sm font-medium" style={{ color: 'var(--accent)' }}>
+                <div className="mt-1 text-base font-medium" style={{ color: 'var(--accent)' }}>
                   {item.subtitle}
                 </div>
-                <p className="mt-4 text-sm text-slate-400 leading-relaxed">{item.summary}</p>
+                <p className="mt-4 text-base text-slate-400 leading-relaxed">{item.summary}</p>
 
-                <div className="mt-6 flex items-center gap-2 text-sm transition-colors" style={{ color: 'var(--accent)' }}>
+                <div className="mt-6 flex items-center gap-2 text-base transition-colors" style={{ color: 'var(--accent)' }}>
                   {item.cta}
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </div>

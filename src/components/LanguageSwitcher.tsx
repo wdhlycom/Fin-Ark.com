@@ -22,7 +22,7 @@ export default function LanguageSwitcher() {
     <div ref={ref} className="relative">
       <button
         onClick={() => setOpen((v) => !v)}
-        className="flex items-center gap-2 px-3 py-2 rounded-lg border border-slate-700/60 hover:border-gold-500/60 hover:bg-navy-800/60 transition-all text-sm text-slate-200"
+        className="flex items-center gap-2 px-3 py-2 rounded-lg border border-slate-700/60 hover:border-gold-500/60 hover:bg-navy-800/60 transition-all text-base text-slate-200"
         aria-label={t.nav.langLabel}
       >
         <Globe className="w-4 h-4 text-gold-500" />
@@ -38,14 +38,14 @@ export default function LanguageSwitcher() {
                 setLang(l.code);
                 setOpen(false);
               }}
-              className={`w-full flex items-center justify-between px-4 py-2.5 text-sm transition-colors ${
+              className={`w-full flex items-center justify-between px-4 py-2.5 text-base transition-colors ${
                 lang === l.code
                   ? 'bg-gold-500/15 text-gold-300'
                   : 'text-slate-300 hover:bg-navy-700/60 hover:text-white'
               }`}
             >
               <span className="font-medium">{l.label}</span>
-              <span className="text-xs text-slate-500">{l.short}</span>
+              <span className="text-sm text-slate-500">{l.short}</span>
             </button>
           ))}
         </div>

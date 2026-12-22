@@ -43,7 +43,7 @@ export default function AssetMapPage({
         <NavLink
           href="/"
           style={themeVars(theme)}
-          className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-[color:var(--accent)] transition-colors"
+          className="inline-flex items-center gap-2 text-base text-slate-400 hover:text-[color:var(--accent)] transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           {t.articlePage.backLabel}
@@ -60,7 +60,7 @@ export default function AssetMapPage({
 
         {/* === 全景对比矩阵（三栏浮动卡片 · 无外框） === */}
         <div className="mt-12">
-          <div className="text-xs tracking-[0.3em] uppercase" style={{ color: theme.accent }}>
+          <div className="text-sm tracking-[0.3em] uppercase" style={{ color: theme.accent }}>
             {t.assetmap.matrixTitle}
           </div>
 
@@ -95,7 +95,7 @@ export default function AssetMapPage({
                       {lang === 'zh' ? c.labelZh : c.id}
                     </span>
                   </div>
-                  <div className="mt-1.5 text-xs text-slate-400">{card?.subtitle}</div>
+                  <div className="mt-1.5 text-sm text-slate-400">{card?.subtitle}</div>
 
                   <div className="mt-5">
                     {DIM_ORDER.map((key, i) => (
@@ -104,10 +104,10 @@ export default function AssetMapPage({
                         className="flex items-start justify-between gap-3 py-3"
                         style={i !== 0 ? { borderTop: '1px solid rgba(255,255,255,0.08)' } : undefined}
                       >
-                        <span className="text-xs text-slate-400 shrink-0 w-[84px]">
+                        <span className="text-sm text-slate-400 shrink-0 w-[84px]">
                           {t.assetmap.dimensions.labels[key]}
                         </span>
-                        <span className="text-sm text-white/90 text-right font-medium leading-snug">
+                        <span className="text-base text-white/90 text-right font-medium leading-snug">
                           {t.assetmap.dimensions.values[key][c.id]}
                         </span>
                       </div>
@@ -118,7 +118,7 @@ export default function AssetMapPage({
             })}
           </div>
 
-          <p className="mt-4 text-xs text-slate-500 leading-relaxed">
+          <p className="mt-4 text-sm text-slate-500 leading-relaxed">
             {t.assetmap.disclaimer}
           </p>
         </div>
@@ -179,10 +179,10 @@ export default function AssetMapPage({
                     >
                       {lang === 'zh' ? c.labelZh : c.id}
                     </div>
-                    <div className="text-sm text-slate-400 mt-0.5">{card?.subtitle}</div>
+                    <div className="text-base text-slate-400 mt-0.5">{card?.subtitle}</div>
                   </div>
                   <div
-                    className="hidden md:block text-[10px] tracking-[0.25em] uppercase px-3 py-1 rounded-full border"
+                    className="hidden md:block text-sm tracking-[0.25em] uppercase px-3 py-1 rounded-full border"
                     style={{ color: c.accent, borderColor: c.accent + '88', background: c.accent + '14' }}
                   >
                     {card?.subtitle}
@@ -198,7 +198,7 @@ export default function AssetMapPage({
                       className={`theme-card group block w-full text-left p-5 ${cTheme.frameClass}`}
                     >
                       <div
-                        className="flex items-center gap-2 text-xs font-medium"
+                        className="flex items-center gap-2 text-sm font-medium"
                         style={{ color: c.accent }}
                       >
                         <Calendar className="w-3.5 h-3.5" />
@@ -209,9 +209,9 @@ export default function AssetMapPage({
                       >
                         {article.title}
                       </h2>
-                      <div className="mt-1.5 text-sm card-sub opacity-80 line-clamp-2">{article.subtitle}</div>
+                      <div className="mt-1.5 text-base card-sub opacity-80 line-clamp-2">{article.subtitle}</div>
                       <div
-                        className="mt-4 flex items-center gap-2 text-sm font-medium card-cta"
+                        className="mt-4 flex items-center gap-2 text-base font-medium card-cta"
                         style={{ color: c.accent }}
                       >
                         {t.articlePage.readMore}
@@ -227,7 +227,7 @@ export default function AssetMapPage({
                 <div className="mt-5 flex justify-end">
                   <NavLink
                     href={`/${c.section}/${c.cat}`}
-                    className="group inline-flex items-center gap-2 text-sm font-semibold hover:brightness-125 transition"
+                    className="group inline-flex items-center gap-2 text-base font-semibold hover:brightness-125 transition"
                     style={{ color: c.accent }}
                   >
                     {t.assetmap.viewAll[c.id]} ({total})
@@ -243,7 +243,7 @@ export default function AssetMapPage({
           <h3 className="font-serif-display text-xl md:text-2xl text-gold-200">
             {t.articlePage.funnelTitle}
           </h3>
-          <p className="mt-3 text-slate-300 text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
+          <p className="mt-3 text-slate-300 text-base md:text-base leading-relaxed max-w-2xl mx-auto">
             {t.articlePage.funnelBody}
           </p>
           <button

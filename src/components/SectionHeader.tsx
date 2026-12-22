@@ -25,7 +25,7 @@ export default function SectionHeader({ section, badge, title, subtitle }: Props
   return (
     <header style={vars} className="text-left">
       <div
-        className="inline-flex items-center px-3 py-1 rounded-full border text-[11px] tracking-[0.22em] uppercase"
+        className="inline-flex items-center px-3 py-1 rounded-full border text-sm tracking-[0.22em] uppercase"
         style={{ color: theme.accent, borderColor: theme.accentSoft, background: 'rgba(255,255,255,0.03)' }}
       >
         {badge}
@@ -34,7 +34,7 @@ export default function SectionHeader({ section, badge, title, subtitle }: Props
         {title}
       </h1>
       {subtitle && (
-        <p className="mt-4 text-slate-300 text-base md:text-lg leading-relaxed max-w-2xl">
+        <p className="mt-4 text-slate-300 text-base md:text-[17px] leading-[1.85] max-w-2xl">
           {subtitle}
         </p>
       )}

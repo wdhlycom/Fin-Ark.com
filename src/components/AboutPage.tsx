@@ -21,7 +21,7 @@ export default function AboutPage({
       <div className="relative max-w-[900px] mx-auto px-6 lg:px-10">
         <NavLink
           href="/"
-          className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-gold-300 transition-colors"
+          className="inline-flex items-center gap-2 text-base text-slate-400 hover:text-gold-300 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           {t.articlePage.backLabel}
@@ -52,11 +52,11 @@ export default function AboutPage({
             <div>
               <div className="font-serif-display text-xl text-white">
                 {author.name}
-                <span className="ml-3 text-xs tracking-[0.15em] uppercase font-sans text-gold-300">
+                <span className="ml-3 text-sm tracking-[0.15em] uppercase font-sans text-gold-300">
                   {author.jobTitle}
                 </span>
               </div>
-              <div className="mt-0.5 text-sm text-slate-500">{author.org}</div>
+              <div className="mt-0.5 text-base text-slate-500">{author.org}</div>
               <p className="mt-3 text-[17px] text-slate-300 leading-[1.9]">
                 {author.bio}
               </p>
@@ -75,12 +75,12 @@ export default function AboutPage({
               className="p-6 rounded-2xl border border-slate-800/70 bg-navy-900/40 hover:border-gold-500/40 transition-all backdrop-blur-md"
             >
               <div className="flex items-center gap-3">
-                <span className="flex items-center justify-center w-8 h-8 rounded-full bg-gold-500/15 text-gold-300 text-sm font-semibold">
+                <span className="flex items-center justify-center w-8 h-8 rounded-full bg-gold-500/15 text-gold-300 text-base font-semibold">
                   {i + 1}
                 </span>
                 <div className="text-lg font-semibold text-white">{s.t}</div>
               </div>
-              <p className="mt-3 text-[15px] text-slate-400 leading-[1.85]">{s.d}</p>
+              <p className="mt-3 text-base text-slate-400 leading-[1.85]">{s.d}</p>
             </div>
           ))}
         </div>
@@ -111,7 +111,7 @@ export default function AboutPage({
                     open ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
                   }`}
                 >
-                  <p className="px-6 pb-5 text-[15px] text-slate-400 leading-[1.9]">{f.a}</p>
+                  <p className="px-6 pb-5 text-base text-slate-400 leading-[1.9]">{f.a}</p>
                 </div>
               </div>
             );
@@ -121,7 +121,7 @@ export default function AboutPage({
         {/* 区块 D CTA */}
         <div className="mt-14 p-7 rounded-2xl border border-gold-500/30 bg-navy-900/60 text-center backdrop-blur-md">
           <h3 className="font-serif-display text-xl md:text-2xl text-gold-200">{a.ctaTitle}</h3>
-          <p className="mt-3 text-slate-300 text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
+          <p className="mt-3 text-slate-300 text-base md:text-base leading-relaxed max-w-2xl mx-auto">
             {a.ctaBody}
           </p>
           <button

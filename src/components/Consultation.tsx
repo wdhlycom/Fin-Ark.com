@@ -13,9 +13,10 @@ export default function Consultation() {
     <section id="consult" className="relative py-14 lg:py-20 bg-slate-50 border-t border-slate-800/60">
       <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="max-w-3xl">
-          <div className="text-xs tracking-[0.3em] text-gold-600 uppercase">{t.consult.eyebrow}</div>
+          <div className="text-sm tracking-[0.3em] text-gold-600 uppercase">{t.consult.eyebrow}</div>
           <h2 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-navy-900 leading-tight">{t.consult.title}</h2>
-          <p className="mt-4 text-slate-600 text-lg leading-relaxed">{t.consult.subtitle}</p>
+          <p className="mt-4 font-serif-display text-xl text-navy-900">{t.threshold.line1}</p>
+          <p className="mt-3 text-slate-600 text-[17px] leading-[1.85]">{t.consult.subtitle}</p>
           <button onClick={openConsult} className="mt-8 inline-flex items-center gap-2 px-7 py-4 rounded-lg bg-gradient-to-r from-gold-500 to-gold-600 text-navy-950 font-semibold hover:shadow-gold-glow transition-all">
             <CalendarClock className="w-4 h-4" />
             {t.consult.submit}
@@ -143,7 +144,7 @@ export function ConsultModalHost() {
 
                 <form onSubmit={onSubmit} className="mt-6 space-y-6">
                   <div>
-                    <label className="block text-sm font-medium text-navy-200">
+                    <label className="block text-base font-medium text-navy-200">
                       {t.consult.name}
                     </label>
                     <div className="mt-2 flex items-center rounded-lg border border-slate-700 bg-navy-950/60 focus-within:border-gold-500 transition-colors">
@@ -158,7 +159,7 @@ export function ConsultModalHost() {
                   </div>
 
                   <div>
-                    <label className="block text-sm font-medium text-navy-200">
+                    <label className="block text-base font-medium text-navy-200">
                       {t.consult.email}
                     </label>
                     <div className="mt-2 flex items-center rounded-lg border border-slate-700 bg-navy-950/60 focus-within:border-gold-500 transition-colors">
@@ -174,7 +175,7 @@ export function ConsultModalHost() {
                   </div>
 
                   <div>
-                    <label className="block text-sm font-medium text-navy-200">
+                    <label className="block text-base font-medium text-navy-200">
                       {t.consult.phone}
                     </label>
                     <div className="mt-2 flex items-center rounded-lg border border-slate-700 bg-navy-950/60 focus-within:border-gold-500 transition-colors">
@@ -190,7 +191,7 @@ export function ConsultModalHost() {
                   </div>
 
                   <div>
-                    <label className="block text-sm font-medium text-navy-200">
+                    <label className="block text-base font-medium text-navy-200">
                       {t.consult.concerns}
                     </label>
                     <div className="mt-3 grid sm:grid-cols-2 gap-2.5">
@@ -215,10 +216,10 @@ export function ConsultModalHost() {
                               {active && <CheckCircle2 className="w-4 h-4 text-navy-950" />}
                             </span>
                             <span>
-                              <span className="block text-sm font-medium text-white">
+                              <span className="block text-base font-medium text-white">
                                 {opt.label}
                               </span>
-                              <span className="block text-xs text-slate-400">{opt.desc}</span>
+                              <span className="block text-sm text-slate-400">{opt.desc}</span>
                             </span>
                           </button>
                         );
@@ -228,11 +229,11 @@ export function ConsultModalHost() {
 
 
                   <div>
-                    <label className="block text-sm font-medium text-navy-200">{t.consult.q1Label}</label>
+                    <label className="block text-base font-medium text-navy-200">{t.consult.q1Label}</label>
                     <div className="mt-3 grid grid-cols-2 gap-2.5">
                       {t.consult.q1Options.map((opt) => (
                         <button type="button" key={opt.id} onClick={() => setPolicyStatus(opt.id)}
-                          className={`p-3.5 rounded-lg border text-sm font-medium text-left transition-all ${policyStatus === opt.id ? 'border-gold-500 bg-gold-500/15 text-white' : 'border-slate-700 bg-navy-950/60 text-slate-300 hover:border-slate-500'}`}>
+                          className={`p-3.5 rounded-lg border text-base font-medium text-left transition-all ${policyStatus === opt.id ? 'border-gold-500 bg-gold-500/15 text-white' : 'border-slate-700 bg-navy-950/60 text-slate-300 hover:border-slate-500'}`}>
                           {opt.label}
                         </button>
                       ))}
@@ -240,7 +241,7 @@ export function ConsultModalHost() {
                   </div>
 
                   <div>
-                    <label className="block text-sm font-medium text-navy-200">{t.consult.q2Label}</label>
+                    <label className="block text-base font-medium text-navy-200">{t.consult.q2Label}</label>
                     <div className="mt-2 flex items-center rounded-lg border border-slate-700 bg-navy-950/60 focus-within:border-gold-500 transition-colors">
                       <input value={premiumYears} onChange={(e) => setPremiumYears(e.target.value)}
                         placeholder={t.consult.q2Placeholder}
@@ -249,18 +250,18 @@ export function ConsultModalHost() {
                   </div>
 
                   <div>
-                    <label className="block text-sm font-medium text-navy-200">{t.consult.q3Label}</label>
+                    <label className="block text-base font-medium text-navy-200">{t.consult.q3Label}</label>
                     <div className="mt-3 grid grid-cols-2 gap-2.5">
                       {t.consult.q3Options.map((opt) => (
                         <button type="button" key={opt.id} onClick={() => setBiggestConcern(opt.id)}
-                          className={`p-3.5 rounded-lg border text-sm font-medium text-left transition-all ${biggestConcern === opt.id ? 'border-gold-500 bg-gold-500/15 text-white' : 'border-slate-700 bg-navy-950/60 text-slate-300 hover:border-slate-500'}`}>
+                          className={`p-3.5 rounded-lg border text-base font-medium text-left transition-all ${biggestConcern === opt.id ? 'border-gold-500 bg-gold-500/15 text-white' : 'border-slate-700 bg-navy-950/60 text-slate-300 hover:border-slate-500'}`}>
                           {opt.label}
                         </button>
                       ))}
                     </div>
                   </div>
 
-                  {error && <p className="text-sm text-red-400">{error}</p>}
+                  {error && <p className="text-base text-red-400">{error}</p>}
 
                   <button
                     type="submit"
@@ -278,7 +279,7 @@ export function ConsultModalHost() {
                     <Sparkles className="w-7 h-7 text-gold-400" strokeWidth={1.5} />
                   </div>
                   <div>
-                    <div className="text-xs tracking-[0.2em] text-gold-400 uppercase">
+                    <div className="text-sm tracking-[0.2em] text-gold-400 uppercase">
                       {t.consult.founderTitle}
                     </div>
                     <div className="mt-1 font-serif-display text-2xl">{t.consult.founderName}</div>
@@ -292,7 +293,7 @@ export function ConsultModalHost() {
                     { icon: Globe2, text: t.consult.credential2 },
                     { icon: ShieldCheck, text: t.consult.credential3 },
                   ].map((cr, i) => (
-                    <div key={i} className="flex items-center gap-3 text-sm text-slate-200">
+                    <div key={i} className="flex items-center gap-3 text-base text-slate-200">
                       <cr.icon className="w-4 h-4 text-gold-500" strokeWidth={1.5} />
                       {cr.text}
                     </div>

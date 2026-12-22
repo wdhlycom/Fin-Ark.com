@@ -23,21 +23,21 @@ export default function Footer({ onNavigate }: { onNavigate: (id: SectionId | 'h
                 <div className="text-lg font-semibold tracking-[0.2em] text-white">
                   {t.brand.name}
                 </div>
-                <div className="text-[10px] tracking-[0.3em] text-slate-500">
+                <div className="text-sm tracking-[0.3em] text-slate-500">
                   {t.brand.tagline}
                 </div>
               </div>
             </NavLink>
-            <p className="mt-5 text-sm text-slate-400 leading-relaxed max-w-md">
+            <p className="mt-5 text-base text-slate-400 leading-relaxed max-w-md">
               {t.footer.disclaimer}
             </p>
-            <div className="mt-5 text-xs tracking-[0.15em] text-gold-400/80 uppercase">
+            <div className="mt-5 text-sm tracking-[0.15em] text-gold-400/80 uppercase">
               {t.footer.addr}
             </div>
           </div>
 
           <div className="md:col-span-4 md:col-start-8">
-            <div className="text-xs tracking-[0.2em] text-slate-500 uppercase">
+            <div className="text-sm tracking-[0.2em] text-slate-500 uppercase">
               {t.footer.links}
             </div>
             <div className="mt-4 grid grid-cols-2 gap-2">
@@ -45,14 +45,14 @@ export default function Footer({ onNavigate }: { onNavigate: (id: SectionId | 'h
                 <NavLink
                   key={s}
                   href={viewToPath(s)}
-                  className="text-sm text-slate-300 hover:text-gold-300 transition-colors text-left"
+                  className="text-base text-slate-300 hover:text-gold-300 transition-colors text-left"
                 >
                   {t.nav[s]}
                 </NavLink>
               ))}
               <NavLink
                 href="/topics"
-                className="text-sm text-slate-300 hover:text-gold-300 transition-colors text-left"
+                className="text-base text-slate-300 hover:text-gold-300 transition-colors text-left"
               >
                 {t.nav.topics}
               </NavLink>
@@ -60,7 +60,7 @@ export default function Footer({ onNavigate }: { onNavigate: (id: SectionId | 'h
           </div>
         </div>
 
-        <div className="mt-12 pt-6 border-t border-slate-800/60 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-xs">
+        <div className="mt-12 pt-6 border-t border-slate-800/60 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-sm">
           <span className="text-slate-600">© {new Date().getFullYear()} fin-ark.com</span>
           <span className="text-slate-500">{t.footer.rights}</span>
         </div>

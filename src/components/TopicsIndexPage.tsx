@@ -21,14 +21,14 @@ export default function TopicsIndexPage({ onConsult }: { onConsult: () => void }
       <div className="relative max-w-[1100px] mx-auto px-6 lg:px-10">
         <NavLink
           href="/"
-          className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-gold-300 transition-colors"
+          className="inline-flex items-center gap-2 text-base text-slate-400 hover:text-gold-300 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           {t.articlePage.backLabel}
         </NavLink>
 
         <header className="mt-8">
-          <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium tracking-widest border border-gold-500/40 bg-gold-500/10 text-gold-300">
+          <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-sm font-medium tracking-widest border border-gold-500/40 bg-gold-500/10 text-gold-300">
             <BookOpen className="w-3.5 h-3.5" />
             {t.nav.topics}
           </span>
@@ -54,17 +54,17 @@ export default function TopicsIndexPage({ onConsult }: { onConsult: () => void }
                   style={vars}
                   className="theme-card group block p-8"
                 >
-                  <div className="flex items-center gap-2 text-xs tracking-[0.15em] uppercase" style={{ color: theme.accent }}>
+                  <div className="flex items-center gap-2 text-sm tracking-[0.15em] uppercase" style={{ color: theme.accent }}>
                     <FileText className="w-3.5 h-3.5 shrink-0" />
                     {copy.subtitle}
                   </div>
                   <h3 className="mt-3 font-serif-display text-2xl text-white leading-snug group-hover:text-gold-200 transition-colors">
                     {copy.title}
                   </h3>
-                  <p className="mt-3 text-[15px] text-slate-400 leading-[1.85] line-clamp-3">{copy.intro}</p>
-                  <div className="mt-5 flex items-center justify-between text-sm text-slate-500">
+                  <p className="mt-3 text-base text-slate-400 leading-[1.85] line-clamp-3">{copy.intro}</p>
+                  <div className="mt-5 flex items-center justify-between text-base text-slate-500">
                     <span>{t.nav[tp.section]} · {tp.articleIds.length} {t.articlePage.listTitle}</span>
-                    <span className="inline-flex items-center gap-1 text-sm card-cta">
+                    <span className="inline-flex items-center gap-1 text-base card-cta">
                       {t.articlePage.readMore}
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                     </span>

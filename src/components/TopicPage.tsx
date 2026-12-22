@@ -51,7 +51,7 @@ export default function TopicPage({
     <div className="relative min-h-screen pt-28 pb-24" style={{ background: theme.pageBg }}>
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
       <div className="relative max-w-[1000px] mx-auto px-6 lg:px-10">
-        <nav aria-label="breadcrumb" className="flex flex-wrap items-center gap-2 text-sm text-slate-400">
+        <nav aria-label="breadcrumb" className="flex flex-wrap items-center gap-2 text-base text-slate-400">
           <NavLink
             href="/"
             style={vars}
@@ -79,7 +79,7 @@ export default function TopicPage({
         {/* ── 专题导读 ─────────────────────────────────── */}
         <header className="mt-10">
           <span
-            className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium tracking-widest border"
+            className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-sm font-medium tracking-widest border"
             style={{ color: theme.accent, borderColor: `${theme.accent}55`, background: `${theme.accent}14` }}
           >
             <FileText className="w-3.5 h-3.5" />
@@ -92,7 +92,7 @@ export default function TopicPage({
             {copy.intro}
           </p>
 
-          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-400">
+          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-base text-slate-400">
             <span className="inline-flex items-center gap-2">
               <FileText className="w-4 h-4" style={{ color: theme.accent }} />
               {articles.length} {t.articlePage.listTitle}
@@ -150,11 +150,11 @@ export default function TopicPage({
               className={`theme-card group block p-8 ${theme.frameClass}`}
             >
               <div className="flex items-center justify-between gap-3">
-                <span className="inline-flex items-center gap-1.5 text-xs text-slate-500">
+                <span className="inline-flex items-center gap-1.5 text-sm text-slate-500">
                   <Layers className="w-3.5 h-3.5" />
                   {t.nav[section]}
                 </span>
-                <span className="inline-flex items-center gap-1.5 text-xs text-slate-500">
+                <span className="inline-flex items-center gap-1.5 text-sm text-slate-500">
                   <Calendar className="w-3.5 h-3.5" />
                   {a.date}
                 </span>
@@ -162,11 +162,11 @@ export default function TopicPage({
               <h2 className="mt-4 font-serif-display text-xl md:text-2xl text-white leading-snug group-hover:text-gold-200 transition-colors">
                 {a.title}
               </h2>
-              {a.subtitle && <div className="mt-1.5 text-xs card-sub opacity-80">{a.subtitle}</div>}
+              {a.subtitle && <div className="mt-1.5 text-sm card-sub opacity-80">{a.subtitle}</div>}
               {a.summary && (
-                <p className="mt-3 text-[15px] text-slate-400 leading-[1.85] line-clamp-3">{a.summary}</p>
+                <p className="mt-3 text-base text-slate-400 leading-[1.85] line-clamp-3">{a.summary}</p>
               )}
-              <div className="mt-4 flex items-center gap-1.5 text-sm card-cta">
+              <div className="mt-4 flex items-center gap-1.5 text-base card-cta">
                 {t.articlePage.readMore}
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </div>
@@ -190,13 +190,13 @@ export default function TopicPage({
                     style={vars}
                     className="theme-card group block p-8"
                   >
-                    <div className="text-xs tracking-[0.15em] uppercase" style={{ color: theme.accent }}>
+                    <div className="text-sm tracking-[0.15em] uppercase" style={{ color: theme.accent }}>
                       {tc.subtitle}
                     </div>
                     <h3 className="mt-3 font-serif-display text-xl text-white leading-snug">
                       {tc.title}
                     </h3>
-                    <div className="mt-3 flex items-center gap-1.5 text-sm card-cta">
+                    <div className="mt-3 flex items-center gap-1.5 text-base card-cta">
                       {t.articlePage.readMore}
                       <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                     </div>

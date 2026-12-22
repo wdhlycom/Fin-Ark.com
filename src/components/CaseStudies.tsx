@@ -4,7 +4,7 @@ import { Briefcase, ArrowRight, X, UserCircle, AlertTriangle, GitBranch, BarChar
 import NavLink from './NavLink';
 
 export default function CaseStudies() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const items = t.cases.items;
   const featuredIdx = t.cases.featuredId
     ? Math.max(0, items.findIndex((i) => i.id === t.cases.featuredId))
@@ -29,32 +29,34 @@ export default function CaseStudies() {
       <div className="absolute inset-0 bg-grid opacity-20 pointer-events-none" />
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="max-w-3xl">
-          <div className="text-xs tracking-[0.3em] text-gold-500 uppercase">
+          <div className="text-sm tracking-[0.3em] text-gold-500 uppercase">
             {t.cases.eyebrow}
           </div>
           <h2 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-white leading-tight">
-            {t.cases.title}
+            <NavLink href="/cases" className="hover:text-gold-200 transition-colors">
+              {t.cases.title}
+            </NavLink>
           </h2>
-          <p className="mt-4 text-slate-400 text-lg leading-relaxed">{t.cases.subtitle}</p>
+          <p className="mt-4 text-slate-400 text-[17px] leading-[1.85]">{t.cases.subtitle}</p>
         </div>
 
         <article className="mt-10 relative grid md:grid-cols-2 gap-6 p-7 lg:p-9 rounded-2xl border border-slate-800/70 bg-gradient-to-br from-navy-900/50 to-navy-950/50 hover:border-gold-500/30 transition-colors overflow-hidden backdrop-blur-md">
           <div className="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-gold-400 via-gold-500 to-gold-600" />
           <div className="flex flex-col">
-            <span className="text-xs tracking-[0.2em] text-gold-400 uppercase">{c.tag}</span>
+            <span className="text-sm tracking-[0.2em] text-gold-400 uppercase">{c.tag}</span>
             <h3 className="mt-3 font-serif-display text-2xl text-white leading-snug">
               {c.title}
             </h3>
-            <div className="mt-4 flex items-start gap-2 text-sm text-slate-400">
+            <div className="mt-4 flex items-start gap-2 text-base text-slate-400">
               <Briefcase className="w-4 h-4 mt-0.5 text-gold-500/70 shrink-0" />
               <span>{c.profile}</span>
             </div>
           </div>
           <div className="flex flex-col justify-center">
-            <p className="text-sm text-slate-300 leading-relaxed">{c.outcome}</p>
+            <p className="text-base text-slate-300 leading-relaxed">{c.outcome}</p>
             <button
               onClick={() => setModalIdx(featuredIdx)}
-              className="mt-5 inline-flex items-center gap-2 text-sm text-gold-400 hover:text-gold-300 transition-colors group/btn self-start"
+              className="mt-5 inline-flex items-center gap-2 text-base text-gold-400 hover:text-gold-300 transition-colors group/btn self-start"
             >
               {t.cases.viewSolution}
               <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
@@ -62,13 +64,12 @@ export default function CaseStudies() {
           </div>
         </article>
 
-        <div className="mt-6">
+        <div className="mt-8">
           <NavLink
             href="/cases"
-            className="inline-flex items-center gap-2 text-sm text-slate-300 hover:text-gold-300 transition-colors group/btn"
+            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg border border-gold-500/60 text-gold-300 font-semibold hover:bg-gold-500 hover:text-navy-950 transition-colors group/btn"
           >
-            查看全部 {items.length} 个真实案例
-            <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+            {lang === 'zh' ? `查看全部 ${items.length} 个示意案例 →` : `View all ${items.length} illustrative cases →`}
           </NavLink>
         </div>
       </div>
@@ -81,7 +82,7 @@ export default function CaseStudies() {
 }
 
 function CaseModal({ idx, onClose }: { idx: number; onClose: () => void }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const c = t.cases.items[idx];
   const labels = t.cases.modalLabels;
 
@@ -109,7 +110,7 @@ function CaseModal({ idx, onClose }: { idx: number; onClose: () => void }) {
         </button>
 
         <div className="pr-10">
-          <span className="text-xs tracking-[0.2em] text-gold-400 uppercase">{c.tag}</span>
+          <span className="text-sm tracking-[0.2em] text-gold-400 uppercase">{c.tag}</span>
           <h3 className="mt-3 font-serif-display text-2xl md:text-3xl text-white leading-snug">
             {c.title}
           </h3>
@@ -139,11 +140,11 @@ function ModalSection({
 }) {
   return (
     <div>
-      <div className={`flex items-center gap-2 text-xs uppercase tracking-[0.15em] ${accent ? 'text-gold-400' : 'text-slate-500'}`}>
+      <div className={`flex items-center gap-2 text-sm uppercase tracking-[0.15em] ${accent ? 'text-gold-400' : 'text-slate-500'}`}>
         {icon}
         {label}
       </div>
-      <p className={`mt-2.5 text-[15px] leading-[1.9] ${accent ? 'text-gold-200/90' : 'text-slate-300'}`}>
+      <p className={`mt-2.5 text-base leading-[1.9] ${accent ? 'text-gold-200/90' : 'text-slate-300'}`}>
         {value}
       </p>
     </div>

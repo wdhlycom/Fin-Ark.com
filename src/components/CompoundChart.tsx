@@ -53,8 +53,8 @@ export default function CompoundChart({
   return (
     <div className="w-full">
       <div className="flex items-center justify-between mb-3">
-        <div className="text-sm text-slate-300">{yLabel}</div>
-        <div className="flex items-center gap-4 text-xs">
+        <div className="text-base text-slate-300">{yLabel}</div>
+        <div className="flex items-center gap-4 text-sm">
           <span className="flex items-center gap-1.5 text-gold-400">
             <span className="w-4 h-0.5 bg-gold-500" /> {arkLabel}
           </span>

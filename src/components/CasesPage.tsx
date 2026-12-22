@@ -24,20 +24,20 @@ export default function CasesPage() {
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <NavLink
           href="/"
-          className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-gold-300 transition-colors"
+          className="inline-flex items-center gap-2 text-base text-slate-400 hover:text-gold-300 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           {t.articlePage.backLabel}
         </NavLink>
 
         <div className="mt-8 max-w-3xl">
-          <div className="text-xs tracking-[0.3em] text-gold-500 uppercase">
+          <div className="text-sm tracking-[0.3em] text-gold-500 uppercase">
             {t.cases.eyebrow}
           </div>
           <h1 className="mt-4 font-serif-display text-3xl md:text-4xl lg:text-5xl text-white leading-tight">
             {t.cases.title}
           </h1>
-          <p className="mt-4 text-slate-400 text-lg leading-relaxed">{t.cases.subtitle}</p>
+          <p className="mt-4 text-slate-400 text-[17px] leading-[1.85]">{t.cases.subtitle}</p>
         </div>
 
         <div className="mt-12 space-y-6">
@@ -48,11 +48,11 @@ export default function CasesPage() {
             >
               <div className="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-gold-400 via-gold-500 to-gold-600" />
               <div className="md:col-span-4 flex flex-col">
-                <span className="text-xs tracking-[0.2em] text-gold-400 uppercase">{c.tag}</span>
+                <span className="text-sm tracking-[0.2em] text-gold-400 uppercase">{c.tag}</span>
                 <h3 className="mt-3 font-serif-display text-2xl text-white leading-snug">
                   {c.title}
                 </h3>
-                <div className="mt-4 flex items-start gap-2 text-sm text-slate-400">
+                <div className="mt-4 flex items-start gap-2 text-base text-slate-400">
                   <Briefcase className="w-4 h-4 mt-0.5 text-gold-500/70 shrink-0" />
                   <span>{c.profile}</span>
                 </div>
@@ -66,7 +66,7 @@ export default function CasesPage() {
               <div className="md:col-span-12 pt-2">
                 <button
                   onClick={() => setModalIdx(i)}
-                  className="inline-flex items-center gap-2 text-sm text-gold-400 hover:text-gold-300 transition-colors group/btn"
+                  className="inline-flex items-center gap-2 text-base text-gold-400 hover:text-gold-300 transition-colors group/btn"
                 >
                   {t.cases.viewSolution}
                   <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
@@ -113,7 +113,7 @@ function CaseModal({ idx, onClose }: { idx: number; onClose: () => void }) {
         </button>
 
         <div className="pr-10">
-          <span className="text-xs tracking-[0.2em] text-gold-400 uppercase">{c.tag}</span>
+          <span className="text-sm tracking-[0.2em] text-gold-400 uppercase">{c.tag}</span>
           <h3 className="mt-3 font-serif-display text-2xl md:text-3xl text-white leading-snug">
             {c.title}
           </h3>
@@ -143,11 +143,11 @@ function ModalSection({
 }) {
   return (
     <div>
-      <div className={`flex items-center gap-2 text-xs uppercase tracking-[0.15em] ${accent ? 'text-gold-400' : 'text-slate-500'}`}>
+      <div className={`flex items-center gap-2 text-sm uppercase tracking-[0.15em] ${accent ? 'text-gold-400' : 'text-slate-500'}`}>
         {icon}
         {label}
       </div>
-      <p className={`mt-2.5 text-[15px] leading-[1.9] ${accent ? 'text-gold-200/90' : 'text-slate-300'}`}>
+      <p className={`mt-2.5 text-base leading-[1.9] ${accent ? 'text-gold-200/90' : 'text-slate-300'}`}>
         {value}
       </p>
     </div>
@@ -167,11 +167,11 @@ function CaseField({
 }) {
   return (
     <div>
-      <div className={`flex items-center gap-1.5 text-xs uppercase tracking-wider ${accent ? 'text-gold-400' : 'text-slate-500'}`}>
+      <div className={`flex items-center gap-1.5 text-sm uppercase tracking-wider ${accent ? 'text-gold-400' : 'text-slate-500'}`}>
         {icon}
         {label}
       </div>
-      <p className={`mt-2 text-sm leading-relaxed ${accent ? 'text-gold-200/90' : 'text-slate-300'}`}>
+      <p className={`mt-2 text-base leading-relaxed ${accent ? 'text-gold-200/90' : 'text-slate-300'}`}>
         {value}
       </p>
     </div>

@@ -19,7 +19,7 @@ export default function Hero({
 
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10 pt-10 lg:pt-14 pb-16 lg:pb-24 grid lg:grid-cols-5 gap-10 items-center">
         <div className="lg:col-span-3 animate-fade-up">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-gold-500/30 bg-gold-500/5 text-xs tracking-[0.2em] text-gold-300 uppercase">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-gold-500/30 bg-gold-500/5 text-sm tracking-[0.2em] text-gold-300 uppercase">
             <span className="w-1.5 h-1.5 rounded-full bg-gold-500 animate-pulse" />
             {t.hero.eyebrow}
           </div>
@@ -29,7 +29,7 @@ export default function Hero({
             <span className="gold-gradient-text italic">{t.hero.titleAccent}</span>
           </h1>
 
-          <p className="mt-6 max-w-2xl text-sm md:text-base text-slate-300 leading-relaxed">
+          <p className="mt-6 max-w-2xl text-base md:text-[17px] text-slate-300 leading-[1.85]">
             {t.hero.subtitle}
           </p>
 
@@ -60,7 +60,7 @@ export default function Hero({
                 <div className="font-serif-display text-2xl md:text-3xl text-white">
                   {s.value}
                 </div>
-                <div className="mt-1 text-xs text-slate-400 tracking-wide">{s.label}</div>
+                <div className="mt-1 text-sm text-slate-400 tracking-wide">{s.label}</div>
               </div>
             ))}
           </div>
