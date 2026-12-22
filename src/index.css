@@ -14,7 +14,7 @@ html {
 
 body {
   font-family: 'Plus Jakarta Sans', 'Noto Sans SC', 'Noto Naskh Arabic', sans-serif;
-  background: linear-gradient(180deg, #163A6B 0%, #1B2A52 34%, #3D2438 68%, #4A2630 100%);
+  background: linear-gradient(180deg, #163A6B 0%, #10294E 38%, #1B2748 68%, #33202E 100%);
   background-color: #0D2142;
   color: #E2E8F0;
   -webkit-font-smoothing: antialiased;
@@ -86,8 +86,7 @@ html[lang="ar"] h6 {
 .bg-radial-navy {
   /* 红黄蓝黎明：蓝底 + 金色晨曦 + 地平线暗红日出，隐喻光明前途 */
   background:
-    radial-gradient(ellipse 95% 62% at 72% 112%, rgba(164,74,63,0.62) 0%, rgba(142,59,52,0.34) 45%, transparent 75%),
-    radial-gradient(ellipse 55% 40% at 8% 96%, rgba(110,47,51,0.45) 0%, transparent 70%),
+    radial-gradient(ellipse 77% 46% at 82% 108%, rgba(164,74,63,0.46) 0%, rgba(142,59,52,0.20) 42%, transparent 68%),
     radial-gradient(ellipse 60% 45% at 85% -5%, rgba(251,191,36,0.20) 0%, transparent 60%),
     radial-gradient(ellipse at top, #2A5C9E 0%, #163A6B 48%, #14264A 78%, #2E2138 100%);
 }
@@ -220,12 +219,12 @@ input[type="range"]::-webkit-slider-thumb {
   transition: border-color .35s ease, box-shadow .35s ease, transform .35s ease, background-color .35s ease;
 }
 .core-card:hover {
-  border-color: rgba(196,116,95,0.85);
+  border-color: var(--accent, #D97706);
   box-shadow: 0 18px 48px -16px var(--accent-glow, rgba(217, 119, 6, 0.4));
   transform: translateY(-3px);
 }
 .core-card--feature {
-  background: linear-gradient(135deg, var(--accent-soft, rgba(217, 119, 6, 0.22)), rgba(110,47,51,0.38) 55%, rgba(51,32,46,0.6) 100%);
+  background: linear-gradient(135deg, var(--accent-soft, rgba(217, 119, 6, 0.22)), rgba(11,15,23,0.55) 80%);
 }
 
 /* === 板块视觉差异化（Item 2）===
@@ -296,3 +295,62 @@ input[type="range"]::-webkit-slider-thumb {
   box-shadow: 0 12px 32px -16px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.06);
 }
 
+
+/* === 首屏三类分流：流光边框 + 辉光 + 扫光（红/金/蓝） === */
+.triage-card {
+  --triage: #C4745F;
+  --triage-soft: rgba(196,116,95,0.55);
+  --triage-bg: rgba(110,47,51,0.28);
+  position: relative;
+  overflow: hidden;
+  border: 1.5px solid transparent;
+  border-radius: 0.9rem;
+  background:
+    linear-gradient(var(--triage-bg), var(--triage-bg)) padding-box,
+    linear-gradient(120deg, var(--triage) 0%, rgba(255,255,255,0.85) 25%, var(--triage) 50%, rgba(255,255,255,0.35) 75%, var(--triage) 100%) border-box;
+  background-size: 100% 100%, 300% 100%;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 0 18px -4px var(--triage-soft), inset 0 0 22px -12px var(--triage-soft);
+  animation: triage-border-flow 4.5s linear infinite;
+  transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s ease;
+}
+.triage-card--gold { --triage: #E8B84B; --triage-soft: rgba(232,184,75,0.55); --triage-bg: rgba(120,84,10,0.26); animation-delay: -1.5s; }
+.triage-card--sky { --triage: #6FC3E7; --triage-soft: rgba(111,195,231,0.55); --triage-bg: rgba(18,72,110,0.30); animation-delay: -3s; }
+@keyframes triage-border-flow {
+  0% { background-position: 0 0, 0% 0; }
+  100% { background-position: 0 0, 300% 0; }
+}
+.triage-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,0.28) 50%, transparent 65%);
+  transform: translateX(-130%) skewX(-12deg);
+  transition: transform .8s ease;
+  pointer-events: none;
+}
+.triage-card:hover {
+  transform: translateY(-4px) scale(1.025);
+  box-shadow: 0 14px 36px -10px var(--triage-soft), 0 0 30px -2px var(--triage-soft), inset 0 0 26px -10px var(--triage-soft);
+}
+.triage-card:hover::after { transform: translateX(130%) skewX(-12deg); }
+.triage-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 9999px;
+  color: #fff;
+  background: radial-gradient(circle at 32% 28%, rgba(255,255,255,0.5), transparent 55%), var(--triage);
+  box-shadow: 0 0 16px -2px var(--triage-soft), inset 0 1px 2px rgba(255,255,255,0.6);
+}
+.triage-arrow { transition: transform .35s cubic-bezier(.22,1,.36,1); }
+.triage-card:hover .triage-arrow { transform: translateX(5px); }
+@media (prefers-reduced-motion: reduce) {
+  .triage-card { animation: none; }
+  .triage-card::after { display: none; }
+  .triage-card:hover { transform: none; }
+  .triage-arrow { transition: none; }
+}

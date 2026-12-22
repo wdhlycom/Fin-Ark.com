@@ -12,9 +12,9 @@ export default function Consultation() {
   return (
     <section id="consult" className="relative pt-32 lg:pt-40 pb-24 lg:pb-32 bg-[#E8E2D9] overflow-hidden">
       {/* 长渐变融合：上方酒红蓝 → 暖灰白，下方暖灰白 → 页脚酒红，避免白条硬切 */}
-      <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-b from-[#33202E] via-[#6E2F33]/45 to-transparent pointer-events-none" />
-      <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-b from-transparent via-[#8E3B34]/25 to-[#33202E] pointer-events-none" />
-      <div className="absolute -top-24 right-0 w-[520px] h-[320px] rounded-full bg-ember-400/15 blur-[110px] pointer-events-none" />
+      <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-b from-[#0D2142] via-[#33202E]/40 to-transparent pointer-events-none" />
+      <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-b from-transparent via-[#8E3B34]/15 to-[#0D2142] pointer-events-none" />
+      <div className="absolute -top-24 right-0 w-[520px] h-[320px] rounded-full bg-ember-400/10 blur-[110px] pointer-events-none" />
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
         <div className="max-w-3xl">
           <div className="text-sm tracking-[0.3em] text-ember-600 uppercase">{t.consult.eyebrow}</div>
@@ -135,7 +135,7 @@ export function ConsultModalHost() {
           onClick={() => setOpen(false)}
         >
           <div
-            className="relative max-w-4xl w-full my-8 p-8 rounded-2xl bg-gradient-to-br from-navy-900 via-[#2A2440] to-ember-900 border border-ember-400/40 shadow-2xl"
+            className="relative max-w-4xl w-full my-8 p-8 rounded-2xl bg-gradient-to-br from-navy-900 to-navy-950 border border-gold-500/40 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <button
