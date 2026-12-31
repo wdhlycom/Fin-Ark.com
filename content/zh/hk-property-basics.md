@@ -30,7 +30,7 @@ summary: "2024年香港全面撤辣，非本地买家与本地买家同税。但
 
 ## 四、顺序：先搭底仓，再谈房产
 
-顺序上还是那句话：房产是重资产、低流动性配置，应在流动性储备和保守底仓之后考虑。<span style="color:#b8860b;font-family:'Noto Serif SC',serif;font-weight:700">先搭底仓，再谈房产。</span>政策和税费会变，具体个案私下沟通。延伸阅读：《[全球房产市场概况：买房之前，先看清这张地图](/zh/a/property/global-property-overview)》先看全局，《新加坡房产基础：60% 的额外印花税，筛掉的是短线资金》看另一个极端，《[海外房产在配置中的位置：香港、新加坡为什么值得看](/zh/a/property/property-pillar)》讲房产在配置中的位置。
+顺序上还是那句话：房产是重资产、低流动性配置，应在流动性储备和保守底仓之后考虑。<span style="color:#b8860b;font-family:'Noto Serif SC',serif;font-weight:700">先搭底仓，再谈房产。</span>政策和税费会变，具体个案私下沟通。延伸阅读：《[全球房产市场概况：买房之前，先看清这张地图](/zh/a/property/global-property-overview)》先看全局，《[新加坡房产基础：60% 的额外印花税，筛掉的是短线资金](/zh/a/property/sg-property-basics)》看另一个极端，《[海外房产在配置中的位置：香港、新加坡为什么值得看](/zh/a/property/property-pillar)》讲房产在配置中的位置。
 
 ---
 
