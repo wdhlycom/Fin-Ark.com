@@ -30,7 +30,7 @@ summary: "全球房产市场分国际都市、移民生活、新兴市场三类�
 
 ## 四、顺序与注意事项
 
-注意事项也不复杂：不轻信包租回报承诺，不把全部身家压在一套海外房产上，不在不了解当地法律时签约，顺序上<span style="color:#b8860b;font-family:'Noto Serif SC',serif;font-weight:700">先搭好流动性储备和保守底仓，再考虑重资产、低流动性的房产。</span>后面三篇分别讲香港、新加坡、美国三个区域的基本情况：《[香港房产基础：撤辣之后，门槛降了，但逻辑没变](/zh/a/property/hk-property-basics)》《[新加坡房产基础：60% 的额外印花税，筛掉的是短线资金](/zh/a/property/sg-property-basics)》《美国房产基础：市场最大，规则最碎》；房产在整体配置中的位置，见《[海外房产在配置中的位置：香港、新加坡为什么值得看](/zh/a/property/property-pillar)》。
+注意事项也不复杂：不轻信包租回报承诺，不把全部身家压在一套海外房产上，不在不了解当地法律时签约，顺序上<span style="color:#b8860b;font-family:'Noto Serif SC',serif;font-weight:700">先搭好流动性储备和保守底仓，再考虑重资产、低流动性的房产。</span>后面三篇分别讲香港、新加坡、美国三个区域的基本情况：《[香港房产基础：撤辣之后，门槛降了，但逻辑没变](/zh/a/property/hk-property-basics)》《[新加坡房产基础：60% 的额外印花税，筛掉的是短线资金](/zh/a/property/sg-property-basics)》《[美国房产基础：市场最大，规则最碎](/zh/a/property/us-property-basics)》；房产在整体配置中的位置，见《[海外房产在配置中的位置：香港、新加坡为什么值得看](/zh/a/property/property-pillar)》。
 
 ---
 
